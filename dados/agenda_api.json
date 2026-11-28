@@ -487,6 +487,20 @@
   "fase": "2026-27-italian-serie-a",
   "fora": "Lazio",
   "inicio": "2026-11-28T14:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "42'",
+    "n": "O. Provstgaard"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "44'",
+    "n": "G. Isaksen"
+   }
+  ],
   "lg": "ita.1",
   "local": "Stadio Olimpico Grande Torino, Torino",
   "status": "a_confirmar"
@@ -1301,6 +1315,10 @@
   ],
   "lg": "ned.1",
   "local": "Stadion Woudestein, Rotterdam",
+  "placar": {
+   "casa": 1,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401875538": {
@@ -1846,10 +1864,44 @@
     "l": "f",
     "m": "43'",
     "n": "A. Sima"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "48'",
+    "n": "A. El Ouazzani"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "64'",
+    "n": "A. Sima"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "70'",
+    "n": "A. Sima"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "76'",
+    "n": "A. Sima"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "81'",
+    "n": "A. Sima"
    }
   ],
   "lg": "fra.1",
   "local": "Stade Raymond Kopa, Angers",
+  "placar": {
+   "casa": 2,
+   "fora": 5
+  },
   "status": "a_confirmar"
  },
  "espn:401878742": {
@@ -2037,6 +2089,26 @@
   "fase": "2026-27-english-premier-league",
   "fora": "Aston Villa",
   "inicio": "2026-11-28T14:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "16'",
+    "n": "Alysson"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "18'",
+    "n": "Emersonn"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "26'",
+    "n": "J. Gomes"
+   }
+  ],
   "lg": "eng.1",
   "local": "Portman Road, Ipswich",
   "status": "a_confirmar"
@@ -4415,6 +4487,32 @@
   "fase": "2026-27-laliga",
   "fora": "Atlético de Madrid",
   "inicio": "2026-11-28T14:30:00-03:00",
+  "lances": [
+   {
+    "k": "p",
+    "l": "f",
+    "m": "5'",
+    "n": "A. Grimaldo"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "7'",
+    "n": "L. Kang-In"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "26'",
+    "n": "M. Neto"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "41'",
+    "n": "J. Álvarez"
+   }
+  ],
   "lg": "esp.1",
   "local": "Estadio Martínez Valero, Elche",
   "status": "a_confirmar"
@@ -5168,6 +5266,14 @@
   "fase": "2026-27-german-bundesliga",
   "fora": "Eintracht Frankfurt",
   "inicio": "2026-11-28T14:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "42'",
+    "n": "G. Prömel"
+   }
+  ],
   "lg": "ger.1",
   "local": "MHPArena, Stuttgart",
   "status": "a_confirmar"
@@ -5562,6 +5668,10 @@
   ],
   "lg": "por.1",
   "local": "Estádio Comendador Joaquim de Almeida Freitas, Moreira de Conegos",
+  "placar": {
+   "casa": 0,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401885389": {
@@ -5676,6 +5786,10 @@
   "inicio": "2026-11-28T12:30:00-03:00",
   "lg": "por.1",
   "local": "Estádio Municipal de Arouca, Arouca",
+  "placar": {
+   "casa": 0,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401885393": {
@@ -6259,10 +6373,20 @@
     "l": "f",
     "m": "50'",
     "n": "G. Orban"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "90+3'",
+    "n": "S. Dursun"
    }
   ],
   "lg": "tur.1",
   "local": "Gaziantep Stadium, Gaziantep",
+  "placar": {
+   "casa": 1,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401900439": {
@@ -6813,6 +6937,14 @@
   "fase": "2026-27-saudi-pro-league",
   "fora": "Al Taawoun",
   "inicio": "2026-11-28T14:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "39'",
+    "n": "N. Bajrami"
+   }
+  ],
   "lg": "ksa.1",
   "local": "King Abdullah Sports City, Jeddah",
   "status": "a_confirmar"
@@ -8667,6 +8799,14 @@
   "fase": "eastern-conference-playoffs---round-one",
   "fora": "Chicago Fire FC",
   "inicio": "2026-11-28T14:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "8'",
+    "n": "A. Saint-Maximin"
+   }
+  ],
   "lg": "usa.1",
   "local": "Bank of America Stadium, Charlotte, North Carolina",
   "status": "a_confirmar"
