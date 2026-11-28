@@ -3474,6 +3474,10 @@
   ],
   "lg": "eng.2",
   "local": "Deepdale, Preston",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401880132": {
@@ -4196,6 +4200,14 @@
   "fase": "2026-27-laliga",
   "fora": "Rayo Vallecano",
   "inicio": "2026-11-28T10:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "72'",
+    "n": "J. de Frutos"
+   }
+  ],
   "lg": "esp.1",
   "local": "Estadio La Cartuja, Sevilla",
   "status": "a_confirmar"
@@ -4637,6 +4649,20 @@
   "fase": "2026-27-german-bundesliga",
   "fora": "SV Elversberg",
   "inicio": "2026-11-28T11:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "8'",
+    "n": "M. Bulter"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "16'",
+    "n": "S. El Mala"
+   }
+  ],
   "lg": "ger.1",
   "local": "RheinEnergieStadion, Cologne",
   "status": "a_confirmar"
@@ -7656,6 +7682,44 @@
   "inicio": "2026-12-05T14:30:00-03:00",
   "lg": "fifa.friendly",
   "local": "Wembley Stadium, London",
+  "status": "a_confirmar"
+ },
+ "espn:401931552": {
+  "_d": "20261209",
+  "_liga": "fifa.intercontinental_cup",
+  "_logos": {
+   "A definir": "",
+   "Toluca": "https://a.espncdn.com/i/teamlogos/soccer/500/223.png"
+  },
+  "canais": [],
+  "casa": "A definir",
+  "comp": "mundial",
+  "ed": "20261209",
+  "eid": "401931552",
+  "fase": "second-round",
+  "fora": "Toluca",
+  "inicio": "2026-12-09T14:00:00-03:00",
+  "lg": "fifa.intercontinental_cup",
+  "local": "Jassim Bin Hamad Stadium, Doha",
+  "status": "a_confirmar"
+ },
+ "espn:401931575": {
+  "_d": "20261212",
+  "_liga": "fifa.intercontinental_cup",
+  "_logos": {
+   "A definir": "",
+   "Mamelodi Sundowns": "https://a.espncdn.com/i/teamlogos/soccer/500/7084.png"
+  },
+  "canais": [],
+  "casa": "A definir",
+  "comp": "mundial",
+  "ed": "20261212",
+  "eid": "401931575",
+  "fase": "playoff",
+  "fora": "Mamelodi Sundowns",
+  "inicio": "2026-12-12T14:00:00-03:00",
+  "lg": "fifa.intercontinental_cup",
+  "local": "Jassim Bin Hamad Stadium, Doha",
   "status": "a_confirmar"
  },
  "espn:401931983": {
