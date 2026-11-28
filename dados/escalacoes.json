@@ -2224,7 +2224,7 @@
  },
  "401874977": {
   "achada": "2026-11-28T17:06-03:00",
-  "atualizada": "2026-11-28T19:06-03:00",
+  "atualizada": "2026-11-28T20:02-03:00",
   "casa": {
    "esquema": "3-5-2",
    "reservas": [
@@ -2458,7 +2458,7 @@
    ]
   },
   "comp": "serie-a-ita",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "3-4-2-1",
    "reservas": [
@@ -3823,7 +3823,7 @@
  },
  "401875530": {
   "achada": "2026-11-28T18:04-03:00",
-  "atualizada": "2026-11-28T19:06-03:00",
+  "atualizada": "2026-11-28T20:02-03:00",
   "casa": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -4066,7 +4066,7 @@
    ]
   },
   "comp": "eredivisie",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -5809,7 +5809,7 @@
  },
  "401876387": {
   "achada": "2026-11-28T17:06-03:00",
-  "atualizada": "2026-11-28T19:06-03:00",
+  "atualizada": "2026-11-28T20:02-03:00",
   "casa": {
    "esquema": "4-3-3",
    "reservas": [
@@ -6026,7 +6026,7 @@
    ]
   },
   "comp": "ligue1",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "3-4-2-1",
    "reservas": [
@@ -6298,7 +6298,7 @@
  },
  "401876388": {
   "achada": "2026-11-28T17:06-03:00",
-  "atualizada": "2026-11-28T19:06-03:00",
+  "atualizada": "2026-11-28T20:02-03:00",
   "casa": {
    "esquema": "3-4-2-1",
    "reservas": [
@@ -6521,7 +6521,7 @@
    ]
   },
   "comp": "ligue1",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "4-1-4-1",
    "reservas": [
@@ -6808,7 +6808,7 @@
  },
  "401876390": {
   "achada": "2026-11-28T17:06-03:00",
-  "atualizada": "2026-11-28T19:06-03:00",
+  "atualizada": "2026-11-28T20:02-03:00",
   "casa": {
    "esquema": "3-1-4-2",
    "reservas": [
@@ -7039,7 +7039,7 @@
    ]
   },
   "comp": "ligue1",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "4-3-3",
    "reservas": [
@@ -7334,7 +7334,7 @@
  },
  "401876391": {
   "achada": "2026-11-28T17:06-03:00",
-  "atualizada": "2026-11-28T19:06-03:00",
+  "atualizada": "2026-11-28T20:02-03:00",
   "casa": {
    "esquema": "4-4-2",
    "reservas": [
@@ -7555,7 +7555,7 @@
    ]
   },
   "comp": "ligue1",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -17464,7 +17464,7 @@
  },
  "401882789": {
   "achada": "2026-11-28T17:06-03:00",
-  "atualizada": "2026-11-28T19:06-03:00",
+  "atualizada": "2026-11-28T20:02-03:00",
   "casa": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -17700,7 +17700,7 @@
    ]
   },
   "comp": "laliga",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "5-3-2",
    "reservas": [
@@ -22980,7 +22980,7 @@
  },
  "401885385": {
   "achada": "2026-11-28T18:04-03:00",
-  "atualizada": "2026-11-28T19:06-03:00",
+  "atualizada": "2026-11-28T20:02-03:00",
   "casa": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -23145,7 +23145,7 @@
       "am": 1,
       "cg": 1,
       "ch": 4,
-      "fc": 2,
+      "fc": 3,
       "fs": 1,
       "g": 1,
       "imp": 1
@@ -23168,6 +23168,7 @@
      "nome": "A. Jakupovic",
      "pos": "F",
      "st": {
+      "am": 1,
       "cg": 1,
       "ch": 1,
       "fs": 1,
@@ -23182,7 +23183,8 @@
      "pos": "AM",
      "st": {
       "ch": 2,
-      "fs": 1
+      "fs": 1,
+      "imp": 1
      }
     },
     {
@@ -23244,6 +23246,7 @@
      "pos": "SUB"
     },
     {
+     "e": "64'",
      "fp": 0,
      "id": "3100742",
      "n": "93",
@@ -23251,6 +23254,7 @@
      "pos": "SUB"
     },
     {
+     "e": "64'",
      "fp": 0,
      "id": "340086",
      "n": "28",
@@ -23306,6 +23310,7 @@
      "pos": "G",
      "st": {
       "df": 3,
+      "fs": 1,
       "gs": 1
      }
     },
@@ -23371,6 +23376,7 @@
      "n": "14",
      "nome": "L. Zvonarek",
      "pos": "CM-R",
+     "s": "64'",
      "st": {
       "ch": 1,
       "fc": 1,
@@ -23410,6 +23416,7 @@
      "n": "10",
      "nome": "I. Stoica",
      "pos": "LM",
+     "s": "64'",
      "st": {
       "ch": 1,
       "fc": 1,
@@ -23432,6 +23439,18 @@
     "l": "f",
     "m": "45'",
     "sai": "A. Marcus"
+   },
+   {
+    "ent": "Bénito",
+    "l": "f",
+    "m": "64'",
+    "sai": "L. Zvonarek"
+   },
+   {
+    "ent": "T. Moustier",
+    "l": "f",
+    "m": "64'",
+    "sai": "I. Stoica"
    }
   ],
   "time_casa": "Vitória de Guimaraes",
@@ -31453,7 +31472,7 @@
  },
  "401912519": {
   "achada": "2026-11-28T17:06-03:00",
-  "atualizada": "2026-11-28T19:06-03:00",
+  "atualizada": "2026-11-28T20:02-03:00",
   "casa": {
    "esquema": "3-4-2-1",
    "reservas": [
@@ -31495,7 +31514,8 @@
      "nome": "V. Roque",
      "pos": "SUB",
      "st": {
-      "fc": 1
+      "fc": 1,
+      "fs": 1
      }
     },
     {
@@ -31686,7 +31706,7 @@
    ]
   },
   "comp": "libertadores",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "3-4-3",
    "reservas": [
@@ -31874,6 +31894,7 @@
      "pos": "CM-R",
      "st": {
       "ch": 1,
+      "fc": 1,
       "fs": 1
      }
     },
@@ -57349,7 +57370,7 @@
  },
  "401933723": {
   "achada": "2026-11-28T19:02-03:00",
-  "atualizada": "2026-11-28T19:06-03:00",
+  "atualizada": "2026-11-28T20:02-03:00",
   "casa": {
    "esquema": "4-4-2",
    "reservas": [
@@ -57433,7 +57454,8 @@
      "pos": "RB",
      "st": {
       "ch": 1,
-      "fc": 2
+      "fc": 2,
+      "fs": 1
      }
     },
     {
@@ -57662,7 +57684,7 @@
      "nome": "D. Turgeman",
      "pos": "F",
      "st": {
-      "fc": 1,
+      "fc": 2,
       "fs": 1,
       "imp": 1
      }
@@ -57698,7 +57720,7 @@
  },
  "401933724": {
   "achada": "2026-11-28T17:06-03:00",
-  "atualizada": "2026-11-28T19:06-03:00",
+  "atualizada": "2026-11-28T20:02-03:00",
   "casa": {
    "esquema": "4-4-2",
    "reservas": [
@@ -57924,7 +57946,7 @@
    ]
   },
   "comp": "mls",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "3-4-3",
    "reservas": [
