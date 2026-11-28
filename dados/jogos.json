@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T10:31:40-03:00",
+ "atualizado": "2026-11-28T11:26:52-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -1134,6 +1134,10 @@
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 0,
+    "fora": 1
+   },
    "nota": "Xsports na TV aberta, BandSports na TV fechada e Canal GOAT no YouTube",
    "links": {
     "goat": "https://www.youtube.com/@canalgoatbr"
@@ -1153,6 +1157,24 @@
    "eid": "401880135",
    "lg": "eng.2",
    "ed": "20261128",
+   "lances": [
+    {
+     "l": "c",
+     "m": "77'",
+     "n": "K. Montgomery",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "82'",
+     "n": "S. McLoughlin",
+     "k": "v"
+    }
+   ],
+   "placar": {
+    "casa": 1,
+    "fora": 0
+   },
    "pg": "/jogo/blackburn-rovers-x-charlton-athletic-28-11-2026/"
   },
   {
@@ -1168,6 +1190,10 @@
    "eid": "401880133",
    "lg": "eng.2",
    "ed": "20261128",
+   "placar": {
+    "casa": 0,
+    "fora": 0
+   },
    "pg": "/jogo/lincoln-city-x-wolverhampton-wanderers-28-11-2026/"
   },
   {
@@ -1184,6 +1210,26 @@
    "eid": "401880131",
    "lg": "eng.2",
    "ed": "20261128",
+   "lances": [
+    {
+     "l": "c",
+     "m": "74'",
+     "n": "D. Burgzorg",
+     "k": "p"
+    },
+    {
+     "l": "f",
+     "m": "86'",
+     "n": "S. Field",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "90+5'",
+     "n": "",
+     "k": "v"
+    }
+   ],
    "pg": "/jogo/preston-north-end-x-norwich-city-28-11-2026/"
   },
   {
@@ -1230,6 +1276,18 @@
      "l": "c",
      "m": "26'",
      "n": "T. Coulibaly",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "39'",
+     "n": "T. Coulibaly",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "58'",
+     "n": "P. Mendes",
      "k": "g"
     }
    ],

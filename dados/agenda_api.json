@@ -3452,6 +3452,26 @@
   "fase": "regular-season",
   "fora": "Norwich City",
   "inicio": "2026-11-28T09:30:00-03:00",
+  "lances": [
+   {
+    "k": "p",
+    "l": "c",
+    "m": "74'",
+    "n": "D. Burgzorg"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "86'",
+    "n": "S. Field"
+   },
+   {
+    "k": "v",
+    "l": "f",
+    "m": "90+5'",
+    "n": ""
+   }
+  ],
   "lg": "eng.2",
   "local": "Deepdale, Preston",
   "status": "a_confirmar"
@@ -3496,6 +3516,10 @@
   "inicio": "2026-11-28T09:30:00-03:00",
   "lg": "eng.2",
   "local": "LNER Stadium, Lincoln",
+  "placar": {
+   "casa": 0,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401880134": {
@@ -3536,8 +3560,26 @@
   "fase": "regular-season",
   "fora": "Charlton Athletic",
   "inicio": "2026-11-28T09:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "77'",
+    "n": "K. Montgomery"
+   },
+   {
+    "k": "v",
+    "l": "c",
+    "m": "82'",
+    "n": "S. McLoughlin"
+   }
+  ],
   "lg": "eng.2",
   "local": "Ewood Park, Blackburn",
+  "placar": {
+   "casa": 1,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401880136": {
@@ -5456,6 +5498,18 @@
     "l": "c",
     "m": "26'",
     "n": "T. Coulibaly"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "39'",
+    "n": "T. Coulibaly"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "58'",
+    "n": "P. Mendes"
    }
   ],
   "lg": "tur.1",
@@ -5835,6 +5889,10 @@
   ],
   "lg": "ksa.1",
   "local": "King Abdullah Sport City Stadium, Buraidah",
+  "placar": {
+   "casa": 0,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401900855": {
