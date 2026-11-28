@@ -827,6 +827,20 @@
   "fase": "2026-27-italian-serie-a",
   "fora": "Parma",
   "inicio": "2026-11-28T11:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "55'",
+    "n": "T. Bobcek"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "61'",
+    "n": "T. Bobcek"
+   }
+  ],
   "lg": "ita.1",
   "local": "Stadio Benito Stirpe, Frosinone",
   "status": "a_confirmar"
@@ -2447,6 +2461,14 @@
   "fase": "2026-27-english-premier-league",
   "fora": "Brentford",
   "inicio": "2026-11-28T12:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "19'",
+    "n": "C. Wilson"
+   }
+  ],
   "lg": "eng.1",
   "local": "Old Trafford, Manchester",
   "status": "a_confirmar"
@@ -3308,6 +3330,14 @@
   "fase": "regular-season",
   "fora": "Portsmouth",
   "inicio": "2026-11-28T12:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "8'",
+    "n": "C. Doyle"
+   }
+  ],
   "lg": "eng.2",
   "local": "STōK Cae Ras, Wrexham",
   "status": "a_confirmar"
@@ -3431,6 +3461,14 @@
   "fase": "regular-season",
   "fora": "Sheffield United",
   "inicio": "2026-11-28T12:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "2'",
+    "n": "P. Bamford"
+   }
+  ],
   "lg": "eng.2",
   "local": "MATRADE Loftus Road, London",
   "status": "a_confirmar"
@@ -3603,6 +3641,14 @@
   "fase": "regular-season",
   "fora": "Bolton Wanderers",
   "inicio": "2026-11-28T12:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "8'",
+    "n": "C. Klarer"
+   }
+  ],
   "lg": "eng.2",
   "local": "St. Andrew's Stadium, Birmingham",
   "status": "a_confirmar"
@@ -4210,6 +4256,10 @@
   ],
   "lg": "esp.1",
   "local": "Estadio La Cartuja, Sevilla",
+  "placar": {
+   "casa": 0,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401882849": {
@@ -4565,6 +4615,26 @@
   "fase": "2026-27-german-bundesliga",
   "fora": "Schalke 04",
   "inicio": "2026-11-28T11:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "21'",
+    "n": "J. Horst"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "39'",
+    "n": "S. Marino"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "45+4'",
+    "n": "S. Marino"
+   }
+  ],
   "lg": "ger.1",
   "local": "Home Deluxe Arena, Paderborn",
   "status": "a_confirmar"
@@ -4661,6 +4731,12 @@
     "l": "c",
     "m": "16'",
     "n": "S. El Mala"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "39'",
+    "n": "M. Bulter"
    }
   ],
   "lg": "ger.1",
@@ -4684,6 +4760,14 @@
   "fase": "2026-27-german-bundesliga",
   "fora": "Bayern de Munique",
   "inicio": "2026-11-28T11:30:00-03:00",
+  "lances": [
+   {
+    "k": "v",
+    "l": "f",
+    "m": "44'",
+    "n": "J. Kimmich"
+   }
+  ],
   "lg": "ger.1",
   "local": "Volksparkstadion, Hamburg Norderstedt",
   "status": "a_confirmar"
@@ -4705,6 +4789,14 @@
   "fase": "2026-27-german-bundesliga",
   "fora": "1. FC Union Berlin",
   "inicio": "2026-11-28T11:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "37'",
+    "n": "J. Haberer"
+   }
+  ],
   "lg": "ger.1",
   "local": "MEWA ARENA, Mainz",
   "status": "a_confirmar"
@@ -5540,6 +5632,10 @@
   ],
   "lg": "tur.1",
   "local": "Samsun 19 Mayis Stadium, Samsun",
+  "placar": {
+   "casa": 3,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401888237": {
@@ -6332,6 +6428,20 @@
   "fase": "2026-27-saudi-pro-league",
   "fora": "Al Hilal",
   "inicio": "2026-11-28T11:20:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "30'",
+    "n": "O. Watkins"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "40'",
+    "n": "Á. Medrán"
+   }
+  ],
   "lg": "ksa.1",
   "local": "Al Ettifaq Club Stadium, Dammam",
   "status": "a_confirmar"
