@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T12:05:27-03:00",
+ "atualizado": "2026-11-29T13:03:21-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -3113,6 +3113,10 @@
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 1,
+    "fora": 1
+   },
    "rodada": "14ª rodada",
    "nota": "Clássico",
    "pg": "/jogo/feyenoord-rotterdam-x-ajax-amsterdam-29-11-2026/"
@@ -3134,8 +3138,24 @@
      "m": "48'",
      "n": "J. Hubner",
      "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "89'",
+     "n": "R. Guth",
+     "k": "c"
+    },
+    {
+     "l": "f",
+     "m": "90'",
+     "n": "L. Oyen",
+     "k": "g"
     }
    ],
+   "placar": {
+    "casa": 1,
+    "fora": 2
+   },
    "rodada": "14ª rodada",
    "pg": "/jogo/fortuna-sittard-x-heerenveen-29-11-2026/"
   },
@@ -3173,6 +3193,10 @@
      "k": "p"
     }
    ],
+   "placar": {
+    "casa": 0,
+    "fora": 2
+   },
    "nota": "Grátis no YouTube (CNN Esportes e Itatiaia)",
    "links": {
     "cnn": "https://www.youtube.com/@CNNbrasil",
@@ -3194,6 +3218,10 @@
    "eid": "401874992",
    "lg": "ita.1",
    "ed": "20261129",
+   "placar": {
+    "casa": 0,
+    "fora": 0
+   },
    "rodada": "13ª rodada",
    "nota": "SportyNet na TV paga e no YouTube",
    "links": {
@@ -3249,6 +3277,24 @@
      "m": "38'",
      "n": "O. McBurnie",
      "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "48'",
+     "n": "S. Thomas",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "80'",
+     "n": "R. Slater",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "90'",
+     "n": "J. Larsen",
+     "k": "g"
     }
    ],
    "rodada": "12ª rodada",
@@ -3279,6 +3325,12 @@
      "m": "28'",
      "n": "R. Muniz",
      "k": "p"
+    },
+    {
+     "l": "f",
+     "m": "62'",
+     "n": "J. Kluivert",
+     "k": "g"
     }
    ],
    "rodada": "12ª rodada",
@@ -3310,6 +3362,12 @@
      "m": "35'",
      "n": "J. Maddison",
      "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "70'",
+     "n": "J. Maddison",
+     "k": "g"
     }
    ],
    "rodada": "12ª rodada",
@@ -3337,6 +3395,18 @@
      "m": "11'",
      "n": "I. Matanovic",
      "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "43'",
+     "n": "M. Eggestein",
+     "k": "p"
+    },
+    {
+     "l": "f",
+     "m": "53'",
+     "n": "C. Nkunku",
+     "k": "p"
     }
    ],
    "rodada": "11ª rodada",
@@ -3358,6 +3428,26 @@
    "eid": "401882794",
    "lg": "esp.1",
    "ed": "20261129",
+   "lances": [
+    {
+     "l": "f",
+     "m": "2'",
+     "n": "L. Yamal",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "9'",
+     "n": "P. Aubameyang",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "20'",
+     "n": "D. Olmo",
+     "k": "g"
+    }
+   ],
    "rodada": "14ª rodada",
    "links": {
     "cazetv": "https://www.youtube.com/@CazeTV"

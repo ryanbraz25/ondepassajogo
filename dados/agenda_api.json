@@ -671,6 +671,10 @@
   "inicio": "2026-11-29T11:00:00-03:00",
   "lg": "ita.1",
   "local": "Mapei Stadium, Reggio Emilia",
+  "placar": {
+   "casa": 0,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401874994": {
@@ -1483,10 +1487,26 @@
     "l": "c",
     "m": "48'",
     "n": "J. Hubner"
+   },
+   {
+    "k": "c",
+    "l": "f",
+    "m": "89'",
+    "n": "R. Guth"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "90'",
+    "n": "L. Oyen"
    }
   ],
   "lg": "ned.1",
   "local": "Fortuna Sittard Stadion, Sittard",
+  "placar": {
+   "casa": 1,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401875535": {
@@ -1520,6 +1540,10 @@
   ],
   "lg": "ned.1",
   "local": "De Kuip, Rotterdam",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401875537": {
@@ -2277,6 +2301,10 @@
   ],
   "lg": "fra.1",
   "local": "Stade de l'Abbé-Deschamps, Auxerre",
+  "placar": {
+   "casa": 0,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401876394": {
@@ -3058,6 +3086,12 @@
     "l": "f",
     "m": "35'",
     "n": "J. Maddison"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "70'",
+    "n": "J. Maddison"
    }
   ],
   "lg": "eng.1",
@@ -3189,6 +3223,12 @@
     "l": "c",
     "m": "28'",
     "n": "R. Muniz"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "62'",
+    "n": "J. Kluivert"
    }
   ],
   "lg": "eng.1",
@@ -3257,6 +3297,24 @@
     "l": "f",
     "m": "38'",
     "n": "O. McBurnie"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "48'",
+    "n": "S. Thomas"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "80'",
+    "n": "R. Slater"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "90'",
+    "n": "J. Larsen"
    }
   ],
   "lg": "eng.1",
@@ -5195,6 +5253,26 @@
   "fase": "2026-27-laliga",
   "fora": "Barcelona",
   "inicio": "2026-11-29T12:15:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "2'",
+    "n": "L. Yamal"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "9'",
+    "n": "P. Aubameyang"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "20'",
+    "n": "D. Olmo"
+   }
+  ],
   "lg": "esp.1",
   "local": "Riazor, La Coruña",
   "status": "a_confirmar"
@@ -5891,6 +5969,18 @@
     "l": "c",
     "m": "11'",
     "n": "I. Matanovic"
+   },
+   {
+    "k": "p",
+    "l": "c",
+    "m": "43'",
+    "n": "M. Eggestein"
+   },
+   {
+    "k": "p",
+    "l": "f",
+    "m": "53'",
+    "n": "C. Nkunku"
    }
   ],
   "lg": "ger.1",
