@@ -134,6 +134,18 @@
     "l": "f",
     "m": "7'",
     "n": "R. Nestor"
+   },
+   {
+    "k": "p",
+    "l": "c",
+    "m": "62'",
+    "n": "A. Telles"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "85'",
+    "n": "M. Araújo"
    }
   ],
   "lg": "bra.1",
@@ -7494,6 +7506,10 @@
   ],
   "lg": "bra.2",
   "local": "Arena Castelão, Fortaleza",
+  "placar": {
+   "casa": 2,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401913106": {
@@ -8808,6 +8824,20 @@
   "fase": "apertura---quarterfinals",
   "fora": "Toluca",
   "inicio": "2026-11-28T22:00:00-03:00",
+  "lances": [
+   {
+    "k": "p",
+    "l": "c",
+    "m": "17'",
+    "n": "A. Rocha"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "45+1'",
+    "n": "K. Zenón"
+   }
+  ],
   "lg": "mex.1",
   "local": "Estadio Jalisco, Guadalajara",
   "status": "a_confirmar"
@@ -8998,8 +9028,20 @@
   "fase": "eastern-conference-playoffs---round-one",
   "fora": "Nashville SC",
   "inicio": "2026-11-28T20:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "88'",
+    "n": "S. Gidi"
+   }
+  ],
   "lg": "usa.1",
   "local": "TQL Stadium, Cincinnati, Ohio",
+  "placar": {
+   "casa": 1,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401933723": {
@@ -9142,6 +9184,14 @@
   "fase": "western-conference-playoffs---round-one",
   "fora": "St. Louis CITY SC",
   "inicio": "2026-11-28T22:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "7'",
+    "n": "S. Heung-Min"
+   }
+  ],
   "lg": "usa.1",
   "local": "BMO Stadium, Los Angeles, California",
   "status": "a_confirmar"
@@ -9663,8 +9713,51 @@
   "fase": "clausura---quarterfinals",
   "fora": "Independiente",
   "inicio": "2026-11-28T20:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "92'",
+    "n": "S. Valdez"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "104'",
+    "n": "R. Martínez"
+   },
+   {
+    "k": "p",
+    "l": "f",
+    "m": "120'",
+    "n": "M. Meza"
+   },
+   {
+    "k": "p",
+    "l": "c",
+    "m": "120'",
+    "n": "R. Aliendro"
+   },
+   {
+    "k": "p",
+    "l": "f",
+    "m": "120'",
+    "n": "L. Millán"
+   },
+   {
+    "k": "p",
+    "l": "f",
+    "m": "120'",
+    "n": "F. Zabala"
+   }
+  ],
   "lg": "arg.1",
   "local": "José Amalfitani, Buenos Aires",
+  "nota": "Pênaltis: 1 x 3",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401936373": {
@@ -10009,6 +10102,14 @@
   "fase": "clausura---quarterfinals",
   "fora": "River Plate",
   "inicio": "2026-11-28T22:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "13'",
+    "n": "G. Montiel"
+   }
+  ],
   "lg": "arg.1",
   "local": "Monumental Presidente Perón, Córdoba",
   "status": "a_confirmar"

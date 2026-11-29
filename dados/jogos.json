@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T21:54:14-03:00",
+ "atualizado": "2026-11-28T22:49:11-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -925,48 +925,48 @@
    "pg": "/jogo/southampton-x-middlesbrough-27-11-2026/"
   },
   {
+   "inicio": "2026-11-27T17:15:00-03:00",
+   "comp": "portugal",
+   "casa": "Maritimo",
+   "fora": "C.D. Nacional",
+   "local": "Estádio do Marítimo, Funchal",
    "canais": [
     "disney"
    ],
-   "casa": "Maritimo",
-   "comp": "portugal",
-   "ed": "20261127",
+   "status": "confirmado",
    "eid": "401885389",
-   "fora": "C.D. Nacional",
-   "inicio": "2026-11-27T17:15:00-03:00",
+   "lg": "por.1",
+   "ed": "20261127",
    "lances": [
     {
-     "k": "g",
      "l": "f",
      "m": "36'",
-     "n": "S. Min-Kyu"
+     "n": "S. Min-Kyu",
+     "k": "g"
     },
     {
-     "k": "g",
      "l": "f",
      "m": "51'",
-     "n": "M. Jensen"
+     "n": "M. Jensen",
+     "k": "g"
     },
     {
-     "k": "v",
      "l": "c",
      "m": "89'",
-     "n": "R. Correia"
+     "n": "R. Correia",
+     "k": "v"
     },
     {
-     "k": "g",
      "l": "c",
      "m": "90+4'",
-     "n": "S. Bamba"
+     "n": "S. Bamba",
+     "k": "g"
     }
    ],
-   "lg": "por.1",
-   "local": "Estádio do Marítimo, Funchal",
    "placar": {
     "casa": 1,
     "fora": 2
    },
-   "status": "confirmado",
    "pg": "/jogo/maritimo-x-c-d-nacional-27-11-2026/"
   },
   {
@@ -3067,6 +3067,10 @@
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 2,
+    "fora": 0
+   },
    "rodada": "Playoff de acesso - volta",
    "nota": "Vale vaga na Série A; SportyNet também no YouTube",
    "links": {
@@ -3087,6 +3091,49 @@
    "eid": "401936353",
    "lg": "arg.1",
    "ed": "20261128",
+   "lances": [
+    {
+     "l": "f",
+     "m": "92'",
+     "n": "S. Valdez",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "104'",
+     "n": "R. Martínez",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "120'",
+     "n": "M. Meza",
+     "k": "p"
+    },
+    {
+     "l": "c",
+     "m": "120'",
+     "n": "R. Aliendro",
+     "k": "p"
+    },
+    {
+     "l": "f",
+     "m": "120'",
+     "n": "L. Millán",
+     "k": "p"
+    },
+    {
+     "l": "f",
+     "m": "120'",
+     "n": "F. Zabala",
+     "k": "p"
+    }
+   ],
+   "placar": {
+    "casa": 1,
+    "fora": 1
+   },
+   "nota": "Pênaltis: 1 x 3",
    "rodada": "Quartas de final",
    "pg": "/jogo/velez-sarsfield-x-independiente-28-11-2026/"
   },
@@ -3103,6 +3150,18 @@
    "eid": "401933722",
    "lg": "usa.1",
    "ed": "20261128",
+   "lances": [
+    {
+     "l": "c",
+     "m": "88'",
+     "n": "S. Gidi",
+     "k": "g"
+    }
+   ],
+   "placar": {
+    "casa": 1,
+    "fora": 0
+   },
    "pg": "/jogo/fc-cincinnati-x-nashville-sc-28-11-2026/"
   },
   {
@@ -3125,6 +3184,18 @@
      "m": "7'",
      "n": "R. Nestor",
      "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "62'",
+     "n": "A. Telles",
+     "k": "p"
+    },
+    {
+     "l": "f",
+     "m": "85'",
+     "n": "M. Araújo",
+     "k": "g"
     }
    ],
    "rodada": "37ª rodada",
@@ -3143,6 +3214,20 @@
    "eid": "401931997",
    "lg": "mex.1",
    "ed": "20261128",
+   "lances": [
+    {
+     "l": "c",
+     "m": "17'",
+     "n": "A. Rocha",
+     "k": "p"
+    },
+    {
+     "l": "c",
+     "m": "45+1'",
+     "n": "K. Zenón",
+     "k": "g"
+    }
+   ],
    "rodada": "Quartas de final (volta)",
    "nota": "SportyNet na TV paga e no YouTube",
    "links": {
@@ -3163,6 +3248,14 @@
    "eid": "401936413",
    "lg": "arg.1",
    "ed": "20261128",
+   "lances": [
+    {
+     "l": "f",
+     "m": "13'",
+     "n": "G. Montiel",
+     "k": "g"
+    }
+   ],
    "rodada": "Quartas de final",
    "pg": "/jogo/instituto-cordoba-x-river-plate-28-11-2026/"
   },
@@ -3179,6 +3272,14 @@
    "eid": "401933726",
    "lg": "usa.1",
    "ed": "20261128",
+   "lances": [
+    {
+     "l": "c",
+     "m": "7'",
+     "n": "S. Heung-Min",
+     "k": "g"
+    }
+   ],
    "pg": "/jogo/lafc-x-st-louis-city-sc-28-11-2026/"
   },
   {
