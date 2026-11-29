@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T20:58:49-03:00",
+ "atualizado": "2026-11-28T21:54:14-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -925,48 +925,48 @@
    "pg": "/jogo/southampton-x-middlesbrough-27-11-2026/"
   },
   {
-   "inicio": "2026-11-27T17:15:00-03:00",
-   "comp": "portugal",
-   "casa": "Maritimo",
-   "fora": "C.D. Nacional",
-   "local": "Estádio do Marítimo, Funchal",
    "canais": [
     "disney"
    ],
-   "status": "confirmado",
-   "eid": "401885389",
-   "lg": "por.1",
+   "casa": "Maritimo",
+   "comp": "portugal",
    "ed": "20261127",
+   "eid": "401885389",
+   "fora": "C.D. Nacional",
+   "inicio": "2026-11-27T17:15:00-03:00",
    "lances": [
     {
+     "k": "g",
      "l": "f",
      "m": "36'",
-     "n": "S. Min-Kyu",
-     "k": "g"
+     "n": "S. Min-Kyu"
     },
     {
+     "k": "g",
      "l": "f",
      "m": "51'",
-     "n": "M. Jensen",
-     "k": "g"
+     "n": "M. Jensen"
     },
     {
+     "k": "v",
      "l": "c",
      "m": "89'",
-     "n": "R. Correia",
-     "k": "v"
+     "n": "R. Correia"
     },
     {
+     "k": "g",
      "l": "c",
      "m": "90+4'",
-     "n": "S. Bamba",
-     "k": "g"
+     "n": "S. Bamba"
     }
    ],
+   "lg": "por.1",
+   "local": "Estádio do Marítimo, Funchal",
    "placar": {
     "casa": 1,
     "fora": 2
    },
+   "status": "confirmado",
    "pg": "/jogo/maritimo-x-c-d-nacional-27-11-2026/"
   },
   {
@@ -3119,6 +3119,14 @@
    "eid": "401841336",
    "lg": "bra.1",
    "ed": "20261128",
+   "lances": [
+    {
+     "l": "f",
+     "m": "7'",
+     "n": "R. Nestor",
+     "k": "g"
+    }
+   ],
    "rodada": "37ª rodada",
    "pg": "/jogo/botafogo-x-bahia-28-11-2026/"
   },
