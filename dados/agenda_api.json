@@ -89,10 +89,26 @@
     "l": "f",
     "m": "62'",
     "n": "Neymar"
+   },
+   {
+    "k": "p",
+    "l": "f",
+    "m": "83'",
+    "n": "Neymar"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "90+4'",
+    "n": "Renê"
    }
   ],
   "lg": "bra.1",
   "local": "Estadio Manoel Barradas, Salvador",
+  "placar": {
+   "casa": 2,
+   "fora": 3
+  },
   "status": "a_confirmar"
  },
  "espn:401841333": {
@@ -138,6 +154,10 @@
   ],
   "lg": "bra.1",
   "local": "Couto Pereira, Curitiba",
+  "placar": {
+   "casa": 2,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401841334": {
@@ -782,10 +802,26 @@
     "l": "c",
     "m": "45+1'",
     "n": "N. Paz"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "63'",
+    "n": "T. Douvikas"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "80'",
+    "n": "T. Douvikas"
    }
   ],
   "lg": "ita.1",
   "local": "Giuseppe Sinigaglia, Como",
+  "placar": {
+   "casa": 3,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401874995": {
@@ -1576,10 +1612,20 @@
     "l": "f",
     "m": "43'",
     "n": "S. Ørjasaeter"
+   },
+   {
+    "k": "v",
+    "l": "c",
+    "m": "90+1'",
+    "n": "B. Linssen"
    }
   ],
   "lg": "ned.1",
   "local": "Goffertstadion, Nijmegen",
+  "placar": {
+   "casa": 0,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401875534": {
@@ -2320,6 +2366,12 @@
     "l": "f",
     "m": "23'",
     "n": "M. Abline"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "71'",
+    "n": "Vanderson"
    }
   ],
   "lg": "fra.1",
@@ -5270,6 +5322,12 @@
     "l": "f",
     "m": "37'",
     "n": "R. Vargas"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "49'",
+    "n": "L. Sucic"
    }
   ],
   "lg": "esp.1",
@@ -6874,6 +6932,20 @@
   "fase": "2026-27-portuguese-primeira-liga",
   "fora": "Sporting CP",
   "inicio": "2026-11-29T17:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "13'",
+    "n": "G. Veiga"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "17'",
+    "n": "S. Aghehowa"
+   }
+  ],
   "lg": "por.1",
   "local": "Estádio do Dragão, Porto",
   "status": "a_confirmar"
@@ -10682,6 +10754,12 @@
     "l": "c",
     "m": "35'",
     "n": "A. Sández"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "67'",
+    "n": "G. Ávila"
    }
   ],
   "lg": "arg.1",
