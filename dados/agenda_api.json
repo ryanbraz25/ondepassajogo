@@ -83,6 +83,12 @@
     "l": "c",
     "m": "42'",
     "n": "G. Baralhas"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "62'",
+    "n": "Neymar"
    }
   ],
   "lg": "bra.1",
@@ -110,6 +116,24 @@
     "l": "c",
     "m": "19'",
     "n": "J. Pesqueira"
+   },
+   {
+    "k": "p",
+    "l": "f",
+    "m": "45+3'",
+    "n": "Pedro"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "63'",
+    "n": "S. Lino"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "65'",
+    "n": "Tinga"
    }
   ],
   "lg": "bra.1",
@@ -746,6 +770,20 @@
   "fase": "2026-27-italian-serie-a",
   "fora": "Juventus",
   "inicio": "2026-11-29T16:45:00-03:00",
+  "lances": [
+   {
+    "k": "v",
+    "l": "f",
+    "m": "5'",
+    "n": "R. Kolo Muani"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "45+1'",
+    "n": "N. Paz"
+   }
+  ],
   "lg": "ita.1",
   "local": "Giuseppe Sinigaglia, Como",
   "status": "a_confirmar"
@@ -2270,6 +2308,20 @@
   "fase": "2026-27-ligue-1",
   "fora": "AS Monaco",
   "inicio": "2026-11-29T16:45:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "15'",
+    "n": "K. Nakamura"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "23'",
+    "n": "M. Abline"
+   }
+  ],
   "lg": "fra.1",
   "local": "Groupama Stadium, Lyon",
   "status": "a_confirmar"
@@ -5206,6 +5258,20 @@
   "fase": "2026-27-laliga",
   "fora": "Sevilla",
   "inicio": "2026-11-29T17:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "2'",
+    "n": "F. Correia"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "37'",
+    "n": "R. Vargas"
+   }
+  ],
   "lg": "esp.1",
   "local": "Reale Arena, San Sebastian",
   "status": "a_confirmar"
@@ -6346,10 +6412,26 @@
     "l": "c",
     "m": "8'",
     "n": "F. Nmecha"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "69'",
+    "n": "P. Schick"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "80'",
+    "n": "E. Fernández"
    }
   ],
   "lg": "ger.1",
   "local": "Signal Iduna Park, Aue",
+  "placar": {
+   "casa": 1,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401885367": {
@@ -6892,6 +6974,10 @@
   ],
   "lg": "por.1",
   "local": "Estádio Cidade de Barcelos, Barcelos",
+  "placar": {
+   "casa": 4,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401885391": {
@@ -10584,6 +10670,20 @@
   "fase": "clausura---quarterfinals",
   "fora": "Barracas Central",
   "inicio": "2026-11-29T17:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "15'",
+    "n": "N. Orsini"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "35'",
+    "n": "A. Sández"
+   }
+  ],
   "lg": "arg.1",
   "local": "Gigante de Arroyito, Rosario",
   "status": "a_confirmar"
