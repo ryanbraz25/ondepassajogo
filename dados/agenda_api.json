@@ -1477,6 +1477,14 @@
   "fase": "regular-season",
   "fora": "Heerenveen",
   "inicio": "2026-11-29T10:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "48'",
+    "n": "J. Hubner"
+   }
+  ],
   "lg": "ned.1",
   "local": "Fortuna Sittard Stadion, Sittard",
   "status": "a_confirmar"
@@ -2247,6 +2255,26 @@
   "fase": "2026-27-ligue-1",
   "fora": "Marseille",
   "inicio": "2026-11-29T11:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "5'",
+    "n": "A. Gouiri"
+   },
+   {
+    "k": "v",
+    "l": "c",
+    "m": "45+2'",
+    "n": "A. Tuanzebe"
+   },
+   {
+    "k": "p",
+    "l": "f",
+    "m": "45+4'",
+    "n": "Igor Paixão"
+   }
+  ],
   "lg": "fra.1",
   "local": "Stade de l'Abbé-Deschamps, Auxerre",
   "status": "a_confirmar"
@@ -3018,6 +3046,20 @@
   "fase": "2026-27-english-premier-league",
   "fora": "Tottenham",
   "inicio": "2026-11-29T11:05:00-03:00",
+  "lances": [
+   {
+    "k": "v",
+    "l": "c",
+    "m": "12'",
+    "n": "T. Meunier"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "35'",
+    "n": "J. Maddison"
+   }
+  ],
   "lg": "eng.1",
   "local": "Stadium of Light, Sunderland",
   "status": "a_confirmar"
@@ -3135,6 +3177,20 @@
   "fase": "2026-27-english-premier-league",
   "fora": "Bournemouth",
   "inicio": "2026-11-29T11:05:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "21'",
+    "n": "M. Tavernier"
+   },
+   {
+    "k": "p",
+    "l": "c",
+    "m": "28'",
+    "n": "R. Muniz"
+   }
+  ],
   "lg": "eng.1",
   "local": "Craven Cottage, London",
   "status": "a_confirmar"
@@ -3195,6 +3251,14 @@
   "fase": "2026-27-english-premier-league",
   "fora": "Hull City",
   "inicio": "2026-11-29T11:05:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "38'",
+    "n": "O. McBurnie"
+   }
+  ],
   "lg": "eng.1",
   "local": "Selhurst Park, London",
   "status": "a_confirmar"
@@ -3216,6 +3280,14 @@
   "fase": "2026-27-english-premier-league",
   "fora": "Newcastle",
   "inicio": "2026-11-29T11:05:00-03:00",
+  "lances": [
+   {
+    "k": "p",
+    "l": "f",
+    "m": "8'",
+    "n": "H. Barnes"
+   }
+  ],
   "lg": "eng.1",
   "local": "American Express Stadium, Falmer",
   "status": "a_confirmar"
@@ -4865,6 +4937,20 @@
   "fase": "2026-27-laliga",
   "fora": "Osasuna",
   "inicio": "2026-11-29T10:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "63'",
+    "n": "R. García"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "74'",
+    "n": "H. Duro"
+   }
+  ],
   "lg": "esp.1",
   "local": "Mestalla Stadium, Manises",
   "status": "a_confirmar"
@@ -5795,6 +5881,14 @@
   "fase": "2026-27-german-bundesliga",
   "fora": "RB Leipzig",
   "inicio": "2026-11-29T11:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "11'",
+    "n": "I. Matanovic"
+   }
+  ],
   "lg": "ger.1",
   "local": "Europa-Park Stadion, Freiburg im Breisgau",
   "status": "a_confirmar"
@@ -6936,10 +7030,26 @@
     "l": "c",
     "m": "38'",
     "n": "Y. Barasi"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "69'",
+    "n": "U. Bozok"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "84'",
+    "n": "E. Visca"
    }
   ],
   "lg": "tur.1",
   "local": "Esenyurt Necmi Kadioglu Stadi, Istanbul",
+  "placar": {
+   "casa": 1,
+   "fora": 5
+  },
   "status": "a_confirmar"
  },
  "espn:401888364": {
