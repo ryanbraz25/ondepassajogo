@@ -1443,6 +1443,14 @@
   "fase": "regular-season",
   "fora": "AZ Alkmaar",
   "inicio": "2026-11-29T12:45:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "44'",
+    "n": "S. van Hooijdonk"
+   }
+  ],
   "lg": "ned.1",
   "local": "MAC³PARK Stadion, Zwolle",
   "status": "a_confirmar"
@@ -2039,6 +2047,20 @@
   "fase": "2026-27-ligue-1",
   "fora": "Stade Rennais",
   "inicio": "2026-11-29T13:15:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "2'",
+    "n": "S. Oppong"
+   },
+   {
+    "k": "p",
+    "l": "c",
+    "m": "21'",
+    "n": "C. Tengstedt"
+   }
+  ],
   "lg": "fra.1",
   "local": "Stadium Municipal de Toulouse, Toulouse",
   "status": "a_confirmar"
@@ -3096,6 +3118,10 @@
   ],
   "lg": "eng.1",
   "local": "Stadium of Light, Sunderland",
+  "placar": {
+   "casa": 0,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401879226": {
@@ -3229,10 +3255,20 @@
     "l": "f",
     "m": "62'",
     "n": "J. Kluivert"
+   },
+   {
+    "k": "v",
+    "l": "f",
+    "m": "90+6'",
+    "n": "J. Kluivert"
    }
   ],
   "lg": "eng.1",
   "local": "Craven Cottage, London",
+  "placar": {
+   "casa": 1,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401879229": {
@@ -3315,10 +3351,20 @@
     "l": "c",
     "m": "90'",
     "n": "J. Larsen"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "90+5'",
+    "n": "A. Wharton"
    }
   ],
   "lg": "eng.1",
   "local": "Selhurst Park, London",
+  "placar": {
+   "casa": 2,
+   "fora": 3
+  },
   "status": "a_confirmar"
  },
  "espn:401879231": {
@@ -3348,6 +3394,10 @@
   ],
   "lg": "eng.1",
   "local": "American Express Stadium, Falmer",
+  "placar": {
+   "casa": 0,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401880089": {
@@ -5271,6 +5321,12 @@
     "l": "f",
     "m": "20'",
     "n": "D. Olmo"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "50'",
+    "n": "Raphinha"
    }
   ],
   "lg": "esp.1",
@@ -5981,10 +6037,20 @@
     "l": "f",
     "m": "53'",
     "n": "C. Nkunku"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "90+3'",
+    "n": "C. Baumgartner"
    }
   ],
   "lg": "ger.1",
   "local": "Europa-Park Stadion, Freiburg im Breisgau",
+  "placar": {
+   "casa": 2,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401884725": {
@@ -6004,6 +6070,26 @@
   "fase": "2026-27-german-bundesliga",
   "fora": "FC Augsburg",
   "inicio": "2026-11-29T13:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "12'",
+    "n": "Y. Keitel"
+   },
+   {
+    "k": "v",
+    "l": "c",
+    "m": "20'",
+    "n": "M. Rots"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "23'",
+    "n": "F. Rieder"
+   }
+  ],
   "lg": "ger.1",
   "local": "PreZero Arena, Sinsheim",
   "status": "a_confirmar"
