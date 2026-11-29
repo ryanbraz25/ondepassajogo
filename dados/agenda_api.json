@@ -71,6 +71,20 @@
   "fase": "2026-brasileiro-serie-a",
   "fora": "Santos",
   "inicio": "2026-11-29T16:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "25'",
+    "n": "W. Arão"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "42'",
+    "n": "G. Baralhas"
+   }
+  ],
   "lg": "bra.1",
   "local": "Estadio Manoel Barradas, Salvador",
   "status": "a_confirmar"
@@ -90,6 +104,14 @@
   "fase": "2026-brasileiro-serie-a",
   "fora": "Flamengo",
   "inicio": "2026-11-29T16:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "19'",
+    "n": "J. Pesqueira"
+   }
+  ],
   "lg": "bra.1",
   "local": "Couto Pereira, Curitiba",
   "status": "a_confirmar"
@@ -423,10 +445,20 @@
     "l": "c",
     "m": "36'",
     "n": "M. Soulè"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "90+1'",
+    "n": "S. Castro"
    }
   ],
   "lg": "ita.1",
   "local": "Olimpico, Roma",
+  "placar": {
+   "casa": 4,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401874775": {
@@ -1500,6 +1532,14 @@
   "fase": "regular-season",
   "fora": "FC Twente",
   "inicio": "2026-11-29T16:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "43'",
+    "n": "S. Ørjasaeter"
+   }
+  ],
   "lg": "ned.1",
   "local": "Goffertstadion, Nijmegen",
   "status": "a_confirmar"
@@ -5470,6 +5510,10 @@
   ],
   "lg": "esp.1",
   "local": "Balaidos, Vigo",
+  "placar": {
+   "casa": 1,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401882796": {
@@ -6814,6 +6858,36 @@
     "l": "c",
     "m": "30'",
     "n": "W. França"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "51'",
+    "n": "Murilo"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "53'",
+    "n": "Y. Begraoui"
+   },
+   {
+    "k": "v",
+    "l": "c",
+    "m": "56'",
+    "n": ""
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "71'",
+    "n": "H. Hernández"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "75'",
+    "n": "S. García"
    }
   ],
   "lg": "por.1",
