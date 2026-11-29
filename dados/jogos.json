@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T23:48:47-03:00",
+ "atualizado": "2026-11-28T23:48:57-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -3313,7 +3313,7 @@
    "canais": [
     "sportynet"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401931996",
    "lg": "mex.1",
    "ed": "20261128",
@@ -3508,14 +3508,17 @@
    "fora": "Marseille",
    "local": "Stade de l'Abbé-Deschamps, Auxerre",
    "canais": [
-    "cnn"
+    "cnn",
+    "itatiaia"
    ],
    "status": "a_confirmar",
    "eid": "401876393",
    "lg": "fra.1",
    "ed": "20261129",
+   "nota": "Grátis no YouTube (CNN Esportes e Itatiaia)",
    "links": {
-    "cnn": "https://www.youtube.com/@CNNbrasil"
+    "cnn": "https://www.youtube.com/@CNNbrasil",
+    "itatiaia": "https://www.youtube.com/results?search_query=Itatiaia+Esportes+ao+vivo"
    },
    "pg": "/jogo/aj-auxerre-x-marseille-29-11-2026/"
   },
@@ -3529,7 +3532,7 @@
     "sportynet",
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401874992",
    "lg": "ita.1",
    "ed": "20261129",
@@ -3584,7 +3587,6 @@
    "fora": "Bournemouth",
    "local": "Craven Cottage, London",
    "canais": [
-    "espn",
     "disney"
    ],
    "status": "confirmado",
@@ -3661,7 +3663,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401875532",
    "lg": "ned.1",
    "ed": "20261129",
@@ -3677,7 +3679,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401888238",
    "lg": "tur.1",
    "ed": "20261129",
@@ -3751,7 +3753,7 @@
     "sportynet",
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401874769",
    "lg": "ita.1",
    "ed": "20261129",
@@ -3868,7 +3870,9 @@
    "casa": "NEC Nijmegen",
    "fora": "FC Twente",
    "local": "Goffertstadion, Nijmegen",
-   "canais": [],
+   "canais": [
+    "disney"
+   ],
    "status": "a_confirmar",
    "eid": "401875533",
    "lg": "ned.1",
@@ -3952,7 +3956,7 @@
    "canais": [
     "sportynet"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401882788",
    "lg": "esp.1",
    "ed": "20261129",
@@ -4073,7 +4077,7 @@
     "espn",
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401936657",
    "lg": "arg.1",
    "ed": "20261129",
