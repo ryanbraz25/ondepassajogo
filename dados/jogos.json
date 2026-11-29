@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T10:11:10-03:00",
+ "atualizado": "2026-11-29T11:06:46-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -2881,6 +2881,10 @@
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 3,
+    "fora": 4
+   },
    "rodada": "14ª rodada",
    "pg": "/jogo/ado-den-haag-x-fc-utrecht-29-11-2026/"
   },
@@ -2905,6 +2909,10 @@
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 1,
+    "fora": 0
+   },
    "rodada": "13ª rodada",
    "pg": "/jogo/udinese-x-fiorentina-29-11-2026/"
   },
@@ -2936,6 +2944,10 @@
      "k": "c"
     }
    ],
+   "placar": {
+    "casa": 1,
+    "fora": 1
+   },
    "rodada": "12ª rodada",
    "nota": "Clássico de Merseyside",
    "pg": "/jogo/everton-x-liverpool-29-11-2026/"
@@ -2959,8 +2971,24 @@
      "m": "15'",
      "n": "J. Opoku",
      "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "57'",
+     "n": "B. Cabango",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "69'",
+     "n": "Z. Vipotnik",
+     "k": "g"
     }
    ],
+   "placar": {
+    "casa": 3,
+    "fora": 0
+   },
    "pg": "/jogo/swansea-city-x-cardiff-city-29-11-2026/"
   },
   {
@@ -2976,6 +3004,32 @@
    "eid": "401888242",
    "lg": "tur.1",
    "ed": "20261129",
+   "lances": [
+    {
+     "l": "f",
+     "m": "16'",
+     "n": "B. Yildirim",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "25'",
+     "n": "A. Skov Olsen",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "32'",
+     "n": "O. Bulut",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "38'",
+     "n": "Y. Barasi",
+     "k": "g"
+    }
+   ],
    "pg": "/jogo/eyupspor-x-istanbul-basaksehir-29-11-2026/"
   },
   {
@@ -3011,6 +3065,20 @@
    "eid": "401875535",
    "lg": "ned.1",
    "ed": "20261129",
+   "lances": [
+    {
+     "l": "f",
+     "m": "4'",
+     "n": "J. Brandt",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "8'",
+     "n": "L. Valente",
+     "k": "g"
+    }
+   ],
    "rodada": "14ª rodada",
    "nota": "Clássico",
    "pg": "/jogo/feyenoord-rotterdam-x-ajax-amsterdam-29-11-2026/"

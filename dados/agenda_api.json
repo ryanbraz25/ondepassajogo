@@ -910,6 +910,10 @@
   ],
   "lg": "ita.1",
   "local": "Stadio Friuli, Udine",
+  "placar": {
+   "casa": 1,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401875081": {
@@ -1492,6 +1496,20 @@
   "fase": "regular-season",
   "fora": "Ajax Amsterdam",
   "inicio": "2026-11-29T10:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "4'",
+    "n": "J. Brandt"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "8'",
+    "n": "L. Valente"
+   }
+  ],
   "lg": "ned.1",
   "local": "De Kuip, Rotterdam",
   "status": "a_confirmar"
@@ -1588,6 +1606,10 @@
   ],
   "lg": "ned.1",
   "local": "ADO Den Haag Stadium, Den Haag",
+  "placar": {
+   "casa": 3,
+   "fora": 4
+  },
   "status": "a_confirmar"
  },
  "espn:401876368": {
@@ -3150,6 +3172,10 @@
   ],
   "lg": "eng.1",
   "local": "Hill Dickinson Stadium, Liverpool",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401879230": {
@@ -4078,10 +4104,26 @@
     "l": "c",
     "m": "15'",
     "n": "J. Opoku"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "57'",
+    "n": "B. Cabango"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "69'",
+    "n": "Z. Vipotnik"
    }
   ],
   "lg": "eng.2",
   "local": "Swansea.com Stadium, Swansea",
+  "placar": {
+   "casa": 3,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401880130": {
@@ -6870,6 +6912,32 @@
   "fase": "2026-27-turkish-super-lig",
   "fora": "Istanbul Basaksehir",
   "inicio": "2026-11-29T10:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "16'",
+    "n": "B. Yildirim"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "25'",
+    "n": "A. Skov Olsen"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "32'",
+    "n": "O. Bulut"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "38'",
+    "n": "Y. Barasi"
+   }
+  ],
   "lg": "tur.1",
   "local": "Esenyurt Necmi Kadioglu Stadi, Istanbul",
   "status": "a_confirmar"
