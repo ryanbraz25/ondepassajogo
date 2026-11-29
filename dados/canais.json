@@ -1,204 +1,7 @@
 {
  "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
- "atualizado": "2026-11-28T23:45:10-03:00",
+ "atualizado": "2026-11-29T11:50:30-03:00",
  "jogos": [
-  {
-   "data": "2026-11-27",
-   "casa": "Al Ittihad",
-   "fora": "Neom SC",
-   "canais": [
-    "xsports",
-    "goat",
-    "band"
-   ],
-   "status": "confirmado",
-   "links": {
-    "goat": "https://www.youtube.com/@canalgoatbr"
-   },
-   "nota": "Xsports na TV aberta, BandSports na TV fechada e Canal GOAT no YouTube"
-  },
-  {
-   "data": "2026-11-27",
-   "casa": "Al Kholood",
-   "fora": "Al Khaleej",
-   "canais": [],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-11-27",
-   "casa": "Al Qadsiah",
-   "fora": "Al Fayha",
-   "canais": [
-    "goat"
-   ],
-   "status": "confirmado",
-   "links": {
-    "goat": "https://www.youtube.com/@canalgoatbr"
-   }
-  },
-  {
-   "data": "2026-11-27",
-   "casa": "Alanyaspor",
-   "fora": "Konyaspor",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-11-27",
-   "casa": "Brest",
-   "fora": "Paris FC",
-   "canais": [
-    "cazetv",
-    "xsports"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "nota": "CazéTV no YouTube e Xsports na TV aberta"
-  },
-  {
-   "data": "2026-11-27",
-   "casa": "Caykur Rizespor",
-   "fora": "Kasimpasa",
-   "canais": [],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-11-27",
-   "casa": "Columbus Crew",
-   "fora": "Inter Miami CF",
-   "canais": [
-    "appletv"
-   ],
-   "status": "confirmado",
-   "rodada": "Playoffs"
-  },
-  {
-   "data": "2026-11-27",
-   "casa": "FC Groningen",
-   "fora": "Willem II",
-   "canais": [],
-   "status": "a_confirmar",
-   "rodada": "14ª rodada"
-  },
-  {
-   "data": "2026-11-27",
-   "casa": "Levante",
-   "fora": "Racing Santander",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "rodada": "14ª rodada",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   }
-  },
-  {
-   "data": "2026-11-27",
-   "casa": "León",
-   "fora": "Cruz Azul",
-   "canais": [
-    "sportynet"
-   ],
-   "status": "a_confirmar",
-   "rodada": "Quartas de final (ida)",
-   "links": {
-    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
-   }
-  },
-  {
-   "data": "2026-11-27",
-   "casa": "Maritimo",
-   "fora": "C.D. Nacional",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-11-27",
-   "casa": "Nottingham Forest",
-   "fora": "Chelsea",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado",
-   "rodada": "12ª rodada"
-  },
-  {
-   "data": "2026-11-27",
-   "casa": "Southampton",
-   "fora": "Middlesbrough",
-   "canais": [
-    "disney",
-    "espn"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-11-27",
-   "casa": "Venezia",
-   "fora": "Bologna",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado",
-   "rodada": "13ª rodada"
-  },
-  {
-   "data": "2026-11-27",
-   "casa": "Werder Bremen",
-   "fora": "Borussia Mönchengladbach",
-   "canais": [
-    "onefootball",
-    "cazetv",
-    "sportynet"
-   ],
-   "status": "confirmado",
-   "rodada": "11ª rodada",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV",
-    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
-   },
-   "nota": "Grátis no YouTube (CazéTV e SportyNet)"
-  },
-  {
-   "data": "2026-11-27",
-   "casa": "Fluminense",
-   "fora": "Cruzeiro",
-   "inicio": "2026-11-27T20:00:00-03:00",
-   "comp": "brasileirao-a",
-   "canais": [
-    "sportv",
-    "premiere"
-   ],
-   "status": "confirmado",
-   "rodada": "37ª rodada"
-  },
-  {
-   "data": "2026-11-27",
-   "casa": "Vila Nova",
-   "fora": "Atlético-GO",
-   "inicio": "2026-11-27T20:00:00-03:00",
-   "comp": "brasileirao-b",
-   "canais": [
-    "espn",
-    "disney",
-    "xsports",
-    "goat"
-   ],
-   "status": "confirmado",
-   "links": {
-    "goat": "https://www.youtube.com/@canalgoatbr"
-   },
-   "rodada": "Playoff de acesso - volta",
-   "nota": "Clássico; vale vaga na Série A"
-  },
   {
    "data": "2026-11-28",
    "casa": "Académico de Viseu",
@@ -1295,14 +1098,16 @@
     "getv": "https://www.youtube.com/@getv"
    },
    "rodada": "37ª rodada",
-   "nota": "Globo para SP, BA, MS, PE, RS, BH e Santarém; ge tv grátis no YouTube para todo o Brasil",
+   "nota": "Globo em BH (MG) e Santarém (PA); resto de MG e PA vê Coritiba x Flamengo",
    "regioes": {
     "globo": [
      "SP",
      "BA",
      "MS",
      "PE",
-     "RS"
+     "RS",
+     "MG",
+     "PA"
     ]
    }
   },
@@ -1326,7 +1131,6 @@
    "inicio": "2026-11-29T18:30:00-03:00",
    "comp": "brasileirao-a",
    "canais": [
-    "sportv",
     "premiere"
    ],
    "status": "confirmado",
@@ -1944,8 +1748,10 @@
    "fora": "Vitória",
    "inicio": "2026-12-02T21:30:00-03:00",
    "comp": "brasileirao-a",
-   "canais": [],
-   "status": "a_confirmar",
+   "canais": [
+    "prime"
+   ],
+   "status": "confirmado",
    "rodada": "38ª rodada"
   },
   {
