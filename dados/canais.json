@@ -1,544 +1,7 @@
 {
  "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
- "atualizado": "2026-11-28T11:45:22-03:00",
+ "atualizado": "2026-11-28T23:45:10-03:00",
  "jogos": [
-  {
-   "data": "2026-11-26",
-   "casa": "Abha",
-   "fora": "Al Shabab",
-   "canais": [],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "Ajax Amsterdam",
-   "fora": "FC Thun",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "4ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "Al Faisaly",
-   "fora": "Al Diriyah",
-   "canais": [
-    "band",
-    "goat"
-   ],
-   "status": "confirmado",
-   "links": {
-    "goat": "https://www.youtube.com/@canalgoatbr"
-   },
-   "nota": "BandSports na TV; Canal GOAT no YouTube"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "Al Fateh",
-   "fora": "Al Riyadh",
-   "canais": [],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "Besiktas",
-   "fora": "Hapoel Be'er",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "5ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "Borac Banja Luka",
-   "fora": "Atalanta",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "4ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "Braga",
-   "fora": "KuPS Kuopio",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "4ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "Brighton",
-   "fora": "Universitatea Craiova",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "4ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "CSKA Sofia",
-   "fora": "Trabzonspor",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "4ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "Celta Vigo",
-   "fora": "Bournemouth",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "5ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "Crystal Palace",
-   "fora": "Real Sociedad",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "5ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "Dinamo Zagreb",
-   "fora": "Bayer Leverkusen",
-   "canais": [
-    "cnn",
-    "itatiaia"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cnn": "https://www.youtube.com/watch?v=DdbmWJtjWZc"
-   },
-   "rodada": "5ª rodada (fase de liga)",
-   "nota": "CNN Brasil e Itatiaia no YouTube"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "Egnatia",
-   "fora": "Lincoln Red Imps",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "4ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "FC Nordsjælland",
-   "fora": "Panathinaikos",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "4ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "Ferencvaros",
-   "fora": "NK Celje",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "5ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "Hajduk Split",
-   "fora": "Sint-Truidense",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "4ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "Heart of Midlothian",
-   "fora": "AS Monaco",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "4ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "Iberia 1999",
-   "fora": "Getafe",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "4ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "Inter D'Escaldes",
-   "fora": "F.C. København",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "4ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "Jablonec",
-   "fora": "FC Lugano",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "4ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "Juventus",
-   "fora": "Omonia Nicosia",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "5ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "KAA Gent",
-   "fora": "Red Star Belgrade",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "4ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "Kairat Almaty",
-   "fora": "Mjällby AIF",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "4ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "Kauno Zalgiris",
-   "fora": "Riga FC",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "4ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "Lyon",
-   "fora": "Lillestrom",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "5ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "Marseille",
-   "fora": "Levski Sofia",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "5ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "Monterrey",
-   "fora": "América",
-   "canais": [
-    "sportynet"
-   ],
-   "status": "a_confirmar",
-   "links": {
-    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
-   },
-   "rodada": "Quartas de final (ida)",
-   "nota": "SportyNet na TV paga e no YouTube"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "NEC Nijmegen",
-   "fora": "Stade Rennais",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "5ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "OFI Crete",
-   "fora": "Anderlecht",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "5ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "Olympiacos",
-   "fora": "Milan",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "5ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "Pachuca",
-   "fora": "Guadalajara",
-   "canais": [
-    "sportynet"
-   ],
-   "status": "a_confirmar",
-   "rodada": "Quartas de final (ida)",
-   "links": {
-    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
-   }
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "Pafos",
-   "fora": "FC Midtjylland",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "4ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "RB Salzburg",
-   "fora": "Ararat-Armenia",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "5ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "SC Freiburg",
-   "fora": "FC Twente",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "4ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "SK Brann",
-   "fora": "AGF",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "4ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "Sparta Prague",
-   "fora": "AZ Alkmaar",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "5ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "Sunderland",
-   "fora": "Jagiellonia Bialystok",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "5ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "TSG Hoffenheim",
-   "fora": "SK Sturm Graz",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "5ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "Torreense",
-   "fora": "Celtic",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "5ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "Union St.-Gilloise",
-   "fora": "Lech Poznan",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "5ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "Viktoria Plzen",
-   "fora": "Benfica",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "5ª rodada (fase de liga)"
-  },
-  {
-   "data": "2026-11-26",
-   "casa": "São Paulo",
-   "fora": "Remo",
-   "inicio": "2026-11-26T20:00:00-03:00",
-   "comp": "brasileirao-a",
-   "canais": [
-    "premiere"
-   ],
-   "status": "confirmado",
-   "rodada": "37ª rodada"
-  },
   {
    "data": "2026-11-27",
    "casa": "Al Ittihad",
@@ -1356,12 +819,15 @@
    "casa": "AJ Auxerre",
    "fora": "Marseille",
    "canais": [
-    "cnn"
+    "cnn",
+    "itatiaia"
    ],
    "status": "a_confirmar",
    "links": {
-    "cnn": "https://www.youtube.com/@CNNbrasil"
-   }
+    "cnn": "https://www.youtube.com/@CNNbrasil",
+    "itatiaia": "https://www.youtube.com/results?search_query=Itatiaia+Esportes+ao+vivo"
+   },
+   "nota": "Grátis no YouTube (CNN Esportes e Itatiaia)"
   },
   {
    "data": "2026-11-29",
@@ -1370,7 +836,7 @@
    "canais": [
     "sportynet"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "links": {
     "sportynet": "https://www.youtube.com/@SportyNetBrasil"
    },
@@ -1397,7 +863,7 @@
     "espn",
     "disney"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado"
   },
   {
    "data": "2026-11-29",
@@ -1515,7 +981,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado"
   },
   {
    "data": "2026-11-29",
@@ -1542,7 +1008,6 @@
    "casa": "Fulham",
    "fora": "Bournemouth",
    "canais": [
-    "espn",
     "disney"
    ],
    "status": "confirmado",
@@ -1582,7 +1047,9 @@
    "data": "2026-11-29",
    "casa": "NEC Nijmegen",
    "fora": "FC Twente",
-   "canais": [],
+   "canais": [
+    "disney"
+   ],
    "status": "a_confirmar",
    "rodada": "14ª rodada"
   },
@@ -1593,7 +1060,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "rodada": "14ª rodada"
   },
   {
@@ -1612,7 +1079,7 @@
    "canais": [
     "sportynet"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "rodada": "14ª rodada",
    "links": {
     "sportynet": "https://www.youtube.com/@SportyNetBrasil"
@@ -1627,7 +1094,7 @@
     "sportynet",
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "rodada": "13ª rodada",
    "links": {
     "sportynet": "https://www.youtube.com/@SportyNetBrasil"
@@ -1667,7 +1134,7 @@
     "sportynet",
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "rodada": "13ª rodada",
    "links": {
     "sportynet": "https://www.youtube.com/@SportyNetBrasil"
