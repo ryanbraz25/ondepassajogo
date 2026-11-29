@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T14:58:26-03:00",
+ "atualizado": "2026-11-29T15:54:15-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -3581,6 +3581,10 @@
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 3,
+    "fora": 0
+   },
    "pg": "/jogo/fenerbahce-x-erzurum-bb-29-11-2026/"
   },
   {
@@ -3614,8 +3618,24 @@
      "m": "63'",
      "n": "T. Jørgensen",
      "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "90+5'",
+     "n": "E. Lepaul",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "90+12'",
+     "n": "E. Lepaul",
+     "k": "p"
     }
    ],
+   "placar": {
+    "casa": 3,
+    "fora": 2
+   },
    "links": {
     "cazetv": "https://www.youtube.com/@CazeTV"
    },
@@ -3653,8 +3673,18 @@
      "m": "48'",
      "n": "E. Fernández",
      "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "83'",
+     "n": "J. Timber",
+     "k": "g"
     }
    ],
+   "placar": {
+    "casa": 2,
+    "fora": 2
+   },
    "rodada": "12ª rodada",
    "nota": "Jogo grande",
    "pg": "/jogo/arsenal-x-manchester-city-29-11-2026/"
@@ -3706,6 +3736,10 @@
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 0,
+    "fora": 4
+   },
    "rodada": "11ª rodada",
    "links": {
     "goat": "https://www.youtube.com/@canalgoatbr",
@@ -3773,6 +3807,18 @@
      "m": "3'",
      "n": "G. Mikautadze",
      "k": "p"
+    },
+    {
+     "l": "c",
+     "m": "30'",
+     "n": "F. Jutglà",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "54'",
+     "n": "G. Mikautadze",
+     "k": "g"
     }
    ],
    "rodada": "14ª rodada",
@@ -3794,6 +3840,14 @@
    "eid": "401885390",
    "lg": "por.1",
    "ed": "20261129",
+   "lances": [
+    {
+     "l": "c",
+     "m": "30'",
+     "n": "W. França",
+     "k": "g"
+    }
+   ],
    "pg": "/jogo/gil-vicente-x-estoril-29-11-2026/"
   },
   {
@@ -3811,6 +3865,14 @@
    "eid": "401884727",
    "lg": "ger.1",
    "ed": "20261129",
+   "lances": [
+    {
+     "l": "c",
+     "m": "8'",
+     "n": "F. Nmecha",
+     "k": "g"
+    }
+   ],
    "rodada": "11ª rodada",
    "nota": "sportv na TV e CazéTV grátis no YouTube",
    "links": {

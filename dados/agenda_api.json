@@ -2095,10 +2095,26 @@
     "l": "c",
     "m": "63'",
     "n": "T. Jørgensen"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "90+5'",
+    "n": "E. Lepaul"
+   },
+   {
+    "k": "p",
+    "l": "f",
+    "m": "90+12'",
+    "n": "E. Lepaul"
    }
   ],
   "lg": "fra.1",
   "local": "Stadium Municipal de Toulouse, Toulouse",
+  "placar": {
+   "casa": 3,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401876387": {
@@ -2751,10 +2767,20 @@
     "l": "f",
     "m": "48'",
     "n": "E. Fernández"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "83'",
+    "n": "J. Timber"
    }
   ],
   "lg": "eng.1",
   "local": "Emirates Stadium, London",
+  "placar": {
+   "casa": 2,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401879206": {
@@ -5428,6 +5454,18 @@
     "l": "f",
     "m": "3'",
     "n": "G. Mikautadze"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "30'",
+    "n": "F. Jutglà"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "54'",
+    "n": "G. Mikautadze"
    }
   ],
   "lg": "esp.1",
@@ -6184,6 +6222,10 @@
   ],
   "lg": "ger.1",
   "local": "PreZero Arena, Sinsheim",
+  "placar": {
+   "casa": 0,
+   "fora": 4
+  },
   "status": "a_confirmar"
  },
  "espn:401884726": {
@@ -6254,6 +6296,14 @@
   "fase": "2026-27-german-bundesliga",
   "fora": "Bayer Leverkusen",
   "inicio": "2026-11-29T15:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "8'",
+    "n": "F. Nmecha"
+   }
+  ],
   "lg": "ger.1",
   "local": "Signal Iduna Park, Aue",
   "status": "a_confirmar"
@@ -6758,6 +6808,14 @@
   "fase": "2026-27-portuguese-primeira-liga",
   "fora": "Estoril",
   "inicio": "2026-11-29T15:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "30'",
+    "n": "W. França"
+   }
+  ],
   "lg": "por.1",
   "local": "Estádio Cidade de Barcelos, Barcelos",
   "status": "a_confirmar"
@@ -7258,6 +7316,10 @@
   ],
   "lg": "tur.1",
   "local": "Şükrü Saracoğlu Stadium, Istanbul",
+  "placar": {
+   "casa": 3,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401888239": {
