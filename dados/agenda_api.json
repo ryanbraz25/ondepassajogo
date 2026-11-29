@@ -405,6 +405,26 @@
   "fase": "2026-27-italian-serie-a",
   "fora": "Monza",
   "inicio": "2026-11-29T14:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "12'",
+    "n": "D. Malen"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "24'",
+    "n": "M. Soulè"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "36'",
+    "n": "M. Soulè"
+   }
+  ],
   "lg": "ita.1",
   "local": "Olimpico, Roma",
   "status": "a_confirmar"
@@ -1449,10 +1469,20 @@
     "l": "c",
     "m": "44'",
     "n": "S. van Hooijdonk"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "81'",
+    "n": "J. Clasie"
    }
   ],
   "lg": "ned.1",
   "local": "MAC³PARK Stadion, Zwolle",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401875533": {
@@ -2059,6 +2089,12 @@
     "l": "c",
     "m": "21'",
     "n": "C. Tengstedt"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "63'",
+    "n": "T. Jørgensen"
    }
   ],
   "lg": "fra.1",
@@ -2697,6 +2733,26 @@
   "fase": "2026-27-english-premier-league",
   "fora": "Manchester City",
   "inicio": "2026-11-29T13:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "34'",
+    "n": "E. Haaland"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "40'",
+    "n": "K. Havertz"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "48'",
+    "n": "E. Fernández"
+   }
+  ],
   "lg": "eng.1",
   "local": "Emirates Stadium, London",
   "status": "a_confirmar"
@@ -5327,10 +5383,26 @@
     "l": "f",
     "m": "50'",
     "n": "Raphinha"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "83'",
+    "n": "Raphinha"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "90+1'",
+    "n": "Raphinha"
    }
   ],
   "lg": "esp.1",
   "local": "Riazor, La Coruña",
+  "placar": {
+   "casa": 1,
+   "fora": 5
+  },
   "status": "a_confirmar"
  },
  "espn:401882795": {
@@ -5350,6 +5422,14 @@
   "fase": "2026-27-laliga",
   "fora": "Villarreal",
   "inicio": "2026-11-29T14:30:00-03:00",
+  "lances": [
+   {
+    "k": "p",
+    "l": "f",
+    "m": "3'",
+    "n": "G. Mikautadze"
+   }
+  ],
   "lg": "esp.1",
   "local": "Balaidos, Vigo",
   "status": "a_confirmar"
@@ -6088,6 +6168,18 @@
     "l": "f",
     "m": "23'",
     "n": "F. Rieder"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "34'",
+    "n": "M. Wolf"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "45+7'",
+    "n": "J. Bah"
    }
   ],
   "lg": "ger.1",
@@ -7144,6 +7236,26 @@
   "fase": "2026-27-turkish-super-lig",
   "fora": "Erzurum BB",
   "inicio": "2026-11-29T13:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "53'",
+    "n": "O. Aydin"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "57'",
+    "n": "M. Skriniar"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "88'",
+    "n": "M. Greenwood"
+   }
+  ],
   "lg": "tur.1",
   "local": "Şükrü Saracoğlu Stadium, Istanbul",
   "status": "a_confirmar"
