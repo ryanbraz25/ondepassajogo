@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T11:53:44-03:00",
+ "atualizado": "2026-11-30T12:53:05-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -634,30 +634,30 @@
    "pg": "/jogo/ado-den-haag-x-fc-utrecht-29-11-2026/"
   },
   {
+   "inicio": "2026-11-29T08:30:00-03:00",
+   "comp": "serie-a-ita",
+   "casa": "Udinese",
+   "fora": "Fiorentina",
+   "local": "Stadio Friuli, Udine",
    "canais": [
     "disney"
    ],
-   "casa": "Udinese",
-   "comp": "serie-a-ita",
-   "ed": "20261129",
+   "status": "confirmado",
    "eid": "401875031",
-   "fora": "Fiorentina",
-   "inicio": "2026-11-29T08:30:00-03:00",
+   "lg": "ita.1",
+   "ed": "20261129",
    "lances": [
     {
-     "k": "g",
      "l": "c",
      "m": "8'",
-     "n": "S. Lovric"
+     "n": "S. Lovric",
+     "k": "g"
     }
    ],
-   "lg": "ita.1",
-   "local": "Stadio Friuli, Udine",
    "placar": {
     "casa": 1,
     "fora": 0
    },
-   "status": "confirmado",
    "rodada": "13ª rodada",
    "pg": "/jogo/udinese-x-fiorentina-29-11-2026/"
   },
@@ -905,43 +905,43 @@
    "pg": "/jogo/fortuna-sittard-x-heerenveen-29-11-2026/"
   },
   {
+   "inicio": "2026-11-29T11:00:00-03:00",
+   "comp": "ligue1",
+   "casa": "AJ Auxerre",
+   "fora": "Marseille",
+   "local": "Stade de l'Abbé-Deschamps, Auxerre",
    "canais": [
     "cnn",
     "itatiaia"
    ],
-   "casa": "AJ Auxerre",
-   "comp": "ligue1",
-   "ed": "20261129",
+   "status": "a_confirmar",
    "eid": "401876393",
-   "fora": "Marseille",
-   "inicio": "2026-11-29T11:00:00-03:00",
+   "lg": "fra.1",
+   "ed": "20261129",
    "lances": [
     {
-     "k": "g",
      "l": "f",
      "m": "5'",
-     "n": "A. Gouiri"
+     "n": "A. Gouiri",
+     "k": "g"
     },
     {
-     "k": "v",
      "l": "c",
      "m": "45+2'",
-     "n": "A. Tuanzebe"
+     "n": "A. Tuanzebe",
+     "k": "v"
     },
     {
-     "k": "p",
      "l": "f",
      "m": "45+4'",
-     "n": "Igor Paixão"
+     "n": "Igor Paixão",
+     "k": "p"
     }
    ],
-   "lg": "fra.1",
-   "local": "Stade de l'Abbé-Deschamps, Auxerre",
    "placar": {
     "casa": 0,
     "fora": 2
    },
-   "status": "a_confirmar",
    "nota": "Grátis no YouTube (CNN Esportes e Itatiaia)",
    "links": {
     "cnn": "https://www.youtube.com/@CNNbrasil",
@@ -950,23 +950,23 @@
    "pg": "/jogo/aj-auxerre-x-marseille-29-11-2026/"
   },
   {
+   "inicio": "2026-11-29T11:00:00-03:00",
+   "comp": "serie-a-ita",
+   "casa": "Sassuolo",
+   "fora": "Napoli",
+   "local": "Mapei Stadium, Reggio Emilia",
    "canais": [
     "sportynet",
     "disney"
    ],
-   "casa": "Sassuolo",
-   "comp": "serie-a-ita",
-   "ed": "20261129",
+   "status": "confirmado",
    "eid": "401874992",
-   "fora": "Napoli",
-   "inicio": "2026-11-29T11:00:00-03:00",
    "lg": "ita.1",
-   "local": "Mapei Stadium, Reggio Emilia",
+   "ed": "20261129",
    "placar": {
     "casa": 0,
     "fora": 0
    },
-   "status": "confirmado",
    "rodada": "13ª rodada",
    "nota": "SportyNet na TV paga e no YouTube",
    "links": {
@@ -1333,54 +1333,54 @@
    "pg": "/jogo/fenerbahce-x-erzurum-bb-29-11-2026/"
   },
   {
+   "inicio": "2026-11-29T13:15:00-03:00",
+   "comp": "ligue1",
+   "casa": "Toulouse",
+   "fora": "Stade Rennais",
+   "local": "Stadium Municipal de Toulouse, Toulouse",
    "canais": [
     "cazetv"
    ],
-   "casa": "Toulouse",
-   "comp": "ligue1",
-   "ed": "20261129",
+   "status": "confirmado",
    "eid": "401876386",
-   "fora": "Stade Rennais",
-   "inicio": "2026-11-29T13:15:00-03:00",
+   "lg": "fra.1",
+   "ed": "20261129",
    "lances": [
     {
-     "k": "g",
      "l": "c",
      "m": "2'",
-     "n": "S. Oppong"
+     "n": "S. Oppong",
+     "k": "g"
     },
     {
-     "k": "p",
      "l": "c",
      "m": "21'",
-     "n": "C. Tengstedt"
+     "n": "C. Tengstedt",
+     "k": "p"
     },
     {
-     "k": "g",
      "l": "c",
      "m": "63'",
-     "n": "T. Jørgensen"
+     "n": "T. Jørgensen",
+     "k": "g"
     },
     {
-     "k": "g",
      "l": "f",
      "m": "90+5'",
-     "n": "E. Lepaul"
+     "n": "E. Lepaul",
+     "k": "g"
     },
     {
-     "k": "p",
      "l": "f",
      "m": "90+12'",
-     "n": "E. Lepaul"
+     "n": "E. Lepaul",
+     "k": "p"
     }
    ],
-   "lg": "fra.1",
-   "local": "Stadium Municipal de Toulouse, Toulouse",
    "placar": {
     "casa": 3,
     "fora": 2
    },
-   "status": "confirmado",
    "links": {
     "cazetv": "https://www.youtube.com/@CazeTV"
    },
@@ -1493,49 +1493,49 @@
    "pg": "/jogo/tsg-hoffenheim-x-fc-augsburg-29-11-2026/"
   },
   {
+   "inicio": "2026-11-29T14:00:00-03:00",
+   "comp": "serie-a-ita",
+   "casa": "Roma",
+   "fora": "Monza",
+   "local": "Olimpico, Roma",
    "canais": [
     "sportynet",
     "disney"
    ],
-   "casa": "Roma",
-   "comp": "serie-a-ita",
-   "ed": "20261129",
+   "status": "confirmado",
    "eid": "401874769",
-   "fora": "Monza",
-   "inicio": "2026-11-29T14:00:00-03:00",
+   "lg": "ita.1",
+   "ed": "20261129",
    "lances": [
     {
-     "k": "g",
      "l": "c",
      "m": "12'",
-     "n": "D. Malen"
+     "n": "D. Malen",
+     "k": "g"
     },
     {
-     "k": "g",
      "l": "c",
      "m": "24'",
-     "n": "M. Soulè"
+     "n": "M. Soulè",
+     "k": "g"
     },
     {
-     "k": "g",
      "l": "c",
      "m": "36'",
-     "n": "M. Soulè"
+     "n": "M. Soulè",
+     "k": "g"
     },
     {
-     "k": "g",
      "l": "c",
      "m": "90+1'",
-     "n": "S. Castro"
+     "n": "S. Castro",
+     "k": "g"
     }
    ],
-   "lg": "ita.1",
-   "local": "Olimpico, Roma",
    "placar": {
     "casa": 4,
     "fora": 0
    },
-   "status": "confirmado",
    "rodada": "13ª rodada",
    "nota": "SportyNet na TV paga e no YouTube",
    "links": {
@@ -1867,96 +1867,96 @@
    "pg": "/jogo/vitoria-x-santos-29-11-2026/"
   },
   {
+   "inicio": "2026-11-29T16:45:00-03:00",
+   "comp": "serie-a-ita",
+   "casa": "Como",
+   "fora": "Juventus",
+   "local": "Giuseppe Sinigaglia, Como",
    "canais": [
     "espn",
     "disney"
    ],
-   "casa": "Como",
-   "comp": "serie-a-ita",
-   "ed": "20261129",
+   "status": "confirmado",
    "eid": "401874994",
-   "fora": "Juventus",
-   "inicio": "2026-11-29T16:45:00-03:00",
+   "lg": "ita.1",
+   "ed": "20261129",
    "lances": [
     {
-     "k": "v",
      "l": "f",
      "m": "5'",
-     "n": "R. Kolo Muani"
+     "n": "R. Kolo Muani",
+     "k": "v"
     },
     {
-     "k": "g",
      "l": "c",
      "m": "45+1'",
-     "n": "N. Paz"
+     "n": "N. Paz",
+     "k": "g"
     },
     {
-     "k": "g",
      "l": "c",
      "m": "63'",
-     "n": "T. Douvikas"
+     "n": "T. Douvikas",
+     "k": "g"
     },
     {
-     "k": "g",
      "l": "c",
      "m": "80'",
-     "n": "T. Douvikas"
+     "n": "T. Douvikas",
+     "k": "g"
     }
    ],
-   "lg": "ita.1",
-   "local": "Giuseppe Sinigaglia, Como",
    "placar": {
     "casa": 3,
     "fora": 0
    },
-   "status": "confirmado",
    "rodada": "13ª rodada",
    "pg": "/jogo/como-x-juventus-29-11-2026/"
   },
   {
+   "inicio": "2026-11-29T16:45:00-03:00",
+   "comp": "ligue1",
+   "casa": "Lyon",
+   "fora": "AS Monaco",
+   "local": "Groupama Stadium, Lyon",
    "canais": [
     "cazetv",
     "xsports"
    ],
-   "casa": "Lyon",
-   "comp": "ligue1",
-   "ed": "20261129",
+   "status": "confirmado",
    "eid": "401876389",
-   "fora": "AS Monaco",
-   "inicio": "2026-11-29T16:45:00-03:00",
+   "lg": "fra.1",
+   "ed": "20261129",
    "lances": [
     {
-     "k": "g",
      "l": "c",
      "m": "15'",
-     "n": "K. Nakamura"
+     "n": "K. Nakamura",
+     "k": "g"
     },
     {
-     "k": "g",
      "l": "f",
      "m": "23'",
-     "n": "M. Abline"
+     "n": "M. Abline",
+     "k": "g"
     },
     {
-     "k": "g",
      "l": "f",
      "m": "71'",
-     "n": "Vanderson"
+     "n": "Vanderson",
+     "k": "g"
     },
     {
-     "k": "g",
      "l": "f",
      "m": "90+10'",
-     "n": "F. Balogun"
+     "n": "F. Balogun",
+     "k": "g"
     }
    ],
-   "lg": "fra.1",
-   "local": "Groupama Stadium, Lyon",
    "placar": {
     "casa": 1,
     "fora": 3
    },
-   "status": "confirmado",
    "links": {
     "cazetv": "https://www.youtube.com/@CazeTV"
    },
@@ -5463,34 +5463,34 @@
    "pg": "/jogo/alverca-x-moreirense-07-12-2026/"
   },
   {
+   "inicio": "2026-12-08T14:45:00-03:00",
+   "comp": "champions",
+   "casa": "Viking FK",
+   "fora": "Feyenoord Rotterdam",
+   "local": "Viking Stadion, Stavanger",
    "canais": [
     "hbomax"
    ],
-   "casa": "Viking FK",
-   "comp": "champions",
-   "ed": "20261208",
-   "eid": "401915290",
-   "fora": "Feyenoord Rotterdam",
-   "inicio": "2026-12-08T14:45:00-03:00",
-   "lg": "uefa.champions",
-   "local": "Viking Stadion, Stavanger",
    "status": "confirmado",
+   "eid": "401915290",
+   "lg": "uefa.champions",
+   "ed": "20261208",
    "rodada": "Fase de liga - 6ª rodada",
    "pg": "/jogo/viking-fk-x-feyenoord-rotterdam-08-12-2026/"
   },
   {
+   "inicio": "2026-12-08T14:45:00-03:00",
+   "comp": "champions",
+   "casa": "Villarreal",
+   "fora": "Sabah FK",
+   "local": "Estádio de la Cerámica, Villarreal",
    "canais": [
     "hbomax"
    ],
-   "casa": "Villarreal",
-   "comp": "champions",
-   "ed": "20261208",
-   "eid": "401915372",
-   "fora": "Sabah FK",
-   "inicio": "2026-12-08T14:45:00-03:00",
-   "lg": "uefa.champions",
-   "local": "Estádio de la Cerámica, Villarreal",
    "status": "confirmado",
+   "eid": "401915372",
+   "lg": "uefa.champions",
+   "ed": "20261208",
    "rodada": "Fase de liga - 6ª rodada",
    "pg": "/jogo/villarreal-x-sabah-fk-08-12-2026/"
   },
@@ -5585,66 +5585,66 @@
    "pg": "/jogo/wrexham-x-charlton-athletic-08-12-2026/"
   },
   {
+   "inicio": "2026-12-08T17:00:00-03:00",
+   "comp": "champions",
+   "casa": "AEK Athens",
+   "fora": "Galatasaray",
+   "local": "OPAP Arena, Athens",
    "canais": [
     "hbomax"
    ],
-   "casa": "AEK Athens",
-   "comp": "champions",
-   "ed": "20261208",
-   "eid": "401915289",
-   "fora": "Galatasaray",
-   "inicio": "2026-12-08T17:00:00-03:00",
-   "lg": "uefa.champions",
-   "local": "OPAP Arena, Athens",
    "status": "confirmado",
+   "eid": "401915289",
+   "lg": "uefa.champions",
+   "ed": "20261208",
    "rodada": "Fase de liga - 6ª rodada",
    "pg": "/jogo/aek-athens-x-galatasaray-08-12-2026/"
   },
   {
+   "inicio": "2026-12-08T17:00:00-03:00",
+   "comp": "champions",
+   "casa": "Aston Villa",
+   "fora": "Paris Saint-Germain",
+   "local": "Villa Park, Birmingham",
    "canais": [
     "hbomax"
    ],
-   "casa": "Aston Villa",
-   "comp": "champions",
-   "ed": "20261208",
-   "eid": "401915286",
-   "fora": "Paris Saint-Germain",
-   "inicio": "2026-12-08T17:00:00-03:00",
-   "lg": "uefa.champions",
-   "local": "Villa Park, Birmingham",
    "status": "confirmado",
+   "eid": "401915286",
+   "lg": "uefa.champions",
+   "ed": "20261208",
    "rodada": "Fase de liga - 6ª rodada",
    "pg": "/jogo/aston-villa-x-paris-saint-germain-08-12-2026/"
   },
   {
+   "inicio": "2026-12-08T17:00:00-03:00",
+   "comp": "champions",
+   "casa": "Barcelona",
+   "fora": "Manchester City",
+   "local": "Spotify Camp Nou, Barcelona",
    "canais": [
     "hbomax"
    ],
-   "casa": "Barcelona",
-   "comp": "champions",
-   "ed": "20261208",
-   "eid": "401915285",
-   "fora": "Manchester City",
-   "inicio": "2026-12-08T17:00:00-03:00",
-   "lg": "uefa.champions",
-   "local": "Spotify Camp Nou, Barcelona",
    "status": "confirmado",
+   "eid": "401915285",
+   "lg": "uefa.champions",
+   "ed": "20261208",
    "rodada": "Fase de liga - 6ª rodada",
    "pg": "/jogo/barcelona-x-manchester-city-08-12-2026/"
   },
   {
+   "inicio": "2026-12-08T17:00:00-03:00",
+   "comp": "champions",
+   "casa": "Bayern de Munique",
+   "fora": "Slavia Prague",
+   "local": "Allianz Arena, München",
    "canais": [
     "hbomax"
    ],
-   "casa": "Bayern de Munique",
-   "comp": "champions",
-   "ed": "20261208",
-   "eid": "401915284",
-   "fora": "Slavia Prague",
-   "inicio": "2026-12-08T17:00:00-03:00",
-   "lg": "uefa.champions",
-   "local": "Allianz Arena, München",
    "status": "confirmado",
+   "eid": "401915284",
+   "lg": "uefa.champions",
+   "ed": "20261208",
    "rodada": "Fase de liga - 6ª rodada",
    "pg": "/jogo/bayern-de-munique-x-slavia-prague-08-12-2026/"
   },
@@ -5664,50 +5664,50 @@
    "pg": "/jogo/birmingham-city-x-watford-08-12-2026/"
   },
   {
+   "inicio": "2026-12-08T17:00:00-03:00",
+   "comp": "champions",
+   "casa": "Manchester United",
+   "fora": "RB Leipzig",
+   "local": "Old Trafford, Manchester",
    "canais": [
     "hbomax"
    ],
-   "casa": "Manchester United",
-   "comp": "champions",
-   "ed": "20261208",
-   "eid": "401915371",
-   "fora": "RB Leipzig",
-   "inicio": "2026-12-08T17:00:00-03:00",
-   "lg": "uefa.champions",
-   "local": "Old Trafford, Manchester",
    "status": "confirmado",
+   "eid": "401915371",
+   "lg": "uefa.champions",
+   "ed": "20261208",
    "rodada": "Fase de liga - 6ª rodada",
    "pg": "/jogo/manchester-united-x-rb-leipzig-08-12-2026/"
   },
   {
+   "inicio": "2026-12-08T17:00:00-03:00",
+   "comp": "champions",
+   "casa": "Napoli",
+   "fora": "Club Brugge",
+   "local": "Stadio Diego Armando Maradona, Napoli",
    "canais": [
     "hbomax"
    ],
-   "casa": "Napoli",
-   "comp": "champions",
-   "ed": "20261208",
-   "eid": "401915287",
-   "fora": "Club Brugge",
-   "inicio": "2026-12-08T17:00:00-03:00",
-   "lg": "uefa.champions",
-   "local": "Stadio Diego Armando Maradona, Napoli",
    "status": "confirmado",
+   "eid": "401915287",
+   "lg": "uefa.champions",
+   "ed": "20261208",
    "rodada": "Fase de liga - 6ª rodada",
    "pg": "/jogo/napoli-x-club-brugge-08-12-2026/"
   },
   {
+   "inicio": "2026-12-08T17:00:00-03:00",
+   "comp": "champions",
+   "casa": "Roma",
+   "fora": "Sporting CP",
+   "local": "Olimpico, Roma",
    "canais": [
     "hbomax"
    ],
-   "casa": "Roma",
-   "comp": "champions",
-   "ed": "20261208",
-   "eid": "401915288",
-   "fora": "Sporting CP",
-   "inicio": "2026-12-08T17:00:00-03:00",
-   "lg": "uefa.champions",
-   "local": "Olimpico, Roma",
    "status": "confirmado",
+   "eid": "401915288",
+   "lg": "uefa.champions",
+   "ed": "20261208",
    "rodada": "Fase de liga - 6ª rodada",
    "pg": "/jogo/roma-x-sporting-cp-08-12-2026/"
   },
@@ -6796,18 +6796,18 @@
    "pg": "/jogo/levante-x-alaves-12-12-2026/"
   },
   {
+   "inicio": "2026-12-12T11:00:00-03:00",
+   "comp": "serie-a-ita",
+   "casa": "Cagliari",
+   "fora": "Venezia",
+   "local": "Unipol Domus, Cagliari",
    "canais": [
     "disney"
    ],
-   "casa": "Cagliari",
-   "comp": "serie-a-ita",
-   "ed": "20261212",
-   "eid": "401874820",
-   "fora": "Venezia",
-   "inicio": "2026-12-12T11:00:00-03:00",
-   "lg": "ita.1",
-   "local": "Unipol Domus, Cagliari",
    "status": "a_confirmar",
+   "eid": "401874820",
+   "lg": "ita.1",
+   "ed": "20261212",
    "pg": "/jogo/cagliari-x-venezia-12-12-2026/"
   },
   {
@@ -7131,18 +7131,18 @@
    }
   },
   {
+   "inicio": "2026-12-12T14:00:00-03:00",
+   "comp": "serie-a-ita",
+   "casa": "Lecce",
+   "fora": "Sassuolo",
+   "local": "Via Del Mare, Lecce",
    "canais": [
     "disney"
    ],
-   "casa": "Lecce",
-   "comp": "serie-a-ita",
-   "ed": "20261212",
-   "eid": "401874982",
-   "fora": "Sassuolo",
-   "inicio": "2026-12-12T14:00:00-03:00",
-   "lg": "ita.1",
-   "local": "Via Del Mare, Lecce",
    "status": "a_confirmar",
+   "eid": "401874982",
+   "lg": "ita.1",
+   "ed": "20261212",
    "pg": "/jogo/lecce-x-sassuolo-12-12-2026/"
   },
   {
@@ -7264,18 +7264,18 @@
    "pg": "/jogo/brest-x-troyes-12-12-2026/"
   },
   {
+   "inicio": "2026-12-12T16:45:00-03:00",
+   "comp": "serie-a-ita",
+   "casa": "Como",
+   "fora": "Bologna",
+   "local": "Giuseppe Sinigaglia, Como",
    "canais": [
     "disney"
    ],
-   "casa": "Como",
-   "comp": "serie-a-ita",
-   "ed": "20261212",
-   "eid": "401874821",
-   "fora": "Bologna",
-   "inicio": "2026-12-12T16:45:00-03:00",
-   "lg": "ita.1",
-   "local": "Giuseppe Sinigaglia, Como",
    "status": "a_confirmar",
+   "eid": "401874821",
+   "lg": "ita.1",
+   "ed": "20261212",
    "pg": "/jogo/como-x-bologna-12-12-2026/"
   },
   {
@@ -7933,8 +7933,7 @@
    "status": "confirmado",
    "eid": "401879205",
    "lg": "eng.1",
-   "local": "The MKM Stadium, Hull",
-   "status": "confirmado",
+   "ed": "20261214",
    "pg": "/jogo/hull-city-x-tottenham-14-12-2026/"
   },
   {
