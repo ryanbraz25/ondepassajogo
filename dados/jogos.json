@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T00:05:03-03:00",
+ "atualizado": "2026-11-30T00:28:58-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -395,36 +395,36 @@
  },
  "jogos": [
   {
-   "inicio": "2026-11-29T00:10:00-03:00",
-   "comp": "ligamx",
-   "casa": "América",
-   "fora": "Monterrey",
-   "local": "Estádio Banorte, Mexico City",
    "canais": [
     "sportynet"
    ],
-   "status": "confirmado",
-   "eid": "401931996",
-   "lg": "mex.1",
+   "casa": "América",
+   "comp": "ligamx",
    "ed": "20261128",
+   "eid": "401931996",
+   "fora": "Monterrey",
+   "inicio": "2026-11-29T00:10:00-03:00",
    "lances": [
     {
+     "k": "p",
      "l": "f",
      "m": "70'",
-     "n": "L. Orellano",
-     "k": "p"
+     "n": "L. Orellano"
     },
     {
+     "k": "p",
      "l": "f",
      "m": "82'",
-     "n": "U. Djurdjevic",
-     "k": "p"
+     "n": "U. Djurdjevic"
     }
    ],
+   "lg": "mex.1",
+   "local": "Estádio Banorte, Mexico City",
    "placar": {
     "casa": 0,
     "fora": 2
    },
+   "status": "confirmado",
    "rodada": "Quartas de final (volta)",
    "nota": "SportyNet na TV paga e no YouTube",
    "links": {
@@ -433,97 +433,97 @@
    "pg": "/jogo/america-x-monterrey-29-11-2026/"
   },
   {
-   "inicio": "2026-11-29T01:00:00-03:00",
-   "comp": "mls",
-   "casa": "Portland Timbers",
-   "fora": "FC Dallas",
-   "local": "Providence Park, Portland, Oregon",
    "canais": [
     "appletv"
    ],
-   "status": "confirmado",
-   "eid": "401933721",
-   "lg": "usa.1",
+   "casa": "Portland Timbers",
+   "comp": "mls",
    "ed": "20261128",
+   "eid": "401933721",
+   "fora": "FC Dallas",
+   "inicio": "2026-11-29T01:00:00-03:00",
    "lances": [
     {
+     "k": "g",
      "l": "f",
      "m": "12'",
-     "n": "P. Musa",
-     "k": "g"
+     "n": "P. Musa"
     },
     {
+     "k": "g",
      "l": "f",
      "m": "76'",
-     "n": "R. Binyamin",
-     "k": "g"
+     "n": "R. Binyamin"
     },
     {
+     "k": "g",
      "l": "c",
      "m": "79'",
-     "n": "J. Caicedo",
-     "k": "g"
+     "n": "J. Caicedo"
     },
     {
+     "k": "g",
      "l": "c",
      "m": "85'",
-     "n": "G. Guerra",
-     "k": "g"
+     "n": "G. Guerra"
     },
     {
+     "k": "p",
      "l": "f",
      "m": "91'",
-     "n": "L. Farrington",
-     "k": "p"
+     "n": "L. Farrington"
     },
     {
+     "k": "p",
      "l": "c",
      "m": "92'",
-     "n": "V. Janssen",
-     "k": "p"
+     "n": "V. Janssen"
     },
     {
+     "k": "p",
      "l": "f",
      "m": "93'",
-     "n": "S. Moreno",
-     "k": "p"
+     "n": "S. Moreno"
     },
     {
+     "k": "p",
      "l": "c",
      "m": "94'",
-     "n": "D. Da Costa",
-     "k": "p"
+     "n": "D. Da Costa"
     },
     {
+     "k": "p",
      "l": "f",
      "m": "95'",
-     "n": "S. Moore",
-     "k": "p"
+     "n": "S. Moore"
     },
     {
+     "k": "p",
      "l": "f",
      "m": "97'",
-     "n": "S. Sarver",
-     "k": "p"
+     "n": "S. Sarver"
     },
     {
+     "k": "p",
      "l": "c",
      "m": "97'",
-     "n": "K. Miller",
-     "k": "p"
+     "n": "K. Miller"
     },
     {
+     "k": "p",
      "l": "f",
      "m": "98'",
-     "n": "Ramiro",
-     "k": "p"
+     "n": "Ramiro"
     }
    ],
+   "lg": "usa.1",
+   "local": "Providence Park, Portland, Oregon",
+   "nota": "Pênaltis: 3 x 5",
    "placar": {
     "casa": 2,
     "fora": 2
    },
-   "nota": "Pênaltis: 3 x 5",
+   "status": "confirmado",
    "pg": "/jogo/portland-timbers-x-fc-dallas-29-11-2026/"
   },
   {
@@ -2361,8 +2361,18 @@
      "m": "71'",
      "n": "Á. Sepúlveda",
      "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "90+8'",
+     "n": "J. Hernández",
+     "k": "g"
     }
    ],
+   "placar": {
+    "casa": 4,
+    "fora": 1
+   },
    "rodada": "Quartas de final (volta)",
    "pg": "/jogo/guadalajara-x-pachuca-29-11-2026/"
   },
@@ -2379,6 +2389,14 @@
    "eid": "401932000",
    "lg": "mex.1",
    "ed": "20261129",
+   "lances": [
+    {
+     "l": "f",
+     "m": "22'",
+     "n": "D. Cambindo",
+     "k": "g"
+    }
+   ],
    "rodada": "Quartas de final (volta)",
    "nota": "SportyNet na TV paga e no YouTube",
    "links": {
@@ -7732,6 +7750,96 @@
    "lg": "por.1",
    "ed": "20261213",
    "pg": "/jogo/fc-porto-x-estrela-13-12-2026/"
+  },
+  {
+   "inicio": "2026-12-14T14:00:00-03:00",
+   "comp": "turquia",
+   "casa": "Gaziantep FK",
+   "fora": "Besiktas",
+   "local": "Gaziantep Stadium, Gaziantep",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401888228",
+   "lg": "tur.1",
+   "ed": "20261214",
+   "pg": "/jogo/gaziantep-fk-x-besiktas-14-12-2026/"
+  },
+  {
+   "inicio": "2026-12-14T14:30:00-03:00",
+   "comp": "serie-a-ita",
+   "casa": "Atalanta",
+   "fora": "Genoa",
+   "local": "New Balance Arena, Bergamo",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401875032",
+   "lg": "ita.1",
+   "ed": "20261214",
+   "pg": "/jogo/atalanta-x-genoa-14-12-2026/"
+  },
+  {
+   "inicio": "2026-12-14T16:45:00-03:00",
+   "comp": "serie-a-ita",
+   "casa": "Juventus",
+   "fora": "Monza",
+   "local": "Allianz Stadium, Torino",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401874783",
+   "lg": "ita.1",
+   "ed": "20261214",
+   "pg": "/jogo/juventus-x-monza-14-12-2026/"
+  },
+  {
+   "inicio": "2026-12-14T17:00:00-03:00",
+   "comp": "laliga",
+   "casa": "Espanyol",
+   "fora": "Celta Vigo",
+   "local": "RCDE Stadium, Barcelona",
+   "canais": [
+    "cazetv"
+   ],
+   "status": "a_confirmar",
+   "eid": "401882772",
+   "lg": "esp.1",
+   "ed": "20261214",
+   "pg": "/jogo/espanyol-x-celta-vigo-14-12-2026/"
+  },
+  {
+   "inicio": "2026-12-14T17:00:00-03:00",
+   "comp": "premier",
+   "casa": "Hull City",
+   "fora": "Tottenham",
+   "local": "The MKM Stadium, Hull",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401879205",
+   "lg": "eng.1",
+   "ed": "20261214",
+   "pg": "/jogo/hull-city-x-tottenham-14-12-2026/"
+  },
+  {
+   "inicio": "2026-12-14T17:15:00-03:00",
+   "comp": "portugal",
+   "casa": "Benfica",
+   "fora": "Braga",
+   "local": "Estádio da Luz, Lisbon",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401885368",
+   "lg": "por.1",
+   "ed": "20261214",
+   "pg": "/jogo/benfica-x-braga-14-12-2026/"
   }
  ],
  "popularidade": {
@@ -8285,10 +8393,6 @@
  },
  "passados": [
   {
-   "d": "2026-11-15",
-   "n": 10
-  },
-  {
    "d": "2026-11-16",
    "n": 11
   },
@@ -8339,6 +8443,10 @@
   {
    "d": "2026-11-28",
    "n": 54
+  },
+  {
+   "d": "2026-11-29",
+   "n": 42
   }
  ],
  "push": {
