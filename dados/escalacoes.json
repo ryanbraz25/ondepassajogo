@@ -72432,11 +72432,12 @@
  },
  "401932000": {
   "achada": "2026-11-30T00:03-03:00",
-  "atualizada": "2026-11-30T02:20-03:00",
+  "atualizada": "2026-11-30T03:16-03:00",
   "casa": {
    "esquema": "5-3-2",
    "reservas": [
     {
+     "e": "61'",
      "fp": 0,
      "id": "257640",
      "n": "29",
@@ -72458,6 +72459,7 @@
      "pos": "SUB"
     },
     {
+     "e": "61'",
      "fp": 0,
      "id": "277270",
      "n": "20",
@@ -72472,6 +72474,7 @@
      "pos": "SUB"
     },
     {
+     "e": "62'",
      "fp": 0,
      "id": "219001",
      "n": "8",
@@ -72486,6 +72489,7 @@
      "pos": "SUB"
     },
     {
+     "e": "61'",
      "fp": 0,
      "id": "115447",
      "n": "21",
@@ -72515,6 +72519,7 @@
      "nome": "A. Gudiño",
      "pos": "G",
      "st": {
+      "df": 1,
       "gs": 1
      }
     },
@@ -72525,6 +72530,7 @@
      "nome": "Á. Márquez",
      "pos": "RB",
      "st": {
+      "fc": 1,
       "fs": 1
      }
     },
@@ -72534,7 +72540,9 @@
      "n": "3",
      "nome": "O. Campos",
      "pos": "LB",
+     "s": "61'",
      "st": {
+      "ch": 2,
       "fc": 2
      }
     },
@@ -72545,7 +72553,7 @@
      "nome": "J. Orozco",
      "pos": "CD-L",
      "st": {
-      "fs": 1
+      "fs": 2
      }
     },
     {
@@ -72568,10 +72576,12 @@
      "n": "6",
      "nome": "É. Lira",
      "pos": "CM-R",
+     "s": "62'",
      "st": {
       "cg": 1,
       "ch": 1,
-      "fc": 1
+      "fc": 1,
+      "fs": 1
      }
     },
     {
@@ -72581,7 +72591,9 @@
      "nome": "A. Montaño",
      "pos": "CM",
      "st": {
-      "fs": 1
+      "ch": 3,
+      "fc": 1,
+      "fs": 2
      }
     },
     {
@@ -72590,8 +72602,10 @@
      "n": "7",
      "nome": "N. Ibáñez",
      "pos": "CF-L",
+     "s": "61'",
      "st": {
-      "ch": 1
+      "cg": 1,
+      "ch": 3
      }
     },
     {
@@ -72602,7 +72616,8 @@
      "pos": "CF-R",
      "st": {
       "ch": 1,
-      "fs": 2
+      "fs": 3,
+      "imp": 1
      }
     },
     {
@@ -72611,86 +72626,90 @@
      "n": "19",
      "nome": "C. Rodríguez",
      "pos": "CM-L",
+     "s": "61'",
      "st": {
-      "fs": 1
+      "fs": 2
      }
     }
    ]
   },
   "comp": "ligamx",
-  "completa": false,
+  "completa": true,
   "fora": {
-   "esquema": "4-1-4-1",
+   "esquema": "4-1-3-2",
    "reservas": [
     {
      "fp": 0,
      "id": "356574",
      "n": "8",
      "nome": "J. Domínguez",
-     "pos": "SUB"
+     "pos": ""
     },
     {
      "fp": 0,
      "id": "259697",
      "n": "6",
      "nome": "F. Beltrán",
-     "pos": "SUB"
+     "pos": ""
     },
     {
      "fp": 0,
      "id": "190559",
      "n": "5",
      "nome": "S. Vegas",
-     "pos": "SUB"
+     "pos": ""
     },
     {
      "fp": 0,
      "id": "199163",
      "n": "20",
      "nome": "R. Echeverría",
-     "pos": "SUB"
+     "pos": ""
     },
     {
+     "e": "61'",
      "fp": 0,
      "id": "290894",
      "n": "15",
      "nome": "S. Fierro",
-     "pos": "SUB"
+     "pos": ""
     },
     {
      "fp": 0,
      "id": "3118754",
      "n": "181",
      "nome": "I. Martínez Gutiérrez",
-     "pos": "SUB"
+     "pos": ""
     },
     {
+     "e": "61'",
      "fp": 0,
      "id": "195695",
      "n": "7",
      "nome": "I. Moreno",
-     "pos": "SUB"
+     "pos": ""
     },
     {
      "fp": 0,
      "id": "222189",
      "n": "4",
      "nome": "B. Colula",
-     "pos": "SUB"
+     "pos": ""
     },
     {
+     "e": "62'",
      "fp": 0,
      "id": "195326",
      "n": "11",
      "nome": "I. Díaz",
-     "pos": "SUB"
+     "pos": ""
     },
     {
      "fp": 0,
      "id": "235451",
      "n": "16",
      "nome": "J. Cortizo",
-     "pos": "SUB"
+     "pos": ""
     }
    ],
    "titulares": [
@@ -72701,17 +72720,18 @@
      "nome": "O. García",
      "pos": "G",
      "st": {
-      "df": 1
+      "df": 2
      }
     },
     {
      "fp": 2,
-     "id": "201538",
-     "n": "19",
-     "nome": "J. Alvarado",
+     "id": "308096",
+     "n": "18",
+     "nome": "E. Guerra",
      "pos": "RB",
      "st": {
-      "fc": 1
+      "fc": 2,
+      "fs": 2
      }
     },
     {
@@ -72721,7 +72741,9 @@
      "nome": "P. Saracho",
      "pos": "LB",
      "st": {
-      "fc": 1
+      "ch": 1,
+      "fc": 2,
+      "vm": 1
      }
     },
     {
@@ -72729,7 +72751,7 @@
      "id": "251543",
      "n": "29",
      "nome": "J. Rodríguez",
-     "pos": "DM"
+     "pos": "SW"
     },
     {
      "fp": 5,
@@ -72753,10 +72775,11 @@
     },
     {
      "fp": 7,
-     "id": "308096",
-     "n": "18",
-     "nome": "E. Guerra",
+     "id": "372142",
+     "n": "203",
+     "nome": "J. Lara",
      "pos": "RM",
+     "s": "61'",
      "st": {
       "fc": 1,
       "fs": 2
@@ -72764,46 +72787,101 @@
     },
     {
      "fp": 8,
-     "id": "372142",
-     "n": "203",
-     "nome": "J. Lara",
-     "pos": "CM-R",
+     "id": "386922",
+     "n": "35",
+     "nome": "L. Valadez",
+     "pos": "CM",
+     "s": "61'",
      "st": {
-      "fc": 1
+      "am": 1,
+      "fc": 2
      }
     },
     {
      "fp": 9,
-     "id": "248826",
-     "n": "27",
-     "nome": "D. Cambindo",
-     "pos": "F",
+     "id": "201538",
+     "n": "19",
+     "nome": "J. Alvarado",
+     "pos": "CF-R",
+     "s": "62'",
      "st": {
       "cg": 1,
-      "ch": 1,
-      "fc": 1,
-      "g": 1
+      "ch": 3,
+      "fc": 1
      }
     },
     {
      "fp": 10,
-     "id": "386922",
-     "n": "35",
-     "nome": "L. Valadez",
-     "pos": "CM-L"
+     "id": "248826",
+     "n": "27",
+     "nome": "D. Cambindo",
+     "pos": "CF-L",
+     "st": {
+      "cg": 1,
+      "ch": 2,
+      "fc": 2,
+      "g": 1
+     }
     },
     {
      "fp": 11,
      "id": "317509",
      "n": "13",
      "nome": "D. Arcila",
-     "pos": "LM"
+     "pos": "LM",
+     "st": {
+      "ch": 2,
+      "fs": 1
+     }
     }
    ]
   },
   "inicio": "2026-11-30T00:00:00-03:00",
   "pg": "",
-  "subs": [],
+  "subs": [
+   {
+    "ent": "G. Fernandez",
+    "l": "c",
+    "m": "61'",
+    "sai": "N. Ibáñez"
+   },
+   {
+    "ent": "S. Fierro",
+    "l": "f",
+    "m": "61'",
+    "sai": "L. Valadez"
+   },
+   {
+    "ent": "J. Paradela",
+    "l": "c",
+    "m": "61'",
+    "sai": "C. Rodríguez"
+   },
+   {
+    "ent": "R. Rotondi",
+    "l": "c",
+    "m": "61'",
+    "sai": "O. Campos"
+   },
+   {
+    "ent": "I. Moreno",
+    "l": "f",
+    "m": "61'",
+    "sai": "J. Lara"
+   },
+   {
+    "ent": "I. Díaz",
+    "l": "f",
+    "m": "62'",
+    "sai": "J. Alvarado"
+   },
+   {
+    "ent": "A. Palavecino",
+    "l": "c",
+    "m": "62'",
+    "sai": "É. Lira"
+   }
+  ],
   "time_casa": "Cruz Azul",
   "time_fora": "León",
   "v": 3
