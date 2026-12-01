@@ -1547,6 +1547,85 @@
 "rodada": "Fase de liga",
 "status": "a_confirmar"
 },
+"/jogo/benfica-x-fc-famalicao-30-11-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "Benfica",
+"comp": "portugal",
+"ed": "20261130",
+"eid": "401885386",
+"fora": "FC Famalicao",
+"inicio": "2026-11-30T17:15:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "7'",
+"n": "C. Echeverri"
+},
+{
+"k": "g",
+"l": "c",
+"m": "71'",
+"n": "V. Pavlidis"
+},
+{
+"k": "p",
+"l": "c",
+"m": "75'",
+"n": "V. Pavlidis"
+},
+{
+"k": "g",
+"l": "c",
+"m": "78'",
+"n": "R. Silva"
+}
+],
+"lg": "por.1",
+"local": "Estádio da Luz, Lisbon",
+"placar": {
+"casa": 4,
+"fora": 0
+},
+"status": "confirmado"
+},
+"/jogo/besiktas-x-galatasaray-30-11-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "Besiktas",
+"comp": "turquia",
+"ed": "20261130",
+"eid": "401888237",
+"fora": "Galatasaray",
+"inicio": "2026-11-30T15:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "17'",
+"n": "B. Yilmaz"
+},
+{
+"k": "g",
+"l": "c",
+"m": "31'",
+"n": "D. Vlahovic"
+}
+],
+"lg": "tur.1",
+"local": "Vodafone Park, Istanbul",
+"nota": "clássico",
+"placar": {
+"casa": 1,
+"fora": 1
+},
+"status": "confirmado"
+},
 "/jogo/besiktas-x-hapoel-be-er-26-11-2026/": {
 "canais": [
 "cazetv"
@@ -2147,6 +2226,22 @@
 "rodada": "4ª rodada (fase de liga)",
 "status": "confirmado"
 },
+"/jogo/brasil-x-mocambique-30-11-2026/": {
+"canais": [
+"sportv",
+"cazetv"
+],
+"casa": "Brasil",
+"comp": "amistoso",
+"fora": "Moçambique",
+"inicio": "2026-11-30T10:00:00-03:00",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"nota": "Seleção sub-17; sportv na TV e CazéTV grátis no YouTube",
+"rodada": "Copa do Mundo Sub-17 – 16 avos de final",
+"status": "confirmado"
+},
 "/jogo/brentford-x-everton-23-11-2026/": {
 "canais": [
 "disney"
@@ -2420,6 +2515,38 @@
 },
 "status": "a_confirmar"
 },
+"/jogo/cagliari-x-milan-30-11-2026/": {
+"canais": [
+"cazetv",
+"disney"
+],
+"casa": "Cagliari",
+"comp": "serie-a-ita",
+"ed": "20261130",
+"eid": "401875019",
+"fora": "Milan",
+"inicio": "2026-11-30T16:45:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "8'",
+"n": "A. Rabiot"
+}
+],
+"lg": "ita.1",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Unipol Domus, Cagliari",
+"nota": "CazéTV grátis no YouTube e Disney+",
+"placar": {
+"casa": 0,
+"fora": 1
+},
+"rodada": "13ª rodada",
+"status": "confirmado"
+},
 "/jogo/cardiff-city-x-preston-north-end-24-11-2026/": {
 "canais": [
 "disney"
@@ -2463,6 +2590,55 @@
 "fora": 4
 },
 "status": "a_confirmar"
+},
+"/jogo/casa-pia-x-braga-30-11-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "Casa Pia",
+"comp": "portugal",
+"ed": "20261130",
+"eid": "401885391",
+"fora": "Braga",
+"inicio": "2026-11-30T17:15:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "41'",
+"n": "M. El Boukammiri"
+},
+{
+"k": "v",
+"l": "c",
+"m": "61'",
+"n": "Kaly"
+},
+{
+"k": "v",
+"l": "f",
+"m": "69'",
+"n": "D. Travassos"
+},
+{
+"k": "g",
+"l": "f",
+"m": "90+4'",
+"n": "G. Lagerbielke"
+}
+],
+"lg": "por.1",
+"links": {
+"espn": "https://www.youtube.com/@espnbrasil"
+},
+"local": "Estádio Municipal de Rio Maior, Rio Maior",
+"nota": "ESPN no YouTube (grátis) e Disney+",
+"placar": {
+"casa": 1,
+"fora": 1
+},
+"status": "confirmado"
 },
 "/jogo/caykur-rizespor-x-kasimpasa-27-11-2026/": {
 "canais": [
@@ -3315,6 +3491,61 @@
 },
 "status": "a_confirmar"
 },
+"/jogo/cruz-azul-x-leon-30-11-2026/": {
+"canais": [
+"sportynet"
+],
+"casa": "Cruz Azul",
+"comp": "ligamx",
+"ed": "20261129",
+"eid": "401932000",
+"fora": "León",
+"inicio": "2026-11-30T00:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "22'",
+"n": "D. Cambindo"
+},
+{
+"k": "v",
+"l": "f",
+"m": "48'",
+"n": "P. Saracho"
+},
+{
+"k": "g",
+"l": "f",
+"m": "71'",
+"n": "D. Cambindo"
+},
+{
+"k": "g",
+"l": "c",
+"m": "77'",
+"n": "G. Fernandez"
+},
+{
+"k": "g",
+"l": "c",
+"m": "84'",
+"n": "G. Piovi"
+}
+],
+"lg": "mex.1",
+"links": {
+"sportynet": "https://www.youtube.com/@SportyNetBrasil"
+},
+"local": "Estádio Banorte, Mexico City",
+"nota": "SportyNet na TV paga e no YouTube",
+"placar": {
+"casa": 2,
+"fora": 2
+},
+"rodada": "Quartas de final (volta)",
+"status": "confirmado"
+},
 "/jogo/cruzeiro-x-palmeiras-18-11-2026/": {
 "canais": [
 "premiere"
@@ -3785,6 +4016,28 @@
 },
 "rodada": "Fase de liga",
 "status": "a_confirmar"
+},
+"/jogo/espanyol-x-getafe-30-11-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Espanyol",
+"comp": "laliga",
+"ed": "20261130",
+"eid": "401882792",
+"fora": "Getafe",
+"inicio": "2026-11-30T17:00:00-03:00",
+"lg": "esp.1",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "RCDE Stadium, Barcelona",
+"placar": {
+"casa": 0,
+"fora": 0
+},
+"rodada": "14ª rodada",
+"status": "confirmado"
 },
 "/jogo/everton-x-liverpool-29-11-2026/": {
 "canais": [
@@ -4976,6 +5229,33 @@
 "fora": 1
 },
 "status": "a_confirmar"
+},
+"/jogo/goztepe-x-trabzonspor-30-11-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "Goztepe",
+"comp": "turquia",
+"ed": "20261130",
+"eid": "401888239",
+"fora": "Trabzonspor",
+"inicio": "2026-11-30T13:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "47'",
+"n": "E. Muçi"
+}
+],
+"lg": "tur.1",
+"local": "Göztepe Gürsel Aksel Stadi, Izmir",
+"placar": {
+"casa": 0,
+"fora": 1
+},
+"status": "confirmado"
 },
 "/jogo/gremio-x-bahia-18-11-2026/": {
 "canais": [
@@ -6335,6 +6615,50 @@
 "casa": 2,
 "fora": 1
 },
+"status": "confirmado"
+},
+"/jogo/lecce-x-atalanta-30-11-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "Lecce",
+"comp": "serie-a-ita",
+"ed": "20261130",
+"eid": "401875095",
+"fora": "Atalanta",
+"inicio": "2026-11-30T14:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "5'",
+"n": "E. Elmas"
+},
+{
+"k": "g",
+"l": "f",
+"m": "6'",
+"n": "N. Krstovic"
+},
+{
+"k": "g",
+"l": "c",
+"m": "8'",
+"n": "M. Berisha"
+}
+],
+"lg": "ita.1",
+"links": {
+"espn": "https://www.youtube.com/@espnbrasil"
+},
+"local": "Via Del Mare, Lecce",
+"nota": "ESPN no YouTube (grátis) e Disney+",
+"placar": {
+"casa": 1,
+"fora": 2
+},
+"rodada": "13ª rodada",
 "status": "confirmado"
 },
 "/jogo/leeds-x-coventry-city-28-11-2026/": {
