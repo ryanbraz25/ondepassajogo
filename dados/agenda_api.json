@@ -1972,6 +1972,14 @@
   "fase": "2026-27-english-premier-league",
   "fora": "Ipswich Town",
   "inicio": "2026-12-01T17:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "42'",
+    "n": "B. Thomas-Asante"
+   }
+  ],
   "lg": "eng.1",
   "local": "Coventry Building Society Arena, Coventry",
   "status": "a_confirmar"
@@ -7007,6 +7015,12 @@
     "l": "f",
     "m": "35'",
     "n": "D. Suárez"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "66'",
+    "n": "L. Boyé"
    }
   ],
   "lg": "esp.copa_del_rey",
@@ -7047,6 +7061,14 @@
   "fase": "second-round",
   "fora": "Athletic Club",
   "inicio": "2026-12-01T17:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "41'",
+    "n": "N. Serrano"
+   }
+  ],
   "lg": "esp.copa_del_rey",
   "local": "Los Pajaritos, Soria",
   "status": "a_confirmar"
@@ -7084,6 +7106,18 @@
     "l": "c",
     "m": "34'",
     "n": "Teto"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "57'",
+    "n": "M. Sadick"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "60'",
+    "n": "K. Noureddine"
    }
   ],
   "lg": "esp.copa_del_rey",
@@ -7294,6 +7328,18 @@
     "l": "f",
     "m": "35'",
     "n": "E. Ponce"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "40'",
+    "n": "G. Diangana"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "42'",
+    "n": "Marcelo dos Santos"
    }
   ],
   "lg": "esp.copa_del_rey",
@@ -7584,10 +7630,38 @@
     "l": "c",
     "m": "59'",
     "n": "F. San Emeterio"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "92'",
+    "n": "M. Sidibe"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "99'",
+    "n": "J. Rijkhoff"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "113'",
+    "n": "D. Andújar"
+   },
+   {
+    "k": "v",
+    "l": "c",
+    "m": "120+1'",
+    "n": "L. Macazaga"
    }
   ],
   "lg": "esp.copa_del_rey",
   "local": "El Toralín, Ponferrada",
+  "placar": {
+   "casa": 1,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401936423": {
@@ -7642,10 +7716,26 @@
     "l": "c",
     "m": "52'",
     "n": "D. Bernabeu"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "84'",
+    "n": "S. Ruiz"
+   },
+   {
+    "k": "v",
+    "l": "f",
+    "m": "90+6'",
+    "n": "J. Recoba"
    }
   ],
   "lg": "esp.copa_del_rey",
   "local": "Carlos Belmonte, Albacete",
+  "placar": {
+   "casa": 2,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401936425": {
