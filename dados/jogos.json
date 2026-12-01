@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T16:44:03-03:00",
+ "atualizado": "2026-12-01T17:39:14-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -754,6 +754,10 @@
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 2,
+    "fora": 0
+   },
    "rodada": "2ª fase",
    "pg": "/jogo/antequera-cf-x-levante-01-12-2026/"
   },
@@ -796,6 +800,10 @@
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 3,
+    "fora": 1
+   },
    "rodada": "2ª fase",
    "pg": "/jogo/reus-fc-reddis-x-racing-santander-01-12-2026/"
   },
@@ -830,8 +838,24 @@
      "m": "41'",
      "n": "D. van de Beek",
      "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "57'",
+     "n": "D. Collado",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "90+4'",
+     "n": "O. Pishchur",
+     "k": "g"
     }
    ],
+   "placar": {
+    "casa": 2,
+    "fora": 3
+   },
    "rodada": "2ª fase",
    "pg": "/jogo/huesca-x-girona-01-12-2026/"
   },
@@ -854,6 +878,18 @@
      "m": "23'",
      "n": "A. Albarracín",
      "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "44'",
+     "n": "Á. Rubio",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "52'",
+     "n": "D. Bernabeu",
+     "k": "v"
     }
    ],
    "rodada": "2ª fase",
@@ -872,6 +908,14 @@
    "eid": "401936422",
    "lg": "esp.copa_del_rey",
    "ed": "20261201",
+   "lances": [
+    {
+     "l": "c",
+     "m": "59'",
+     "n": "F. San Emeterio",
+     "k": "v"
+    }
+   ],
    "rodada": "2ª fase",
    "pg": "/jogo/ponferradina-x-fc-andorra-01-12-2026/"
   },
@@ -889,6 +933,20 @@
    "eid": "401936406",
    "lg": "esp.copa_del_rey",
    "ed": "20261201",
+   "lances": [
+    {
+     "l": "f",
+     "m": "14'",
+     "n": "R. Riquelme",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "22'",
+     "n": "J. Zarfino",
+     "k": "g"
+    }
+   ],
    "rodada": "2ª fase",
    "pg": "/jogo/cd-extremadura-x-real-betis-01-12-2026/"
   },
@@ -905,6 +963,26 @@
    "eid": "401936400",
    "lg": "esp.copa_del_rey",
    "ed": "20261201",
+   "lances": [
+    {
+     "l": "f",
+     "m": "20'",
+     "n": "R. Nteka",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "32'",
+     "n": "Alexandre Alemão",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "34'",
+     "n": "Teto",
+     "k": "g"
+    }
+   ],
    "rodada": "2ª fase",
    "pg": "/jogo/ce-europa-x-rayo-vallecano-01-12-2026/"
   },
@@ -938,6 +1016,20 @@
    "eid": "401936408",
    "lg": "esp.copa_del_rey",
    "ed": "20261201",
+   "lances": [
+    {
+     "l": "f",
+     "m": "9'",
+     "n": "J. Morente",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "35'",
+     "n": "E. Ponce",
+     "k": "p"
+    }
+   ],
    "rodada": "2ª fase",
    "pg": "/jogo/fc-cartagena-x-elche-01-12-2026/"
   },
@@ -954,6 +1046,14 @@
    "eid": "401936397",
    "lg": "esp.copa_del_rey",
    "ed": "20261201",
+   "lances": [
+    {
+     "l": "f",
+     "m": "35'",
+     "n": "D. Suárez",
+     "k": "g"
+    }
+   ],
    "rodada": "2ª fase",
    "pg": "/jogo/gimnastica-torrelavega-x-alaves-01-12-2026/"
   },
@@ -970,6 +1070,14 @@
    "eid": "401912257",
    "lg": "ita.coppa_italia",
    "ed": "20261201",
+   "lances": [
+    {
+     "l": "c",
+     "m": "33'",
+     "n": "B. Pavard",
+     "k": "g"
+    }
+   ],
    "nota": "SportyNet na TV paga e no YouTube",
    "links": {
     "sportynet": "https://www.youtube.com/@SportyNetBrasil"

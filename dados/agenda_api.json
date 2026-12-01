@@ -5004,6 +5004,14 @@
   "fase": "round-of-16",
   "fora": "Genoa",
   "inicio": "2026-12-01T17:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "33'",
+    "n": "B. Pavard"
+   }
+  ],
   "lg": "ita.coppa_italia",
   "local": "San Siro, Milano",
   "status": "a_confirmar"
@@ -6993,6 +7001,14 @@
   "fase": "second-round",
   "fora": "Alavés",
   "inicio": "2026-12-01T17:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "35'",
+    "n": "D. Suárez"
+   }
+  ],
   "lg": "esp.copa_del_rey",
   "local": "El Malecon, Torrelavega",
   "status": "a_confirmar"
@@ -7050,6 +7066,26 @@
   "fase": "second-round",
   "fora": "Rayo Vallecano",
   "inicio": "2026-12-01T17:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "20'",
+    "n": "R. Nteka"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "32'",
+    "n": "Alexandre Alemão"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "34'",
+    "n": "Teto"
+   }
+  ],
   "lg": "esp.copa_del_rey",
   "local": "Camp Municipal de Futbol Nou Sardenya, Barcelona",
   "status": "a_confirmar"
@@ -7097,6 +7133,10 @@
   ],
   "lg": "esp.copa_del_rey",
   "local": "Camp Nou Municipal, Reus",
+  "placar": {
+   "casa": 3,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401936402": {
@@ -7190,6 +7230,20 @@
   "fase": "second-round",
   "fora": "Real Betis",
   "inicio": "2026-12-01T17:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "14'",
+    "n": "R. Riquelme"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "22'",
+    "n": "J. Zarfino"
+   }
+  ],
   "lg": "esp.copa_del_rey",
   "local": "Francisco de la Hera, Almendralejo",
   "status": "a_confirmar"
@@ -7228,6 +7282,20 @@
   "fase": "second-round",
   "fora": "Elche",
   "inicio": "2026-12-01T17:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "9'",
+    "n": "J. Morente"
+   },
+   {
+    "k": "p",
+    "l": "f",
+    "m": "35'",
+    "n": "E. Ponce"
+   }
+  ],
   "lg": "esp.copa_del_rey",
   "local": "Estadio Cartagonova, Cartagena",
   "status": "a_confirmar"
@@ -7301,6 +7369,10 @@
   ],
   "lg": "esp.copa_del_rey",
   "local": "Estadio El Maulí, Antequera",
+  "placar": {
+   "casa": 2,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401936412": {
@@ -7393,10 +7465,26 @@
     "l": "f",
     "m": "41'",
     "n": "D. van de Beek"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "57'",
+    "n": "D. Collado"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "90+4'",
+    "n": "O. Pishchur"
    }
   ],
   "lg": "esp.copa_del_rey",
   "local": "Estadio El Alcoraz, Huesca",
+  "placar": {
+   "casa": 2,
+   "fora": 3
+  },
   "status": "a_confirmar"
  },
  "espn:401936418": {
@@ -7490,6 +7578,14 @@
   "fase": "second-round",
   "fora": "FC Andorra",
   "inicio": "2026-12-01T16:00:00-03:00",
+  "lances": [
+   {
+    "k": "v",
+    "l": "c",
+    "m": "59'",
+    "n": "F. San Emeterio"
+   }
+  ],
   "lg": "esp.copa_del_rey",
   "local": "El Toralín, Ponferrada",
   "status": "a_confirmar"
@@ -7534,6 +7630,18 @@
     "l": "c",
     "m": "23'",
     "n": "A. Albarracín"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "44'",
+    "n": "Á. Rubio"
+   },
+   {
+    "k": "v",
+    "l": "c",
+    "m": "52'",
+    "n": "D. Bernabeu"
    }
   ],
   "lg": "esp.copa_del_rey",
