@@ -1,561 +1,7 @@
 {
  "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
- "atualizado": "2026-11-30T23:45:04-03:00",
+ "atualizado": "2026-12-01T11:50:24-03:00",
  "jogos": [
-  {
-   "data": "2026-11-29",
-   "casa": "ADO Den Haag",
-   "fora": "FC Utrecht",
-   "canais": [],
-   "status": "a_confirmar",
-   "rodada": "14ª rodada"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "AJ Auxerre",
-   "fora": "Marseille",
-   "canais": [
-    "cnn",
-    "itatiaia"
-   ],
-   "status": "a_confirmar",
-   "links": {
-    "cnn": "https://www.youtube.com/@CNNbrasil",
-    "itatiaia": "https://www.youtube.com/results?search_query=Itatiaia+Esportes+ao+vivo"
-   },
-   "nota": "Grátis no YouTube (CNN Esportes e Itatiaia)"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "América",
-   "fora": "Monterrey",
-   "canais": [
-    "sportynet"
-   ],
-   "status": "confirmado",
-   "links": {
-    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
-   },
-   "rodada": "Quartas de final (volta)",
-   "nota": "SportyNet na TV paga e no YouTube"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Arsenal",
-   "fora": "Manchester City",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado",
-   "rodada": "12ª rodada",
-   "nota": "Jogo grande"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Atlético-MG",
-   "fora": "Vasco",
-   "inicio": "2026-11-29T19:30:00-03:00",
-   "comp": "brasileirao-a",
-   "canais": [
-    "sportv",
-    "premiere"
-   ],
-   "status": "confirmado",
-   "rodada": "37ª rodada"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Boca Juniors",
-   "fora": "Gimnasia La Plata",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Borussia Dortmund",
-   "fora": "Bayer Leverkusen",
-   "canais": [
-    "sportv",
-    "cazetv",
-    "onefootball"
-   ],
-   "status": "confirmado",
-   "rodada": "11ª rodada",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "nota": "sportv na TV e CazéTV grátis no YouTube"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Brighton",
-   "fora": "Newcastle",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado",
-   "links": {
-    "espn": "https://www.youtube.com/@espnbrasil"
-   },
-   "rodada": "12ª rodada",
-   "nota": "ESPN no YouTube (grátis) e Disney+"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Celta Vigo",
-   "fora": "Villarreal",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "rodada": "14ª rodada",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   }
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Como",
-   "fora": "Juventus",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado",
-   "rodada": "13ª rodada"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Corinthians",
-   "fora": "Grêmio",
-   "inicio": "2026-11-29T18:30:00-03:00",
-   "comp": "brasileirao-a",
-   "canais": [
-    "prime"
-   ],
-   "status": "confirmado",
-   "rodada": "37ª rodada",
-   "nota": "Luta contra o rebaixamento"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Coritiba",
-   "fora": "Flamengo",
-   "inicio": "2026-11-29T16:00:00-03:00",
-   "comp": "brasileirao-a",
-   "canais": [
-    "globo",
-    "premiere"
-   ],
-   "status": "confirmado",
-   "rodada": "37ª rodada",
-   "nota": "Flamengo é o líder; Globo para RJ, PR e demais estados (exceto SP, BA, MS, PE, RS, BH e Santarém)",
-   "regioes": {
-    "globo": [
-     "AC",
-     "AL",
-     "AP",
-     "AM",
-     "CE",
-     "DF",
-     "ES",
-     "GO",
-     "MA",
-     "MT",
-     "MG",
-     "PA",
-     "PB",
-     "PR",
-     "PI",
-     "RJ",
-     "RN",
-     "RO",
-     "RR",
-     "SC",
-     "SE",
-     "TO"
-    ]
-   }
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Crystal Palace",
-   "fora": "Hull City",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado",
-   "rodada": "12ª rodada"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Deportivo",
-   "fora": "Barcelona",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "14ª rodada"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Everton",
-   "fora": "Liverpool",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado",
-   "rodada": "12ª rodada",
-   "nota": "Clássico de Merseyside"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Eyupspor",
-   "fora": "Istanbul Basaksehir",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "FC Porto",
-   "fora": "Sporting CP",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado",
-   "nota": "clássico"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Fenerbahce",
-   "fora": "Erzurum BB",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Feyenoord Rotterdam",
-   "fora": "Ajax Amsterdam",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado",
-   "rodada": "14ª rodada",
-   "nota": "Clássico"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Fortuna Sittard",
-   "fora": "Heerenveen",
-   "canais": [],
-   "status": "a_confirmar",
-   "rodada": "14ª rodada"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Fulham",
-   "fora": "Bournemouth",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado",
-   "rodada": "12ª rodada"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Gil Vicente",
-   "fora": "Estoril",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Guadalajara",
-   "fora": "Pachuca",
-   "canais": [],
-   "status": "a_confirmar",
-   "rodada": "Quartas de final (volta)"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Internacional",
-   "fora": "Red Bull Bragantino",
-   "inicio": "2026-11-29T18:30:00-03:00",
-   "comp": "brasileirao-a",
-   "canais": [
-    "premiere"
-   ],
-   "status": "confirmado",
-   "rodada": "37ª rodada",
-   "nota": "Internacional luta contra o rebaixamento"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Japão",
-   "fora": "Brasil",
-   "inicio": "2026-11-29T01:55:00-03:00",
-   "comp": "amistoso",
-   "canais": [
-    "globo",
-    "sportv",
-    "getv"
-   ],
-   "status": "confirmado",
-   "rodada": "Amistoso da Seleção Feminina",
-   "nota": "Seleção feminina; Globo e sportv na TV e ge tv no YouTube",
-   "links": {
-    "getv": "https://www.youtube.com/@getv"
-   }
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Lyon",
-   "fora": "AS Monaco",
-   "canais": [
-    "cazetv",
-    "xsports"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   }
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Mirassol",
-   "fora": "Athletico-PR",
-   "inicio": "2026-11-29T18:30:00-03:00",
-   "comp": "brasileirao-a",
-   "canais": [
-    "premiere"
-   ],
-   "status": "confirmado",
-   "rodada": "37ª rodada",
-   "nota": "Mirassol luta contra o rebaixamento"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "NEC Nijmegen",
-   "fora": "FC Twente",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar",
-   "rodada": "14ª rodada"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "PEC Zwolle",
-   "fora": "AZ Alkmaar",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado",
-   "rodada": "14ª rodada"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Portland Timbers",
-   "fora": "FC Dallas",
-   "canais": [
-    "appletv"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Real Sociedad",
-   "fora": "Sevilla",
-   "canais": [
-    "sportynet"
-   ],
-   "status": "confirmado",
-   "rodada": "14ª rodada",
-   "links": {
-    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
-   },
-   "nota": "SportyNet na TV paga e no YouTube"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Roma",
-   "fora": "Monza",
-   "canais": [
-    "sportynet",
-    "disney"
-   ],
-   "status": "confirmado",
-   "rodada": "13ª rodada",
-   "links": {
-    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
-   },
-   "nota": "SportyNet na TV paga e no YouTube"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Rosario Central",
-   "fora": "Barracas Central",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "SC Freiburg",
-   "fora": "RB Leipzig",
-   "canais": [
-    "goat",
-    "xsports",
-    "sportv",
-    "onefootball"
-   ],
-   "status": "confirmado",
-   "rodada": "11ª rodada",
-   "links": {
-    "goat": "https://www.youtube.com/@canalgoatbr"
-   }
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Sassuolo",
-   "fora": "Napoli",
-   "canais": [
-    "sportynet",
-    "disney"
-   ],
-   "status": "confirmado",
-   "rodada": "13ª rodada",
-   "links": {
-    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
-   },
-   "nota": "SportyNet na TV paga e no YouTube"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Sunderland",
-   "fora": "Tottenham",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado",
-   "rodada": "12ª rodada"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Swansea City",
-   "fora": "Cardiff City",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "TSG Hoffenheim",
-   "fora": "FC Augsburg",
-   "canais": [
-    "goat",
-    "jovempan",
-    "onefootball"
-   ],
-   "status": "confirmado",
-   "rodada": "11ª rodada",
-   "links": {
-    "goat": "https://www.youtube.com/@canalgoatbr",
-    "jovempan": "https://www.youtube.com/results?search_query=Jovem+Pan+Esportes+ao+vivo"
-   }
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Toulouse",
-   "fora": "Stade Rennais",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   }
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Udinese",
-   "fora": "Fiorentina",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado",
-   "rodada": "13ª rodada"
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Valencia",
-   "fora": "Osasuna",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "rodada": "14ª rodada",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   }
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Vitória",
-   "fora": "Santos",
-   "inicio": "2026-11-29T16:00:00-03:00",
-   "comp": "brasileirao-a",
-   "canais": [
-    "globo",
-    "getv",
-    "premiere"
-   ],
-   "status": "confirmado",
-   "links": {
-    "getv": "https://www.youtube.com/@getv"
-   },
-   "rodada": "37ª rodada",
-   "nota": "Globo em BH (MG) e Santarém (PA); resto de MG e PA vê Coritiba x Flamengo",
-   "regioes": {
-    "globo": [
-     "SP",
-     "BA",
-     "MS",
-     "PE",
-     "RS",
-     "MG",
-     "PA"
-    ]
-   }
-  },
-  {
-   "data": "2026-11-29",
-   "casa": "Çorum FK",
-   "fora": "Kocaelispor",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar"
-  },
   {
    "data": "2026-11-30",
    "casa": "Benfica",
@@ -817,7 +263,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "rodada": "2ª fase"
   },
   {
@@ -873,16 +319,22 @@
    "casa": "Bournemouth",
    "fora": "Brighton",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "confirmado",
-   "rodada": "13ª rodada"
+   "rodada": "13ª rodada",
+   "links": {
+    "espn": "https://www.youtube.com/@espnbrasil"
+   },
+   "nota": "ESPN grátis no YouTube e Disney+"
   },
   {
    "data": "2026-12-02",
    "casa": "Brentford",
    "fora": "Arsenal",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "confirmado",
@@ -934,7 +386,12 @@
    "canais": [
     "sportynet"
    ],
-   "status": "confirmado"
+   "status": "confirmado",
+   "links": {
+    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
+   },
+   "nota": "SportyNet na TV paga e no YouTube",
+   "rodada": "Oitavas de final"
   },
   {
    "data": "2026-12-02",
@@ -1023,6 +480,7 @@
    "casa": "Liverpool",
    "fora": "Sunderland",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "confirmado",
@@ -1071,6 +529,7 @@
    "casa": "Newcastle",
    "fora": "Manchester United",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "confirmado",
@@ -1093,7 +552,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "rodada": "2ª fase"
   },
   {
@@ -1159,9 +618,9 @@
    ],
    "status": "confirmado",
    "rodada": "38ª rodada",
-   "nota": "Botafogo luta contra o rebaixamento",
+   "nota": "Botafogo luta contra o rebaixamento; Globo para todo o Brasil e ge tv grátis no YouTube",
    "links": {
-    "getv": "https://www.youtube.com/results?search_query=ge+tv+ao+vivo"
+    "getv": "https://www.youtube.com/@getv"
    }
   },
   {
@@ -1171,7 +630,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "rodada": "2ª fase"
   },
   {
