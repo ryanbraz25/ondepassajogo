@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01T23:22:26-03:00",
+ "atualizado": "2026-12-01T23:51:55-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -1348,7 +1348,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401936412",
    "lg": "esp.copa_del_rey",
    "ed": "20261202",
@@ -1398,7 +1398,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401936423",
    "lg": "esp.copa_del_rey",
    "ed": "20261202",
@@ -1414,7 +1414,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401936425",
    "lg": "esp.copa_del_rey",
    "ed": "20261202",
@@ -1430,7 +1430,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401936402",
    "lg": "esp.copa_del_rey",
    "ed": "20261202",
@@ -1446,7 +1446,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401936405",
    "lg": "esp.copa_del_rey",
    "ed": "20261202",
@@ -1462,7 +1462,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401936433",
    "lg": "esp.copa_del_rey",
    "ed": "20261202",
@@ -1478,7 +1478,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401936403",
    "lg": "esp.copa_del_rey",
    "ed": "20261202",
@@ -1494,7 +1494,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401936404",
    "lg": "esp.copa_del_rey",
    "ed": "20261202",
@@ -1557,6 +1557,7 @@
    "fora": "Leeds",
    "local": "Etihad Stadium, Manchester",
    "canais": [
+    "cazetv",
     "disney"
    ],
    "status": "confirmado",
@@ -1564,6 +1565,10 @@
    "lg": "eng.1",
    "ed": "20261202",
    "rodada": "13ª rodada",
+   "nota": "CazéTV grátis no YouTube e Disney+",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
    "pg": "/jogo/manchester-city-x-leeds-02-12-2026/"
   },
   {
@@ -1611,7 +1616,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401936421",
    "lg": "esp.copa_del_rey",
    "ed": "20261202",
@@ -1767,6 +1772,7 @@
    "fora": "Atlético-MG",
    "local": "Arena Fonte Nova, Salvador",
    "canais": [
+    "globo",
     "premiere"
    ],
    "status": "confirmado",
@@ -1774,6 +1780,13 @@
    "lg": "bra.1",
    "ed": "20261202",
    "rodada": "38ª rodada",
+   "nota": "Globo para BA e MG",
+   "reg": {
+    "globo": [
+     "BA",
+     "MG"
+    ]
+   },
    "pg": "/jogo/bahia-x-atletico-mg-02-12-2026/"
   },
   {
@@ -1818,6 +1831,7 @@
    "fora": "Mirassol",
    "local": "Arena do Grêmio, Porto Alegre",
    "canais": [
+    "globo",
     "premiere"
    ],
    "status": "confirmado",
@@ -1825,7 +1839,12 @@
    "lg": "bra.1",
    "ed": "20261202",
    "rodada": "38ª rodada",
-   "nota": "Grêmio e Mirassol lutam contra o rebaixamento",
+   "nota": "Grêmio e Mirassol lutam contra o rebaixamento; Globo para o RS",
+   "reg": {
+    "globo": [
+     "RS"
+    ]
+   },
    "pg": "/jogo/gremio-x-mirassol-02-12-2026/"
   },
   {
@@ -1883,6 +1902,7 @@
    "fora": "Corinthians",
    "local": "Mangueirão, Belém",
    "canais": [
+    "globo",
     "premiere"
    ],
    "status": "confirmado",
@@ -1890,6 +1910,14 @@
    "lg": "bra.1",
    "ed": "20261202",
    "rodada": "38ª rodada",
+   "nota": "Globo para PA, SP e PR",
+   "reg": {
+    "globo": [
+     "PA",
+     "PR",
+     "SP"
+    ]
+   },
    "pg": "/jogo/remo-x-corinthians-02-12-2026/"
   },
   {
@@ -1908,9 +1936,34 @@
    "lg": "bra.1",
    "ed": "20261202",
    "rodada": "38ª rodada",
-   "nota": "Botafogo luta contra o rebaixamento; Globo para todo o Brasil e ge tv grátis no YouTube",
+   "nota": "Botafogo luta contra o rebaixamento; Globo para a maior parte do país (em SP, só na região de Santos) e ge tv grátis no YouTube",
    "links": {
     "getv": "https://www.youtube.com/@getv"
+   },
+   "reg": {
+    "globo": [
+     "AC",
+     "AL",
+     "AM",
+     "AP",
+     "CE",
+     "DF",
+     "ES",
+     "GO",
+     "MA",
+     "MS",
+     "MT",
+     "PB",
+     "PE",
+     "PI",
+     "RJ",
+     "RN",
+     "RO",
+     "RR",
+     "SC",
+     "SE",
+     "TO"
+    ]
    },
    "pg": "/jogo/santos-x-botafogo-02-12-2026/"
   },
@@ -1999,12 +2052,18 @@
    "casa": "Toluca",
    "fora": "Cruz Azul",
    "local": "Estádio Nemesio Díez Riega, Toluca",
-   "canais": [],
-   "status": "a_confirmar",
+   "canais": [
+    "sportynet"
+   ],
+   "status": "confirmado",
    "eid": "401931984",
    "lg": "mex.1",
    "ed": "20261202",
    "rodada": "Semifinal - ida",
+   "nota": "SportyNet na TV paga e no YouTube",
+   "links": {
+    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
+   },
    "pg": "/jogo/toluca-x-cruz-azul-02-12-2026/"
   },
   {
