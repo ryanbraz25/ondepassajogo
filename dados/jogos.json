@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T16:23:10-03:00",
+ "atualizado": "2026-12-02T17:18:52-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -1031,8 +1031,24 @@
      "m": "76'",
      "n": "U. Izeta",
      "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "97'",
+     "n": "Umaru",
+     "k": "v"
+    },
+    {
+     "l": "f",
+     "m": "119'",
+     "n": "V. Kopotun",
+     "k": "g"
     }
    ],
+   "placar": {
+    "casa": 1,
+    "fora": 2
+   },
    "rodada": "2ª fase",
    "pg": "/jogo/ceuta-x-cadiz-02-12-2026/"
   },
@@ -1081,6 +1097,10 @@
      "k": "p"
     }
    ],
+   "placar": {
+    "casa": 2,
+    "fora": 3
+   },
    "rodada": "2ª fase",
    "pg": "/jogo/portugalete-x-deportivo-02-12-2026/"
   },
@@ -1103,8 +1123,30 @@
      "m": "51'",
      "n": "E. Camavinga",
      "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "65'",
+     "n": "A. Rüdiger",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "71'",
+     "n": "A. Güler",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "76'",
+     "n": "Vinícius Júnior",
+     "k": "g"
     }
    ],
+   "placar": {
+    "casa": 0,
+    "fora": 4
+   },
    "links": {
     "cazetv": "https://www.youtube.com/@CazeTV"
    },
@@ -1135,8 +1177,18 @@
      "m": "45+1'",
      "n": "C. Garrido",
      "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "84'",
+     "n": "A. García",
+     "k": "g"
     }
    ],
+   "placar": {
+    "casa": 3,
+    "fora": 0
+   },
    "rodada": "2ª fase",
    "pg": "/jogo/sant-andreu-x-eibar-02-12-2026/"
   },
@@ -1153,6 +1205,20 @@
    "eid": "401936425",
    "lg": "esp.copa_del_rey",
    "ed": "20261202",
+   "lances": [
+    {
+     "l": "f",
+     "m": "22'",
+     "n": "J. Arnaiz",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "27'",
+     "n": "J. Arnaiz",
+     "k": "g"
+    }
+   ],
    "rodada": "2ª fase",
    "pg": "/jogo/almeria-x-granada-02-12-2026/"
   },
@@ -1172,7 +1238,7 @@
    "lances": [
     {
      "l": "f",
-     "m": "20'",
+     "m": "18'",
      "n": "E. Gularte",
      "k": "g"
     }
@@ -1193,6 +1259,20 @@
    "eid": "401936405",
    "lg": "esp.copa_del_rey",
    "ed": "20261202",
+   "lances": [
+    {
+     "l": "f",
+     "m": "41'",
+     "n": "M. Orozco",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "49'",
+     "n": "Varo",
+     "k": "g"
+    }
+   ],
    "rodada": "2ª fase",
    "pg": "/jogo/cultural-leonesa-x-castellon-02-12-2026/"
   },
@@ -1209,6 +1289,20 @@
    "eid": "401936433",
    "lg": "esp.copa_del_rey",
    "ed": "20261202",
+   "lances": [
+    {
+     "l": "f",
+     "m": "33'",
+     "n": "M. Mateu",
+     "k": "p"
+    },
+    {
+     "l": "f",
+     "m": "50'",
+     "n": "N. López",
+     "k": "g"
+    }
+   ],
    "rodada": "2ª fase",
    "pg": "/jogo/eldense-x-tenerife-02-12-2026/"
   },
@@ -1230,6 +1324,30 @@
      "l": "f",
      "m": "4'",
      "n": "N. García",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "23'",
+     "n": "I. Gharbi",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "28'",
+     "n": "Á. Tejero",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "36'",
+     "n": "P. Rodríguez",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "46'",
+     "n": "D. De La Iglesia Rey",
      "k": "g"
     }
    ],
@@ -1281,6 +1399,14 @@
    "eid": "401879220",
    "lg": "eng.1",
    "ed": "20261202",
+   "lances": [
+    {
+     "l": "f",
+     "m": "43'",
+     "n": "R. Yates",
+     "k": "g"
+    }
+   ],
    "rodada": "13ª rodada",
    "pg": "/jogo/hull-city-x-nottingham-forest-02-12-2026/"
   },
@@ -1298,6 +1424,20 @@
    "eid": "401879219",
    "lg": "eng.1",
    "ed": "20261202",
+   "lances": [
+    {
+     "l": "c",
+     "m": "9'",
+     "n": "F. Wirtz",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "33'",
+     "n": "W. Isidor",
+     "k": "g"
+    }
+   ],
    "rodada": "13ª rodada",
    "pg": "/jogo/liverpool-x-sunderland-02-12-2026/"
   },
@@ -1315,6 +1455,20 @@
    "eid": "401879218",
    "lg": "eng.1",
    "ed": "20261202",
+   "lances": [
+    {
+     "l": "c",
+     "m": "28'",
+     "n": "E. Fernández",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "40'",
+     "n": "E. Haaland",
+     "k": "g"
+    }
+   ],
    "rodada": "13ª rodada",
    "nota": "CazéTV grátis no YouTube e Disney+",
    "links": {

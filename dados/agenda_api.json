@@ -1831,6 +1831,20 @@
   "fase": "2026-27-english-premier-league",
   "fora": "Leeds",
   "inicio": "2026-12-02T16:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "28'",
+    "n": "E. Fernández"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "40'",
+    "n": "E. Haaland"
+   }
+  ],
   "lg": "eng.1",
   "local": "Etihad Stadium, Manchester",
   "status": "a_confirmar"
@@ -1852,6 +1866,20 @@
   "fase": "2026-27-english-premier-league",
   "fora": "Sunderland",
   "inicio": "2026-12-02T16:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "9'",
+    "n": "F. Wirtz"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "33'",
+    "n": "W. Isidor"
+   }
+  ],
   "lg": "eng.1",
   "local": "Anfield, Liverpool",
   "status": "a_confirmar"
@@ -1873,6 +1901,14 @@
   "fase": "2026-27-english-premier-league",
   "fora": "Nottingham Forest",
   "inicio": "2026-12-02T16:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "43'",
+    "n": "R. Yates"
+   }
+  ],
   "lg": "eng.1",
   "local": "The MKM Stadium, Hull",
   "status": "a_confirmar"
@@ -2737,10 +2773,32 @@
     "l": "f",
     "m": "51'",
     "n": "E. Camavinga"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "65'",
+    "n": "A. Rüdiger"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "71'",
+    "n": "A. Güler"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "76'",
+    "n": "Vinícius Júnior"
    }
   ],
   "lg": "esp.1",
   "local": "Reale Arena, San Sebastian",
+  "placar": {
+   "casa": 0,
+   "fora": 4
+  },
   "status": "a_confirmar"
  },
  "espn:401882700": {
@@ -6946,7 +7004,7 @@
    {
     "k": "g",
     "l": "f",
-    "m": "20'",
+    "m": "18'",
     "n": "E. Gularte"
    }
   ],
@@ -6975,6 +7033,30 @@
     "l": "f",
     "m": "4'",
     "n": "N. García"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "23'",
+    "n": "I. Gharbi"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "28'",
+    "n": "Á. Tejero"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "36'",
+    "n": "P. Rodríguez"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "46'",
+    "n": "D. De La Iglesia Rey"
    }
   ],
   "lg": "esp.copa_del_rey",
@@ -7015,6 +7097,20 @@
   "fase": "second-round",
   "fora": "Castellón",
   "inicio": "2026-12-02T16:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "41'",
+    "n": "M. Orozco"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "49'",
+    "n": "Varo"
+   }
+  ],
   "lg": "esp.copa_del_rey",
   "local": "Estadio Reino de León, León",
   "status": "a_confirmar"
@@ -7274,10 +7370,26 @@
     "l": "f",
     "m": "76'",
     "n": "U. Izeta"
+   },
+   {
+    "k": "v",
+    "l": "c",
+    "m": "97'",
+    "n": "Umaru"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "119'",
+    "n": "V. Kopotun"
    }
   ],
   "lg": "esp.copa_del_rey",
   "local": "Estadio Alfonso Murube, Ceuta",
+  "placar": {
+   "casa": 1,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401936415": {
@@ -7329,6 +7441,10 @@
   ],
   "lg": "esp.copa_del_rey",
   "local": "La Florida, Portugalete",
+  "placar": {
+   "casa": 2,
+   "fora": 3
+  },
   "status": "a_confirmar"
  },
  "espn:401936416": {
@@ -7563,10 +7679,20 @@
     "l": "c",
     "m": "45+1'",
     "n": "C. Garrido"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "84'",
+    "n": "A. García"
    }
   ],
   "lg": "esp.copa_del_rey",
   "local": "Narcís Sala, Barcelona",
+  "placar": {
+   "casa": 3,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401936424": {
@@ -7639,6 +7765,20 @@
   "fase": "second-round",
   "fora": "Granada",
   "inicio": "2026-12-02T16:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "22'",
+    "n": "J. Arnaiz"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "27'",
+    "n": "J. Arnaiz"
+   }
+  ],
   "lg": "esp.copa_del_rey",
   "local": "Power Horse Stadium, Almería",
   "status": "a_confirmar"
@@ -7658,6 +7798,20 @@
   "fase": "second-round",
   "fora": "Tenerife",
   "inicio": "2026-12-02T16:00:00-03:00",
+  "lances": [
+   {
+    "k": "p",
+    "l": "f",
+    "m": "33'",
+    "n": "M. Mateu"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "50'",
+    "n": "N. López"
+   }
+  ],
   "lg": "esp.copa_del_rey",
   "local": "Estadio Municipal Nuevo Pepico Amat, Elda",
   "status": "a_confirmar"
