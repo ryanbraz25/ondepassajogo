@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T14:31:31-03:00",
+ "atualizado": "2026-12-02T15:27:11-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -1019,6 +1019,14 @@
    "eid": "401936412",
    "lg": "esp.copa_del_rey",
    "ed": "20261202",
+   "lances": [
+    {
+     "l": "c",
+     "m": "20'",
+     "n": "O. Sadik",
+     "k": "g"
+    }
+   ],
    "rodada": "2ª fase",
    "pg": "/jogo/ceuta-x-cadiz-02-12-2026/"
   },
@@ -1035,6 +1043,26 @@
    "eid": "401936415",
    "lg": "esp.copa_del_rey",
    "ed": "20261202",
+   "lances": [
+    {
+     "l": "f",
+     "m": "2'",
+     "n": "R. Rodríguez",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "3'",
+     "n": "A. Barrera",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "14'",
+     "n": "L. Noubi",
+     "k": "c"
+    }
+   ],
    "rodada": "2ª fase",
    "pg": "/jogo/portugalete-x-deportivo-02-12-2026/"
   },
@@ -1516,22 +1544,6 @@
   },
   {
    "inicio": "2026-12-02T21:30:00-03:00",
-   "comp": "mls",
-   "casa": "Inter Miami CF",
-   "fora": "Columbus Crew",
-   "local": "Nu Stadium, Miami, Florida",
-   "canais": [
-    "appletv"
-   ],
-   "status": "confirmado",
-   "eid": "401933720",
-   "lg": "usa.1",
-   "ed": "20261202",
-   "nota": "Cancelado",
-   "pg": "/jogo/inter-miami-cf-x-columbus-crew-02-12-2026/"
-  },
-  {
-   "inicio": "2026-12-02T21:30:00-03:00",
    "comp": "brasileirao-a",
    "casa": "Palmeiras",
    "fora": "Coritiba",
@@ -1651,54 +1663,6 @@
    "pg": "/jogo/vasco-x-vitoria-02-12-2026/"
   },
   {
-   "inicio": "2026-12-02T22:00:00-03:00",
-   "comp": "mls",
-   "casa": "Chicago Fire FC",
-   "fora": "Charlotte FC",
-   "local": "SeatGeek Stadium, Bridgeview, Illinois",
-   "canais": [
-    "appletv"
-   ],
-   "status": "confirmado",
-   "eid": "401933718",
-   "lg": "usa.1",
-   "ed": "20261202",
-   "nota": "Cancelado",
-   "pg": "/jogo/chicago-fire-fc-x-charlotte-fc-02-12-2026/"
-  },
-  {
-   "inicio": "2026-12-02T22:00:00-03:00",
-   "comp": "mls",
-   "casa": "FC Dallas",
-   "fora": "Portland Timbers",
-   "local": "Toyota Stadium, Toyota Stadium",
-   "canais": [
-    "appletv"
-   ],
-   "status": "confirmado",
-   "eid": "401933716",
-   "lg": "usa.1",
-   "ed": "20261202",
-   "nota": "Cancelado",
-   "pg": "/jogo/fc-dallas-x-portland-timbers-02-12-2026/"
-  },
-  {
-   "inicio": "2026-12-02T22:00:00-03:00",
-   "comp": "mls",
-   "casa": "Nashville SC",
-   "fora": "FC Cincinnati",
-   "local": "GEODIS Park, Nashville, Tennessee",
-   "canais": [
-    "appletv"
-   ],
-   "status": "confirmado",
-   "eid": "401933736",
-   "lg": "usa.1",
-   "ed": "20261202",
-   "nota": "Cancelado",
-   "pg": "/jogo/nashville-sc-x-fc-cincinnati-02-12-2026/"
-  },
-  {
    "inicio": "2026-12-02T22:30:00-03:00",
    "comp": "mls",
    "casa": "St. Louis CITY SC",
@@ -1732,22 +1696,6 @@
     "sportynet": "https://www.youtube.com/@SportyNetBrasil"
    },
    "pg": "/jogo/toluca-x-cruz-azul-02-12-2026/"
-  },
-  {
-   "inicio": "2026-12-02T23:00:00-03:00",
-   "comp": "mls",
-   "casa": "Vancouver Whitecaps",
-   "fora": "Real Salt Lake",
-   "local": "BC Place, Vancouver",
-   "canais": [
-    "appletv"
-   ],
-   "status": "confirmado",
-   "eid": "401933717",
-   "lg": "usa.1",
-   "ed": "20261202",
-   "nota": "Cancelado",
-   "pg": "/jogo/vancouver-whitecaps-x-real-salt-lake-02-12-2026/"
   },
   {
    "inicio": "2026-12-03T00:00:00-03:00",
@@ -6632,8 +6580,6 @@
   "Chapecoense": "https://r2.thesportsdb.com/images/media/team/badge/wy0e1i1765900601.png",
   "Grêmio": "https://r2.thesportsdb.com/images/media/team/badge/uvpwyt1473538089.png",
   "Mirassol": "https://r2.thesportsdb.com/images/media/team/badge/pw8uo11765900737.png",
-  "Inter Miami CF": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/20232.png&h=80&w=80",
-  "Columbus Crew": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/183.png&h=80&w=80",
   "Palmeiras": "https://r2.thesportsdb.com/images/media/team/badge/vsqwqp1473538105.png",
   "Coritiba": "https://r2.thesportsdb.com/images/media/team/badge/ywwsyu1473538050.png",
   "Red Bull Bragantino": "https://r2.thesportsdb.com/images/media/team/badge/2p7tl41701423595.png",
@@ -6644,18 +6590,10 @@
   "Botafogo": "https://r2.thesportsdb.com/images/media/team/badge/bs5mbw1733004596.png",
   "Vasco": "https://r2.thesportsdb.com/images/media/team/badge/ynqlxo1630521109.png",
   "Vitória": "https://r2.thesportsdb.com/images/media/team/badge/tysrrx1473538156.png",
-  "Chicago Fire FC": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/182.png&h=80&w=80",
-  "Charlotte FC": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21300.png&h=80&w=80",
-  "FC Dallas": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/185.png&h=80&w=80",
-  "Portland Timbers": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/9723.png&h=80&w=80",
-  "Nashville SC": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/18986.png&h=80&w=80",
-  "FC Cincinnati": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/18267.png&h=80&w=80",
   "St. Louis CITY SC": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21812.png&h=80&w=80",
   "LAFC": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/18966.png&h=80&w=80",
   "Toluca": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/223.png&h=80&w=80",
   "Cruz Azul": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/218.png&h=80&w=80",
-  "Vancouver Whitecaps": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/9727.png&h=80&w=80",
-  "Real Salt Lake": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/4771.png&h=80&w=80",
   "San Jose Earthquakes": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/191.png&h=80&w=80",
   "Houston Dynamo FC": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/6077.png&h=80&w=80",
   "Al Shabab": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/793.png&h=80&w=80",
@@ -6803,6 +6741,7 @@
   "PEC Zwolle": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2565.png&h=80&w=80",
   "Braga": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2994.png&h=80&w=80",
   "Arouca": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/15784.png&h=80&w=80",
+  "Columbus Crew": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/183.png&h=80&w=80",
   "Erzurum BB": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/19267.png&h=80&w=80",
   "Kocaelispor": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/995.png&h=80&w=80",
   "Heerenveen": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/146.png&h=80&w=80",
@@ -6841,6 +6780,8 @@
   "Brest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/6997.png&h=80&w=80",
   "SV Elversberg": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/10388.png&h=80&w=80",
   "VfB Stuttgart": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/134.png&h=80&w=80",
+  "Charlotte FC": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21300.png&h=80&w=80",
+  "FC Cincinnati": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/18267.png&h=80&w=80",
   "Udinese": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/118.png&h=80&w=80",
   "Barnet": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/280.png&h=80&w=80",
   "Estoril": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/12216.png&h=80&w=80",
@@ -6849,10 +6790,12 @@
   "Nice": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2502.png&h=80&w=80",
   "Milan": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/103.png&h=80&w=80",
   "Parma": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/115.png&h=80&w=80",
+  "FC Dallas": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/185.png&h=80&w=80",
   "FC Famalicao": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/12698.png&h=80&w=80",
   "Académico de Viseu": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21607.png&h=80&w=80",
   "River Plate": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/16.png&h=80&w=80",
   "Independiente": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/11.png&h=80&w=80",
+  "Vancouver Whitecaps": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/9727.png&h=80&w=80",
   "Rosario Central": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/17.png&h=80&w=80",
   "Boca Juniors": "https://r2.thesportsdb.com/images/media/team/badge/bm7krb1775741582.png",
   "Kasimpasa": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/6870.png&h=80&w=80",
