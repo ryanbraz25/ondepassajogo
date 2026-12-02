@@ -1516,6 +1516,14 @@
   "fase": "2026-27-english-premier-league",
   "fora": "Arsenal",
   "inicio": "2026-12-02T17:15:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "29'",
+    "n": "E. Eze"
+   }
+  ],
   "lg": "eng.1",
   "local": "Gtech Community Stadium, Brentford",
   "status": "a_confirmar"
@@ -1537,6 +1545,14 @@
   "fase": "2026-27-english-premier-league",
   "fora": "Everton",
   "inicio": "2026-12-02T17:15:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "7'",
+    "n": "J. O'Brien"
+   }
+  ],
   "lg": "eng.1",
   "local": "Villa Park, Birmingham",
   "status": "a_confirmar"
@@ -1810,6 +1826,14 @@
   "fase": "2026-27-english-premier-league",
   "fora": "Manchester United",
   "inicio": "2026-12-02T17:15:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "30'",
+    "n": "H. Barnes"
+   }
+  ],
   "lg": "eng.1",
   "local": "St. James' Park, Newcastle-upon-Tyne",
   "status": "a_confirmar"
@@ -1907,6 +1931,12 @@
     "l": "f",
     "m": "43'",
     "n": "R. Yates"
+   },
+   {
+    "k": "p",
+    "l": "c",
+    "m": "45+10'",
+    "n": "O. McBurnie"
    }
   ],
   "lg": "eng.1",
@@ -1969,6 +1999,14 @@
   "fase": "2026-27-english-premier-league",
   "fora": "Crystal Palace",
   "inicio": "2026-12-02T16:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "49'",
+    "n": "J. Mateta"
+   }
+  ],
   "lg": "eng.1",
   "local": "Stamford Bridge, London",
   "status": "a_confirmar"
@@ -2818,6 +2856,14 @@
   "fase": "2026-27-laliga",
   "fora": "Atlético de Madrid",
   "inicio": "2026-12-02T17:30:00-03:00",
+  "lances": [
+   {
+    "k": "p",
+    "l": "c",
+    "m": "27'",
+    "n": "Raphinha"
+   }
+  ],
   "lg": "esp.1",
   "local": "Spotify Camp Nou, Barcelona",
   "status": "a_confirmar"
@@ -6113,25 +6159,6 @@
   "local": "Parken Stadium, Copenhagen",
   "status": "a_confirmar"
  },
- "espn:401930339": {
-  "_d": "20261205",
-  "_liga": "fifa.friendly",
-  "_logos": {
-   "Inglaterra": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
-   "Ucrânia": "https://a.espncdn.com/i/teamlogos/countries/500/ukr.png"
-  },
-  "canais": [],
-  "casa": "Inglaterra",
-  "comp": "amistoso",
-  "ed": "20261205",
-  "eid": "401930339",
-  "fase": "2026-international-friendly",
-  "fora": "Ucrânia",
-  "inicio": "2026-12-05T14:30:00-03:00",
-  "lg": "fifa.friendly",
-  "local": "Wembley Stadium, London",
-  "status": "a_confirmar"
- },
  "espn:401930977": {
   "_d": "20261213",
   "_liga": "fifa.friendly",
@@ -6779,6 +6806,20 @@
   "fase": "second-round",
   "fora": "Villarreal",
   "inicio": "2026-12-02T17:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "29'",
+    "n": "A. Pérez"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "45'",
+    "n": "A. Pérez"
+   }
+  ],
   "lg": "esp.copa_del_rey",
   "local": "Las Llanas, Sestao",
   "status": "a_confirmar"
@@ -7006,10 +7047,26 @@
     "l": "f",
     "m": "18'",
     "n": "E. Gularte"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "70'",
+    "n": "J. Otero"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "90+4'",
+    "n": "N. Iosifov"
    }
   ],
   "lg": "esp.copa_del_rey",
   "local": "Estadi Municipal de la Nova Creu Alta, Sabadell",
+  "placar": {
+   "casa": 0,
+   "fora": 3
+  },
   "status": "a_confirmar"
  },
  "espn:401936403": {
@@ -7057,6 +7114,24 @@
     "l": "c",
     "m": "46'",
     "n": "D. De La Iglesia Rey"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "58'",
+    "n": "I. Pedernales"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "64'",
+    "n": "J. Dorrio"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "86'",
+    "n": "Á. Morata"
    }
   ],
   "lg": "esp.copa_del_rey",
@@ -7078,6 +7153,14 @@
   "fase": "second-round",
   "fora": "Real Valladolid",
   "inicio": "2026-12-02T16:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "104'",
+    "n": "Juanje"
+   }
+  ],
   "lg": "esp.copa_del_rey",
   "local": "Estadio Ruta de la Plata, Zamora",
   "status": "a_confirmar"
@@ -7109,10 +7192,26 @@
     "l": "f",
     "m": "49'",
     "n": "Varo"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "57'",
+    "n": "Ó. Albiol Giner"
+   },
+   {
+    "k": "c",
+    "l": "f",
+    "m": "69'",
+    "n": "Róber"
    }
   ],
   "lg": "esp.copa_del_rey",
   "local": "Estadio Reino de León, León",
+  "placar": {
+   "casa": 0,
+   "fora": 4
+  },
   "status": "a_confirmar"
  },
  "espn:401936406": {
@@ -7781,6 +7880,10 @@
   ],
   "lg": "esp.copa_del_rey",
   "local": "Power Horse Stadium, Almería",
+  "placar": {
+   "casa": 0,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401936433": {
@@ -7810,10 +7913,26 @@
     "l": "f",
     "m": "50'",
     "n": "N. López"
+   },
+   {
+    "k": "v",
+    "l": "c",
+    "m": "82'",
+    "n": "J. Larios"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "90+4'",
+    "n": "A. Olabarrieta"
    }
   ],
   "lg": "esp.copa_del_rey",
   "local": "Estadio Municipal Nuevo Pepico Amat, Elda",
+  "placar": {
+   "casa": 1,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401937447": {
