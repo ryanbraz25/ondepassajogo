@@ -1,6 +1,6 @@
 {
  "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
- "atualizado": "2026-12-01T11:50:24-03:00",
+ "atualizado": "2026-12-01T23:47:21-03:00",
  "jogos": [
   {
    "data": "2026-11-30",
@@ -22,23 +22,6 @@
    ],
    "status": "confirmado",
    "nota": "clássico"
-  },
-  {
-   "data": "2026-11-30",
-   "casa": "Brasil",
-   "fora": "Moçambique",
-   "canais": [
-    "sportv",
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "nota": "Seleção sub-17; sportv na TV e CazéTV grátis no YouTube",
-   "rodada": "Copa do Mundo Sub-17 – 16 avos de final",
-   "inicio": "2026-11-30T10:00:00-03:00",
-   "comp": "amistoso"
   },
   {
    "data": "2026-11-30",
@@ -120,6 +103,23 @@
     "espn": "https://www.youtube.com/@espnbrasil"
    },
    "nota": "ESPN no YouTube (grátis) e Disney+"
+  },
+  {
+   "data": "2026-11-30",
+   "casa": "Brasil",
+   "fora": "Moçambique",
+   "canais": [
+    "sportv",
+    "cazetv"
+   ],
+   "status": "confirmado",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
+   "nota": "Seleção sub-17; sportv na TV e CazéTV grátis no YouTube",
+   "rodada": "Copa do Mundo Sub-17 – 16 avos de final",
+   "inicio": "2026-11-30T10:00:00-03:00",
+   "comp": "amistoso"
   },
   {
    "data": "2026-12-01",
@@ -253,7 +253,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "rodada": "2ª fase"
   },
   {
@@ -297,10 +297,18 @@
    "casa": "Bahia",
    "fora": "Atlético-MG",
    "canais": [
+    "globo",
     "premiere"
    ],
    "status": "confirmado",
-   "rodada": "38ª rodada"
+   "rodada": "38ª rodada",
+   "regioes": {
+    "globo": [
+     "BA",
+     "MG"
+    ]
+   },
+   "nota": "Globo para BA e MG"
   },
   {
    "data": "2026-12-02",
@@ -347,7 +355,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "rodada": "2ª fase"
   },
   {
@@ -357,7 +365,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "rodada": "2ª fase"
   },
   {
@@ -412,7 +420,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "rodada": "2ª fase"
   },
   {
@@ -422,7 +430,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "rodada": "2ª fase"
   },
   {
@@ -450,11 +458,17 @@
    "casa": "Grêmio",
    "fora": "Mirassol",
    "canais": [
+    "globo",
     "premiere"
    ],
    "status": "confirmado",
    "rodada": "38ª rodada",
-   "nota": "Grêmio e Mirassol lutam contra o rebaixamento"
+   "nota": "Grêmio e Mirassol lutam contra o rebaixamento; Globo para o RS",
+   "regioes": {
+    "globo": [
+     "RS"
+    ]
+   }
   },
   {
    "data": "2026-12-02",
@@ -491,10 +505,15 @@
    "casa": "Manchester City",
    "fora": "Leeds",
    "canais": [
+    "cazetv",
     "disney"
    ],
    "status": "confirmado",
-   "rodada": "13ª rodada"
+   "rodada": "13ª rodada",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
+   "nota": "CazéTV grátis no YouTube e Disney+"
   },
   {
    "data": "2026-12-02",
@@ -503,7 +522,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "rodada": "2ª fase"
   },
   {
@@ -562,7 +581,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "rodada": "2ª fase"
   },
   {
@@ -592,10 +611,19 @@
    "casa": "Remo",
    "fora": "Corinthians",
    "canais": [
+    "globo",
     "premiere"
    ],
    "status": "confirmado",
-   "rodada": "38ª rodada"
+   "rodada": "38ª rodada",
+   "regioes": {
+    "globo": [
+     "PA",
+     "SP",
+     "PR"
+    ]
+   },
+   "nota": "Globo para PA, SP e PR"
   },
   {
    "data": "2026-12-02",
@@ -604,7 +632,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "rodada": "2ª fase"
   },
   {
@@ -618,9 +646,34 @@
    ],
    "status": "confirmado",
    "rodada": "38ª rodada",
-   "nota": "Botafogo luta contra o rebaixamento; Globo para todo o Brasil e ge tv grátis no YouTube",
+   "nota": "Botafogo luta contra o rebaixamento; Globo para a maior parte do país (em SP, só na região de Santos) e ge tv grátis no YouTube",
    "links": {
     "getv": "https://www.youtube.com/@getv"
+   },
+   "regioes": {
+    "globo": [
+     "AC",
+     "AL",
+     "AP",
+     "AM",
+     "CE",
+     "DF",
+     "ES",
+     "GO",
+     "MA",
+     "MT",
+     "MS",
+     "PB",
+     "PE",
+     "PI",
+     "RJ",
+     "RN",
+     "RO",
+     "RR",
+     "SC",
+     "SE",
+     "TO"
+    ]
    }
   },
   {
@@ -646,9 +699,15 @@
    "data": "2026-12-02",
    "casa": "Toluca",
    "fora": "Cruz Azul",
-   "canais": [],
-   "status": "a_confirmar",
-   "rodada": "Semifinal - ida"
+   "canais": [
+    "sportynet"
+   ],
+   "status": "confirmado",
+   "rodada": "Semifinal - ida",
+   "links": {
+    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
+   },
+   "nota": "SportyNet na TV paga e no YouTube"
   },
   {
    "data": "2026-12-02",
@@ -661,6 +720,16 @@
   },
   {
    "data": "2026-12-02",
+   "casa": "Zamora CF",
+   "fora": "Real Valladolid",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado",
+   "rodada": "2ª fase"
+  },
+  {
+   "data": "2026-12-02",
    "casa": "Vasco",
    "fora": "Vitória",
    "inicio": "2026-12-02T21:30:00-03:00",
@@ -670,16 +739,6 @@
    ],
    "status": "confirmado",
    "rodada": "38ª rodada"
-  },
-  {
-   "data": "2026-12-02",
-   "casa": "Zamora CF",
-   "fora": "Real Valladolid",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar",
-   "rodada": "2ª fase"
   },
   {
    "data": "2026-12-03",
@@ -1197,17 +1256,6 @@
   },
   {
    "data": "2026-12-05",
-   "casa": "Japão",
-   "fora": "Brasil",
-   "inicio": "2026-12-05T03:00:00-03:00",
-   "comp": "amistoso",
-   "canais": [],
-   "status": "a_confirmar",
-   "rodada": "Amistoso da Seleção Feminina",
-   "nota": "Seleção feminina"
-  },
-  {
-   "data": "2026-12-05",
    "casa": "Konyaspor",
    "fora": "Gaziantep FK",
    "canais": [
@@ -1491,6 +1539,17 @@
    "rodada": "2ª fase"
   },
   {
+   "data": "2026-12-05",
+   "casa": "Japão",
+   "fora": "Brasil",
+   "inicio": "2026-12-05T03:00:00-03:00",
+   "comp": "amistoso",
+   "canais": [],
+   "status": "a_confirmar",
+   "rodada": "Amistoso da Seleção Feminina",
+   "nota": "Seleção feminina"
+  },
+  {
    "data": "2026-12-06",
    "casa": "ADO Den Haag",
    "fora": "Excelsior",
@@ -1654,27 +1713,6 @@
   },
   {
    "data": "2026-12-06",
-   "casa": "Grêmio",
-   "fora": "Palmeiras",
-   "inicio": "2026-12-06T16:00:00-03:00",
-   "comp": "copa-do-brasil",
-   "canais": [
-    "globo",
-    "sportv",
-    "premiere",
-    "getv",
-    "prime"
-   ],
-   "status": "confirmado",
-   "links": {
-    "getv": "https://www.youtube.com/@getv"
-   },
-   "rodada": "Final",
-   "nota": "Final em jogo único",
-   "local": "Mané Garrincha, Brasília"
-  },
-  {
-   "data": "2026-12-06",
    "casa": "Heerenveen",
    "fora": "SC Cambuur",
    "canais": [
@@ -1826,6 +1864,27 @@
     "cazetv"
    ],
    "status": "a_confirmar"
+  },
+  {
+   "data": "2026-12-06",
+   "casa": "Grêmio",
+   "fora": "Palmeiras",
+   "inicio": "2026-12-06T16:00:00-03:00",
+   "comp": "copa-do-brasil",
+   "canais": [
+    "globo",
+    "sportv",
+    "premiere",
+    "getv",
+    "prime"
+   ],
+   "status": "confirmado",
+   "links": {
+    "getv": "https://www.youtube.com/@getv"
+   },
+   "rodada": "Final",
+   "nota": "Final em jogo único",
+   "local": "Mané Garrincha, Brasília"
   },
   {
    "data": "2026-12-07",
