@@ -6,6 +6,12 @@ Roda em cada passo do robô (GitHub Actions). Uma vez por dia, a partir das 8h d
 Com --instagram (passo que roda DEPOIS de o site ser publicado, porque o Instagram baixa a imagem
 por um endereço público): posta o story e o post do feed no Instagram, se o segredo IG_TOKEN existir
 (token do usuário do sistema "Robo Postagens", que não expira).
+Também publica a FILA de criativos (Reels, memes, carrosséis, stories) que a tarefa diária de criação
+deixa em site/fila/fila.json, cada um no seu horário ("quando"). Formato de cada item:
+  {"id": "2026-12-04-reels-jogao", "tipo": "reels" | "feed" | "carrossel" | "story",
+   "arquivos": ["2026-12-04-reels-jogao.mp4"], "legenda": "...", "quando": "2026-12-04T17:00:00-03:00"}
+Os arquivos ficam em site/fila/ (o site publica e o Instagram baixa de lá); depois de postado,
+o item e os arquivos saem da fila.
 O estado (o que já foi postado em cada dia) fica em dados/social.json, para não repetir post.
 Sem os segredos, só gera as artes e não posta nada.
 """
@@ -201,28 +207,104 @@ def no_ar(url, tentativas=6):
     return False
 
 
-def ig_publicar(token, conta, **campos):
-    cont = _graph("POST", f"{conta}/media", token, **campos)["id"]
-    for _ in range(12):  # imagem costuma ficar pronta na hora; vídeo demora mais
+def _pronto(token, cont, voltas=36):
+    """Espera a Meta processar a mídia (imagem: na hora; vídeo: até alguns minutos)."""
+    for _ in range(voltas):
         st = _graph("GET", cont, token, fields="status_code").get("status_code")
         if st == "FINISHED":
-            break
+            return
         if st in ("ERROR", "EXPIRED"):
             raise RuntimeError(f"container {cont}: {st}")
         time.sleep(10)
+    raise RuntimeError(f"container {cont}: demorou demais")
+
+
+def ig_publicar(token, conta, **campos):
+    cont = _graph("POST", f"{conta}/media", token, **campos)["id"]
+    _pronto(token, cont)
     return _graph("POST", f"{conta}/media_publish", token, creation_id=cont)["id"]
 
 
-def instagram(dados, hoje, estado):
-    token = os.environ.get("IG_TOKEN", "")
-    if not token:
-        print("[social] Instagram: sem IG_TOKEN")
-        return
+FILA = RAIZ / "site" / "fila"
+VIDEO = (".mp4", ".mov")
+
+
+def _midia(url):
+    return {"video_url": url} if url.lower().split("?")[0].endswith(VIDEO) else {"image_url": url}
+
+
+def ig_item(token, conta, it):
+    """Publica um item da fila. Devolve o ID do post."""
+    urls = [f"{URL}/fila/{a}" for a in it["arquivos"]]
+    for u in urls:
+        if not no_ar(u):
+            raise RuntimeError(f"arquivo ainda não está no ar: {u}")
+    leg = it.get("legenda", "")[:2200]
+    tipo = it["tipo"]
+    if tipo == "reels":
+        extra = {"cover_url": f"{URL}/fila/{it['capa']}"} if it.get("capa") else {}
+        return ig_publicar(token, conta, media_type="REELS", video_url=urls[0], caption=leg, share_to_feed="true", **extra)
+    if tipo == "story":
+        return ig_publicar(token, conta, media_type="STORIES", **_midia(urls[0]))
+    if tipo == "feed":
+        m = _midia(urls[0])
+        return ig_publicar(token, conta, caption=leg, **({"media_type": "VIDEO", **m} if "video_url" in m else m))
+    if tipo == "carrossel":
+        filhos = []
+        for u in urls[:10]:
+            m = _midia(u)
+            c = _graph("POST", f"{conta}/media", token, is_carousel_item="true",
+                       **({"media_type": "VIDEO", **m} if "video_url" in m else m))["id"]
+            _pronto(token, c)
+            filhos.append(c)
+        return ig_publicar(token, conta, media_type="CAROUSEL", children=",".join(filhos), caption=leg)
+    raise RuntimeError(f"tipo desconhecido: {tipo}")
+
+
+def ig_fila(token, conta, estado, maximo=3):
+    """Publica o que já chegou na hora, no máximo `maximo` por rodada; tira da fila o que foi ou venceu."""
+    arq = FILA / "fila.json"
+    itens = ler(arq, [])
+    if not itens:
+        return False
+    agora = datetime.now(BRT)
+    feitos = estado.setdefault("fila_feitos", [])
+    ficam, saem, n = [], [], 0
+    for it in sorted(itens, key=lambda x: x.get("quando", "")):
+        try:
+            quando = datetime.fromisoformat(it["quando"])
+        except (KeyError, ValueError):
+            quando = agora
+        if it.get("id") in feitos:
+            saem.append(it)
+        elif quando > agora or n >= maximo:
+            ficam.append(it)
+        elif agora - quando > timedelta(hours=20):
+            print(f"[social] fila: {it.get('id')} passou da hora, descartado")
+            saem.append(it)
+        else:
+            n += 1
+            try:
+                mid = ig_item(token, conta, it)
+                print(f"[social] fila: {it['id']} publicado ({mid})")
+                feitos.append(it["id"])
+                saem.append(it)
+            except (RuntimeError, KeyError, requests.RequestException) as e:
+                it["tentativas"] = it.get("tentativas", 0) + 1
+                print(f"[social] fila: {it.get('id')} falhou ({it['tentativas']}ª vez): {e}")
+                (saem if it["tentativas"] >= 3 else ficam).append(it)
+    del feitos[:-200]
+    usados = {a for it in ficam for a in it.get("arquivos", []) + ([it["capa"]] if it.get("capa") else [])}
+    for it in saem:
+        for a in it.get("arquivos", []) + ([it["capa"]] if it.get("capa") else []):
+            if a not in usados:
+                (FILA / a).unlink(missing_ok=True)
+    arq.write_text(json.dumps(ficam, ensure_ascii=False, indent=1), encoding="utf-8")
+    return bool(saem)
+
+
+def instagram(dados, hoje, estado, token, conta):
     dia = hoje.isoformat()
-    conta = ig_conta(token, estado)
-    if not conta:
-        print("[social] Instagram: conta não encontrada no portfólio")
-        return
     v = datetime.now(timezone.utc).strftime("%H%M")  # evita cache antigo do CDN
     pedidos = [("ig_story", f"{URL}/social/jogos-de-hoje-{dia}.jpg?v={v}", {"media_type": "STORIES"}),
                ("ig_feed", f"{URL}/social/feed-jogos-de-hoje-{dia}.jpg?v={v}",
@@ -251,9 +333,15 @@ def main():
         return
     estado = ler(ESTADO, {})
     if "--instagram" in sys.argv:
+        token = os.environ.get("IG_TOKEN", "")
+        if not token:
+            print("[social] Instagram: sem IG_TOKEN")
+            return
+        conta = ig_conta(token, estado)
         if agora.hour >= 8 and jogos_de_hoje(dados, hoje):
-            instagram(dados, hoje, estado)
-            ESTADO.write_text(json.dumps(estado, ensure_ascii=False, indent=1), encoding="utf-8")
+            instagram(dados, hoje, estado, token, conta)
+        ig_fila(token, conta, estado)
+        ESTADO.write_text(json.dumps(estado, ensure_ascii=False, indent=1), encoding="utf-8")
         return
     arte = PASTA / f"jogos-de-hoje-{hoje.isoformat()}.jpg"
     feito = arte_dia(dados, hoje, arte)

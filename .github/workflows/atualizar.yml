@@ -136,7 +136,7 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
         run: |
           python robo/social.py --instagram
-          git add dados/social.json
+          git add -A dados/social.json site/fila
           if ! git diff --cached --quiet; then
             git commit -m "Redes sociais: Instagram do dia"
             for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break; sleep 10; done
