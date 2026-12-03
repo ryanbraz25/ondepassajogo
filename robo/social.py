@@ -36,7 +36,7 @@ URL = "https://ondepassajogo.com.br"
 SEMANA = ["segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo"]
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro",
          "novembro", "dezembro"]
-GRATIS = {"TV aberta", "YouTube", "App"}
+GRATIS = {"TV aberta", "YouTube"}
 GRAPH = "https://graph.facebook.com/v21.0"
 IG_CONTA = "17841440671607420"  # @ondepassajogo.com.br (portfólio "Onde Passa Jogo | Jogos de hoje na TV")
 HASHTAGS = "#futebol #jogosdehoje #ondeassistir #brasileirao #futebolaovivo"

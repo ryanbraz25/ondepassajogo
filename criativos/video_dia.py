@@ -14,7 +14,8 @@ dia = sys.argv[2]
 d = datetime.fromisoformat(dia).date()
 js = P.jogos_do_dia(dia, 7)
 hoje = d == datetime.now(P.BRT).date()
-quando = "hoje" if hoje else P.SEM[d.weekday()].lower()
+sem = P.SEM[d.weekday()].lower().split("-")[0]
+quando = "hoje" if hoje else ("neste " if d.weekday() >= 5 else "nesta ") + sem
 from collections import Counter
 k = Counter(x["comp"] for x in js).most_common(1)[0][0]
 mesmo = all(x["comp"] == k for x in js)
@@ -43,7 +44,7 @@ gr = sum(1 for j in js if any(P.canal(j, c)[1] for c in j.get("canais", [])))
 html = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"></head><body><div id="stage"></div>
 <script src="engine.js"></script><script src="common.js"></script><script>
 const DUR={fim + 2.9:.2f};
-pop('<div class="cap">{n} jogos do<br><em>{P.e(nm)}</em> {quando}</div>','top:560px',0.1,1.35,{{s0:.7}});
+pop('<div class="cap">{(f"{n} jogos do<br><em>{P.e(nm)}</em> {quando}") if mesmo else (f"{n} jogões<br><em>{quando}</em>")}</div>','top:560px',0.1,1.35,{{s0:.7}});
 pop('<div class="cap m">e você sabe<br><em>onde passa</em><br>cada um?</div>','top:600px',1.4,2.4,{{s0:.8}});
 {''.join(cards)}
 pop('<div class="cap m">Todos com o<br><em>link oficial</em><br>no site</div>{('<div class="center" style="margin-top:34px"><span class="tag">' + str(gr) + (' jogos com opção grátis' if gr > 1 else ' jogo com opção grátis') + '</span></div>') if gr else ''}','top:620px',{fim + .05:.2f},{fim + 1.35:.2f},{{s0:.8}});
