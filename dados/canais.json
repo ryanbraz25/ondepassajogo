@@ -1,132 +1,7 @@
 {
  "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
- "atualizado": "2026-12-02T23:55:00-03:00",
+ "atualizado": "2026-12-03T12:20:00-03:00",
  "jogos": [
-  {
-   "data": "2026-12-01",
-   "casa": "Albacete",
-   "fora": "Las Palmas",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar",
-   "rodada": "2ª fase"
-  },
-  {
-   "data": "2026-12-01",
-   "casa": "Antequera CF",
-   "fora": "Levante",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado",
-   "rodada": "2ª fase"
-  },
-  {
-   "data": "2026-12-01",
-   "casa": "CD Extremadura",
-   "fora": "Real Betis",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado",
-   "rodada": "2ª fase"
-  },
-  {
-   "data": "2026-12-01",
-   "casa": "CE Europa",
-   "fora": "Rayo Vallecano",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado",
-   "rodada": "2ª fase"
-  },
-  {
-   "data": "2026-12-01",
-   "casa": "Coventry City",
-   "fora": "Ipswich Town",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado",
-   "rodada": "13ª rodada"
-  },
-  {
-   "data": "2026-12-01",
-   "casa": "FC Cartagena",
-   "fora": "Elche",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado",
-   "rodada": "2ª fase"
-  },
-  {
-   "data": "2026-12-01",
-   "casa": "Gimnástica Torrelavega",
-   "fora": "Alavés",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado",
-   "rodada": "2ª fase"
-  },
-  {
-   "data": "2026-12-01",
-   "casa": "Huesca",
-   "fora": "Girona",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar",
-   "rodada": "2ª fase"
-  },
-  {
-   "data": "2026-12-01",
-   "casa": "Inter de Milão",
-   "fora": "Genoa",
-   "canais": [
-    "sportynet"
-   ],
-   "status": "confirmado",
-   "links": {
-    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
-   },
-   "nota": "SportyNet na TV paga e no YouTube"
-  },
-  {
-   "data": "2026-12-01",
-   "casa": "Numancia",
-   "fora": "Athletic Club",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado",
-   "rodada": "2ª fase"
-  },
-  {
-   "data": "2026-12-01",
-   "casa": "Ponferradina",
-   "fora": "FC Andorra",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar",
-   "rodada": "2ª fase"
-  },
-  {
-   "data": "2026-12-01",
-   "casa": "Reus FC Reddis",
-   "fora": "Racing Santander",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado",
-   "rodada": "2ª fase"
-  },
   {
    "data": "2026-12-02",
    "casa": "Almería",
@@ -601,16 +476,6 @@
   },
   {
    "data": "2026-12-02",
-   "casa": "Zamora CF",
-   "fora": "Real Valladolid",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado",
-   "rodada": "2ª fase"
-  },
-  {
-   "data": "2026-12-02",
    "casa": "Vasco",
    "fora": "Vitória",
    "inicio": "2026-12-02T21:30:00-03:00",
@@ -622,6 +487,16 @@
    "rodada": "38ª rodada"
   },
   {
+   "data": "2026-12-02",
+   "casa": "Zamora CF",
+   "fora": "Real Valladolid",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado",
+   "rodada": "2ª fase"
+  },
+  {
    "data": "2026-12-03",
    "casa": "Al Hilal",
    "fora": "Al Diriyah",
@@ -630,9 +505,12 @@
     "xsports",
     "goat"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "rodada": "14ª rodada",
-   "nota": "Band na TV aberta, Xsports e Canal GOAT"
+   "nota": "BandSports, Xsports e Canal GOAT no YouTube",
+   "links": {
+    "goat": "https://www.youtube.com/@canalgoatbr"
+   }
   },
   {
    "data": "2026-12-03",
@@ -641,8 +519,11 @@
    "canais": [
     "goat"
    ],
-   "status": "a_confirmar",
-   "rodada": "14ª rodada"
+   "status": "confirmado",
+   "rodada": "14ª rodada",
+   "links": {
+    "goat": "https://www.youtube.com/@canalgoatbr"
+   }
   },
   {
    "data": "2026-12-03",
@@ -670,8 +551,26 @@
     "espn",
     "disney"
    ],
-   "status": "a_confirmar",
-   "rodada": "2ª fase"
+   "status": "confirmado",
+   "rodada": "2ª fase",
+   "nota": "ESPN 4 e Disney+"
+  },
+  {
+   "data": "2026-12-03",
+   "casa": "Brasil Sub-17",
+   "fora": "Marrocos Sub-17",
+   "canais": [
+    "sportv",
+    "cazetv"
+   ],
+   "status": "confirmado",
+   "inicio": "2026-12-03T12:00:00-03:00",
+   "comp": "amistoso",
+   "rodada": "Copa do Mundo Sub-17 - oitavas de final",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
+   "nota": "Seleção Sub-17 no mata-mata do Mundial; CazéTV grátis no YouTube"
   },
   {
    "data": "2026-12-03",
@@ -750,23 +649,6 @@
    "rodada": "13ª rodada"
   },
   {
-   "data": "2026-12-03",
-   "casa": "Brasil Sub-17",
-   "fora": "Marrocos Sub-17",
-   "canais": [
-    "sportv",
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "inicio": "2026-12-03T12:00:00-03:00",
-   "comp": "amistoso",
-   "rodada": "Copa do Mundo Sub-17 - oitavas de final",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "nota": "Seleção Sub-17 no mata-mata do Mundial; CazéTV grátis no YouTube"
-  },
-  {
    "data": "2026-12-04",
    "casa": "Al Ahli",
    "fora": "Al Faisaly",
@@ -780,7 +662,10 @@
    "data": "2026-12-04",
    "casa": "Al Khaleej",
    "fora": "Al Ittihad",
-   "canais": [],
+   "canais": [
+    "band",
+    "goat"
+   ],
    "status": "a_confirmar",
    "rodada": "14ª rodada"
   },
@@ -837,15 +722,22 @@
     "espn",
     "disney"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado",
+   "nota": "ESPN 4 e Disney+"
   },
   {
    "data": "2026-12-04",
    "casa": "Monterrey",
    "fora": "Guadalajara",
-   "canais": [],
-   "status": "a_confirmar",
-   "rodada": "Semifinal - ida"
+   "canais": [
+    "sportynet"
+   ],
+   "status": "confirmado",
+   "rodada": "Semifinal - ida",
+   "links": {
+    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
+   },
+   "nota": "SportyNet na TV paga e no YouTube"
   },
   {
    "data": "2026-12-04",
@@ -863,7 +755,8 @@
     "espn",
     "disney"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado",
+   "nota": "ESPN 2 e Disney+"
   },
   {
    "data": "2026-12-04",
@@ -873,7 +766,8 @@
     "espn",
     "disney"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado",
+   "nota": "ESPN 4 e Disney+"
   },
   {
    "data": "2026-12-04",
@@ -1204,6 +1098,23 @@
   },
   {
    "data": "2026-12-05",
+   "casa": "Japão",
+   "fora": "Brasil",
+   "inicio": "2026-12-05T03:00:00-03:00",
+   "comp": "amistoso",
+   "canais": [
+    "sportv",
+    "getv"
+   ],
+   "status": "a_confirmar",
+   "rodada": "Amistoso da Seleção Feminina",
+   "nota": "Seleção feminina; 2º amistoso no Japão, em Okayama",
+   "links": {
+    "getv": "https://www.youtube.com/@getv"
+   }
+  },
+  {
+   "data": "2026-12-05",
    "casa": "Konyaspor",
    "fora": "Gaziantep FK",
    "canais": [
@@ -1490,23 +1401,6 @@
    "rodada": "2ª fase"
   },
   {
-   "data": "2026-12-05",
-   "casa": "Japão",
-   "fora": "Brasil",
-   "inicio": "2026-12-05T03:00:00-03:00",
-   "comp": "amistoso",
-   "canais": [
-    "sportv",
-    "getv"
-   ],
-   "status": "a_confirmar",
-   "rodada": "Amistoso da Seleção Feminina",
-   "nota": "Seleção feminina; 2º amistoso no Japão, em Okayama",
-   "links": {
-    "getv": "https://www.youtube.com/@getv"
-   }
-  },
-  {
    "data": "2026-12-06",
    "casa": "ADO Den Haag",
    "fora": "Excelsior",
@@ -1698,6 +1592,27 @@
   },
   {
    "data": "2026-12-06",
+   "casa": "Grêmio",
+   "fora": "Palmeiras",
+   "inicio": "2026-12-06T16:00:00-03:00",
+   "comp": "copa-do-brasil",
+   "canais": [
+    "globo",
+    "sportv",
+    "premiere",
+    "getv",
+    "prime"
+   ],
+   "status": "confirmado",
+   "links": {
+    "getv": "https://www.youtube.com/@getv"
+   },
+   "rodada": "Final",
+   "nota": "Final em jogo único",
+   "local": "Mané Garrincha, Brasília"
+  },
+  {
+   "data": "2026-12-06",
    "casa": "Heerenveen",
    "fora": "SC Cambuur",
    "canais": [
@@ -1858,27 +1773,6 @@
     "appletv"
    ],
    "status": "confirmado"
-  },
-  {
-   "data": "2026-12-06",
-   "casa": "Grêmio",
-   "fora": "Palmeiras",
-   "inicio": "2026-12-06T16:00:00-03:00",
-   "comp": "copa-do-brasil",
-   "canais": [
-    "globo",
-    "sportv",
-    "premiere",
-    "getv",
-    "prime"
-   ],
-   "status": "confirmado",
-   "links": {
-    "getv": "https://www.youtube.com/@getv"
-   },
-   "rodada": "Final",
-   "nota": "Final em jogo único",
-   "local": "Mané Garrincha, Brasília"
   },
   {
    "data": "2026-12-07",
