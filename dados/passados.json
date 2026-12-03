@@ -744,6 +744,39 @@
 "rodada": "Fase de liga",
 "status": "confirmado"
 },
+"/jogo/almeria-x-granada-02-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Almería",
+"comp": "copa-do-rei",
+"ed": "20261202",
+"eid": "401936425",
+"fora": "Granada",
+"inicio": "2026-12-02T16:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "22'",
+"n": "J. Arnaiz"
+},
+{
+"k": "g",
+"l": "f",
+"m": "27'",
+"n": "J. Arnaiz"
+}
+],
+"lg": "esp.copa_del_rey",
+"local": "Power Horse Stadium, Almería",
+"placar": {
+"casa": 0,
+"fora": 2
+},
+"rodada": "2ª fase",
+"status": "confirmado"
+},
 "/jogo/amed-sfk-x-caykur-rizespor-21-11-2026/": {
 "canais": [],
 "casa": "Amed SFK",
@@ -957,6 +990,39 @@
 },
 "status": "a_confirmar"
 },
+"/jogo/arosa-x-celta-vigo-02-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Arosa",
+"comp": "copa-do-rei",
+"ed": "20261202",
+"eid": "401936416",
+"fora": "Celta Vigo",
+"inicio": "2026-12-02T17:00:00-03:00",
+"lances": [
+{
+"k": "v",
+"l": "f",
+"m": "63'",
+"n": "A. Bayindir"
+},
+{
+"k": "g",
+"l": "c",
+"m": "90+4'",
+"n": "L. Castro Vilas"
+}
+],
+"lg": "esp.copa_del_rey",
+"local": "Estádio de A Lomba, Villagarcía de Arosa",
+"placar": {
+"casa": 1,
+"fora": 0
+},
+"rodada": "2ª fase",
+"status": "confirmado"
+},
 "/jogo/arouca-x-rio-ave-28-11-2026/": {
 "canais": [
 "disney"
@@ -1076,6 +1142,45 @@
 "fora": 1
 },
 "status": "a_confirmar"
+},
+"/jogo/aston-villa-x-everton-02-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Aston Villa",
+"comp": "premier",
+"ed": "20261202",
+"eid": "401878751",
+"fora": "Everton",
+"inicio": "2026-12-02T17:15:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "7'",
+"n": "J. O'Brien"
+},
+{
+"k": "g",
+"l": "c",
+"m": "60'",
+"n": "J. Gomes"
+},
+{
+"k": "g",
+"l": "c",
+"m": "75'",
+"n": "B. Madjo"
+}
+],
+"lg": "eng.1",
+"local": "Villa Park, Birmingham",
+"placar": {
+"casa": 2,
+"fora": 1
+},
+"rodada": "13ª rodada",
+"status": "confirmado"
 },
 "/jogo/aston-villa-x-sunderland-21-11-2026/": {
 "canais": [
@@ -1239,6 +1344,51 @@
 "fora": 2
 },
 "rodada": "36ª rodada",
+"status": "confirmado"
+},
+"/jogo/athletico-pr-x-sao-paulo-02-12-2026/": {
+"canais": [
+"record",
+"cazetv",
+"premiere"
+],
+"casa": "Athletico-PR",
+"comp": "brasileirao-a",
+"ed": "20261202",
+"eid": "401841338",
+"fora": "São Paulo",
+"inicio": "2026-12-02T21:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "22'",
+"n": "K. Vargas"
+},
+{
+"k": "c",
+"l": "f",
+"m": "36'",
+"n": "G. Benavídez"
+},
+{
+"k": "v",
+"l": "f",
+"m": "58'",
+"n": ""
+}
+],
+"lg": "bra.1",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Arena da Baixada, Curitiba",
+"nota": "Record na TV aberta, CazéTV grátis no YouTube e Premiere",
+"placar": {
+"casa": 1,
+"fora": 1
+},
+"rodada": "38ª rodada",
 "status": "confirmado"
 },
 "/jogo/atlas-x-toluca-28-11-2026/": {
@@ -1495,6 +1645,53 @@
 },
 "status": "a_confirmar"
 },
+"/jogo/bahia-x-atletico-mg-02-12-2026/": {
+"canais": [
+"globo",
+"premiere"
+],
+"casa": "Bahia",
+"comp": "brasileirao-a",
+"ed": "20261202",
+"eid": "401841339",
+"fora": "Atlético-MG",
+"inicio": "2026-12-02T21:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "2'",
+"n": "M. Sanabria"
+},
+{
+"k": "g",
+"l": "f",
+"m": "34'",
+"n": "R. Lodi"
+},
+{
+"k": "g",
+"l": "c",
+"m": "74'",
+"n": "Kanu"
+}
+],
+"lg": "bra.1",
+"local": "Arena Fonte Nova, Salvador",
+"nota": "Globo para BA e MG",
+"placar": {
+"casa": 2,
+"fora": 1
+},
+"reg": {
+"globo": [
+"BA",
+"MG"
+]
+},
+"rodada": "38ª rodada",
+"status": "confirmado"
+},
 "/jogo/bahia-x-coritiba-21-11-2026/": {
 "canais": [
 "premiere"
@@ -1512,6 +1709,47 @@
 "fora": 1
 },
 "rodada": "36ª rodada",
+"status": "confirmado"
+},
+"/jogo/barcelona-x-atletico-de-madrid-02-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Barcelona",
+"comp": "laliga",
+"ed": "20261202",
+"eid": "401882700",
+"fora": "Atlético de Madrid",
+"inicio": "2026-12-02T17:30:00-03:00",
+"lances": [
+{
+"k": "p",
+"l": "c",
+"m": "27'",
+"n": "Raphinha"
+},
+{
+"k": "g",
+"l": "c",
+"m": "50'",
+"n": "L. Yamal"
+},
+{
+"k": "g",
+"l": "f",
+"m": "88'",
+"n": "J. David"
+}
+],
+"lg": "esp.1",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Spotify Camp Nou, Barcelona",
+"placar": {
+"casa": 2,
+"fora": 1
+},
 "status": "confirmado"
 },
 "/jogo/barcelona-x-villarreal-22-11-2026/": {
@@ -2241,6 +2479,30 @@
 "rodada": "36ª rodada",
 "status": "confirmado"
 },
+"/jogo/bournemouth-x-brighton-02-12-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "Bournemouth",
+"comp": "premier",
+"ed": "20261202",
+"eid": "401879223",
+"fora": "Brighton",
+"inicio": "2026-12-02T17:15:00-03:00",
+"lg": "eng.1",
+"links": {
+"espn": "https://www.youtube.com/@espnbrasil"
+},
+"local": "Vitality Stadium, Bournemouth",
+"nota": "ESPN grátis no YouTube e Disney+",
+"placar": {
+"casa": 0,
+"fora": 0
+},
+"rodada": "13ª rodada",
+"status": "confirmado"
+},
 "/jogo/bournemouth-x-nottingham-forest-21-11-2026/": {
 "canais": [
 "espn",
@@ -2324,6 +2586,40 @@
 },
 "nota": "Seleção sub-17; sportv na TV e CazéTV grátis no YouTube",
 "rodada": "Copa do Mundo Sub-17 – 16 avos de final",
+"status": "confirmado"
+},
+"/jogo/brentford-x-arsenal-02-12-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "Brentford",
+"comp": "premier",
+"ed": "20261202",
+"eid": "401878750",
+"fora": "Arsenal",
+"inicio": "2026-12-02T17:15:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "29'",
+"n": "E. Eze"
+},
+{
+"k": "g",
+"l": "c",
+"m": "88'",
+"n": "D. Ouattara"
+}
+],
+"lg": "eng.1",
+"local": "Gtech Community Stadium, Brentford",
+"placar": {
+"casa": 1,
+"fora": 1
+},
+"rodada": "13ª rodada",
 "status": "confirmado"
 },
 "/jogo/brentford-x-everton-23-11-2026/": {
@@ -2836,6 +3132,45 @@
 },
 "status": "a_confirmar"
 },
+"/jogo/cd-sabadell-x-sporting-gijon-02-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "CD Sabadell",
+"comp": "copa-do-rei",
+"ed": "20261202",
+"eid": "401936402",
+"fora": "Sporting Gijón",
+"inicio": "2026-12-02T16:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "18'",
+"n": "E. Gularte"
+},
+{
+"k": "g",
+"l": "f",
+"m": "70'",
+"n": "J. Otero"
+},
+{
+"k": "g",
+"l": "f",
+"m": "90+4'",
+"n": "N. Iosifov"
+}
+],
+"lg": "esp.copa_del_rey",
+"local": "Estadi Municipal de la Nova Creu Alta, Sabadell",
+"placar": {
+"casa": 0,
+"fora": 3
+},
+"rodada": "2ª fase",
+"status": "confirmado"
+},
 "/jogo/ce-europa-x-rayo-vallecano-01-12-2026/": {
 "canais": [
 "disney"
@@ -3038,6 +3373,51 @@
 "rodada": "14ª rodada",
 "status": "confirmado"
 },
+"/jogo/ceuta-x-cadiz-02-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Ceuta",
+"comp": "copa-do-rei",
+"ed": "20261202",
+"eid": "401936412",
+"fora": "Cádiz",
+"inicio": "2026-12-02T14:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "20'",
+"n": "O. Sadik"
+},
+{
+"k": "g",
+"l": "f",
+"m": "76'",
+"n": "U. Izeta"
+},
+{
+"k": "v",
+"l": "c",
+"m": "97'",
+"n": "Umaru"
+},
+{
+"k": "g",
+"l": "f",
+"m": "119'",
+"n": "V. Kopotun"
+}
+],
+"lg": "esp.copa_del_rey",
+"local": "Estádio Alfonso Murube, Ceuta",
+"placar": {
+"casa": 1,
+"fora": 2
+},
+"rodada": "2ª fase",
+"status": "confirmado"
+},
 "/jogo/chapecoense-x-cruzeiro-21-11-2026/": {
 "canais": [
 "premiere"
@@ -3203,6 +3583,45 @@
 "fora": 0
 },
 "status": "a_confirmar"
+},
+"/jogo/chelsea-x-crystal-palace-02-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Chelsea",
+"comp": "premier",
+"ed": "20261202",
+"eid": "401879222",
+"fora": "Crystal Palace",
+"inicio": "2026-12-02T16:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "49'",
+"n": "J. Mateta"
+},
+{
+"k": "g",
+"l": "c",
+"m": "90+4'",
+"n": "L. Colwill"
+},
+{
+"k": "g",
+"l": "c",
+"m": "90+6'",
+"n": "Estêvão"
+}
+],
+"lg": "eng.1",
+"local": "Stamford Bridge, London",
+"placar": {
+"casa": 2,
+"fora": 1
+},
+"rodada": "13ª rodada",
+"status": "confirmado"
 },
 "/jogo/chelsea-x-leeds-21-11-2026/": {
 "canais": [
@@ -3389,6 +3808,43 @@
 "fora": 0
 },
 "status": "a_confirmar"
+},
+"/jogo/como-x-cremonese-02-12-2026/": {
+"canais": [
+"sportynet"
+],
+"casa": "Como",
+"comp": "coppa-italia",
+"ed": "20261202",
+"eid": "401912495",
+"fora": "Cremonese",
+"inicio": "2026-12-02T17:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "70'",
+"n": "Fellipe Jack"
+},
+{
+"k": "g",
+"l": "f",
+"m": "88'",
+"n": "T. Berti"
+}
+],
+"lg": "ita.coppa_italia",
+"links": {
+"sportynet": "https://www.youtube.com/@SportyNetBrasil"
+},
+"local": "Giuseppe Sinigaglia, Como",
+"nota": "SportyNet na TV paga e no YouTube",
+"placar": {
+"casa": 0,
+"fora": 2
+},
+"rodada": "Oitavas de final",
+"status": "confirmado"
 },
 "/jogo/como-x-juventus-29-11-2026/": {
 "canais": [
@@ -3822,6 +4278,59 @@
 "rodada": "Quartas de final (volta)",
 "status": "confirmado"
 },
+"/jogo/cruzeiro-x-internacional-02-12-2026/": {
+"canais": [
+"sportv",
+"premiere"
+],
+"casa": "Cruzeiro",
+"comp": "brasileirao-a",
+"ed": "20261202",
+"eid": "401841340",
+"fora": "Internacional",
+"inicio": "2026-12-02T21:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "24'",
+"n": "Alerrando"
+},
+{
+"k": "g",
+"l": "c",
+"m": "60'",
+"n": "G. Rojas"
+},
+{
+"k": "g",
+"l": "c",
+"m": "68'",
+"n": "Kaio Jorge"
+},
+{
+"k": "g",
+"l": "f",
+"m": "77'",
+"n": "J. Carbonero"
+},
+{
+"k": "g",
+"l": "c",
+"m": "90+2'",
+"n": "W. Ribeiro"
+}
+],
+"lg": "bra.1",
+"local": "Estádio Mineirão, Belo Horizonte",
+"nota": "Internacional luta contra o rebaixamento",
+"placar": {
+"casa": 3,
+"fora": 2
+},
+"rodada": "38ª rodada",
+"status": "confirmado"
+},
 "/jogo/cruzeiro-x-palmeiras-18-11-2026/": {
 "canais": [
 "premiere"
@@ -3980,6 +4489,51 @@
 "fora": 2
 },
 "rodada": "4ª rodada (fase de liga)",
+"status": "confirmado"
+},
+"/jogo/cultural-leonesa-x-castellon-02-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Cultural Leonesa",
+"comp": "copa-do-rei",
+"ed": "20261202",
+"eid": "401936405",
+"fora": "Castellón",
+"inicio": "2026-12-02T16:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "41'",
+"n": "M. Orozco"
+},
+{
+"k": "g",
+"l": "f",
+"m": "49'",
+"n": "Varo"
+},
+{
+"k": "g",
+"l": "f",
+"m": "57'",
+"n": "Ó. Albiol Giner"
+},
+{
+"k": "c",
+"l": "f",
+"m": "69'",
+"n": "Róber"
+}
+],
+"lg": "esp.copa_del_rey",
+"local": "Estádio Reino de León, León",
+"placar": {
+"casa": 0,
+"fora": 4
+},
+"rodada": "2ª fase",
 "status": "confirmado"
 },
 "/jogo/defensa-y-justicia-x-barracas-central-21-11-2026/": {
@@ -4248,6 +4802,51 @@
 "fora": 3
 },
 "rodada": "14ª rodada",
+"status": "confirmado"
+},
+"/jogo/eldense-x-tenerife-02-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Eldense",
+"comp": "copa-do-rei",
+"ed": "20261202",
+"eid": "401936433",
+"fora": "Tenerife",
+"inicio": "2026-12-02T16:00:00-03:00",
+"lances": [
+{
+"k": "p",
+"l": "f",
+"m": "33'",
+"n": "M. Mateu"
+},
+{
+"k": "g",
+"l": "f",
+"m": "50'",
+"n": "N. López"
+},
+{
+"k": "v",
+"l": "c",
+"m": "82'",
+"n": "J. Larios"
+},
+{
+"k": "g",
+"l": "c",
+"m": "90+4'",
+"n": "A. Olabarrieta"
+}
+],
+"lg": "esp.copa_del_rey",
+"local": "Estádio Municipal Nuevo Pepico Amat, Elda",
+"placar": {
+"casa": 1,
+"fora": 2
+},
+"rodada": "2ª fase",
 "status": "confirmado"
 },
 "/jogo/erzurum-bb-x-goztepe-22-11-2026/": {
@@ -5028,6 +5627,26 @@
 "rodada": "35ª rodada",
 "status": "confirmado"
 },
+"/jogo/flamengo-x-chapecoense-02-12-2026/": {
+"canais": [
+"premiere"
+],
+"casa": "Flamengo",
+"comp": "brasileirao-a",
+"ed": "20261202",
+"eid": "401841341",
+"fora": "Chapecoense",
+"inicio": "2026-12-02T21:30:00-03:00",
+"lg": "bra.1",
+"local": "Estádio do Maracanã, Rio de Janeiro",
+"nota": "Flamengo campeão recebe a taça",
+"placar": {
+"casa": 0,
+"fora": 0
+},
+"rodada": "38ª rodada",
+"status": "confirmado"
+},
 "/jogo/fluminense-x-cruzeiro-27-11-2026/": {
 "canais": [
 "sportv",
@@ -5667,6 +6286,40 @@
 "rodada": "35ª rodada",
 "status": "confirmado"
 },
+"/jogo/gremio-x-mirassol-02-12-2026/": {
+"canais": [
+"globo",
+"premiere"
+],
+"casa": "Grêmio",
+"comp": "brasileirao-a",
+"ed": "20261202",
+"eid": "401841347",
+"fora": "Mirassol",
+"inicio": "2026-12-02T21:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "68'",
+"n": "G. Martins"
+}
+],
+"lg": "bra.1",
+"local": "Arena do Grêmio, Porto Alegre",
+"nota": "Grêmio e Mirassol lutam contra o rebaixamento; Globo para o RS",
+"placar": {
+"casa": 1,
+"fora": 0
+},
+"reg": {
+"globo": [
+"RS"
+]
+},
+"rodada": "38ª rodada",
+"status": "confirmado"
+},
 "/jogo/guadalajara-x-cruz-azul-22-11-2026/": {
 "canais": [],
 "casa": "Guadalajara",
@@ -6000,6 +6653,39 @@
 "fora": 0
 },
 "status": "a_confirmar"
+},
+"/jogo/hull-city-x-nottingham-forest-02-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Hull City",
+"comp": "premier",
+"ed": "20261202",
+"eid": "401879220",
+"fora": "Nottingham Forest",
+"inicio": "2026-12-02T16:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "43'",
+"n": "R. Yates"
+},
+{
+"k": "p",
+"l": "c",
+"m": "45+10'",
+"n": "O. McBurnie"
+}
+],
+"lg": "eng.1",
+"local": "The MKM Stadium, Hull",
+"placar": {
+"casa": 1,
+"fora": 1
+},
+"rodada": "13ª rodada",
+"status": "confirmado"
 },
 "/jogo/iberia-1999-x-getafe-26-11-2026/": {
 "canais": [
@@ -7464,6 +8150,46 @@
 },
 "status": "a_confirmar"
 },
+"/jogo/liverpool-x-sunderland-02-12-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "Liverpool",
+"comp": "premier",
+"ed": "20261202",
+"eid": "401879219",
+"fora": "Sunderland",
+"inicio": "2026-12-02T16:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "9'",
+"n": "F. Wirtz"
+},
+{
+"k": "g",
+"l": "f",
+"m": "33'",
+"n": "W. Isidor"
+},
+{
+"k": "g",
+"l": "c",
+"m": "90+5'",
+"n": "B. Barcola"
+}
+],
+"lg": "eng.1",
+"local": "Anfield, Liverpool",
+"placar": {
+"casa": 2,
+"fora": 1
+},
+"rodada": "13ª rodada",
+"status": "confirmado"
+},
 "/jogo/lorient-x-stade-rennais-22-11-2026/": {
 "canais": [
 "cazetv"
@@ -7697,6 +8423,44 @@
 },
 "rodada": "12ª rodada",
 "status": "a_confirmar"
+},
+"/jogo/manchester-city-x-leeds-02-12-2026/": {
+"canais": [
+"cazetv",
+"disney"
+],
+"casa": "Manchester City",
+"comp": "premier",
+"ed": "20261202",
+"eid": "401879218",
+"fora": "Leeds",
+"inicio": "2026-12-02T16:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "28'",
+"n": "E. Fernández"
+},
+{
+"k": "g",
+"l": "c",
+"m": "40'",
+"n": "E. Haaland"
+}
+],
+"lg": "eng.1",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Etihad Stadium, Manchester",
+"nota": "CazéTV grátis no YouTube e Disney+",
+"placar": {
+"casa": 2,
+"fora": 0
+},
+"rodada": "13ª rodada",
+"status": "confirmado"
 },
 "/jogo/manchester-city-x-napoli-24-11-2026/": {
 "canais": [
@@ -8070,6 +8834,81 @@
 },
 "status": "a_confirmar"
 },
+"/jogo/mirandes-x-leganes-02-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Mirandés",
+"comp": "copa-do-rei",
+"ed": "20261202",
+"eid": "401936403",
+"fora": "Leganés",
+"inicio": "2026-12-02T16:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "4'",
+"n": "N. García"
+},
+{
+"k": "g",
+"l": "f",
+"m": "23'",
+"n": "I. Gharbi"
+},
+{
+"k": "g",
+"l": "f",
+"m": "28'",
+"n": "Á. Tejero"
+},
+{
+"k": "g",
+"l": "c",
+"m": "36'",
+"n": "P. Rodríguez"
+},
+{
+"k": "g",
+"l": "c",
+"m": "46'",
+"n": "D. De La Iglesia Rey"
+},
+{
+"k": "g",
+"l": "c",
+"m": "58'",
+"n": "I. Pedernales"
+},
+{
+"k": "g",
+"l": "c",
+"m": "64'",
+"n": "J. Dorrio"
+},
+{
+"k": "g",
+"l": "f",
+"m": "86'",
+"n": "Á. Morata"
+},
+{
+"k": "g",
+"l": "c",
+"m": "103'",
+"n": "M. Gracia"
+}
+],
+"lg": "esp.copa_del_rey",
+"local": "Estádio Municipal de Anduva, Miranda de Ebro",
+"placar": {
+"casa": 5,
+"fora": 4
+},
+"rodada": "2ª fase",
+"status": "confirmado"
+},
 "/jogo/mirassol-x-athletico-pr-29-11-2026/": {
 "canais": [
 "premiere"
@@ -8396,6 +9235,44 @@
 "rodada": "5ª rodada (fase de liga)",
 "status": "confirmado"
 },
+"/jogo/new-england-revolution-x-philadelphia-union-02-12-2026/": {
+"canais": [
+"appletv"
+],
+"casa": "New England Revolution",
+"comp": "mls",
+"ed": "20261202",
+"eid": "401933719",
+"fora": "Philadelphia Union",
+"inicio": "2026-12-02T21:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "22'",
+"n": "J. Harrison"
+},
+{
+"k": "g",
+"l": "f",
+"m": "33'",
+"n": "D. Jean Jacques"
+},
+{
+"k": "g",
+"l": "c",
+"m": "89'",
+"n": "C. Gil"
+}
+],
+"lg": "usa.1",
+"local": "Gillette Stadium, Foxborough, Massachusetts",
+"placar": {
+"casa": 2,
+"fora": 1
+},
+"status": "confirmado"
+},
 "/jogo/new-england-revolution-x-philadelphia-union-21-11-2026/": {
 "canais": [
 "appletv"
@@ -8434,6 +9311,46 @@
 },
 "rodada": "12ª rodada",
 "status": "a_confirmar"
+},
+"/jogo/newcastle-x-manchester-united-02-12-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "Newcastle",
+"comp": "premier",
+"ed": "20261202",
+"eid": "401879217",
+"fora": "Manchester United",
+"inicio": "2026-12-02T17:15:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "30'",
+"n": "H. Barnes"
+},
+{
+"k": "g",
+"l": "c",
+"m": "85'",
+"n": "H. Barnes"
+},
+{
+"k": "g",
+"l": "f",
+"m": "88'",
+"n": "L. Shaw"
+}
+],
+"lg": "eng.1",
+"local": "St. James' Park, Newcastle-upon-Tyne",
+"placar": {
+"casa": 2,
+"fora": 1
+},
+"rodada": "13ª rodada",
+"status": "confirmado"
 },
 "/jogo/nice-x-paris-saint-germain-21-11-2026/": {
 "canais": [
@@ -8916,6 +9833,39 @@
 "rodada": "Fase de liga",
 "status": "confirmado"
 },
+"/jogo/palmeiras-x-coritiba-02-12-2026/": {
+"canais": [
+"premiere"
+],
+"casa": "Palmeiras",
+"comp": "brasileirao-a",
+"ed": "20261202",
+"eid": "401841343",
+"fora": "Coritiba",
+"inicio": "2026-12-02T21:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "83'",
+"n": "Breno"
+},
+{
+"k": "p",
+"l": "c",
+"m": "90+5'",
+"n": "A. Pereira"
+}
+],
+"lg": "bra.1",
+"local": "Allianz Parque, São Paulo",
+"placar": {
+"casa": 1,
+"fora": 1
+},
+"rodada": "38ª rodada",
+"status": "confirmado"
+},
 "/jogo/palmeiras-x-estudiantes-28-11-2026/": {
 "canais": [
 "globo",
@@ -9385,6 +10335,57 @@
 "rodada": "Fase de liga",
 "status": "a_confirmar"
 },
+"/jogo/portugalete-x-deportivo-02-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Portugalete",
+"comp": "copa-do-rei",
+"ed": "20261202",
+"eid": "401936415",
+"fora": "Deportivo",
+"inicio": "2026-12-02T15:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "2'",
+"n": "R. Rodríguez"
+},
+{
+"k": "g",
+"l": "c",
+"m": "3'",
+"n": "A. Barrera"
+},
+{
+"k": "c",
+"l": "c",
+"m": "14'",
+"n": "L. Noubi"
+},
+{
+"k": "g",
+"l": "f",
+"m": "36'",
+"n": "Angeliño"
+},
+{
+"k": "p",
+"l": "f",
+"m": "45+7'",
+"n": "Z. Eddahchouri"
+}
+],
+"lg": "esp.copa_del_rey",
+"local": "La Florida, Portugalete",
+"placar": {
+"casa": 2,
+"fora": 3
+},
+"rodada": "2ª fase",
+"status": "confirmado"
+},
 "/jogo/portugalete-x-real-union-irun-18-11-2026/": {
 "canais": [],
 "casa": "Portugalete",
@@ -9647,6 +10648,82 @@
 "fora": 2
 },
 "status": "a_confirmar"
+},
+"/jogo/rayo-majadahonda-x-mallorca-02-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Rayo Majadahonda",
+"comp": "copa-do-rei",
+"ed": "20261202",
+"eid": "401936421",
+"fora": "Mallorca",
+"inicio": "2026-12-02T17:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "92'",
+"n": "A. Buksa"
+},
+{
+"k": "g",
+"l": "c",
+"m": "117'",
+"n": "Ó. Mesa"
+},
+{
+"k": "p",
+"l": "c",
+"m": "120'",
+"n": "J. Morales Silva"
+},
+{
+"k": "p",
+"l": "c",
+"m": "120'",
+"n": "R. Hernández"
+},
+{
+"k": "p",
+"l": "f",
+"m": "120'",
+"n": "J. Cerdà"
+},
+{
+"k": "p",
+"l": "f",
+"m": "120'",
+"n": "T. Lato"
+},
+{
+"k": "p",
+"l": "c",
+"m": "120'",
+"n": "J. Jorge"
+},
+{
+"k": "p",
+"l": "f",
+"m": "120'",
+"n": "G. Fernández"
+},
+{
+"k": "p",
+"l": "c",
+"m": "120'",
+"n": "Tarsi"
+}
+],
+"lg": "esp.copa_del_rey",
+"local": "Cerro del Espino, Madrid",
+"nota": "Pênaltis: 4 x 3",
+"placar": {
+"casa": 1,
+"fora": 1
+},
+"rodada": "2ª fase",
+"status": "confirmado"
 },
 "/jogo/rayo-vallecano-x-valencia-21-11-2026/": {
 "canais": [
@@ -9933,6 +11010,53 @@
 },
 "status": "confirmado"
 },
+"/jogo/real-sociedad-x-real-madrid-02-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Real Sociedad",
+"comp": "laliga",
+"ed": "20261202",
+"eid": "401882698",
+"fora": "Real Madrid",
+"inicio": "2026-12-02T15:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "51'",
+"n": "E. Camavinga"
+},
+{
+"k": "g",
+"l": "f",
+"m": "65'",
+"n": "A. Rüdiger"
+},
+{
+"k": "g",
+"l": "f",
+"m": "71'",
+"n": "A. Güler"
+},
+{
+"k": "g",
+"l": "f",
+"m": "76'",
+"n": "Vinícius Júnior"
+}
+],
+"lg": "esp.1",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Reale Arena, San Sebastian",
+"placar": {
+"casa": 0,
+"fora": 4
+},
+"status": "confirmado"
+},
 "/jogo/real-sociedad-x-sevilla-29-11-2026/": {
 "canais": [
 "sportynet"
@@ -9994,6 +11118,45 @@
 "rodada": "14ª rodada",
 "status": "confirmado"
 },
+"/jogo/red-bull-bragantino-x-fluminense-02-12-2026/": {
+"canais": [
+"premiere"
+],
+"casa": "Red Bull Bragantino",
+"comp": "brasileirao-a",
+"ed": "20261202",
+"eid": "401841344",
+"fora": "Fluminense",
+"inicio": "2026-12-02T21:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "56'",
+"n": "J. Capixaba"
+},
+{
+"k": "g",
+"l": "c",
+"m": "67'",
+"n": "L. Barbosa"
+},
+{
+"k": "g",
+"l": "f",
+"m": "90+5'",
+"n": "Hércules"
+}
+],
+"lg": "bra.1",
+"local": "Estádio Municipal Cicero de Souza Marques, Bragança Paulista",
+"placar": {
+"casa": 2,
+"fora": 1
+},
+"rodada": "38ª rodada",
+"status": "confirmado"
+},
 "/jogo/red-bull-bragantino-x-vasco-22-11-2026/": {
 "canais": [
 "sportv",
@@ -10046,6 +11209,54 @@
 "fora": 0
 },
 "rodada": "35ª rodada",
+"status": "confirmado"
+},
+"/jogo/remo-x-corinthians-02-12-2026/": {
+"canais": [
+"globo",
+"premiere"
+],
+"casa": "Remo",
+"comp": "brasileirao-a",
+"ed": "20261202",
+"eid": "401841345",
+"fora": "Corinthians",
+"inicio": "2026-12-02T21:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "68'",
+"n": "M. Bidu"
+},
+{
+"k": "g",
+"l": "f",
+"m": "73'",
+"n": "Y. Alberto"
+},
+{
+"k": "g",
+"l": "f",
+"m": "90+1'",
+"n": "Kaio"
+}
+],
+"lg": "bra.1",
+"local": "Mangueirão, Belém",
+"nota": "Globo para PA, SP e PR",
+"placar": {
+"casa": 0,
+"fora": 3
+},
+"reg": {
+"globo": [
+"PA",
+"PR",
+"SP"
+]
+},
+"rodada": "38ª rodada",
 "status": "confirmado"
 },
 "/jogo/reus-fc-reddis-x-barakaldo-18-11-2026/": {
@@ -10482,6 +11693,45 @@
 "rodada": "Playoffs",
 "status": "confirmado"
 },
+"/jogo/sant-andreu-x-eibar-02-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Sant Andreu",
+"comp": "copa-do-rei",
+"ed": "20261202",
+"eid": "401936423",
+"fora": "Eibar",
+"inicio": "2026-12-02T15:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "35'",
+"n": "P. Agudín"
+},
+{
+"k": "g",
+"l": "c",
+"m": "45+1'",
+"n": "C. Garrido"
+},
+{
+"k": "g",
+"l": "c",
+"m": "84'",
+"n": "A. García"
+}
+],
+"lg": "esp.copa_del_rey",
+"local": "Narcís Sala, Barcelona",
+"placar": {
+"casa": 3,
+"fora": 0
+},
+"rodada": "2ª fase",
+"status": "confirmado"
+},
 "/jogo/santos-laguna-x-leon-21-11-2026/": {
 "canais": [],
 "casa": "Santos Laguna",
@@ -10497,6 +11747,82 @@
 "fora": 2
 },
 "status": "a_confirmar"
+},
+"/jogo/santos-x-botafogo-02-12-2026/": {
+"canais": [
+"globo",
+"getv",
+"premiere"
+],
+"casa": "Santos",
+"comp": "brasileirao-a",
+"ed": "20261202",
+"eid": "401841346",
+"fora": "Botafogo",
+"inicio": "2026-12-02T21:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "4'",
+"n": "Everton"
+},
+{
+"k": "g",
+"l": "c",
+"m": "17'",
+"n": "Everton"
+},
+{
+"k": "g",
+"l": "c",
+"m": "27'",
+"n": "Everton"
+},
+{
+"k": "g",
+"l": "c",
+"m": "90+1'",
+"n": "B. Rollheiser"
+}
+],
+"lg": "bra.1",
+"links": {
+"getv": "https://www.youtube.com/@getv"
+},
+"local": "Estádio Vila Belmiro (Urbano Caldeira), Santos",
+"nota": "Botafogo luta contra o rebaixamento; Globo para a maior parte do país (em SP, só na região de Santos) e ge tv grátis no YouTube",
+"placar": {
+"casa": 4,
+"fora": 0
+},
+"reg": {
+"globo": [
+"AC",
+"AL",
+"AM",
+"AP",
+"CE",
+"DF",
+"ES",
+"GO",
+"MA",
+"MS",
+"MT",
+"PB",
+"PE",
+"PI",
+"RJ",
+"RN",
+"RO",
+"RR",
+"SC",
+"SE",
+"TO"
+]
+},
+"rodada": "38ª rodada",
+"status": "confirmado"
 },
 "/jogo/santos-x-gremio-23-11-2026/": {
 "canais": [
@@ -10924,6 +12250,45 @@
 "fora": 1
 },
 "status": "a_confirmar"
+},
+"/jogo/sestao-x-villarreal-02-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Sestao",
+"comp": "copa-do-rei",
+"ed": "20261202",
+"eid": "401936398",
+"fora": "Villarreal",
+"inicio": "2026-12-02T17:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "29'",
+"n": "A. Pérez"
+},
+{
+"k": "g",
+"l": "f",
+"m": "45'",
+"n": "A. Pérez"
+},
+{
+"k": "p",
+"l": "c",
+"m": "89'",
+"n": "P. Miguélez"
+}
+],
+"lg": "esp.copa_del_rey",
+"local": "Las Llanas, Sestao",
+"placar": {
+"casa": 1,
+"fora": 2
+},
+"rodada": "2ª fase",
+"status": "confirmado"
 },
 "/jogo/sevilla-x-real-betis-21-11-2026/": {
 "canais": [
@@ -11395,6 +12760,32 @@
 "rodada": "5ª rodada",
 "status": "confirmado"
 },
+"/jogo/st-louis-city-sc-x-lafc-02-12-2026/": {
+"canais": [
+"appletv"
+],
+"casa": "St. Louis CITY SC",
+"comp": "mls",
+"ed": "20261202",
+"eid": "401933735",
+"fora": "LAFC",
+"inicio": "2026-12-02T22:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "57'",
+"n": "A. Matan"
+}
+],
+"lg": "usa.1",
+"local": "Energizer Park, St. Louis, Missouri",
+"placar": {
+"casa": 1,
+"fora": 0
+},
+"status": "confirmado"
+},
 "/jogo/st-louis-city-sc-x-lafc-23-11-2026/": {
 "canais": [
 "appletv"
@@ -11789,6 +13180,45 @@
 },
 "rodada": "Quartas de final (ida)",
 "status": "a_confirmar"
+},
+"/jogo/toluca-x-cruz-azul-02-12-2026/": {
+"canais": [
+"sportynet"
+],
+"casa": "Toluca",
+"comp": "ligamx",
+"ed": "20261202",
+"eid": "401931984",
+"fora": "Cruz Azul",
+"inicio": "2026-12-02T23:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "9'",
+"n": "Paulinho"
+},
+{
+"k": "g",
+"l": "c",
+"m": "45'",
+"n": "N. Castro"
+},
+{
+"k": "g",
+"l": "f",
+"m": "90+1'",
+"n": "N. Ibáñez"
+}
+],
+"lg": "mex.1",
+"links": {
+"sportynet": "https://www.youtube.com/@SportyNetBrasil"
+},
+"local": "Estádio Nemesio Díez Riega, Toluca",
+"nota": "SportyNet na TV paga e no YouTube",
+"rodada": "Semifinal - ida",
+"status": "confirmado"
 },
 "/jogo/torino-x-lazio-28-11-2026/": {
 "canais": [
@@ -12348,6 +13778,45 @@
 "fora": 1
 },
 "rodada": "35ª rodada",
+"status": "confirmado"
+},
+"/jogo/vasco-x-vitoria-02-12-2026/": {
+"canais": [
+"prime"
+],
+"casa": "Vasco",
+"comp": "brasileirao-a",
+"ed": "20261202",
+"eid": "401841342",
+"fora": "Vitória",
+"inicio": "2026-12-02T21:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "9'",
+"n": "A. Lescano"
+},
+{
+"k": "g",
+"l": "c",
+"m": "43'",
+"n": "T. Mendes"
+},
+{
+"k": "g",
+"l": "c",
+"m": "53'",
+"n": "S. Sosa"
+}
+],
+"lg": "bra.1",
+"local": "Estádio São Januário, Rio de Janeiro",
+"placar": {
+"casa": 3,
+"fora": 0
+},
+"rodada": "38ª rodada",
 "status": "confirmado"
 },
 "/jogo/velez-sarsfield-x-belgrano-cordoba-20-11-2026/": {
@@ -13002,6 +14471,33 @@
 "casa": 1,
 "fora": 0
 },
+"status": "confirmado"
+},
+"/jogo/zamora-cf-x-real-valladolid-02-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Zamora CF",
+"comp": "copa-do-rei",
+"ed": "20261202",
+"eid": "401936404",
+"fora": "Real Valladolid",
+"inicio": "2026-12-02T16:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "104'",
+"n": "Juanje"
+}
+],
+"lg": "esp.copa_del_rey",
+"local": "Estádio Ruta de la Plata, Zamora",
+"placar": {
+"casa": 1,
+"fora": 0
+},
+"rodada": "2ª fase",
 "status": "confirmado"
 }
 },

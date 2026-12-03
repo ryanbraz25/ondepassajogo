@@ -2223,45 +2223,6 @@
   },
   "status": "a_confirmar"
  },
- "espn:401879221": {
-  "_d": "20261201",
-  "_liga": "eng.1",
-  "_logos": {
-   "Coventry City": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-   "Ipswich Town": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png"
-  },
-  "canais": [
-   "disney"
-  ],
-  "casa": "Coventry City",
-  "comp": "premier",
-  "ed": "20261201",
-  "eid": "401879221",
-  "fase": "2026-27-english-premier-league",
-  "fora": "Ipswich Town",
-  "inicio": "2026-12-01T17:00:00-03:00",
-  "lances": [
-   {
-    "k": "g",
-    "l": "c",
-    "m": "42'",
-    "n": "B. Thomas-Asante"
-   },
-   {
-    "k": "g",
-    "l": "c",
-    "m": "88'",
-    "n": "B. Thomas-Asante"
-   }
-  ],
-  "lg": "eng.1",
-  "local": "Coventry Building Society Arena, Coventry",
-  "placar": {
-   "casa": 2,
-   "fora": 0
-  },
-  "status": "a_confirmar"
- },
  "espn:401879222": {
   "_d": "20261202",
   "_liga": "eng.1",
@@ -4835,6 +4796,44 @@
   "local": "Al-Shabab Club Stadium, King Fahd International Stadium",
   "status": "a_confirmar"
  },
+ "espn:401900848": {
+  "_d": "20261217",
+  "_liga": "ksa.1",
+  "_logos": {
+   "Al Ittihad": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
+   "Al Riyadh": "https://a.espncdn.com/i/teamlogos/soccer/500/21965.png"
+  },
+  "canais": [],
+  "casa": "Al Riyadh",
+  "comp": "saudita",
+  "ed": "20261217",
+  "eid": "401900848",
+  "fase": "2026-27-saudi-pro-league",
+  "fora": "Al Ittihad",
+  "inicio": "2026-12-17T11:45:00-03:00",
+  "lg": "ksa.1",
+  "local": "Prince Faisal bin Fahd Stadium, King Fahd International Stadium",
+  "status": "a_confirmar"
+ },
+ "espn:401900850": {
+  "_d": "20261217",
+  "_liga": "ksa.1",
+  "_logos": {
+   "Abha": "https://a.espncdn.com/i/teamlogos/soccer/500/21833.png",
+   "Al Hilal": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png"
+  },
+  "canais": [],
+  "casa": "Al Hilal",
+  "comp": "saudita",
+  "ed": "20261217",
+  "eid": "401900850",
+  "fase": "2026-27-saudi-pro-league",
+  "fora": "Abha",
+  "inicio": "2026-12-17T14:30:00-03:00",
+  "lg": "ksa.1",
+  "local": "Kingdom Arena, King Fahd International Stadium",
+  "status": "a_confirmar"
+ },
  "espn:401900851": {
   "_d": "20261215",
   "_liga": "ksa.1",
@@ -5232,37 +5231,6 @@
   "inicio": "2026-12-16T17:00:00-03:00",
   "lg": "ita.coppa_italia",
   "local": "Stadio Diego Armando Maradona, Napoli",
-  "status": "a_confirmar"
- },
- "espn:401912257": {
-  "_d": "20261201",
-  "_liga": "ita.coppa_italia",
-  "_logos": {
-   "Genoa": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
-   "Inter de Milão": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png"
-  },
-  "canais": [],
-  "casa": "Inter de Milão",
-  "comp": "coppa-italia",
-  "ed": "20261201",
-  "eid": "401912257",
-  "fase": "round-of-16",
-  "fora": "Genoa",
-  "inicio": "2026-12-01T17:00:00-03:00",
-  "lances": [
-   {
-    "k": "g",
-    "l": "c",
-    "m": "33'",
-    "n": "B. Pavard"
-   }
-  ],
-  "lg": "ita.coppa_italia",
-  "local": "San Siro, Milano",
-  "placar": {
-   "casa": 1,
-   "fora": 0
-  },
   "status": "a_confirmar"
  },
  "espn:401912258": {
@@ -6115,6 +6083,321 @@
   "local": "Lotto Park, Brussels",
   "status": "a_confirmar"
  },
+ "espn:401915613": {
+  "_d": "20261217",
+  "_liga": "uefa.europa.conf",
+  "_logos": {
+   "F.C. København": "https://a.espncdn.com/i/teamlogos/soccer/500/909.png",
+   "Universitatea Craiova": "https://a.espncdn.com/i/teamlogos/soccer/500/8089.png"
+  },
+  "canais": [
+   "cazetv"
+  ],
+  "casa": "Universitatea Craiova",
+  "comp": "conference",
+  "ed": "20261217",
+  "eid": "401915613",
+  "fase": "league-phase",
+  "fora": "F.C. København",
+  "inicio": "2026-12-17T17:00:00-03:00",
+  "lg": "uefa.europa.conf",
+  "local": "Stadionul Ion Oblemenco, Craiova",
+  "status": "a_confirmar"
+ },
+ "espn:401915614": {
+  "_d": "20261217",
+  "_liga": "uefa.europa.conf",
+  "_logos": {
+   "Braga": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
+   "Egnatia": "https://a.espncdn.com/i/teamlogos/soccer/500/21943.png"
+  },
+  "canais": [
+   "cazetv"
+  ],
+  "casa": "Braga",
+  "comp": "conference",
+  "ed": "20261217",
+  "eid": "401915614",
+  "fase": "league-phase",
+  "fora": "Egnatia",
+  "inicio": "2026-12-17T17:00:00-03:00",
+  "lg": "uefa.europa.conf",
+  "local": "Estádio Municipal de Braga, Braga",
+  "status": "a_confirmar"
+ },
+ "espn:401915615": {
+  "_d": "20261217",
+  "_liga": "uefa.europa.conf",
+  "_logos": {
+   "CSKA Sofia": "https://a.espncdn.com/i/teamlogos/soccer/500/10834.png",
+   "FC Thun": "https://a.espncdn.com/i/teamlogos/soccer/500/3024.png"
+  },
+  "canais": [
+   "cazetv"
+  ],
+  "casa": "CSKA Sofia",
+  "comp": "conference",
+  "ed": "20261217",
+  "eid": "401915615",
+  "fase": "league-phase",
+  "fora": "FC Thun",
+  "inicio": "2026-12-17T17:00:00-03:00",
+  "lg": "uefa.europa.conf",
+  "local": "Balgarska Armia Stadium, Sofia",
+  "status": "a_confirmar"
+ },
+ "espn:401915616": {
+  "_d": "20261217",
+  "_liga": "uefa.europa.conf",
+  "_logos": {
+   "Brighton": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+   "Panathinaikos": "https://a.espncdn.com/i/teamlogos/soccer/500/443.png"
+  },
+  "canais": [
+   "cazetv"
+  ],
+  "casa": "Panathinaikos",
+  "comp": "conference",
+  "ed": "20261217",
+  "eid": "401915616",
+  "fase": "league-phase",
+  "fora": "Brighton",
+  "inicio": "2026-12-17T17:00:00-03:00",
+  "lg": "uefa.europa.conf",
+  "local": "Athens Olympic Stadium, Athens",
+  "status": "a_confirmar"
+ },
+ "espn:401915617": {
+  "_d": "20261217",
+  "_liga": "uefa.europa.conf",
+  "_logos": {
+   "Heart of Midlothian": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
+   "Pafos": "https://a.espncdn.com/i/teamlogos/soccer/500/22281.png"
+  },
+  "canais": [
+   "cazetv"
+  ],
+  "casa": "Pafos",
+  "comp": "conference",
+  "ed": "20261217",
+  "eid": "401915617",
+  "fase": "league-phase",
+  "fora": "Heart of Midlothian",
+  "inicio": "2026-12-17T17:00:00-03:00",
+  "lg": "uefa.europa.conf",
+  "local": "Alphamega Stadium, Kolossi",
+  "status": "a_confirmar"
+ },
+ "espn:401915618": {
+  "_d": "20261217",
+  "_liga": "uefa.europa.conf",
+  "_logos": {
+   "KAA Gent": "https://a.espncdn.com/i/teamlogos/soccer/500/3611.png",
+   "SK Brann": "https://a.espncdn.com/i/teamlogos/soccer/500/620.png"
+  },
+  "canais": [
+   "cazetv"
+  ],
+  "casa": "KAA Gent",
+  "comp": "conference",
+  "ed": "20261217",
+  "eid": "401915618",
+  "fase": "league-phase",
+  "fora": "SK Brann",
+  "inicio": "2026-12-17T17:00:00-03:00",
+  "lg": "uefa.europa.conf",
+  "local": "Ghelamco Arena, Ghent",
+  "status": "a_confirmar"
+ },
+ "espn:401915619": {
+  "_d": "20261217",
+  "_liga": "uefa.europa.conf",
+  "_logos": {
+   "AGF": "https://a.espncdn.com/i/teamlogos/soccer/500/7853.png",
+   "Inter D'Escaldes": "https://a.espncdn.com/i/teamlogos/soccer/500/20703.png"
+  },
+  "canais": [
+   "cazetv"
+  ],
+  "casa": "Inter D'Escaldes",
+  "comp": "conference",
+  "ed": "20261217",
+  "eid": "401915619",
+  "fase": "league-phase",
+  "fora": "AGF",
+  "inicio": "2026-12-17T17:00:00-03:00",
+  "lg": "uefa.europa.conf",
+  "local": "Estadi de la FAF d'Encamp, Encamp",
+  "status": "a_confirmar"
+ },
+ "espn:401915620": {
+  "_d": "20261217",
+  "_liga": "uefa.europa.conf",
+  "_logos": {
+   "Kauno Zalgiris": "https://a.espncdn.com/i/teamlogos/soccer/500/20028.png",
+   "SC Freiburg": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png"
+  },
+  "canais": [
+   "cazetv"
+  ],
+  "casa": "Kauno Zalgiris",
+  "comp": "conference",
+  "ed": "20261217",
+  "eid": "401915620",
+  "fase": "league-phase",
+  "fora": "SC Freiburg",
+  "inicio": "2026-12-17T17:00:00-03:00",
+  "lg": "uefa.europa.conf",
+  "local": "S. Darius and S. Gireno Stadium, Kaunas",
+  "status": "a_confirmar"
+ },
+ "espn:401915621": {
+  "_d": "20261217",
+  "_liga": "uefa.europa.conf",
+  "_logos": {
+   "Iberia 1999": "https://a.espncdn.com/i/teamlogos/soccer/500/20025.png",
+   "Jablonec": "https://a.espncdn.com/i/teamlogos/soccer/500/7922.png"
+  },
+  "canais": [
+   "cazetv"
+  ],
+  "casa": "Jablonec",
+  "comp": "conference",
+  "ed": "20261217",
+  "eid": "401915621",
+  "fase": "league-phase",
+  "fora": "Iberia 1999",
+  "inicio": "2026-12-17T17:00:00-03:00",
+  "lg": "uefa.europa.conf",
+  "local": "Stadion Strelnice, Jablonec",
+  "status": "a_confirmar"
+ },
+ "espn:401915622": {
+  "_d": "20261217",
+  "_liga": "uefa.europa.conf",
+  "_logos": {
+   "Red Star Belgrade": "https://a.espncdn.com/i/teamlogos/soccer/500/2290.png",
+   "Trabzonspor": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png"
+  },
+  "canais": [
+   "cazetv"
+  ],
+  "casa": "Red Star Belgrade",
+  "comp": "conference",
+  "ed": "20261217",
+  "eid": "401915622",
+  "fase": "league-phase",
+  "fora": "Trabzonspor",
+  "inicio": "2026-12-17T17:00:00-03:00",
+  "lg": "uefa.europa.conf",
+  "local": "Rajko Mitic Stadium, Belgrade",
+  "status": "a_confirmar"
+ },
+ "espn:401915623": {
+  "_d": "20261217",
+  "_liga": "uefa.europa.conf",
+  "_logos": {
+   "Borac Banja Luka": "https://a.espncdn.com/i/teamlogos/soccer/500/20710.png",
+   "Riga FC": "https://a.espncdn.com/i/teamlogos/soccer/500/19246.png"
+  },
+  "canais": [
+   "cazetv"
+  ],
+  "casa": "Borac Banja Luka",
+  "comp": "conference",
+  "ed": "20261217",
+  "eid": "401915623",
+  "fase": "league-phase",
+  "fora": "Riga FC",
+  "inicio": "2026-12-17T17:00:00-03:00",
+  "lg": "uefa.europa.conf",
+  "local": "Gradski Stadion Banja Luka, Banja Luka",
+  "status": "a_confirmar"
+ },
+ "espn:401915624": {
+  "_d": "20261217",
+  "_liga": "uefa.europa.conf",
+  "_logos": {
+   "FC Twente": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
+   "Kairat Almaty": "https://a.espncdn.com/i/teamlogos/soccer/500/2528.png"
+  },
+  "canais": [
+   "cazetv"
+  ],
+  "casa": "FC Twente",
+  "comp": "conference",
+  "ed": "20261217",
+  "eid": "401915624",
+  "fase": "league-phase",
+  "fora": "Kairat Almaty",
+  "inicio": "2026-12-17T17:00:00-03:00",
+  "lg": "uefa.europa.conf",
+  "local": "De Grolsch Veste, Enschede",
+  "status": "a_confirmar"
+ },
+ "espn:401915625": {
+  "_d": "20261217",
+  "_liga": "uefa.europa.conf",
+  "_logos": {
+   "FC Lugano": "https://a.espncdn.com/i/teamlogos/soccer/500/7672.png",
+   "Sint-Truidense": "https://a.espncdn.com/i/teamlogos/soccer/500/936.png"
+  },
+  "canais": [
+   "cazetv"
+  ],
+  "casa": "FC Lugano",
+  "comp": "conference",
+  "ed": "20261217",
+  "eid": "401915625",
+  "fase": "league-phase",
+  "fora": "Sint-Truidense",
+  "inicio": "2026-12-17T17:00:00-03:00",
+  "lg": "uefa.europa.conf",
+  "local": "AIL Arena, Lugano",
+  "status": "a_confirmar"
+ },
+ "espn:401915626": {
+  "_d": "20261217",
+  "_liga": "uefa.europa.conf",
+  "_logos": {
+   "Atalanta": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+   "Mjällby AIF": "https://a.espncdn.com/i/teamlogos/soccer/500/20301.png"
+  },
+  "canais": [
+   "cazetv"
+  ],
+  "casa": "Atalanta",
+  "comp": "conference",
+  "ed": "20261217",
+  "eid": "401915626",
+  "fase": "league-phase",
+  "fora": "Mjällby AIF",
+  "inicio": "2026-12-17T17:00:00-03:00",
+  "lg": "uefa.europa.conf",
+  "local": "New Balance Arena, Bergamo",
+  "status": "a_confirmar"
+ },
+ "espn:401915627": {
+  "_d": "20261217",
+  "_liga": "uefa.europa.conf",
+  "_logos": {
+   "AS Monaco": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+   "Lincoln Red Imps": "https://a.espncdn.com/i/teamlogos/soccer/500/17856.png"
+  },
+  "canais": [
+   "cazetv"
+  ],
+  "casa": "AS Monaco",
+  "comp": "conference",
+  "ed": "20261217",
+  "eid": "401915627",
+  "fase": "league-phase",
+  "fora": "Lincoln Red Imps",
+  "inicio": "2026-12-17T17:00:00-03:00",
+  "lg": "uefa.europa.conf",
+  "local": "Stade Louis II, Monaco",
+  "status": "a_confirmar"
+ },
  "espn:401915628": {
   "_d": "20261210",
   "_liga": "uefa.europa.conf",
@@ -6176,6 +6459,69 @@
   "inicio": "2026-12-10T17:00:00-03:00",
   "lg": "uefa.europa.conf",
   "local": "Daio Wasabi Stayen Stadium, Sint-Truiden",
+  "status": "a_confirmar"
+ },
+ "espn:401915729": {
+  "_d": "20261217",
+  "_liga": "uefa.europa.conf",
+  "_logos": {
+   "FC Nordsjælland": "https://a.espncdn.com/i/teamlogos/soccer/500/3101.png",
+   "KuPS Kuopio": "https://a.espncdn.com/i/teamlogos/soccer/500/8169.png"
+  },
+  "canais": [
+   "cazetv"
+  ],
+  "casa": "FC Nordsjælland",
+  "comp": "conference",
+  "ed": "20261217",
+  "eid": "401915729",
+  "fase": "league-phase",
+  "fora": "KuPS Kuopio",
+  "inicio": "2026-12-17T17:00:00-03:00",
+  "lg": "uefa.europa.conf",
+  "local": "Right to Dream Park, Farum",
+  "status": "a_confirmar"
+ },
+ "espn:401915730": {
+  "_d": "20261217",
+  "_liga": "uefa.europa.conf",
+  "_logos": {
+   "FC Midtjylland": "https://a.espncdn.com/i/teamlogos/soccer/500/572.png",
+   "Hajduk Split": "https://a.espncdn.com/i/teamlogos/soccer/500/489.png"
+  },
+  "canais": [
+   "cazetv"
+  ],
+  "casa": "FC Midtjylland",
+  "comp": "conference",
+  "ed": "20261217",
+  "eid": "401915730",
+  "fase": "league-phase",
+  "fora": "Hajduk Split",
+  "inicio": "2026-12-17T17:00:00-03:00",
+  "lg": "uefa.europa.conf",
+  "local": "MCH Arena, Herning",
+  "status": "a_confirmar"
+ },
+ "espn:401915731": {
+  "_d": "20261217",
+  "_liga": "uefa.europa.conf",
+  "_logos": {
+   "Ajax Amsterdam": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+   "Getafe": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png"
+  },
+  "canais": [
+   "cazetv"
+  ],
+  "casa": "Ajax Amsterdam",
+  "comp": "conference",
+  "ed": "20261217",
+  "eid": "401915731",
+  "fase": "league-phase",
+  "fora": "Getafe",
+  "inicio": "2026-12-17T17:00:00-03:00",
+  "lg": "uefa.europa.conf",
+  "local": "Johan Cruijff Arena, Amsterdam",
   "status": "a_confirmar"
  },
  "espn:401915732": {
@@ -6596,6 +6942,12 @@
     "l": "c",
     "m": "45'",
     "n": "N. Castro"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "90+1'",
+    "n": "N. Ibáñez"
    }
   ],
   "lg": "mex.1",
@@ -6676,6 +7028,20 @@
   "fase": "western-conference-playoffs---round-one",
   "fora": "Houston Dynamo FC",
   "inicio": "2026-12-03T00:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "3'",
+    "n": "P. Judd"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "25'",
+    "n": "L. Halter"
+   }
+  ],
   "lg": "usa.1",
   "local": "PayPal Park, San Jose, California",
   "status": "a_confirmar"
@@ -6752,6 +7118,10 @@
   ],
   "lg": "usa.1",
   "local": "Energizer Park, St. Louis, Missouri",
+  "placar": {
+   "casa": 1,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401933788": {
@@ -7134,43 +7504,6 @@
   "local": "Madejski Stadium, Reading",
   "status": "a_confirmar"
  },
- "espn:401936397": {
-  "_d": "20261201",
-  "_liga": "esp.copa_del_rey",
-  "_logos": {
-   "Alavés": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-   "Gimnástica Torrelavega": ""
-  },
-  "canais": [],
-  "casa": "Gimnástica Torrelavega",
-  "comp": "copa-do-rei",
-  "ed": "20261201",
-  "eid": "401936397",
-  "fase": "second-round",
-  "fora": "Alavés",
-  "inicio": "2026-12-01T17:00:00-03:00",
-  "lances": [
-   {
-    "k": "g",
-    "l": "f",
-    "m": "35'",
-    "n": "D. Suárez"
-   },
-   {
-    "k": "g",
-    "l": "f",
-    "m": "66'",
-    "n": "L. Boyé"
-   }
-  ],
-  "lg": "esp.copa_del_rey",
-  "local": "El Malecon, Torrelavega",
-  "placar": {
-   "casa": 0,
-   "fora": 2
-  },
-  "status": "a_confirmar"
- },
  "espn:401936398": {
   "_d": "20261202",
   "_liga": "esp.copa_del_rey",
@@ -7211,208 +7544,6 @@
   "placar": {
    "casa": 1,
    "fora": 2
-  },
-  "status": "a_confirmar"
- },
- "espn:401936399": {
-  "_d": "20261201",
-  "_liga": "esp.copa_del_rey",
-  "_logos": {
-   "Athletic Club": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-   "Numancia": "https://a.espncdn.com/i/teamlogos/soccer/500/100.png"
-  },
-  "canais": [],
-  "casa": "Numancia",
-  "comp": "copa-do-rei",
-  "ed": "20261201",
-  "eid": "401936399",
-  "fase": "second-round",
-  "fora": "Athletic Club",
-  "inicio": "2026-12-01T17:00:00-03:00",
-  "lances": [
-   {
-    "k": "g",
-    "l": "f",
-    "m": "41'",
-    "n": "N. Serrano"
-   },
-   {
-    "k": "g",
-    "l": "f",
-    "m": "81'",
-    "n": "M. Jauregizar"
-   }
-  ],
-  "lg": "esp.copa_del_rey",
-  "local": "Los Pajaritos, Soria",
-  "placar": {
-   "casa": 0,
-   "fora": 2
-  },
-  "status": "a_confirmar"
- },
- "espn:401936400": {
-  "_d": "20261201",
-  "_liga": "esp.copa_del_rey",
-  "_logos": {
-   "CE Europa": "",
-   "Rayo Vallecano": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png"
-  },
-  "canais": [],
-  "casa": "CE Europa",
-  "comp": "copa-do-rei",
-  "ed": "20261201",
-  "eid": "401936400",
-  "fase": "second-round",
-  "fora": "Rayo Vallecano",
-  "inicio": "2026-12-01T17:00:00-03:00",
-  "lances": [
-   {
-    "k": "g",
-    "l": "f",
-    "m": "20'",
-    "n": "R. Nteka"
-   },
-   {
-    "k": "g",
-    "l": "f",
-    "m": "32'",
-    "n": "Alexandre Alemão"
-   },
-   {
-    "k": "g",
-    "l": "c",
-    "m": "34'",
-    "n": "Teto"
-   },
-   {
-    "k": "g",
-    "l": "f",
-    "m": "57'",
-    "n": "M. Sadick"
-   },
-   {
-    "k": "g",
-    "l": "c",
-    "m": "60'",
-    "n": "K. Noureddine"
-   },
-   {
-    "k": "g",
-    "l": "c",
-    "m": "77'",
-    "n": "K. Noureddine"
-   },
-   {
-    "k": "g",
-    "l": "c",
-    "m": "88'",
-    "n": "K. Noureddine"
-   },
-   {
-    "k": "g",
-    "l": "f",
-    "m": "90+1'",
-    "n": "M. Kumbulla"
-   },
-   {
-    "k": "p",
-    "l": "c",
-    "m": "120'",
-    "n": "A. Expósito López"
-   },
-   {
-    "k": "p",
-    "l": "f",
-    "m": "120'",
-    "n": "J. de Frutos"
-   },
-   {
-    "k": "p",
-    "l": "f",
-    "m": "120'",
-    "n": "S. Camello"
-   },
-   {
-    "k": "p",
-    "l": "c",
-    "m": "120'",
-    "n": "A. Campeny"
-   },
-   {
-    "k": "p",
-    "l": "f",
-    "m": "120'",
-    "n": "I. Palazón"
-   },
-   {
-    "k": "p",
-    "l": "c",
-    "m": "120'",
-    "n": "K. Noureddine"
-   },
-   {
-    "k": "p",
-    "l": "c",
-    "m": "120'",
-    "n": "M. Angles"
-   }
-  ],
-  "lg": "esp.copa_del_rey",
-  "local": "Camp Municipal de Futbol Nou Sardenya, Barcelona",
-  "nota": "Pênaltis: 4 x 3",
-  "placar": {
-   "casa": 4,
-   "fora": 4
-  },
-  "status": "a_confirmar"
- },
- "espn:401936401": {
-  "_d": "20261201",
-  "_liga": "esp.copa_del_rey",
-  "_logos": {
-   "Racing Santander": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-   "Reus FC Reddis": ""
-  },
-  "canais": [],
-  "casa": "Reus FC Reddis",
-  "comp": "copa-do-rei",
-  "ed": "20261201",
-  "eid": "401936401",
-  "fase": "second-round",
-  "fora": "Racing Santander",
-  "inicio": "2026-12-01T15:00:00-03:00",
-  "lances": [
-   {
-    "k": "g",
-    "l": "c",
-    "m": "23'",
-    "n": "R. Vaz"
-   },
-   {
-    "k": "p",
-    "l": "c",
-    "m": "28'",
-    "n": "R. Vaz"
-   },
-   {
-    "k": "g",
-    "l": "c",
-    "m": "55'",
-    "n": "A. Alarcón"
-   },
-   {
-    "k": "g",
-    "l": "f",
-    "m": "78'",
-    "n": "A. Almeida"
-   }
-  ],
-  "lg": "esp.copa_del_rey",
-  "local": "Camp Nou Municipal, Reus",
-  "placar": {
-   "casa": 3,
-   "fora": 1
   },
   "status": "a_confirmar"
  },
@@ -7618,55 +7749,6 @@
   },
   "status": "a_confirmar"
  },
- "espn:401936406": {
-  "_d": "20261201",
-  "_liga": "esp.copa_del_rey",
-  "_logos": {
-   "CD Extremadura": "",
-   "Real Betis": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png"
-  },
-  "canais": [],
-  "casa": "CD Extremadura",
-  "comp": "copa-do-rei",
-  "ed": "20261201",
-  "eid": "401936406",
-  "fase": "second-round",
-  "fora": "Real Betis",
-  "inicio": "2026-12-01T17:00:00-03:00",
-  "lances": [
-   {
-    "k": "g",
-    "l": "f",
-    "m": "14'",
-    "n": "R. Riquelme"
-   },
-   {
-    "k": "g",
-    "l": "c",
-    "m": "22'",
-    "n": "J. Zarfino"
-   },
-   {
-    "k": "g",
-    "l": "f",
-    "m": "78'",
-    "n": "J. Firpo"
-   },
-   {
-    "k": "g",
-    "l": "f",
-    "m": "87'",
-    "n": "N. Deossa"
-   }
-  ],
-  "lg": "esp.copa_del_rey",
-  "local": "Francisco de la Hera, Almendralejo",
-  "placar": {
-   "casa": 1,
-   "fora": 3
-  },
-  "status": "a_confirmar"
- },
  "espn:401936407": {
   "_d": "20261203",
   "_liga": "esp.copa_del_rey",
@@ -7684,91 +7766,6 @@
   "inicio": "2026-12-03T17:00:00-03:00",
   "lg": "esp.copa_del_rey",
   "local": "Estadio La Isla, Logroño",
-  "status": "a_confirmar"
- },
- "espn:401936408": {
-  "_d": "20261201",
-  "_liga": "esp.copa_del_rey",
-  "_logos": {
-   "Elche": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-   "FC Cartagena": "https://a.espncdn.com/i/teamlogos/soccer/500/5419.png"
-  },
-  "canais": [],
-  "casa": "FC Cartagena",
-  "comp": "copa-do-rei",
-  "ed": "20261201",
-  "eid": "401936408",
-  "fase": "second-round",
-  "fora": "Elche",
-  "inicio": "2026-12-01T17:00:00-03:00",
-  "lances": [
-   {
-    "k": "g",
-    "l": "f",
-    "m": "9'",
-    "n": "J. Morente"
-   },
-   {
-    "k": "p",
-    "l": "f",
-    "m": "35'",
-    "n": "E. Ponce"
-   },
-   {
-    "k": "g",
-    "l": "f",
-    "m": "40'",
-    "n": "G. Diangana"
-   },
-   {
-    "k": "g",
-    "l": "c",
-    "m": "42'",
-    "n": "Marcelo dos Santos"
-   },
-   {
-    "k": "p",
-    "l": "c",
-    "m": "79'",
-    "n": "Ibán"
-   },
-   {
-    "k": "v",
-    "l": "f",
-    "m": "89'",
-    "n": "F. Buonanotte"
-   },
-   {
-    "k": "g",
-    "l": "c",
-    "m": "90+6'",
-    "n": "I. Baz"
-   },
-   {
-    "k": "p",
-    "l": "c",
-    "m": "108'",
-    "n": "Ibán"
-   },
-   {
-    "k": "v",
-    "l": "f",
-    "m": "117'",
-    "n": ""
-   },
-   {
-    "k": "v",
-    "l": "c",
-    "m": "118'",
-    "n": "R. Serrano"
-   }
-  ],
-  "lg": "esp.copa_del_rey",
-  "local": "Estadio Cartagonova, Cartagena",
-  "placar": {
-   "casa": 4,
-   "fora": 3
-  },
   "status": "a_confirmar"
  },
  "espn:401936409": {
@@ -7807,43 +7804,6 @@
   "inicio": "2026-12-03T17:00:00-03:00",
   "lg": "esp.copa_del_rey",
   "local": "Nuevo Estadio Municipal de La Victoria, Jaén",
-  "status": "a_confirmar"
- },
- "espn:401936411": {
-  "_d": "20261201",
-  "_liga": "esp.copa_del_rey",
-  "_logos": {
-   "Antequera CF": "",
-   "Levante": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png"
-  },
-  "canais": [],
-  "casa": "Antequera CF",
-  "comp": "copa-do-rei",
-  "ed": "20261201",
-  "eid": "401936411",
-  "fase": "second-round",
-  "fora": "Levante",
-  "inicio": "2026-12-01T15:00:00-03:00",
-  "lances": [
-   {
-    "k": "g",
-    "l": "c",
-    "m": "49'",
-    "n": "A. Gené"
-   },
-   {
-    "k": "g",
-    "l": "c",
-    "m": "72'",
-    "n": "D. Ilahude"
-   }
-  ],
-  "lg": "esp.copa_del_rey",
-  "local": "Estadio El Maulí, Antequera",
-  "placar": {
-   "casa": 2,
-   "fora": 0
-  },
   "status": "a_confirmar"
  },
  "espn:401936412": {
@@ -7987,61 +7947,6 @@
   },
   "status": "a_confirmar"
  },
- "espn:401936417": {
-  "_d": "20261201",
-  "_liga": "esp.copa_del_rey",
-  "_logos": {
-   "Girona": "https://a.espncdn.com/i/teamlogos/soccer/500/9812.png",
-   "Huesca": "https://a.espncdn.com/i/teamlogos/soccer/500/5413.png"
-  },
-  "canais": [],
-  "casa": "Huesca",
-  "comp": "copa-do-rei",
-  "ed": "20261201",
-  "eid": "401936417",
-  "fase": "second-round",
-  "fora": "Girona",
-  "inicio": "2026-12-01T15:30:00-03:00",
-  "lances": [
-   {
-    "k": "g",
-    "l": "f",
-    "m": "26'",
-    "n": "Y. Asprilla"
-   },
-   {
-    "k": "g",
-    "l": "c",
-    "m": "28'",
-    "n": "M. Djetei"
-   },
-   {
-    "k": "g",
-    "l": "f",
-    "m": "41'",
-    "n": "D. van de Beek"
-   },
-   {
-    "k": "g",
-    "l": "c",
-    "m": "57'",
-    "n": "D. Collado"
-   },
-   {
-    "k": "g",
-    "l": "f",
-    "m": "90+4'",
-    "n": "O. Pishchur"
-   }
-  ],
-  "lg": "esp.copa_del_rey",
-  "local": "Estadio El Alcoraz, Huesca",
-  "placar": {
-   "casa": 2,
-   "fora": 3
-  },
-  "status": "a_confirmar"
- },
  "espn:401936418": {
   "_d": "20261203",
   "_liga": "esp.copa_del_rey",
@@ -8179,61 +8084,6 @@
   },
   "status": "a_confirmar"
  },
- "espn:401936422": {
-  "_d": "20261201",
-  "_liga": "esp.copa_del_rey",
-  "_logos": {
-   "FC Andorra": "https://a.espncdn.com/i/teamlogos/soccer/500/20179.png",
-   "Ponferradina": "https://a.espncdn.com/i/teamlogos/soccer/500/5463.png"
-  },
-  "canais": [],
-  "casa": "Ponferradina",
-  "comp": "copa-do-rei",
-  "ed": "20261201",
-  "eid": "401936422",
-  "fase": "second-round",
-  "fora": "FC Andorra",
-  "inicio": "2026-12-01T16:00:00-03:00",
-  "lances": [
-   {
-    "k": "v",
-    "l": "c",
-    "m": "59'",
-    "n": "F. San Emeterio"
-   },
-   {
-    "k": "g",
-    "l": "f",
-    "m": "92'",
-    "n": "M. Sidibe"
-   },
-   {
-    "k": "g",
-    "l": "f",
-    "m": "99'",
-    "n": "J. Rijkhoff"
-   },
-   {
-    "k": "g",
-    "l": "c",
-    "m": "113'",
-    "n": "D. Andújar"
-   },
-   {
-    "k": "v",
-    "l": "c",
-    "m": "120+1'",
-    "n": "L. Macazaga"
-   }
-  ],
-  "lg": "esp.copa_del_rey",
-  "local": "El Toralín, Ponferrada",
-  "placar": {
-   "casa": 1,
-   "fora": 2
-  },
-  "status": "a_confirmar"
- },
  "espn:401936423": {
   "_d": "20261202",
   "_liga": "esp.copa_del_rey",
@@ -8274,61 +8124,6 @@
   "placar": {
    "casa": 3,
    "fora": 0
-  },
-  "status": "a_confirmar"
- },
- "espn:401936424": {
-  "_d": "20261201",
-  "_liga": "esp.copa_del_rey",
-  "_logos": {
-   "Albacete": "https://a.espncdn.com/i/teamlogos/soccer/500/2737.png",
-   "Las Palmas": "https://a.espncdn.com/i/teamlogos/soccer/500/98.png"
-  },
-  "canais": [],
-  "casa": "Albacete",
-  "comp": "copa-do-rei",
-  "ed": "20261201",
-  "eid": "401936424",
-  "fase": "second-round",
-  "fora": "Las Palmas",
-  "inicio": "2026-12-01T16:00:00-03:00",
-  "lances": [
-   {
-    "k": "g",
-    "l": "c",
-    "m": "23'",
-    "n": "A. Albarracín"
-   },
-   {
-    "k": "g",
-    "l": "c",
-    "m": "44'",
-    "n": "Á. Rubio"
-   },
-   {
-    "k": "v",
-    "l": "c",
-    "m": "52'",
-    "n": "D. Bernabeu"
-   },
-   {
-    "k": "g",
-    "l": "f",
-    "m": "84'",
-    "n": "S. Ruiz"
-   },
-   {
-    "k": "v",
-    "l": "f",
-    "m": "90+6'",
-    "n": "J. Recoba"
-   }
-  ],
-  "lg": "esp.copa_del_rey",
-  "local": "Carlos Belmonte, Albacete",
-  "placar": {
-   "casa": 2,
-   "fora": 1
   },
   "status": "a_confirmar"
  },
