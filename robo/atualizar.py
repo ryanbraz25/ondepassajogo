@@ -459,6 +459,82 @@ def links_seo(dados):
     return "\n".join(out)
 
 
+def lista_estatica(dados, extras):
+    """Jogos de hoje em HTML puro dentro do #list da página inicial.
+
+    Serve para quem lê a página sem rodar JavaScript (buscadores e assistentes de IA) e para a primeira
+    pintura: quando o script roda, ele troca este conteúdo pela lista completa (mesmas classes dos cards).
+    Textos de canal saem das mesmas regras das páginas dos jogos (robo/paginas.py)."""
+    import paginas
+    e = paginas.e
+    cx = paginas.Ctx(dados, "", "", "", extras)
+    hoje = cx.hoje
+    js = [j for j in cx.jogos if j["_t"].date() == hoje and "A definir" not in (j["casa"], j["fora"])]
+    if not js:
+        return ""
+
+    def canais(j):
+        if not j.get("canais"):
+            if paginas.sem_tx(j):
+                return '<div class="tbc semtx">Sem transmissão no Brasil</div>'
+            return '<div class="tbc">Transmissão a confirmar</div>'
+        h = '<div class="tbc semtx">Sem imagem no Brasil</div>' if paginas.sem_tx(j) else ""
+        for c in sorted(j["canais"], key=lambda c: (cx.radio(c), not cx.canal_info(j, c)[3])):
+            nome, tipo, link, gratis = cx.canal_info(j, c)
+            if tipo == "Grátis no YouTube":  # o selo "Grátis" já vai na frente, como na lista do site
+                tipo = "no YouTube"
+            pequeno = (f'<span class="gr">Grátis</span><span class="tp"> · {e(tipo)}</span>' if gratis
+                       else f'<span class="tp">{e(tipo)}</span>')
+            cls = "ch" + (" radio" if cx.radio(c) else "") + (" free" if gratis else "")
+            h += (f'<a class="{cls}" href="{e(link)}" target="_blank" rel="{paginas.rel_canal(cx, c, link)}">'
+                  f'{e(nome)}<small>{pequeno}</small></a>' if link else f'<span class="{cls}">{e(nome)}<small>{pequeno}</small></span>')
+        return h
+
+    def time(t):
+        return f'<a class="tl" href="/time/{paginas.slug(t)}/">{e(t)}</a>'
+
+    def card(j):
+        comp = cx.comps.get(j["comp"]) or {}
+        pl = j.get("placar")
+        meio = f'<b class="pl">{e(pl["casa"])} x {e(pl["fora"])}</b>' if pl else "<span>x</span>"
+        info = " · ".join(x for x in (j.get("rodada"), j.get("local")) if x)
+        tag = ' <span class="tag">a confirmar</span>' if j.get("status") == "a_confirmar" and not pl else ""
+        return (f'<article class="g{" done" if pl else ""}"><div>'
+                f'<div class="teams"><span class="tn">{time(j["casa"])}</span> {meio} <span class="tn">{time(j["fora"])}</span></div>'
+                f'<div class="meta"><a class="pill" href="/campeonato/{paginas.slug(j["comp"])}/#tabela">'
+                f'<i style="background:{e(comp.get("cor", "#999"))}"></i>{e(comp.get("curto") or comp.get("nome") or j["comp"])}</a>'
+                f'{" · " + e(info) if info else ""}{tag}</div></div>'
+                f'<div class="chans">{canais(j)}</div>'
+                f'<span class="gacts"><a class="gpage" href="{e(j["_pg"])}">Detalhes do jogo</a></span></article>')
+
+    def slots(lista, modo=""):
+        por = []
+        for j in lista:
+            h = f'{j["_t"].hour:02d}h{j["_t"].minute:02d}'  # igual ao hhmm() do template
+            if por and por[-1][0] == h:
+                por[-1][1].append(j)
+            else:
+                por.append((h, [j]))
+        out = ""
+        for h, gs in por:
+            gs.sort(key=lambda j: -max(cx.pop(j["casa"]), cx.pop(j["fora"])))
+            rot = "<small>Encerrado</small>" if modo == "done" else (f"<small>{len(gs)} jogos</small>" if len(gs) > 1 else "")
+            out += (f'<div class="slot {modo}"><div class="time"><time datetime="{gs[0]["_t"].isoformat()}">{h}</time>{rot}</div>'
+                    f'<div>{"".join(card(j) for j in gs)}</div></div>')
+        return out
+
+    plural = lambda n: f"{n} jogo" + ("" if n == 1 else "s")
+    fim = [j for j in js if j.get("placar")]
+    resto = [j for j in js if not j.get("placar")]
+    dia = f"{paginas.SEMANA[hoje.weekday()]}, {hoje.day} de {paginas.MESES[hoje.month - 1]}"
+    h = f'<h2 class="dh"><span class="dnv"><span>{e(dia)}</span></span><small>{plural(len(js))}</small></h2>'
+    if resto:
+        h += f'<section class="sec"><h3>Jogos de hoje<small>{plural(len(resto))}</small></h3>{slots(resto)}</section>'
+    if fim:
+        h += f'<section class="sec done"><h3>Encerrados hoje<small>{plural(len(fim))}</small></h3>{slots(fim, "done")}</section>'
+    return h
+
+
 def gerar_site(dados):
     pub = (dados.get("anuncios") or {}).get("adsense_client", "").replace("ca-pub-", "pub-")
     ads = RAIZ / "site" / "ads.txt"
@@ -494,6 +570,7 @@ def gerar_site(dados):
     # a página inicial não usa os lances (gols e expulsões): ficam só nas páginas dos jogos
     leve = {**dados, "jogos": [{k: v for k, v in j.items() if k != "lances"} for j in dados["jogos"]]}
     bloco = json.dumps(leve, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    tpl = tpl.replace('<div id="list"></div>', f'<div id="list">{lista_estatica(dados, EXTRAS)}</div>', 1)
     (RAIZ / "site" / "index.html").write_text(tpl.replace("__DADOS__", bloco), encoding="utf-8")
 
 
