@@ -1,0 +1,30 @@
+# Posta no Instagram o story e o post do feed com os jogos de hoje, na hora (teste ou repostagem manual).
+# O robô de 6 passos já faz isso sozinho uma vez por dia, depois de publicar o site.
+name: Instagram agora
+on:
+  workflow_dispatch:
+concurrency:
+  group: instagram
+jobs:
+  postar:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q pillow requests
+      - name: Postar no Instagram
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python robo/social.py --instagram
+      - name: Guardar o que já foi postado
+        run: |
+          git config user.name "robo-agenda"
+          git config user.email "robo-agenda@users.noreply.github.com"
+          git add dados/social.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Redes sociais: Instagram do dia"
+          for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break; sleep 10; done
