@@ -553,6 +553,12 @@ def gerar_site(dados):
     elif ga:
         head += (f'\n<script async src="https://www.googletagmanager.com/gtag/js?id={ga}"></script>\n'
                  f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}gtag('js',new Date());gtag('config','{ga}');</script>")
+    cl = (dados.get("anuncios") or {}).get("clarity", "")
+    if re.fullmatch(r"[a-z0-9]{6,20}", cl or ""):  # Microsoft Clarity (mapa de cliques), id do projeto
+        head += ("\n<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};"
+                 "t=l.createElement(r);t.async=1;t.src='https://www.clarity.ms/tag/'+i;"
+                 "y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})"
+                 f"(window,document,'clarity','script','{cl}');</script>")
     tpl = tpl.replace("__ADSENSE_HEAD__", head)
     import paginas
     pin = re.search(r'<svg aria-hidden="true" class="pin".*?</svg>', tpl, re.S)
