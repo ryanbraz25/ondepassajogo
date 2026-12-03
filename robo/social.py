@@ -32,7 +32,7 @@ MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "a
          "novembro", "dezembro"]
 GRATIS = {"TV aberta", "YouTube", "App"}
 GRAPH = "https://graph.facebook.com/v21.0"
-IG_PORTFOLIO = "1447054060365665"  # portfólio "Onde Passa Jogo | Jogos de hoje na TV" na Meta
+IG_CONTA = "17841440671607420"  # @ondepassajogo.com.br (portfólio "Onde Passa Jogo | Jogos de hoje na TV")
 HASHTAGS = "#futebol #jogosdehoje #ondeassistir #brasileirao #futebolaovivo"
 
 
@@ -185,22 +185,8 @@ def _graph(metodo, caminho, token, **params):
 
 
 def ig_conta(token, estado):
-    """ID da conta do Instagram: IG_USER_ID, ou o que já foi descoberto, ou pergunta à Meta pelo portfólio."""
-    if os.environ.get("IG_USER_ID"):
-        return os.environ["IG_USER_ID"]
-    if estado.get("ig_user_id"):
-        return estado["ig_user_id"]
-    for borda in ("owned_instagram_accounts", "instagram_accounts"):
-        try:
-            contas = _graph("GET", f"{IG_PORTFOLIO}/{borda}", token, fields="id,username").get("data") or []
-        except RuntimeError as e:
-            print("[social] Instagram:", e)
-            continue
-        if contas:
-            estado["ig_user_id"] = contas[0]["id"]
-            print("[social] Instagram: conta", contas[0].get("username"), contas[0]["id"])
-            return contas[0]["id"]
-    return None
+    """ID da conta do Instagram (IG_USER_ID troca, se um dia mudar de conta)."""
+    return os.environ.get("IG_USER_ID") or IG_CONTA
 
 
 def no_ar(url, tentativas=6):
