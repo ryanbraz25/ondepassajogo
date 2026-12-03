@@ -36,6 +36,10 @@
   ],
   "lg": "bra.1",
   "local": "Arena da Baixada, Curitiba",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401841339": {
@@ -65,10 +69,20 @@
     "l": "f",
     "m": "34'",
     "n": "R. Lodi"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "74'",
+    "n": "Kanu"
    }
   ],
   "lg": "bra.1",
   "local": "Arena Fonte Nova, Salvador",
+  "placar": {
+   "casa": 2,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401841340": {
@@ -98,10 +112,32 @@
     "l": "c",
     "m": "60'",
     "n": "G. Rojas"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "68'",
+    "n": "Kaio Jorge"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "77'",
+    "n": "J. Carbonero"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "90+2'",
+    "n": "W. Ribeiro"
    }
   ],
   "lg": "bra.1",
   "local": "Estadio Mineirão, Belo Horizonte",
+  "placar": {
+   "casa": 3,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401841341": {
@@ -121,6 +157,10 @@
   "inicio": "2026-12-02T21:30:00-03:00",
   "lg": "bra.1",
   "local": "Estadio do Maracana, Rio de Janeiro",
+  "placar": {
+   "casa": 0,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401841342": {
@@ -160,6 +200,10 @@
   ],
   "lg": "bra.1",
   "local": "Estádio São Januário, Rio de Janeiro",
+  "placar": {
+   "casa": 3,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401841343": {
@@ -177,8 +221,26 @@
   "fase": "2026-brasileiro-serie-a",
   "fora": "Coritiba",
   "inicio": "2026-12-02T21:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "83'",
+    "n": "Breno"
+   },
+   {
+    "k": "p",
+    "l": "c",
+    "m": "90+5'",
+    "n": "A. Pereira"
+   }
+  ],
   "lg": "bra.1",
   "local": "Allianz Parque, Sao Paulo",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401841344": {
@@ -200,12 +262,28 @@
    {
     "k": "g",
     "l": "c",
-    "m": "57'",
+    "m": "56'",
     "n": "J. Capixaba"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "67'",
+    "n": "L. Barbosa"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "90+5'",
+    "n": "Hércules"
    }
   ],
   "lg": "bra.1",
   "local": "Estádio Municipal Cicero de Souza Marques, Bragança Paulista",
+  "placar": {
+   "casa": 2,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401841345": {
@@ -223,8 +301,32 @@
   "fase": "2026-brasileiro-serie-a",
   "fora": "Corinthians",
   "inicio": "2026-12-02T21:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "68'",
+    "n": "M. Bidu"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "73'",
+    "n": "Y. Alberto"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "90+1'",
+    "n": "Kaio"
+   }
+  ],
   "lg": "bra.1",
   "local": "Mangueirão, Belém",
+  "placar": {
+   "casa": 0,
+   "fora": 3
+  },
   "status": "a_confirmar"
  },
  "espn:401841346": {
@@ -260,10 +362,20 @@
     "l": "c",
     "m": "27'",
     "n": "Everton"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "90+1'",
+    "n": "B. Rollheiser"
    }
   ],
   "lg": "bra.1",
   "local": "Estádio Vila Belmiro (Urbano Caldeira), Santos",
+  "placar": {
+   "casa": 4,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401841347": {
@@ -281,8 +393,20 @@
   "fase": "2026-brasileiro-serie-a",
   "fora": "Mirassol",
   "inicio": "2026-12-02T21:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "68'",
+    "n": "G. Martins"
+   }
+  ],
   "lg": "bra.1",
   "local": "Arena do Grêmio, Porto Alegre",
+  "placar": {
+   "casa": 1,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401874761": {
@@ -6460,6 +6584,20 @@
   "fase": "apertura---semifinals",
   "fora": "Cruz Azul",
   "inicio": "2026-12-02T23:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "9'",
+    "n": "Paulinho"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "45'",
+    "n": "N. Castro"
+   }
+  ],
   "lg": "mex.1",
   "local": "Estadio Nemesio Díez Riega, Toluca",
   "status": "a_confirmar"
@@ -6581,6 +6719,10 @@
   ],
   "lg": "usa.1",
   "local": "Gillette Stadium, Foxborough, Massachusetts",
+  "placar": {
+   "casa": 2,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401933735": {
@@ -6600,6 +6742,14 @@
   "fase": "western-conference-playoffs---round-one",
   "fora": "LAFC",
   "inicio": "2026-12-02T22:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "57'",
+    "n": "A. Matan"
+   }
+  ],
   "lg": "usa.1",
   "local": "Energizer Park, St. Louis, Missouri",
   "status": "a_confirmar"

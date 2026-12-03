@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-02T23:03:48-03:00",
+ "atualizado": "2026-12-02T23:57:03-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -2021,6 +2021,10 @@
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 2,
+    "fora": 1
+   },
    "pg": "/jogo/new-england-revolution-x-philadelphia-union-02-12-2026/"
   },
   {
@@ -2058,6 +2062,10 @@
      "k": "v"
     }
    ],
+   "placar": {
+    "casa": 1,
+    "fora": 1
+   },
    "rodada": "38ª rodada",
    "nota": "Record na TV aberta, CazéTV grátis no YouTube e Premiere",
    "links": {
@@ -2091,8 +2099,18 @@
      "m": "34'",
      "n": "R. Lodi",
      "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "74'",
+     "n": "Kanu",
+     "k": "g"
     }
    ],
+   "placar": {
+    "casa": 2,
+    "fora": 1
+   },
    "rodada": "38ª rodada",
    "nota": "Globo para BA e MG",
    "reg": {
@@ -2129,8 +2147,30 @@
      "m": "60'",
      "n": "G. Rojas",
      "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "68'",
+     "n": "Kaio Jorge",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "77'",
+     "n": "J. Carbonero",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "90+2'",
+     "n": "W. Ribeiro",
+     "k": "g"
     }
    ],
+   "placar": {
+    "casa": 3,
+    "fora": 2
+   },
    "rodada": "38ª rodada",
    "nota": "Internacional luta contra o rebaixamento",
    "pg": "/jogo/cruzeiro-x-internacional-02-12-2026/"
@@ -2148,6 +2188,10 @@
    "eid": "401841341",
    "lg": "bra.1",
    "ed": "20261202",
+   "placar": {
+    "casa": 0,
+    "fora": 0
+   },
    "rodada": "38ª rodada",
    "nota": "Flamengo campeão recebe a taça",
    "pg": "/jogo/flamengo-x-chapecoense-02-12-2026/"
@@ -2166,6 +2210,18 @@
    "eid": "401841347",
    "lg": "bra.1",
    "ed": "20261202",
+   "lances": [
+    {
+     "l": "c",
+     "m": "68'",
+     "n": "G. Martins",
+     "k": "g"
+    }
+   ],
+   "placar": {
+    "casa": 1,
+    "fora": 0
+   },
    "rodada": "38ª rodada",
    "nota": "Grêmio e Mirassol lutam contra o rebaixamento; Globo para o RS",
    "reg": {
@@ -2188,6 +2244,24 @@
    "eid": "401841343",
    "lg": "bra.1",
    "ed": "20261202",
+   "lances": [
+    {
+     "l": "f",
+     "m": "83'",
+     "n": "Breno",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "90+5'",
+     "n": "A. Pereira",
+     "k": "p"
+    }
+   ],
+   "placar": {
+    "casa": 1,
+    "fora": 1
+   },
    "rodada": "38ª rodada",
    "pg": "/jogo/palmeiras-x-coritiba-02-12-2026/"
   },
@@ -2207,11 +2281,27 @@
    "lances": [
     {
      "l": "c",
-     "m": "57'",
+     "m": "56'",
      "n": "J. Capixaba",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "67'",
+     "n": "L. Barbosa",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "90+5'",
+     "n": "Hércules",
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 2,
+    "fora": 1
+   },
    "rodada": "38ª rodada",
    "pg": "/jogo/red-bull-bragantino-x-fluminense-02-12-2026/"
   },
@@ -2229,6 +2319,30 @@
    "eid": "401841345",
    "lg": "bra.1",
    "ed": "20261202",
+   "lances": [
+    {
+     "l": "f",
+     "m": "68'",
+     "n": "M. Bidu",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "73'",
+     "n": "Y. Alberto",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "90+1'",
+     "n": "Kaio",
+     "k": "g"
+    }
+   ],
+   "placar": {
+    "casa": 0,
+    "fora": 3
+   },
    "rodada": "38ª rodada",
    "nota": "Globo para PA, SP e PR",
    "reg": {
@@ -2273,8 +2387,18 @@
      "m": "27'",
      "n": "Everton",
      "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "90+1'",
+     "n": "B. Rollheiser",
+     "k": "g"
     }
    ],
+   "placar": {
+    "casa": 4,
+    "fora": 0
+   },
    "rodada": "38ª rodada",
    "nota": "Botafogo luta contra o rebaixamento; Globo para a maior parte do país (em SP, só na região de Santos) e ge tv grátis no YouTube",
    "links": {
@@ -2340,6 +2464,10 @@
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 3,
+    "fora": 0
+   },
    "rodada": "38ª rodada",
    "pg": "/jogo/vasco-x-vitoria-02-12-2026/"
   },
@@ -2356,6 +2484,14 @@
    "eid": "401933735",
    "lg": "usa.1",
    "ed": "20261202",
+   "lances": [
+    {
+     "l": "c",
+     "m": "57'",
+     "n": "A. Matan",
+     "k": "g"
+    }
+   ],
    "pg": "/jogo/st-louis-city-sc-x-lafc-02-12-2026/"
   },
   {
@@ -2371,6 +2507,20 @@
    "eid": "401931984",
    "lg": "mex.1",
    "ed": "20261202",
+   "lances": [
+    {
+     "l": "c",
+     "m": "9'",
+     "n": "Paulinho",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "45'",
+     "n": "N. Castro",
+     "k": "g"
+    }
+   ],
    "rodada": "Semifinal - ida",
    "nota": "SportyNet na TV paga e no YouTube",
    "links": {
@@ -2399,11 +2549,14 @@
    "casa": "Al Shabab",
    "fora": "Al Ettifaq",
    "local": "Al-Shabab Club Stadium, King Fahd International Stadium",
-   "canais": [],
+   "canais": [
+    "goat"
+   ],
    "status": "a_confirmar",
    "eid": "401900440",
    "lg": "ksa.1",
    "ed": "20261203",
+   "rodada": "14ª rodada",
    "pg": "/jogo/al-shabab-x-al-ettifaq-03-12-2026/"
   },
   {
@@ -2417,7 +2570,25 @@
    "eid": "401900864",
    "lg": "ksa.1",
    "ed": "20261203",
+   "rodada": "14ª rodada",
    "pg": "/jogo/al-taawoun-x-abha-03-12-2026/"
+  },
+  {
+   "casa": "Brasil Sub-17",
+   "fora": "Marrocos Sub-17",
+   "canais": [
+    "sportv",
+    "cazetv"
+   ],
+   "status": "confirmado",
+   "inicio": "2026-12-03T12:00:00-03:00",
+   "comp": "amistoso",
+   "rodada": "Copa do Mundo Sub-17 - oitavas de final",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
+   "nota": "Seleção Sub-17 no mata-mata do Mundial; CazéTV grátis no YouTube",
+   "pg": "/jogo/brasil-sub-17-x-marrocos-sub-17-03-12-2026/"
   },
   {
    "inicio": "2026-12-03T14:30:00-03:00",
@@ -2425,11 +2596,17 @@
    "casa": "Al Hilal",
    "fora": "Al Diriyah",
    "local": "Kingdom Arena, King Fahd International Stadium",
-   "canais": [],
+   "canais": [
+    "band",
+    "xsports",
+    "goat"
+   ],
    "status": "a_confirmar",
    "eid": "401900867",
    "lg": "ksa.1",
    "ed": "20261203",
+   "rodada": "14ª rodada",
+   "nota": "Band na TV aberta, Xsports e Canal GOAT",
    "pg": "/jogo/al-hilal-x-al-diriyah-03-12-2026/"
   },
   {
@@ -2439,6 +2616,7 @@
    "fora": "Sevilla",
    "local": "Campo Municipal de El Paso, El Paso",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "a_confirmar",
@@ -2457,7 +2635,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401936420",
    "lg": "esp.copa_del_rey",
    "ed": "20261203",
@@ -2473,7 +2651,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401936418",
    "lg": "esp.copa_del_rey",
    "ed": "20261203",
@@ -2489,7 +2667,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401936407",
    "lg": "esp.copa_del_rey",
    "ed": "20261203",
@@ -2509,6 +2687,11 @@
    "eid": "401912261",
    "lg": "ita.coppa_italia",
    "ed": "20261203",
+   "rodada": "Oitavas de final",
+   "nota": "SportyNet na TV paga e no YouTube",
+   "links": {
+    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
+   },
    "pg": "/jogo/juventus-x-sassuolo-03-12-2026/"
   },
   {
@@ -2518,13 +2701,15 @@
    "fora": "Valencia",
    "local": "Nuevo Estádio Municipal de La Victoria, Jaén",
    "canais": [
+    "espn",
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401936410",
    "lg": "esp.copa_del_rey",
    "ed": "20261203",
    "rodada": "2ª fase",
+   "nota": "ESPN 4 e Disney+",
    "pg": "/jogo/real-jaen-cf-x-valencia-03-12-2026/"
   },
   {
@@ -2536,7 +2721,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401936419",
    "lg": "esp.copa_del_rey",
    "ed": "20261203",
@@ -2550,6 +2735,7 @@
    "fora": "Fulham",
    "local": "Tottenham Hotspur Stadium, London",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "confirmado",
@@ -2584,6 +2770,7 @@
    "eid": "401900863",
    "lg": "ksa.1",
    "ed": "20261204",
+   "rodada": "14ª rodada",
    "pg": "/jogo/neom-sc-x-al-kholood-04-12-2026/"
   },
   {
@@ -2597,6 +2784,7 @@
    "eid": "401900866",
    "lg": "ksa.1",
    "ed": "20261204",
+   "rodada": "14ª rodada",
    "pg": "/jogo/al-khaleej-x-al-ittihad-04-12-2026/"
   },
   {
@@ -2605,11 +2793,14 @@
    "casa": "Al Ahli",
    "fora": "Al Faisaly",
    "local": "Prince Abdullah Al-Faisal Stadium, Jeddah",
-   "canais": [],
-   "status": "a_confirmar",
+   "canais": [
+    "sportv"
+   ],
+   "status": "confirmado",
    "eid": "401900869",
    "lg": "ksa.1",
    "ed": "20261204",
+   "rodada": "14ª rodada",
    "pg": "/jogo/al-ahli-x-al-faisaly-04-12-2026/"
   },
   {
@@ -2634,11 +2825,14 @@
    "casa": "Al Nassr",
    "fora": "Al Qadsiah",
    "local": "Al-Awwal Park, King Fahd International Stadium",
-   "canais": [],
-   "status": "a_confirmar",
+   "canais": [
+    "sportv"
+   ],
+   "status": "confirmado",
    "eid": "401900441",
    "lg": "ksa.1",
    "ed": "20261204",
+   "rodada": "14ª rodada",
    "pg": "/jogo/al-nassr-x-al-qadsiah-04-12-2026/"
   },
   {
@@ -2664,6 +2858,7 @@
    "fora": "SC Paderborn 07",
    "local": "Allianz Arena, München",
    "canais": [
+    "sportv",
     "onefootball"
    ],
    "status": "confirmado",
@@ -2679,7 +2874,9 @@
    "casa": "Wimborne Town",
    "fora": "Bradford City",
    "local": "The Wyatt Homes Stadium, Somerset",
-   "canais": [],
+   "canais": [
+    "disney"
+   ],
    "status": "a_confirmar",
    "eid": "401933793",
    "lg": "eng.fa",
@@ -2694,6 +2891,7 @@
    "fora": "Roma",
    "local": "Renato Dall'Ara, Bologna",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "confirmado",
@@ -2710,12 +2908,18 @@
    "fora": "Paris Saint-Germain",
    "local": "Stadium Municipal de Toulouse, Toulouse",
    "canais": [
-    "cazetv"
+    "cazetv",
+    "xsports"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401876378",
    "lg": "fra.1",
    "ed": "20261204",
+   "rodada": "13ª rodada",
+   "nota": "CazéTV grátis no YouTube e Xsports na TV aberta",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
    "pg": "/jogo/toulouse-x-paris-saint-germain-04-12-2026/"
   },
   {
@@ -2741,11 +2945,14 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401882786",
    "lg": "esp.1",
    "ed": "20261204",
    "rodada": "15ª rodada",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
    "pg": "/jogo/alaves-x-espanyol-04-12-2026/"
   },
   {
@@ -2755,6 +2962,7 @@
    "fora": "West Ham United",
    "local": "Bramall Lane, Sheffield",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "a_confirmar",
@@ -2784,10 +2992,16 @@
    "fora": "Brasil",
    "inicio": "2026-12-05T03:00:00-03:00",
    "comp": "amistoso",
-   "canais": [],
+   "canais": [
+    "sportv",
+    "getv"
+   ],
    "status": "a_confirmar",
    "rodada": "Amistoso da Seleção Feminina",
-   "nota": "Seleção feminina",
+   "nota": "Seleção feminina; 2º amistoso no Japão, em Okayama",
+   "links": {
+    "getv": "https://www.youtube.com/@getv"
+   },
    "pg": "/jogo/japao-x-brasil-05-12-2026/"
   },
   {
@@ -3351,11 +3565,14 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401882779",
    "lg": "esp.1",
    "ed": "20261205",
    "rodada": "15ª rodada",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
    "pg": "/jogo/rayo-vallecano-x-levante-05-12-2026/"
   },
   {
