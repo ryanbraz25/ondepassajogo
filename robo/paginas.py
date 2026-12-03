@@ -15,6 +15,7 @@ from html import escape
 from pathlib import Path
 
 import artilharia
+import custo as CUSTO
 import estatisticas
 import guia
 import og as OG
@@ -440,6 +441,7 @@ def menu_html(comps, com_tabela):
         + (f'<h3>Tabelas</h3><div class="mn-tb">{tabs}</div>' if tabs else "")
         + item("/tabelas/", "tab", "Todas as tabelas", ' class="mn-all"')
         + item("/onde-passa/", "tv", "Onde passa cada campeonato", ' class="mn-all"')
+        + item("/quanto-custa/", "tv", "Quanto custa ver seu time", ' class="mn-all"')
         + '<h3>Mais</h3><div class="mn-ls">'
         + item("/#meus-canais", "tv", "Meus canais e meu estado", ' data-prefs="canais"')
         + item("/#avisos", "aviso", "Avisos no celular", ' data-menu-avisos')
@@ -1044,6 +1046,7 @@ def gerar(dados, head_extra, favicon, pin, extras=None):
     # widget para outros sites (robo/widget.py): JSON por time/campeonato em site/w/ e a página /widget/
     w_times, w_comps = WG.gerar(cx, slug, nl)
     novas["/widget/"] = (WG.pagina(cx, pagina, w_times, w_comps), "")
+    novas.update(CUSTO.paginas(cx, (extras or {}).get("passados")))  # "Quanto custa assistir ao seu time"
     for cam, rot, dia in (("/jogos-de-hoje/", "hoje", cx.hoje), ("/jogos-de-amanha/", "amanhã", cx.hoje + timedelta(days=1))):
         js = [j for j in cx.jogos if j["_t"].date() == dia]
         novas[cam] = (pagina_dia(cx, cam, rot, dia, js), "")
@@ -1084,7 +1087,7 @@ def gerar(dados, head_extra, favicon, pin, extras=None):
         if cam in ("/jogos-de-hoje/", "/jogos-de-amanha/"):
             continue
         pri = "0.8" if cam.startswith("/jogo/") and info.get("dia", "") >= cx.hoje.isoformat() else (
-            "0.7" if cam.startswith(("/time/", "/campeonato/", "/tabelas/", "/onde-passa/", "/widget/")) else "0.4")
+            "0.7" if cam.startswith(("/time/", "/campeonato/", "/tabelas/", "/onde-passa/", "/widget/", "/quanto-custa/")) else "0.4")
         urls.append((cam, info["mod"], "daily", pri))
     urls.append(("/privacidade.html", "2026-11-25", "yearly", "0.1"))
     xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']

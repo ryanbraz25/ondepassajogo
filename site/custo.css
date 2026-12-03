@@ -1,0 +1,53 @@
+/* "Quanto custa assistir ao seu time" (robo/custo.py) */
+.qc-lead{font-size:18px}
+.qc-dest{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin:6px 0 10px}
+.qc-dest .qc-v{display:inline-block;font:800 clamp(42px,9vw,58px)/1 "Barlow Condensed",sans-serif;color:var(--pitch)}
+.qc-dest .qc-m{margin-left:8px;font-weight:700;color:var(--mute)}
+.qc-dest p{margin:8px 0 0}
+.qc-gr{font-size:18px}
+.qc-gr b{color:var(--free,#0a7a3c)}
+.qc-ex{color:var(--mute);font-size:15px}
+.qc-acoes{display:flex;align-items:center;flex-wrap:wrap;gap:6px 8px;font-size:15px;color:var(--mute);margin:12px 0 0}
+.qc-acoes span{color:var(--ink);font-weight:600;margin-right:4px}
+.qc-ls{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.qc-ls li{border-bottom:1px solid var(--line)}
+.qc-ls a{display:grid;grid-template-columns:76px 1fr auto;align-items:center;gap:4px 12px;padding:10px 4px;color:var(--ink);text-decoration:none}
+.qc-ls a:hover{background:var(--card)}
+.qc-d{display:flex;flex-direction:column;font:800 17px/1.1 "Barlow Condensed",sans-serif}
+.qc-d small{font:600 13px Barlow,sans-serif;color:var(--mute)}
+.qc-j{display:flex;flex-direction:column;min-width:0}
+.qc-j b{font-weight:700}
+.qc-j .x{color:var(--mute);font-weight:400}
+.qc-j small{color:var(--mute);font-size:14px}
+.qc-t{justify-self:end;font:700 12.5px/1.2 Barlow,sans-serif;padding:4px 10px;border-radius:999px;text-align:center;max-width:180px}
+.qc-t.g{background:color-mix(in srgb,var(--free,#0a7a3c) 15%,transparent);color:var(--free,#0a7a3c)}
+.qc-t.p{background:color-mix(in srgb,var(--gold,#ffd400) 30%,transparent);color:var(--ink)}
+.qc-t.r{background:color-mix(in srgb,var(--free,#0a7a3c) 8%,transparent);color:var(--mute)}
+.qc-t.s,.qc-t.n,.qc-t.i{background:var(--card);color:var(--mute);border:1px solid var(--line)}
+.qc-busca{display:flex;flex-direction:column;gap:6px;font-weight:700;margin:18px 0 10px}
+.qc-busca input{font:500 17px Barlow,sans-serif;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);width:100%}
+.qc-times{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:6px;max-height:360px;overflow:auto;border:1px solid var(--line);border-radius:12px;padding:8px}
+.qc-times a{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:8px;color:var(--ink);text-decoration:none;font-weight:600}
+.qc-times a:hover{background:var(--card)}
+.qc-times .cr,.qc-tab .cr{width:22px;height:22px}
+.qc-times .cr.ini,.qc-tab .cr.ini{font-size:10px}
+.qc-vazio{color:var(--mute)}
+.qc-duo{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 12px}
+.qc-duo div{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.qc-duo small{color:var(--mute);font-weight:600}
+.qc-duo b{font:800 24px/1.1 "Barlow Condensed",sans-serif}
+.qc-duo span{font-weight:700;color:var(--pitch)}
+.qc-tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.qc-tab{width:100%;border-collapse:collapse;font-size:15px}
+.qc-tab th,.qc-tab td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.qc-tab thead th{font-size:13px;color:var(--mute)}
+.qc-tab tbody th a{display:inline-flex;align-items:center;gap:8px;color:var(--ink);font-weight:700;text-decoration:none}
+.qc-tab tbody th a:hover{text-decoration:underline}
+.qc-tab .qc-n{white-space:nowrap;font-weight:700}
+@media(max-width:560px){
+ .qc-ls a{grid-template-columns:58px 1fr;grid-template-areas:"d j" ". t"}
+ .qc-d{grid-area:d}.qc-j{grid-area:j}.qc-t{grid-area:t;justify-self:start}
+ .qc-duo{grid-template-columns:1fr}
+ .qc-tab{font-size:14px}
+ .qc-rk td:nth-child(3){display:none}.qc-rk thead th:nth-child(3){display:none}
+}

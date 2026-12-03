@@ -1120,5 +1120,146 @@
  "afiliados": {
   "comentario": "Etiqueta do Amazon Associados (é pública: aparece no link). O robô põe no link do Prime Video e marca o link como patrocinado.",
   "amazon": "ondepassajogo-20"
+ },
+ "precos": {
+  "comentario": "Preços de referência (mensal, sem fidelidade) dos planos mais baratos que dão acesso a cada canal. Usados na página /quanto-custa/ (robo/custo.py). 'cobre' = canais (ids de 'canais') que o plano libera. valor null = preço não confirmado (não entra na soma). Conferir de novo quando um serviço anunciar reajuste.",
+  "produtos": {
+   "globoplay": {
+    "nome": "Globoplay Com Anúncios",
+    "valor": 29.9,
+    "plano": "Com Anúncios, mensal: inclui o sportv e mais de 20 canais ao vivo",
+    "cobre": [
+     "sportv",
+     "globoplay"
+    ],
+    "link": "globoplay",
+    "fonte": [
+     "https://www.mundoconectado.com.br/streaming/globoplay-novos-planos-sportv-plano-entrada-precos-com-anuncios-premium-premiere-outubro-2026/",
+     "https://www.oficinadanet.com.br/globoplay/73627-globoplay-muda-planos-inclui-sportv-assinatura-com-anuncios"
+    ],
+    "conferido": "2026-12-03"
+   },
+   "globoplay_premiere": {
+    "nome": "Globoplay Premium + Premiere",
+    "valor": 78.9,
+    "plano": "Premium + Premiere, mensal: sportv, canais ao vivo e Premiere",
+    "cobre": [
+     "sportv",
+     "globoplay",
+     "premiere"
+    ],
+    "link": "premiere",
+    "fonte": [
+     "https://www.mundoconectado.com.br/streaming/globoplay-novos-planos-sportv-plano-entrada-precos-com-anuncios-premium-premiere-outubro-2026/"
+    ],
+    "conferido": "2026-12-03"
+   },
+   "prime_premiere": {
+    "nome": "Combo Prime + Premiere",
+    "valor": 63.9,
+    "plano": "Combo mensal: Amazon Prime (Prime Video) + Premiere",
+    "cobre": [
+     "prime",
+     "premiere"
+    ],
+    "link": "prime",
+    "fonte": [
+     "https://olhardigital.com.br/2026/07/16/cinema-e-streaming/torcedores-ganham-nova-opcao-para-assistir-todos-os-jogos-do-brasileirao/"
+    ],
+    "conferido": "2026-12-03"
+   },
+   "prime": {
+    "nome": "Amazon Prime",
+    "valor": 19.9,
+    "plano": "Amazon Prime mensal (inclui o Prime Video)",
+    "cobre": [
+     "prime"
+    ],
+    "link": "prime",
+    "fonte": [
+     "https://www.buskando.com.br/blog/quanto-custa-amazon-prime-2026",
+     "https://fastcompanybrasil.com/money/quanto-custa-a-assinatura-do-amazon-prime-em-2025-veja-valores/"
+    ],
+    "conferido": "2026-12-03"
+   },
+   "disney": {
+    "nome": "Disney+ Premium",
+    "valor": 69.9,
+    "plano": "Premium, mensal: o plano com todos os canais ESPN (o Padrão com anúncios tem só parte da ESPN)",
+    "cobre": [
+     "disney",
+     "espn"
+    ],
+    "link": "disney",
+    "fonte": [
+     "https://www.minhaoperadora.com.br/2026/06/disney-reajusta-precos-de-assinaturas-no-brasil.html",
+     "https://acritica.net/entretenimento/disney-reajusta-precos-no-brasil-e-cobra-ate-r-6990-no-plano-premium/"
+    ],
+    "conferido": "2026-12-03"
+   },
+   "hbomax": {
+    "nome": "HBO Max Básico com Anúncios",
+    "valor": 29.9,
+    "plano": "Básico com Anúncios, mensal: todos os planos têm o esporte da TNT Sports (Champions League)",
+    "cobre": [
+     "hbomax",
+     "tnt"
+    ],
+    "link": "hbomax",
+    "fonte": [
+     "https://help.hbomax.com/br-pt/Answer/Detail/000002547",
+     "https://olhardigital.com.br/2025/08/09/dicas-e-tutoriais/veja-como-assinar-o-hbo-max-e-assistir-a-jogos-de-futebol-online/"
+    ],
+    "conferido": "2026-12-03"
+   },
+   "paramount": {
+    "nome": "Paramount+ Padrão",
+    "valor": 35.0,
+    "plano": "Padrão, mensal (Libertadores e Sul-Americana)",
+    "cobre": [
+     "paramount"
+    ],
+    "link": "paramount",
+    "fonte": [
+     "https://macmagazine.com.br/post/2026/02/12/planos-do-paramount-ficam-ate-29-mais-caros-no-brasil/"
+    ],
+    "conferido": "2026-12-03"
+   },
+   "appletv": {
+    "nome": "Apple TV",
+    "valor": 34.9,
+    "plano": "Assinatura mensal: todos os jogos da MLS sem custo extra",
+    "cobre": [
+     "appletv"
+    ],
+    "link": "appletv",
+    "fonte": [
+     "https://www.apple.com/br/shop/tv"
+    ],
+    "conferido": "2026-12-03"
+   },
+   "onefootball": {
+    "nome": "OneFootball",
+    "valor": null,
+    "plano": "preço não confirmado",
+    "cobre": [
+     "onefootball"
+    ],
+    "link": "onefootball",
+    "fonte": [],
+    "conferido": "2026-12-03"
+   },
+   "dazn": {
+    "nome": "DAZN",
+    "valor": null,
+    "plano": "preço não confirmado",
+    "cobre": [
+     "dazn"
+    ],
+    "link": "dazn",
+    "fonte": [],
+    "conferido": "2026-12-03"
+   }
+  }
  }
 }
