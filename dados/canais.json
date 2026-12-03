@@ -1,6 +1,6 @@
 {
  "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
- "atualizado": "2026-12-02T11:46:00-03:00",
+ "atualizado": "2026-12-02T23:55:00-03:00",
  "jogos": [
   {
    "data": "2026-12-01",
@@ -625,22 +625,32 @@
    "data": "2026-12-03",
    "casa": "Al Hilal",
    "fora": "Al Diriyah",
-   "canais": [],
-   "status": "a_confirmar"
+   "canais": [
+    "band",
+    "xsports",
+    "goat"
+   ],
+   "status": "a_confirmar",
+   "rodada": "14ª rodada",
+   "nota": "Band na TV aberta, Xsports e Canal GOAT"
   },
   {
    "data": "2026-12-03",
    "casa": "Al Shabab",
    "fora": "Al Ettifaq",
-   "canais": [],
-   "status": "a_confirmar"
+   "canais": [
+    "goat"
+   ],
+   "status": "a_confirmar",
+   "rodada": "14ª rodada"
   },
   {
    "data": "2026-12-03",
    "casa": "Al Taawoun",
    "fora": "Abha",
    "canais": [],
-   "status": "a_confirmar"
+   "status": "a_confirmar",
+   "rodada": "14ª rodada"
   },
   {
    "data": "2026-12-03",
@@ -649,7 +659,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "rodada": "2ª fase"
   },
   {
@@ -657,6 +667,7 @@
    "casa": "Atlético Paso",
    "fora": "Sevilla",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "a_confirmar",
@@ -669,7 +680,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "rodada": "2ª fase"
   },
   {
@@ -679,17 +690,24 @@
    "canais": [
     "sportynet"
    ],
-   "status": "confirmado"
+   "status": "confirmado",
+   "links": {
+    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
+   },
+   "nota": "SportyNet na TV paga e no YouTube",
+   "rodada": "Oitavas de final"
   },
   {
    "data": "2026-12-03",
    "casa": "Real Jaen CF",
    "fora": "Valencia",
    "canais": [
+    "espn",
     "disney"
    ],
-   "status": "a_confirmar",
-   "rodada": "2ª fase"
+   "status": "confirmado",
+   "rodada": "2ª fase",
+   "nota": "ESPN 4 e Disney+"
   },
   {
    "data": "2026-12-03",
@@ -698,7 +716,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "rodada": "2ª fase"
   },
   {
@@ -708,7 +726,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "rodada": "2ª fase"
   },
   {
@@ -725,31 +743,56 @@
    "casa": "Tottenham",
    "fora": "Fulham",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "confirmado",
    "rodada": "13ª rodada"
   },
   {
+   "data": "2026-12-03",
+   "casa": "Brasil Sub-17",
+   "fora": "Marrocos Sub-17",
+   "canais": [
+    "sportv",
+    "cazetv"
+   ],
+   "status": "confirmado",
+   "inicio": "2026-12-03T12:00:00-03:00",
+   "comp": "amistoso",
+   "rodada": "Copa do Mundo Sub-17 - oitavas de final",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
+   "nota": "Seleção Sub-17 no mata-mata do Mundial; CazéTV grátis no YouTube"
+  },
+  {
    "data": "2026-12-04",
    "casa": "Al Ahli",
    "fora": "Al Faisaly",
-   "canais": [],
-   "status": "a_confirmar"
+   "canais": [
+    "sportv"
+   ],
+   "status": "confirmado",
+   "rodada": "14ª rodada"
   },
   {
    "data": "2026-12-04",
    "casa": "Al Khaleej",
    "fora": "Al Ittihad",
    "canais": [],
-   "status": "a_confirmar"
+   "status": "a_confirmar",
+   "rodada": "14ª rodada"
   },
   {
    "data": "2026-12-04",
    "casa": "Al Nassr",
    "fora": "Al Qadsiah",
-   "canais": [],
-   "status": "a_confirmar"
+   "canais": [
+    "sportv"
+   ],
+   "status": "confirmado",
+   "rodada": "14ª rodada"
   },
   {
    "data": "2026-12-04",
@@ -758,14 +801,18 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar",
-   "rodada": "15ª rodada"
+   "status": "confirmado",
+   "rodada": "15ª rodada",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   }
   },
   {
    "data": "2026-12-04",
    "casa": "Bayern de Munique",
    "fora": "SC Paderborn 07",
    "canais": [
+    "sportv",
     "onefootball"
    ],
    "status": "confirmado",
@@ -776,6 +823,7 @@
    "casa": "Bologna",
    "fora": "Roma",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "confirmado",
@@ -804,13 +852,15 @@
    "casa": "Neom SC",
    "fora": "Al Kholood",
    "canais": [],
-   "status": "a_confirmar"
+   "status": "a_confirmar",
+   "rodada": "14ª rodada"
   },
   {
    "data": "2026-12-04",
    "casa": "Sheffield United",
    "fora": "West Ham United",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "a_confirmar"
@@ -840,15 +890,23 @@
    "casa": "Toulouse",
    "fora": "Paris Saint-Germain",
    "canais": [
-    "cazetv"
+    "cazetv",
+    "xsports"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
+   "rodada": "13ª rodada",
+   "nota": "CazéTV grátis no YouTube e Xsports na TV aberta"
   },
   {
    "data": "2026-12-04",
    "casa": "Wimborne Town",
    "fora": "Bradford City",
-   "canais": [],
+   "canais": [
+    "disney"
+   ],
    "status": "a_confirmar",
    "rodada": "2ª fase"
   },
@@ -1292,8 +1350,11 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar",
-   "rodada": "15ª rodada"
+   "status": "confirmado",
+   "rodada": "15ª rodada",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   }
   },
   {
    "data": "2026-12-05",
@@ -1434,10 +1495,16 @@
    "fora": "Brasil",
    "inicio": "2026-12-05T03:00:00-03:00",
    "comp": "amistoso",
-   "canais": [],
+   "canais": [
+    "sportv",
+    "getv"
+   ],
    "status": "a_confirmar",
    "rodada": "Amistoso da Seleção Feminina",
-   "nota": "Seleção feminina"
+   "nota": "Seleção feminina; 2º amistoso no Japão, em Okayama",
+   "links": {
+    "getv": "https://www.youtube.com/@getv"
+   }
   },
   {
    "data": "2026-12-06",
