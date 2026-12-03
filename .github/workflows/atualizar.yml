@@ -75,6 +75,8 @@ jobs:
       - name: Pegar a versão mais nova do repositório
         if: matrix.passo > 0
         run: git pull -q --rebase origin main
+      - name: Instalar o Pillow (imagens de compartilhamento dos jogos)
+        run: pip install -q pillow
       - name: Rodar o robô
         env:
           THESPORTSDB_KEY: ${{ secrets.THESPORTSDB_KEY }}

@@ -17,6 +17,7 @@ from pathlib import Path
 import artilharia
 import estatisticas
 import guia
+import og as OG
 
 RAIZ = Path(__file__).resolve().parent.parent
 SITE = RAIZ / "site"
@@ -24,6 +25,7 @@ URL = "https://ondepassajogo.com.br"
 BRT = timezone(timedelta(hours=-3))
 ESTADO = RAIZ / "dados" / "paginas.json"
 INDEXNOW_KEY = "6f2c0d8b4a9e47c1b3d5e8f0a7c6b2d9"
+OG_PADRAO = URL + "/og-padrao.png"  # imagem de compartilhamento do site (1200x630)
 GUARDAR_DIAS = 60
 GRATIS = {"TV aberta", "YouTube"}
 SEMANA = ["segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "sexta-feira", "sábado", "domingo"]
@@ -97,6 +99,7 @@ class Ctx:
         self.art = ex.get("artilharia") or {}      # artilheiros por campeonato (robo/artilharia.py)
         self.guia = ex.get("guia") or {}           # texto conferido de onde passa cada campeonato
         self.agendas = (set(), set())  # times e campeonatos com arquivo .ics (calendario.gerar)
+        self.og = set()  # jogos com imagem de compartilhamento própria (og.gerar)
         self.d = dados
         self.head_extra = head_extra
         self.favicon = favicon
@@ -144,8 +147,11 @@ class Ctx:
 
 
 # ---------------------------------------------------------------- moldura comum
-def pagina(cx, caminho, titulo, descricao, corpo, jsonld=None, migalhas=None, noindex=False, largo=False):
+def pagina(cx, caminho, titulo, descricao, corpo, jsonld=None, migalhas=None, noindex=False, largo=False,
+           imagem=None, imagem_alt=None):
     url = URL + caminho
+    imagem = imagem or OG_PADRAO
+    imagem_alt = imagem_alt or "Onde Passa Jogo: jogos de hoje, horário e onde passa"
     ld = ""
     blocos = list(jsonld or [])
     if migalhas:
@@ -171,7 +177,11 @@ def pagina(cx, caminho, titulo, descricao, corpo, jsonld=None, migalhas=None, no
 <meta property="og:title" content="{e(titulo)}">
 <meta property="og:description" content="{e(descricao)}">
 <meta property="og:url" content="{e(url)}">
-<meta property="og:image" content="{URL}/icone-512.png">
+<meta property="og:image" content="{e(imagem)}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{e(imagem_alt)}">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:locale" content="pt_BR">
 <meta name="theme-color" content="#0a6d35">
 <link rel="manifest" href="/manifest.webmanifest">
@@ -736,7 +746,10 @@ def pagina_jogo(cx, j):
 <p class="mais"><a href="/jogos-de-hoje/">Ver todos os jogos de hoje</a> · <a href="/campeonato/{slug(j['comp'])}/">Jogos {e(do_(comp))}</a></p>
 </article>"""
     mig = [("Início", "/"), (comp, f"/campeonato/{slug(j['comp'])}/"), (f"{casa} x {fora}", j["_pg"])]
-    return pagina(cx, j["_pg"], titulo, desc, corpo, [ld], mig)
+    sj = slug_jogo(j)
+    img = f"{URL}/og/{sj}.png" if sj in cx.og else None
+    return pagina(cx, j["_pg"], titulo, desc, corpo, [ld], mig, imagem=img,
+                  imagem_alt=f"{casa} x {fora}: horário e onde passa" if not encerrado else f"{casa} {placar['casa']} x {placar['fora']} {fora}")
 
 
 # ---------------------------------------------------------------- time, campeonato, hoje
@@ -972,6 +985,9 @@ def gerar(dados, head_extra, favicon, pin, extras=None):
     novas = {}
 
     cx.jogos = [j for j in cx.jogos if "A definir" not in (j["casa"], j["fora"])]
+    # imagens de compartilhamento: de ontem até daqui a 7 dias (o resto usa a imagem padrão)
+    ate = cx.hoje + timedelta(days=7)
+    cx.og = OG.gerar(cx, [j for j in cx.jogos if j["_t"].date() <= ate], slug_jogo)
     for j in cx.jogos:
         novas[j["_pg"]] = (pagina_jogo(cx, j), j["_t"].date().isoformat())
     # jogos dos dias anteriores (robo/passados.py): a página continua com o modelo atual (escalações, números)
