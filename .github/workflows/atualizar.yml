@@ -75,8 +75,8 @@ jobs:
       - name: Pegar a versão mais nova do repositório
         if: matrix.passo > 0
         run: git pull -q --rebase origin main
-      - name: Instalar o Pillow (imagens de compartilhamento dos jogos)
-        run: pip install -q pillow
+      - name: Instalar Pillow e requests (imagens dos jogos e posts nas redes)
+        run: pip install -q pillow requests
       - name: Rodar o robô
         env:
           THESPORTSDB_KEY: ${{ secrets.THESPORTSDB_KEY }}
@@ -94,6 +94,12 @@ jobs:
           else
             echo "Sem FIREBASE_SA: avisos desligados"
           fi
+      - name: Redes sociais (jogos de hoje no Telegram, uma vez por dia)
+        continue-on-error: true
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CANAL: ${{ secrets.TELEGRAM_CANAL }}
+        run: python robo/social.py
       - name: Salvar agenda no repositório
         run: |
           git config user.name "robo-agenda"
