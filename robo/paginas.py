@@ -18,6 +18,7 @@ import artilharia
 import estatisticas
 import guia
 import og as OG
+import widget as WG
 
 RAIZ = Path(__file__).resolve().parent.parent
 SITE = RAIZ / "site"
@@ -214,7 +215,7 @@ def pagina(cx, caminho, titulo, descricao, corpo, jsonld=None, migalhas=None, no
 {corpo}
 </main>
 <footer class="wrap rodape rod">
-<div class="rod1"><a class="rodlogo" href="/">ONDE PASSA <b>JOGO</b></a><nav class="rodnav" aria-label="Rodapé"><a href="/jogos-de-hoje/">Jogos de hoje</a><a href="/jogos-de-amanha/">Amanhã</a><a href="/tabelas/">Tabelas</a><a href="/onde-passa/">Onde passa</a><a href="/privacidade.html">Privacidade</a><a class="rodig" href="https://www.instagram.com/ondepassajogo.com.br/" target="_blank" rel="noopener" aria-label="Instagram do Onde Passa Jogo"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg></a></nav></div>
+<div class="rod1"><a class="rodlogo" href="/">ONDE PASSA <b>JOGO</b></a><nav class="rodnav" aria-label="Rodapé"><a href="/jogos-de-hoje/">Jogos de hoje</a><a href="/jogos-de-amanha/">Amanhã</a><a href="/tabelas/">Tabelas</a><a href="/onde-passa/">Onde passa</a><a href="/widget/">Widget para seu site</a><a href="/privacidade.html">Privacidade</a><a class="rodig" href="https://www.instagram.com/ondepassajogo.com.br/" target="_blank" rel="noopener" aria-label="Instagram do Onde Passa Jogo"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg></a></nav></div>
 <p class="rodpe">Horário de Brasília. Horários e canais podem mudar. Como Associado da Amazon, recebemos por compras qualificadas.</p>
 </footer>
 </body>
@@ -1040,6 +1041,9 @@ def gerar(dados, head_extra, favicon, pin, extras=None):
     if cx.tabs:
         novas["/tabelas/"] = (pagina_tabelas(cx), "")
     novas["/onde-passa/"] = (guia.pagina_guia(cx), "")
+    # widget para outros sites (robo/widget.py): JSON por time/campeonato em site/w/ e a página /widget/
+    w_times, w_comps = WG.gerar(cx, slug, nl)
+    novas["/widget/"] = (WG.pagina(cx, pagina, w_times, w_comps), "")
     for cam, rot, dia in (("/jogos-de-hoje/", "hoje", cx.hoje), ("/jogos-de-amanha/", "amanhã", cx.hoje + timedelta(days=1))):
         js = [j for j in cx.jogos if j["_t"].date() == dia]
         novas[cam] = (pagina_dia(cx, cam, rot, dia, js), "")
@@ -1080,7 +1084,7 @@ def gerar(dados, head_extra, favicon, pin, extras=None):
         if cam in ("/jogos-de-hoje/", "/jogos-de-amanha/"):
             continue
         pri = "0.8" if cam.startswith("/jogo/") and info.get("dia", "") >= cx.hoje.isoformat() else (
-            "0.7" if cam.startswith(("/time/", "/campeonato/", "/tabelas/", "/onde-passa/")) else "0.4")
+            "0.7" if cam.startswith(("/time/", "/campeonato/", "/tabelas/", "/onde-passa/", "/widget/")) else "0.4")
         urls.append((cam, info["mod"], "daily", pri))
     urls.append(("/privacidade.html", "2026-11-25", "yearly", "0.1"))
     xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
