@@ -55,8 +55,6 @@ a.canal:hover{border-color:var(--link)}
 .ls{font-size:14px;color:var(--mute)}
 .dest{font-size:18px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px}
 .mais{margin:28px 0}
-.rodape{font-size:14px;color:var(--mute);border-top:1px solid var(--line);margin-top:40px;padding-top:12px;padding-bottom:30px}
-.rodape a{color:var(--mute)}
 @media(max-width:520px){.todos{font-size:13px;padding:6px 11px}.marca{font-size:19px}.cr{width:46px;height:46px}.hr b{font-size:28px}.tm{font-size:17px}.lh{min-width:52px;font-size:18px}}
 .status{display:inline-flex;align-items:center;gap:8px;margin:14px 0 0;font:800 16px Barlow,sans-serif;border-radius:999px;padding:5px 14px}
 .status.live{background:#d7263d;color:#fff}
@@ -238,3 +236,19 @@ a.ver.gratis:hover{filter:brightness(1.08)}
  .jan{width:100vw;max-width:100vw;margin:auto 0 0;border-radius:18px 18px 0 0}
  .jbox{padding-bottom:max(16px,env(safe-area-inset-bottom))}
 }
+/* rodapé enxuto: marca e links numa linha; campeonatos e times recolhidos; uma linha de avisos */
+.rod{border-top:1px solid var(--line);color:var(--mute);font-size:14px;padding-block:22px 36px}
+.rod1{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px}
+.rodlogo{font:800 italic 20px/1 "Barlow Condensed",Barlow,sans-serif;letter-spacing:.2px;color:var(--ink);text-decoration:none}
+.rodlogo b{color:var(--pitch);font-weight:800}
+.rodnav{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px}
+.rodnav a{color:var(--mute);text-decoration:none;font-weight:600}
+.rodnav a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.rodig{display:inline-grid;place-items:center}
+.rodig svg{width:20px;height:20px}
+.rod details.seo{margin-top:14px;border:0;padding:0}
+.rod details.seo summary{cursor:pointer;font-weight:600;width:max-content}
+.rod details.seo p{margin:8px 0;line-height:1.7}
+.rod details.seo a{color:var(--mute)}
+.rodpe{margin:14px 0 0;font-size:12.5px;line-height:1.5;opacity:.85}
+@media(max-width:640px){.rod1{flex-direction:column;align-items:flex-start}.rodnav{gap:8px 16px}}

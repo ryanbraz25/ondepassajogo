@@ -433,7 +433,7 @@ def logos_ligas(cfg):
 
 
 def links_seo(dados):
-    """Links fixos no rodapé da página inicial (para o Google achar as páginas de jogo, time e campeonato)."""
+    """Campeonatos e times no rodapé da página inicial, recolhidos (o Google lê os links mesmo fechados)."""
     import paginas
     from html import escape
     pop = dados.get("popularidade", {}).get("times", {})
@@ -444,18 +444,11 @@ def links_seo(dados):
                 times[t] = pop.get(" ".join(paginas.slug(t).split("-")), 0)
     top = sorted(times, key=lambda t: -times[t])[:40]
     comps = [k for k in dados["competicoes"] if any(j["comp"] == k for j in dados["jogos"])]
-    hoje = datetime.now(BRT).date().isoformat()
-    jh = sorted([j for j in dados["jogos"] if j["inicio"][:10] == hoje],
-                key=lambda j: -(pop.get(" ".join(paginas.slug(j["casa"]).split("-")), 0) + pop.get(" ".join(paginas.slug(j["fora"]).split("-")), 0)))[:12]
     a = lambda href, txt: f'<a href="{escape(href)}">{escape(txt)}</a>'
-    out = ['<nav class="seo" aria-label="Mais páginas">',
-           '<p><b>Agenda:</b> ' + a("/jogos-de-hoje/", "Jogos de hoje") + " · " + a("/jogos-de-amanha/", "Jogos de amanhã")
-           + " · " + a("/onde-passa/", "Onde passa cada campeonato") + "</p>"]
-    if jh:
-        out.append("<p><b>Hoje:</b> " + " · ".join(a(j["pg"], f"{j['casa']} x {j['fora']}") for j in jh) + "</p>")
+    out = ['<details class="seo"><summary>Campeonatos e times</summary>']
     out.append("<p><b>Campeonatos:</b> " + " · ".join(a(f"/campeonato/{paginas.slug(k)}/", dados["competicoes"][k]["nome"]) for k in comps) + "</p>")
     out.append("<p><b>Times:</b> " + " · ".join(a(f"/time/{paginas.slug(t)}/", paginas.nl(t)) for t in top) + "</p>")
-    out.append("</nav>")
+    out.append("</details>")
     return "\n".join(out)
 
 
