@@ -36,7 +36,10 @@ html.pz-aberto{overflow:hidden}
 .lnk{background:none;border:0;padding:0;color:var(--pz-acc);font:inherit;font-weight:700;text-decoration:underline;cursor:pointer}
 
 /* página inicial: canal regional, canal que a pessoa tem, "você assiste", sem transmissão */
-.ch .rg{display:block;font-weight:600;font-size:12px;color:var(--mute)}
+.ch .rg{display:block;font-weight:600;font-size:12px;color:var(--mute);white-space:normal;max-width:220px;line-height:1.25}
+.ch:has(.rg){max-width:100%}
+/* celular: o chip vira uma linha só; a região desce para baixo do nome em vez de espremer */
+@media(max-width:959px){.ch:has(.rg){flex-wrap:wrap;row-gap:1px}.ch .rg{flex-basis:100%;max-width:none}}
 .ch .rg.ok{color:var(--pz-acc)}
 .ch .rg.fora{color:var(--pz-red)}
 .ch.pz-fora{opacity:.55;border-style:dashed}

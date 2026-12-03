@@ -25,6 +25,13 @@
 
   const ufsTxt = l => l.length > 1 ? l.slice(0, -1).join(', ') + ' e ' + l[l.length - 1] : (l[0] || '');
   const nomeUf = s => (UFS.find(x => x[0] === s) || [s, s])[1];
+  // até 13 estados: "só em BA e MG"; mais que isso: "todo o Brasil, menos RS e SP" (mesma regra do robo/paginas.py)
+  const regiaoTxt = l => {
+    if (l.length < 14) return 'só em ' + ufsTxt(l.slice().sort());
+    const fora = UFS.map(x => x[0]).filter(u => !l.includes(u));
+    return fora.length ? 'todo o Brasil, menos ' + ufsTxt(fora) : 'todo o Brasil';
+  };
+  const cap = t => t.charAt(0).toUpperCase() + t.slice(1);
 
   // ---------------------------------------------------------------- regras (usadas também pela página inicial)
   /** O canal c do jogo g chega até a pessoa? (canal sem restrição de estado, ou estado não escolhido: sim) */
@@ -33,8 +40,8 @@
   function regiao(c, g) {
     const r = g && g.reg && g.reg[c];
     if (!r || !r.length) return null;
-    if (!uf) return { txt: ufsTxt(r), cls: '' };
-    return r.includes(uf) ? { txt: 'passa no seu estado', cls: 'ok' } : { txt: 'só em ' + ufsTxt(r), cls: 'fora' };
+    if (!uf) return { txt: regiaoTxt(r), cls: '' };
+    return r.includes(uf) ? { txt: 'passa no seu estado', cls: 'ok' } : { txt: 'não passa em ' + uf, cls: 'fora' };
   }
   const temMeus = () => meus.size > 0;
   const meu = c => meus.has(c);
@@ -148,7 +155,7 @@
       const chega = !reg.length || !uf || reg.includes(uf);
       const rg = b.querySelector('.rg');
       if (rg && reg.length) {
-        rg.textContent = !uf ? 'Só em ' + ufsTxt(reg) : chega ? 'Passa no seu estado' : `Não passa em ${uf} (só em ${ufsTxt(reg)})`;
+        rg.textContent = !uf ? cap(regiaoTxt(reg)) : chega ? 'Passa no seu estado' : `Não passa em ${uf}`;
         rg.className = 'rg' + (!uf ? '' : chega ? ' ok' : ' fora');
       }
       // canal grátis que não chega ao estado da pessoa perde o destaque verde e vai para o fim da lista
@@ -189,7 +196,7 @@
   if (location.hash === '#meus-canais') addEventListener('load', () => abrir('canais'));
 
   window.OPJP = {
-    uf: () => uf, nomeUf, ufsTxt, alcanca, regiao, temMeus, meu, assiste, compartilhar, abrir,
+    uf: () => uf, nomeUf, ufsTxt, regiaoTxt, alcanca, regiao, temMeus, meu, assiste, compartilhar, abrir,
     aoMudar: f => ouvintes.push(f)
   };
 })();

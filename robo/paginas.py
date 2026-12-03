@@ -133,7 +133,7 @@ class Ctx:
         nome = info.get("nome", c)
         reg = (j.get("reg") or {}).get(c)
         if reg and com_regiao:
-            nome += f" ({ufs_txt(reg)})"
+            nome += f" ({regiao_txt(reg)})"
         return nome, tipo, link, gratis
 
     def radio(self, c):
@@ -182,7 +182,7 @@ def pagina(cx, caminho, titulo, descricao, corpo, jsonld=None, migalhas=None, no
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,900&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/p.css?v=8">
 <link rel="stylesheet" href="/menu.css?v=2">
-<link rel="stylesheet" href="/personaliza.css?v=3">
+<link rel="stylesheet" href="/personaliza.css?v=4">
 <link rel="stylesheet" href="/rodadas.css?v=2">
 <link rel="stylesheet" href="/aovivo.css?v=1">
 <link rel="stylesheet" href="/estatisticas.css?v=1">
@@ -193,7 +193,7 @@ def pagina(cx, caminho, titulo, descricao, corpo, jsonld=None, migalhas=None, no
 <link rel="stylesheet" href="/lembretes.css?v=2">
 <script src="/lembretes.js?v=2" defer></script>
 <script src="/menu.js?v=2" defer></script>
-<script src="/personaliza.js?v=2" defer></script>
+<script src="/personaliza.js?v=3" defer></script>
 {cx.head_extra}
 {ld}</head>
 <body{' class="largo"' if largo else ''}>
@@ -226,6 +226,20 @@ def ufs_txt(ufs):
     """["MG", "RS", "SP"] -> "MG, RS e SP"."""
     ufs = list(ufs)
     return ", ".join(ufs[:-1]) + " e " + ufs[-1] if len(ufs) > 1 else "".join(ufs)
+
+
+TODAS_UFS = ["AC", "AL", "AP", "AM", "BA", "CE", "DF", "ES", "GO", "MA", "MT", "MS", "MG", "PA", "PB", "PR",
+             "PE", "PI", "RJ", "RN", "RS", "RO", "RR", "SC", "SP", "SE", "TO"]
+
+
+def regiao_txt(ufs):
+    """Texto curto da região de um canal regional: até 13 estados lista quem recebe ("só em BA e MG");
+    com mais, lista quem fica de fora ("todo o Brasil, menos RS e SP"), para não virar uma fila de siglas."""
+    ufs = set(ufs)
+    if len(ufs) >= 14:
+        fora = [u for u in TODAS_UFS if u not in ufs]
+        return "todo o Brasil, menos " + ufs_txt(fora) if fora else "todo o Brasil"
+    return "só em " + ufs_txt(sorted(ufs))
 
 
 def sem_tx(j):
@@ -663,7 +677,7 @@ def pagina_jogo(cx, j):
         reg = (j.get("reg") or {}).get(c) or []
         sub = "Grátis" + (f" · {tipo}" if tipo and tipo != "Grátis no YouTube" else " · YouTube" if "YouTube" in tipo else "") if gr else tipo
         acao = ("Ouvir" if cx.radio(c) else "Assistir grátis" if gr else "Assistir") if not encerrado else "Abrir"
-        rg = f'<small class="rg">Só em {e(ufs_txt(reg))}</small>' if reg else ""
+        rg = f'<small class="rg">{e(regiao_txt(reg).capitalize())}</small>' if reg else ""
         miolo = f'<span class="cn"><b>{e(nome)}</b><small>{e(sub)}</small>{rg}</span><span class="ir">{acao} <span aria-hidden="true">›</span></span>'
         cls = "ver radio" if cx.radio(c) else "ver gratis" if gr else "ver"
         attrs = f' data-canal="{e(c)}"' + (f' data-reg="{e(",".join(reg))}"' if reg else "") + (' data-gr="1"' if gr else "")

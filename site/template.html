@@ -443,7 +443,7 @@ header .wrap{position:relative}
 @media(max-width:640px){.ob{place-items:end center;padding:0}.obc{border-radius:18px 18px 0 0;max-height:86vh}.obgrid{grid-template-columns:1fr 1fr}}
 </style>
 <link rel="stylesheet" href="/menu.css?v=2">
-<link rel="stylesheet" href="/personaliza.css?v=3">
+<link rel="stylesheet" href="/personaliza.css?v=4">
 <link rel="stylesheet" href="/rodadas.css?v=2">
 <script src="/rodadas.js?v=2" defer></script>
 <link rel="stylesheet" href="/aovivo.css?v=1">
@@ -553,7 +553,7 @@ __MENU__
 <div class="toast" id="toast" role="status"></div>
 <button class="totop" id="totop" aria-label="Voltar ao topo" hidden>↑</button>
 
-<script src="/personaliza.js?v=2"></script>
+<script src="/personaliza.js?v=3"></script>
 <script id="dados" type="application/json">__DADOS__</script>
 <script>
 {
@@ -600,7 +600,7 @@ const byAud=(x,y)=>audiencia(y)-audiencia(x)||x.t-y.t;
 const esc = s => String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const plural = n => n+' jogo'+(n===1?'':'s');
 // personalização (personaliza.js): estado da pessoa, canais que ela tem e compartilhar
-const P = window.OPJP || {uf:()=>'',ufsTxt:l=>l.join(', '),alcanca:()=>true,regiao:()=>null,temMeus:()=>false,meu:()=>false,assiste:()=>true,compartilhar(){},abrir(){},aoMudar(){}};
+const P = window.OPJP || {uf:()=>'',ufsTxt:l=>l.join(', '),regiaoTxt:l=>l.join(', '),alcanca:()=>true,regiao:()=>null,temMeus:()=>false,meu:()=>false,assiste:()=>true,compartilhar(){},abrir(){},aoMudar(){}};
 window.OPJ_CANAIS = D.canais;
 const games = D.jogos.map((g,i)=>({...g,i,t:new Date(g.inicio),k:dayKey(new Date(g.inicio))})).sort((a,b)=>a.t-b.t||a.casa.localeCompare(b.casa));
 const $ = id => document.getElementById(id);
@@ -668,7 +668,7 @@ function chanLink(c,g){
 }
 /* Compartilhar: texto pronto (o *negrito* aparece no WhatsApp), com horário de Brasília, canais e link */
 const SITE=location.origin, UTM='utm_source=compartilhar&utm_medium=social';
-const zapCanais=g=>(g.status==='sem_transmissao'?(g.canais.length?'sem imagem no Brasil; ':'sem transmissão no Brasil'):'')+g.canais.slice().sort(ordCh(g)).map(c=>{const x=D.canais[c];if(!x)return '';const r=g.reg&&g.reg[c];return x.nome+(r?' ('+P.ufsTxt(r)+')':'')+(isRadio(c)?' (narração)':chFree(c,g)&&!r?' (grátis)':'')}).filter(Boolean).join(', ')||'canais a confirmar';
+const zapCanais=g=>(g.status==='sem_transmissao'?(g.canais.length?'sem imagem no Brasil; ':'sem transmissão no Brasil'):'')+g.canais.slice().sort(ordCh(g)).map(c=>{const x=D.canais[c];if(!x)return '';const r=g.reg&&g.reg[c];return x.nome+(r?' ('+P.regiaoTxt(r)+')':'')+(isRadio(c)?' (narração)':chFree(c,g)&&!r?' (grátis)':'')}).filter(Boolean).join(', ')||'canais a confirmar';
 const cap=t=>t.charAt(0).toUpperCase()+t.slice(1);
 function zapJogo(g){
  const c=C(g.comp), pl=g.placar&&state(g)!=='up';
