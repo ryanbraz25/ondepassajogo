@@ -1,14 +1,18 @@
 """Posts automáticos nas redes: "Jogos de hoje e onde passam".
 
-Roda no fim de cada passo do robô (GitHub Actions). Uma vez por dia, a partir das 8h de Brasília:
-  - gera a arte vertical do dia (1080x1920, formato de story) com os principais jogos de hoje;
+Roda em cada passo do robô (GitHub Actions). Uma vez por dia, a partir das 8h de Brasília:
+  - gera as artes do dia com os principais jogos de hoje: story (1080x1920) e feed (1080x1350);
   - posta no canal do Telegram, se os segredos TELEGRAM_TOKEN e TELEGRAM_CANAL existirem.
+Com --instagram (passo que roda DEPOIS de o site ser publicado, porque o Instagram baixa a imagem
+por um endereço público): posta o story e o post do feed no Instagram, se o segredo IG_TOKEN existir
+(token do usuário do sistema "Robo Postagens", que não expira).
 O estado (o que já foi postado em cada dia) fica em dados/social.json, para não repetir post.
-Sem os segredos, só gera a arte e não posta nada.
+Sem os segredos, só gera as artes e não posta nada.
 """
 import json
 import os
 import sys
+import time
 import unicodedata
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -27,6 +31,9 @@ SEMANA = ["segunda", "terça", "quarta", "quinta", "sexta", "sábado", "domingo"
 MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro",
          "novembro", "dezembro"]
 GRATIS = {"TV aberta", "YouTube", "App"}
+GRAPH = "https://graph.facebook.com/v21.0"
+IG_PORTFOLIO = "1447054060365665"  # portfólio "Onde Passa Jogo | Jogos de hoje na TV" na Meta
+HASHTAGS = "#futebol #jogosdehoje #ondeassistir #brasileirao #futebolaovivo"
 
 
 def ler(p, padrao):
@@ -73,12 +80,14 @@ def hora(t):
 
 
 # ---------------------------------------------------------------- arte do dia (1080x1920)
-def arte_dia(dados, hoje, destino):
+def arte_dia(dados, hoje, destino, feed=False):
+    """Story 1080x1920 (deixa livres os 220 px de cima e os 380 de baixo) ou feed 1080x1350 (4:5)."""
     if og.Image is None:
         return False
     from PIL import Image, ImageDraw
-    L, A = 1080, 1920
-    lista = sorted(jogos_de_hoje(dados, hoje), key=lambda x: -x[0])[:8]
+    L, A = (1080, 1350) if feed else (1080, 1920)
+    topo = 110 if feed else 300
+    lista = sorted(jogos_de_hoje(dados, hoje), key=lambda x: -x[0])[:7 if feed else 8]
     if not lista:
         return False
     lista.sort(key=lambda x: (x[1], x[2]["casa"]))
@@ -90,13 +99,14 @@ def arte_dia(dados, hoje, destino):
     f = og.fonte("BarlowCondensed-ExtraBoldItalic.ttf", 64)
     w1 = d.textlength("ONDE PASSA ", font=f)
     x0 = (L - w1 - d.textlength("JOGO", font=f)) / 2
-    d.text((x0, 300), "ONDE PASSA ", font=f, fill=og.BRANCO, anchor="ls")
-    d.text((x0 + w1, 300), "JOGO", font=f, fill=og.AMARELO, anchor="ls")
-    d.text((L / 2, 400), "JOGOS DE HOJE", font=og.fonte("BarlowCondensed-ExtraBold.ttf", 120), fill=og.BRANCO, anchor="ms")
-    d.text((L / 2, 460), f"{SEMANA[hoje.weekday()]}, {hoje.day} de {MESES[hoje.month - 1]}",
+    d.text((x0, topo), "ONDE PASSA ", font=f, fill=og.BRANCO, anchor="ls")
+    d.text((x0 + w1, topo), "JOGO", font=f, fill=og.AMARELO, anchor="ls")
+    d.text((L / 2, topo + 100), "JOGOS DE HOJE", font=og.fonte("BarlowCondensed-ExtraBold.ttf", 120), fill=og.BRANCO,
+           anchor="ms")
+    d.text((L / 2, topo + 160), f"{SEMANA[hoje.weekday()]}, {hoje.day} de {MESES[hoje.month - 1]}",
            font=og.fonte("Barlow-SemiBold.ttf", 40), fill=og.AMARELO, anchor="ms")
     # lista: uma faixa por jogo
-    y, alto = 500, 118
+    y, alto = topo + 200, 118
     for _, t, j in lista:
         caixa = Image.new("RGBA", (L - 96, alto - 14), (4, 30, 15, 175))
         im.paste(caixa, (48, y), caixa)
@@ -121,7 +131,7 @@ def arte_dia(dados, hoje, destino):
 
 
 # ---------------------------------------------------------------- texto do post
-def texto_dia(dados, hoje, limite=3500):
+def texto_dia(dados, hoje, limite=3500, origem="telegram"):
     lista = sorted(jogos_de_hoje(dados, hoje), key=lambda x: (x[1], x[2]["casa"]))
     linhas = [f"⚽ JOGOS DE HOJE ({SEMANA[hoje.weekday()]}, {hoje:%d/%m}) e onde passam", "Horário de Brasília", ""]
     for _, t, j in lista:
@@ -133,7 +143,11 @@ def texto_dia(dados, hoje, limite=3500):
             linhas.append("…")
             break
         linhas.append(linha)
-    linhas += ["", f"Todos os jogos, links oficiais e avisos: {URL}/jogos-de-hoje/?utm_source=telegram&utm_medium=social"]
+    if origem == "instagram":  # no Instagram link na legenda não é clicável
+        linhas += ["", "Todos os jogos de hoje, com os links oficiais e aviso antes de começar: link na bio "
+                   "(ondepassajogo.com.br)", "", HASHTAGS]
+    else:
+        linhas += ["", f"Todos os jogos, links oficiais e avisos: {URL}/jogos-de-hoje/?utm_source={origem}&utm_medium=social"]
     return "\n".join(linhas)
 
 
@@ -157,6 +171,91 @@ def telegram(dados, hoje, arte):
     return True
 
 
+# ---------------------------------------------------------------- Instagram (API oficial da Meta)
+def _graph(metodo, caminho, token, **params):
+    r = requests.request(metodo, f"{GRAPH}/{caminho}", params={**params, "access_token": token}, timeout=60)
+    try:
+        corpo = r.json()
+    except ValueError:
+        corpo = {}
+    if not r.ok or "error" in corpo:
+        erro = (corpo.get("error") or {}).get("message") or r.text[:200]
+        raise RuntimeError(f"{caminho}: {r.status_code} {erro}")
+    return corpo
+
+
+def ig_conta(token, estado):
+    """ID da conta do Instagram: IG_USER_ID, ou o que já foi descoberto, ou pergunta à Meta pelo portfólio."""
+    if os.environ.get("IG_USER_ID"):
+        return os.environ["IG_USER_ID"]
+    if estado.get("ig_user_id"):
+        return estado["ig_user_id"]
+    for borda in ("owned_instagram_accounts", "instagram_accounts"):
+        try:
+            contas = _graph("GET", f"{IG_PORTFOLIO}/{borda}", token, fields="id,username").get("data") or []
+        except RuntimeError as e:
+            print("[social] Instagram:", e)
+            continue
+        if contas:
+            estado["ig_user_id"] = contas[0]["id"]
+            print("[social] Instagram: conta", contas[0].get("username"), contas[0]["id"])
+            return contas[0]["id"]
+    return None
+
+
+def no_ar(url, tentativas=6):
+    """Espera a imagem estar publicada no site (o GitHub Pages leva alguns segundos depois do deploy)."""
+    for i in range(tentativas):
+        try:
+            if requests.head(url, timeout=20, allow_redirects=True).status_code == 200:
+                return True
+        except requests.RequestException:
+            pass
+        time.sleep(20)
+    return False
+
+
+def ig_publicar(token, conta, **campos):
+    cont = _graph("POST", f"{conta}/media", token, **campos)["id"]
+    for _ in range(12):  # imagem costuma ficar pronta na hora; vídeo demora mais
+        st = _graph("GET", cont, token, fields="status_code").get("status_code")
+        if st == "FINISHED":
+            break
+        if st in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"container {cont}: {st}")
+        time.sleep(10)
+    return _graph("POST", f"{conta}/media_publish", token, creation_id=cont)["id"]
+
+
+def instagram(dados, hoje, estado):
+    token = os.environ.get("IG_TOKEN", "")
+    if not token:
+        print("[social] Instagram: sem IG_TOKEN")
+        return
+    dia = hoje.isoformat()
+    conta = ig_conta(token, estado)
+    if not conta:
+        print("[social] Instagram: conta não encontrada no portfólio")
+        return
+    v = datetime.now(timezone.utc).strftime("%H%M")  # evita cache antigo do CDN
+    pedidos = [("ig_story", f"{URL}/social/jogos-de-hoje-{dia}.jpg?v={v}", {"media_type": "STORIES"}),
+               ("ig_feed", f"{URL}/social/feed-jogos-de-hoje-{dia}.jpg?v={v}",
+                {"caption": texto_dia(dados, hoje, limite=2000, origem="instagram")})]
+    for chave, url, extra in pedidos:
+        if estado.get(chave) == dia:
+            continue
+        if not no_ar(url):
+            print(f"[social] Instagram: imagem ainda não está no ar ({url})")
+            continue
+        try:
+            mid = ig_publicar(token, conta, image_url=url, **extra)
+        except RuntimeError as e:
+            print(f"[social] Instagram ({chave}): {e}")
+            continue
+        estado[chave] = dia
+        print(f"[social] Instagram: {chave} publicado ({mid})")
+
+
 def main():
     agora = datetime.now(BRT)
     hoje = agora.date()
@@ -164,9 +263,15 @@ def main():
     if not dados:
         print("[social] sem dados/jogos.json")
         return
+    estado = ler(ESTADO, {})
+    if "--instagram" in sys.argv:
+        if agora.hour >= 8 and jogos_de_hoje(dados, hoje):
+            instagram(dados, hoje, estado)
+            ESTADO.write_text(json.dumps(estado, ensure_ascii=False, indent=1), encoding="utf-8")
+        return
     arte = PASTA / f"jogos-de-hoje-{hoje.isoformat()}.jpg"
     feito = arte_dia(dados, hoje, arte)
-    estado = ler(ESTADO, {})
+    arte_dia(dados, hoje, PASTA / f"feed-jogos-de-hoje-{hoje.isoformat()}.jpg", feed=True)
     if agora.hour < 8 or estado.get("telegram") == hoje.isoformat():
         print("[social] arte do dia:", "ok" if feito else "sem jogos")
         return
