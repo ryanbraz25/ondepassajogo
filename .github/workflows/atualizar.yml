@@ -33,7 +33,7 @@ permissions:
 concurrency:
   # push faz um passo só, na hora; agendado e "Run workflow" formam uma corrente única
   # (se chegar outro disparo, ele espera, e o GitHub guarda só o mais novo)
-  group: agenda-${{ github.event_name == 'push' && 'push' || 'corrente' }}
+  group: agenda-${{ github.event_name == 'push' && 'push' || 'cadeia' }}
   cancel-in-progress: false
 
 jobs:
@@ -129,18 +129,12 @@ jobs:
         uses: actions/deploy-pages@v4
         with:
           artifact_name: github-pages-${{ matrix.passo }}
-      - name: Instagram (story e post dos jogos de hoje, uma vez por dia, depois do site no ar)
+      - name: Instagram (chama o workflow próprio, depois do site no ar)
         if: github.event_name != 'push'
         continue-on-error: true
         env:
-          IG_TOKEN: ${{ secrets.IG_TOKEN }}
-        run: |
-          python robo/social.py --instagram
-          git add -A dados/social.json site/fila
-          if ! git diff --cached --quiet; then
-            git commit -m "Redes sociais: Instagram do dia"
-            for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break; sleep 10; done
-          fi
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run instagram.yml --ref main
       - name: Avisar Bing das páginas novas (IndexNow)
         continue-on-error: true
         run: python robo/paginas.py

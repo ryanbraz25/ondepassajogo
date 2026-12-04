@@ -1,8 +1,11 @@
-# Posta no Instagram o story e o post do feed com os jogos de hoje, na hora (teste ou repostagem manual).
-# O robô de 6 passos já faz isso sozinho uma vez por dia, depois de publicar o site.
+# Publica no Instagram: o story e o post "Jogos de hoje" (uma vez por dia, a partir das 8h) e os itens
+# da fila (site/fila/fila.json) que já chegaram na hora. É o ÚNICO lugar que posta (evita post duplicado):
+# roda a cada 30 min pelo agendamento e também é chamado pela corrente do site depois de cada deploy.
 name: Instagram agora
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "7,37 * * * *"
 concurrency:
   group: instagram
 jobs:
