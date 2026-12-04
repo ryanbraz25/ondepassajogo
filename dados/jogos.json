@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-03T23:50:25-03:00",
+ "atualizado": "2026-12-03T23:50:29-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -3371,15 +3371,10 @@
    "canais": [
     "cazetv"
    ],
-   "casa": "Lille",
-   "comp": "ligue1",
-   "ed": "20261205",
-   "eid": "401876384",
-   "fora": "AJ Auxerre",
-   "inicio": "2026-12-05T13:15:00-03:00",
-   "lg": "fra.1",
-   "local": "Decathlon Arena - Stade Pierre-Mauroy, Lille",
    "status": "confirmado",
+   "eid": "401876384",
+   "lg": "fra.1",
+   "ed": "20261205",
    "rodada": "13ª rodada",
    "pg": "/jogo/lille-x-aj-auxerre-05-12-2026/"
   },
@@ -3518,15 +3513,10 @@
    "canais": [
     "cazetv"
    ],
-   "casa": "AS Monaco",
-   "comp": "ligue1",
-   "ed": "20261205",
-   "eid": "401876382",
-   "fora": "Angers",
-   "inicio": "2026-12-05T16:45:00-03:00",
-   "lg": "fra.1",
-   "local": "Stade Louis II, Monaco",
    "status": "confirmado",
+   "eid": "401876382",
+   "lg": "fra.1",
+   "ed": "20261205",
    "rodada": "13ª rodada",
    "pg": "/jogo/as-monaco-x-angers-05-12-2026/"
   },
@@ -3534,15 +3524,10 @@
    "canais": [
     "cazetv"
    ],
-   "casa": "Lens",
-   "comp": "ligue1",
-   "ed": "20261205",
-   "eid": "401876385",
-   "fora": "Le Havre AC",
-   "inicio": "2026-12-05T16:45:00-03:00",
-   "lg": "fra.1",
-   "local": "Stade Bollaert-Delelis, Lens",
    "status": "confirmado",
+   "eid": "401876385",
+   "lg": "fra.1",
+   "ed": "20261205",
    "rodada": "13ª rodada",
    "pg": "/jogo/lens-x-le-havre-ac-05-12-2026/"
   },
@@ -3567,15 +3552,10 @@
    "canais": [
     "cazetv"
    ],
-   "casa": "Paris FC",
-   "comp": "ligue1",
-   "ed": "20261205",
-   "eid": "401876381",
-   "fora": "Le Mans",
-   "inicio": "2026-12-05T16:45:00-03:00",
-   "lg": "fra.1",
-   "local": "Stade Jean Bouin, Paris",
    "status": "confirmado",
+   "eid": "401876381",
+   "lg": "fra.1",
+   "ed": "20261205",
    "rodada": "13ª rodada",
    "pg": "/jogo/paris-fc-x-le-mans-05-12-2026/"
   },
@@ -3583,15 +3563,10 @@
    "canais": [
     "cazetv"
    ],
-   "casa": "Strasbourg",
-   "comp": "ligue1",
-   "ed": "20261205",
-   "eid": "401876379",
-   "fora": "Lorient",
-   "inicio": "2026-12-05T16:45:00-03:00",
-   "lg": "fra.1",
-   "local": "Stade de la Meinau, Strasbourg",
    "status": "confirmado",
+   "eid": "401876379",
+   "lg": "fra.1",
+   "ed": "20261205",
    "rodada": "13ª rodada",
    "pg": "/jogo/strasbourg-x-lorient-05-12-2026/"
   },
@@ -3679,8 +3654,9 @@
    "canais": [
     "appletv"
    ],
-   "casa": "New England Revolution",
-   "comp": "mls",
+   "status": "confirmado",
+   "eid": "401937601",
+   "lg": "usa.1",
    "ed": "20261205",
    "eid": "401937601",
    "fora": "Columbus Crew",
@@ -4252,8 +4228,9 @@
    "canais": [
     "appletv"
    ],
-   "casa": "FC Dallas",
-   "comp": "mls",
+   "status": "confirmado",
+   "eid": "401937600",
+   "lg": "usa.1",
    "ed": "20261206",
    "eid": "401937600",
    "fora": "St. Louis CITY SC",
@@ -4285,12 +4262,6 @@
    "casa": "River Plate",
    "comp": "argentina",
    "ed": "20261206",
-   "eid": "401937453",
-   "fora": "Independiente",
-   "inicio": "2026-12-06T19:00:00-03:00",
-   "lg": "arg.1",
-   "local": "Estádio Más Monumental, Buenos Aires",
-   "status": "a_confirmar",
    "rodada": "Semifinal",
    "nota": "Semifinal do Clausura",
    "pg": "/jogo/river-plate-x-independiente-06-12-2026/"
@@ -4299,8 +4270,9 @@
    "canais": [
     "appletv"
    ],
-   "casa": "Vancouver Whitecaps",
-   "comp": "mls",
+   "status": "confirmado",
+   "eid": "401937447",
+   "lg": "usa.1",
    "ed": "20261206",
    "eid": "401937447",
    "fora": "San Jose Earthquakes",
@@ -4317,12 +4289,6 @@
    "casa": "Rosario Central",
    "comp": "argentina",
    "ed": "20261206",
-   "eid": "401937487",
-   "fora": "Boca Juniors",
-   "inicio": "2026-12-06T22:00:00-03:00",
-   "lg": "arg.1",
-   "local": "Gigante de Arroyito, Rosario",
-   "status": "a_confirmar",
    "rodada": "Semifinal",
    "nota": "Semifinal do Clausura",
    "pg": "/jogo/rosario-central-x-boca-juniors-06-12-2026/"
@@ -4332,14 +4298,15 @@
     "sportynet"
    ],
    "casa": "Guadalajara",
-   "comp": "ligamx",
-   "ed": "20261206",
-   "eid": "401931987",
    "fora": "Monterrey",
-   "inicio": "2026-12-06T23:07:00-03:00",
-   "lg": "mex.1",
    "local": "Estádio Akron, Guadalajara",
+   "canais": [
+    "sportynet"
+   ],
    "status": "a_confirmar",
+   "eid": "401931987",
+   "lg": "mex.1",
+   "ed": "20261206",
    "rodada": "Semifinal - volta",
    "pg": "/jogo/guadalajara-x-monterrey-06-12-2026/"
   },
