@@ -666,6 +666,14 @@
   "fase": "regular-season",
   "fora": "FC Groningen",
   "inicio": "2026-12-04T16:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "33'",
+    "n": "B. Willumsson"
+   }
+  ],
   "lg": "ned.1",
   "local": "711 Stadion, Velsen-Zuid",
   "status": "a_confirmar"
@@ -3253,6 +3261,14 @@
   "fase": "2026-27-german-bundesliga",
   "fora": "SC Paderborn 07",
   "inicio": "2026-12-04T16:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "11'",
+    "n": "M. Olise"
+   }
+  ],
   "lg": "ger.1",
   "local": "Allianz Arena, München",
   "status": "a_confirmar"
@@ -3917,6 +3933,10 @@
   ],
   "lg": "tur.1",
   "local": "RAMS Park, Istanbul",
+  "placar": {
+   "casa": 3,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401888232": {
@@ -4152,8 +4172,20 @@
   "fase": "2026-27-saudi-pro-league",
   "fora": "Al Qadsiah",
   "inicio": "2026-12-04T14:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "61'",
+    "n": "C. Ronaldo"
+   }
+  ],
   "lg": "ksa.1",
   "local": "Al-Awwal Park, King Fahd International Stadium",
+  "placar": {
+   "casa": 1,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401900846": {
