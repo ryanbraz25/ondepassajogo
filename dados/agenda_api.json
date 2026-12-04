@@ -215,6 +215,10 @@
   ],
   "lg": "ita.1",
   "local": "Renato Dall'Ara, Bologna",
+  "placar": {
+   "casa": 1,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401874995": {
@@ -1078,6 +1082,10 @@
   ],
   "lg": "fra.1",
   "local": "Stadium Municipal de Toulouse, Toulouse",
+  "placar": {
+   "casa": 0,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401876379": {
@@ -2313,6 +2321,10 @@
   ],
   "lg": "eng.2",
   "local": "Bramall Lane, Sheffield",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401880117": {
@@ -2911,10 +2923,32 @@
     "l": "f",
     "m": "43'",
     "n": "C. Riedel"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "76'",
+    "n": "R. Fernández"
+   },
+   {
+    "k": "v",
+    "l": "f",
+    "m": "90+3'",
+    "n": "O. El Hilali"
+   },
+   {
+    "k": "p",
+    "l": "c",
+    "m": "90+4'",
+    "n": "T. Martínez"
    }
   ],
   "lg": "esp.1",
   "local": "Mendizorrotza, Vitoria-Gasteiz",
+  "placar": {
+   "casa": 2,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401882849": {
@@ -3585,10 +3619,20 @@
     "l": "c",
     "m": "54'",
     "n": "Luis Guilherme"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "60'",
+    "n": "M. Araújo"
    }
   ],
   "lg": "por.1",
   "local": "Estádio José Alvalade, Lisbon",
+  "placar": {
+   "casa": 3,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401885377": {
@@ -7094,6 +7138,10 @@
   ],
   "lg": "eng.fa",
   "local": "Adams Park, Wycombe",
+  "placar": {
+   "casa": 0,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401933819": {
