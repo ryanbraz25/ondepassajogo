@@ -1,7 +1,7 @@
 {
  "argentina": {
-  "_rodada": "2026120407",
-  "atualizado": "2026-12-04T07:32-03:00",
+  "_rodada": "2026120408",
+  "atualizado": "2026-12-04T08:29-03:00",
   "grupos": [
    {
     "lg": "arg.1",
@@ -472,8 +472,8 @@
   "temporada": "2026 Argentine Liga Profesional de Fútbol"
  },
  "brasileirao-a": {
-  "_rodada": "2026120407",
-  "atualizado": "2026-12-04T07:21-03:00",
+  "_rodada": "2026120408",
+  "atualizado": "2026-12-04T08:28-03:00",
   "grupos": [
    {
     "lg": "bra.1",
@@ -797,8 +797,8 @@
   "temporada": "2026 Futebol Brasileiro"
  },
  "brasileirao-b": {
-  "_rodada": "2026120407",
-  "atualizado": "2026-12-04T07:21-03:00",
+  "_rodada": "2026120408",
+  "atualizado": "2026-12-04T08:29-03:00",
   "grupos": [
    {
     "lg": "bra.2",
@@ -1111,8 +1111,8 @@
   "temporada": "2026 Brasileiro Serie B"
  },
  "bundesliga": {
-  "_rodada": "2026120407",
-  "atualizado": "2026-12-04T07:21-03:00",
+  "_rodada": "2026120408",
+  "atualizado": "2026-12-04T08:28-03:00",
   "grupos": [
    {
     "lg": "ger.1",
@@ -1397,8 +1397,8 @@
   "temporada": "2026-27 German Bundesliga"
  },
  "carioca": {
-  "_rodada": "2026120407",
-  "atualizado": "2026-12-04T07:32-03:00",
+  "_rodada": "2026120408",
+  "atualizado": "2026-12-04T08:29-03:00",
   "grupos": [
    {
     "lg": "bra.camp.carioca",
@@ -1583,8 +1583,8 @@
   "temporada": "2027 Campeonato Carioca"
  },
  "champions": {
-  "_rodada": "2026120407",
-  "atualizado": "2026-12-04T07:21-03:00",
+  "_rodada": "2026120408",
+  "atualizado": "2026-12-04T08:28-03:00",
   "grupos": [
    {
     "lg": "uefa.champions",
@@ -2173,8 +2173,8 @@
   "temporada": "2026-27 UEFA Champions League"
  },
  "championship": {
-  "_rodada": "2026120407",
-  "atualizado": "2026-12-04T07:21-03:00",
+  "_rodada": "2026120408",
+  "atualizado": "2026-12-04T08:29-03:00",
   "grupos": [
    {
     "lg": "eng.2",
@@ -2545,8 +2545,8 @@
   "temporada": "2026-27 English League Championship"
  },
  "conference": {
-  "_rodada": "2026120407",
-  "atualizado": "2026-12-04T07:21-03:00",
+  "_rodada": "2026120408",
+  "atualizado": "2026-12-04T08:29-03:00",
   "grupos": [
    {
     "lg": "uefa.europa.conf",
@@ -3135,8 +3135,8 @@
   "temporada": "2026-27 UEFA Conference League"
  },
  "eredivisie": {
-  "_rodada": "2026120407",
-  "atualizado": "2026-12-04T07:21-03:00",
+  "_rodada": "2026120408",
+  "atualizado": "2026-12-04T08:29-03:00",
   "grupos": [
    {
     "lg": "ned.1",
@@ -3419,9 +3419,417 @@
   "temporada": "2026-27 Dutch Eredivisie"
  },
  "eurocopa": {
-  "_rodada": "2026120407",
-  "atualizado": "2026-12-04T07:32-03:00",
+  "_rodada": "2026120408",
+  "atualizado": "2026-12-04T08:29-03:00",
   "grupos": [
+   {
+    "lg": "uefa.euro",
+    "linhas": [
+     {
+      "cor": "#1d5fd1",
+      "d": 0,
+      "e": 1,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/countries/500/ger.png&h=80&w=80",
+      "gc": 2,
+      "gp": 8,
+      "pj": 3,
+      "pos": 1,
+      "pts": 7,
+      "sg": 6,
+      "tid": "481",
+      "time": "Alemanha",
+      "v": 2,
+      "zona": "Oitavas de final"
+     },
+     {
+      "cor": "#1d5fd1",
+      "d": 0,
+      "e": 2,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/countries/500/sui.png&h=80&w=80",
+      "gc": 3,
+      "gp": 5,
+      "pj": 3,
+      "pos": 2,
+      "pts": 5,
+      "sg": 2,
+      "tid": "475",
+      "time": "Suíça",
+      "v": 1,
+      "zona": "Oitavas de final"
+     },
+     {
+      "cor": "#6aa5f0",
+      "d": 2,
+      "e": 0,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/countries/500/hun.png&h=80&w=80",
+      "gc": 5,
+      "gp": 2,
+      "pj": 3,
+      "pos": 3,
+      "pts": 3,
+      "sg": -3,
+      "tid": "480",
+      "time": "Hungria",
+      "v": 1,
+      "zona": "Melhores 3ºs avançam"
+     },
+     {
+      "d": 2,
+      "e": 1,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/countries/500/sco.png&h=80&w=80",
+      "gc": 7,
+      "gp": 2,
+      "pj": 3,
+      "pos": 4,
+      "pts": 1,
+      "sg": -5,
+      "tid": "580",
+      "time": "Escócia",
+      "v": 0
+     }
+    ],
+    "nome": "Group A"
+   },
+   {
+    "lg": "uefa.euro",
+    "linhas": [
+     {
+      "cor": "#1d5fd1",
+      "d": 0,
+      "e": 0,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/countries/500/esp.png&h=80&w=80",
+      "gc": 0,
+      "gp": 5,
+      "pj": 3,
+      "pos": 1,
+      "pts": 9,
+      "sg": 5,
+      "tid": "164",
+      "time": "Espanha",
+      "v": 3,
+      "zona": "Oitavas de final"
+     },
+     {
+      "cor": "#1d5fd1",
+      "d": 1,
+      "e": 1,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/countries/500/ita.png&h=80&w=80",
+      "gc": 3,
+      "gp": 3,
+      "pj": 3,
+      "pos": 2,
+      "pts": 4,
+      "sg": 0,
+      "tid": "162",
+      "time": "Itália",
+      "v": 1,
+      "zona": "Oitavas de final"
+     },
+     {
+      "cor": "#6aa5f0",
+      "d": 1,
+      "e": 2,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/countries/500/cro.png&h=80&w=80",
+      "gc": 6,
+      "gp": 3,
+      "pj": 3,
+      "pos": 3,
+      "pts": 2,
+      "sg": -3,
+      "tid": "477",
+      "time": "Croácia",
+      "v": 0,
+      "zona": "Melhores 3ºs avançam"
+     },
+     {
+      "d": 2,
+      "e": 1,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/countries/500/alb.png&h=80&w=80",
+      "gc": 5,
+      "gp": 3,
+      "pj": 3,
+      "pos": 4,
+      "pts": 1,
+      "sg": -2,
+      "tid": "585",
+      "time": "Albânia",
+      "v": 0
+     }
+    ],
+    "nome": "Group B"
+   },
+   {
+    "lg": "uefa.euro",
+    "linhas": [
+     {
+      "cor": "#1d5fd1",
+      "d": 0,
+      "e": 2,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/countries/500/eng.png&h=80&w=80",
+      "gc": 1,
+      "gp": 2,
+      "pj": 3,
+      "pos": 1,
+      "pts": 5,
+      "sg": 1,
+      "tid": "448",
+      "time": "Inglaterra",
+      "v": 1,
+      "zona": "Oitavas de final"
+     },
+     {
+      "cor": "#1d5fd1",
+      "d": 0,
+      "e": 3,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/countries/500/den.png&h=80&w=80",
+      "gc": 2,
+      "gp": 2,
+      "pj": 3,
+      "pos": 2,
+      "pts": 3,
+      "sg": 0,
+      "tid": "479",
+      "time": "Dinamarca",
+      "v": 0,
+      "zona": "Oitavas de final"
+     },
+     {
+      "cor": "#6aa5f0",
+      "d": 0,
+      "e": 3,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/countries/500/svn.png&h=80&w=80",
+      "gc": 2,
+      "gp": 2,
+      "pj": 3,
+      "pos": 3,
+      "pts": 3,
+      "sg": 0,
+      "tid": "472",
+      "time": "Eslovênia",
+      "v": 0,
+      "zona": "Melhores 3ºs avançam"
+     },
+     {
+      "d": 1,
+      "e": 2,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/countries/500/sba.png&h=80&w=80",
+      "gc": 2,
+      "gp": 1,
+      "pj": 3,
+      "pos": 4,
+      "pts": 2,
+      "sg": -1,
+      "tid": "6757",
+      "time": "Sérvia",
+      "v": 0
+     }
+    ],
+    "nome": "Group C"
+   },
+   {
+    "lg": "uefa.euro",
+    "linhas": [
+     {
+      "cor": "#1d5fd1",
+      "d": 1,
+      "e": 0,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/countries/500/aut.png&h=80&w=80",
+      "gc": 4,
+      "gp": 6,
+      "pj": 3,
+      "pos": 1,
+      "pts": 6,
+      "sg": 2,
+      "tid": "474",
+      "time": "Áustria",
+      "v": 2,
+      "zona": "Oitavas de final"
+     },
+     {
+      "cor": "#1d5fd1",
+      "d": 0,
+      "e": 2,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/countries/500/fra.png&h=80&w=80",
+      "gc": 1,
+      "gp": 2,
+      "pj": 3,
+      "pos": 2,
+      "pts": 5,
+      "sg": 1,
+      "tid": "478",
+      "time": "França",
+      "v": 1,
+      "zona": "Oitavas de final"
+     },
+     {
+      "cor": "#6aa5f0",
+      "d": 1,
+      "e": 1,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/countries/500/ned.png&h=80&w=80",
+      "gc": 4,
+      "gp": 4,
+      "pj": 3,
+      "pos": 3,
+      "pts": 4,
+      "sg": 0,
+      "tid": "449",
+      "time": "Holanda",
+      "v": 1,
+      "zona": "Melhores 3ºs avançam"
+     },
+     {
+      "d": 2,
+      "e": 1,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/countries/500/pol.png&h=80&w=80",
+      "gc": 6,
+      "gp": 3,
+      "pj": 3,
+      "pos": 4,
+      "pts": 1,
+      "sg": -3,
+      "tid": "471",
+      "time": "Polônia",
+      "v": 0
+     }
+    ],
+    "nome": "Group D"
+   },
+   {
+    "lg": "uefa.euro",
+    "linhas": [
+     {
+      "cor": "#1d5fd1",
+      "d": 1,
+      "e": 1,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/countries/500/rom.png&h=80&w=80",
+      "gc": 3,
+      "gp": 4,
+      "pj": 3,
+      "pos": 1,
+      "pts": 4,
+      "sg": 1,
+      "tid": "473",
+      "time": "Romênia",
+      "v": 1,
+      "zona": "Oitavas de final"
+     },
+     {
+      "cor": "#1d5fd1",
+      "d": 1,
+      "e": 1,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/countries/500/bel.png&h=80&w=80",
+      "gc": 1,
+      "gp": 2,
+      "pj": 3,
+      "pos": 2,
+      "pts": 4,
+      "sg": 1,
+      "tid": "459",
+      "time": "Bélgica",
+      "v": 1,
+      "zona": "Oitavas de final"
+     },
+     {
+      "cor": "#6aa5f0",
+      "d": 1,
+      "e": 1,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/countries/500/svk.png&h=80&w=80",
+      "gc": 3,
+      "gp": 3,
+      "pj": 3,
+      "pos": 3,
+      "pts": 4,
+      "sg": 0,
+      "tid": "468",
+      "time": "Eslováquia",
+      "v": 1,
+      "zona": "Melhores 3ºs avançam"
+     },
+     {
+      "d": 1,
+      "e": 1,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/countries/500/ukr.png&h=80&w=80",
+      "gc": 4,
+      "gp": 2,
+      "pj": 3,
+      "pos": 4,
+      "pts": 4,
+      "sg": -2,
+      "tid": "457",
+      "time": "Ucrânia",
+      "v": 1
+     }
+    ],
+    "nome": "Group E"
+   },
+   {
+    "lg": "uefa.euro",
+    "linhas": [
+     {
+      "cor": "#1d5fd1",
+      "d": 1,
+      "e": 0,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/countries/500/por.png&h=80&w=80",
+      "gc": 3,
+      "gp": 5,
+      "pj": 3,
+      "pos": 1,
+      "pts": 6,
+      "sg": 2,
+      "tid": "482",
+      "time": "Portugal",
+      "v": 2,
+      "zona": "Oitavas de final"
+     },
+     {
+      "cor": "#1d5fd1",
+      "d": 1,
+      "e": 0,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/countries/500/tur.png&h=80&w=80",
+      "gc": 5,
+      "gp": 5,
+      "pj": 3,
+      "pos": 2,
+      "pts": 6,
+      "sg": 0,
+      "tid": "465",
+      "time": "Turquia",
+      "v": 2,
+      "zona": "Oitavas de final"
+     },
+     {
+      "cor": "#6aa5f0",
+      "d": 1,
+      "e": 1,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/countries/500/geo.png&h=80&w=80",
+      "gc": 4,
+      "gp": 4,
+      "pj": 3,
+      "pos": 3,
+      "pts": 4,
+      "sg": 0,
+      "tid": "584",
+      "time": "Geórgia",
+      "v": 1,
+      "zona": "Melhores 3ºs avançam"
+     },
+     {
+      "d": 2,
+      "e": 1,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/countries/500/cze.png&h=80&w=80",
+      "gc": 5,
+      "gp": 3,
+      "pj": 3,
+      "pos": 4,
+      "pts": 1,
+      "sg": -2,
+      "tid": "450",
+      "time": "República Tcheca",
+      "v": 0
+     }
+    ],
+    "nome": "Group F"
+   },
    {
     "lg": "uefa.euroq",
     "linhas": [
@@ -4229,8 +4637,8 @@
   "temporada": "2024 European Championship Qualifying"
  },
  "europa": {
-  "_rodada": "2026120407",
-  "atualizado": "2026-12-04T07:21-03:00",
+  "_rodada": "2026120408",
+  "atualizado": "2026-12-04T08:29-03:00",
   "grupos": [
    {
     "lg": "uefa.europa",
@@ -4819,8 +5227,8 @@
   "temporada": "2026-27 UEFA Europa League"
  },
  "laliga": {
-  "_rodada": "2026120407",
-  "atualizado": "2026-12-04T07:32-03:00",
+  "_rodada": "2026120408",
+  "atualizado": "2026-12-04T08:28-03:00",
   "grupos": [
    {
     "lg": "esp.1",
@@ -5135,8 +5543,8 @@
   "temporada": "2026-27 Spanish LALIGA"
  },
  "libertadores": {
-  "_rodada": "2026120407",
-  "atualizado": "2026-12-04T07:21-03:00",
+  "_rodada": "2026120408",
+  "atualizado": "2026-12-04T08:28-03:00",
   "grupos": [
    {
     "lg": "conmebol.libertadores",
@@ -5645,8 +6053,8 @@
   "temporada": "2026 CONMEBOL Libertadores"
  },
  "ligamx": {
-  "_rodada": "2026120407",
-  "atualizado": "2026-12-04T07:21-03:00",
+  "_rodada": "2026120408",
+  "atualizado": "2026-12-04T08:29-03:00",
   "grupos": [
    {
     "lg": "mex.1",
@@ -5927,8 +6335,8 @@
   "temporada": "2026-27 Liga BBVA MX"
  },
  "ligue1": {
-  "_rodada": "2026120407",
-  "atualizado": "2026-12-04T07:32-03:00",
+  "_rodada": "2026120408",
+  "atualizado": "2026-12-04T08:28-03:00",
   "grupos": [
    {
     "lg": "fra.1",
@@ -6213,8 +6621,8 @@
   "temporada": "2026-27 French Ligue 1"
  },
  "mineiro": {
-  "_rodada": "2026120407",
-  "atualizado": "2026-12-04T07:21-03:00",
+  "_rodada": "2026120408",
+  "atualizado": "2026-12-04T08:29-03:00",
   "grupos": [
    {
     "lg": "bra.camp.mineiro",
@@ -6403,8 +6811,8 @@
   "temporada": "2027 Brazilian Campeonato Mineiro"
  },
  "mls": {
-  "_rodada": "2026120407",
-  "atualizado": "2026-12-04T07:32-03:00",
+  "_rodada": "2026120408",
+  "atualizado": "2026-12-04T08:29-03:00",
   "grupos": [
    {
     "lg": "usa.1",
@@ -6879,8 +7287,8 @@
   "temporada": "2027 MLS"
  },
  "mundial": {
-  "_rodada": "2026120407",
-  "atualizado": "2026-12-04T07:32-03:00",
+  "_rodada": "2026120408",
+  "atualizado": "2026-12-04T08:29-03:00",
   "grupos": [
    {
     "lg": "fifa.cwc",
@@ -7415,8 +7823,8 @@
   "temporada": "2025 FIFA Club World Cup"
  },
  "nations": {
-  "_rodada": "2026120407",
-  "atualizado": "2026-12-04T07:32-03:00",
+  "_rodada": "2026120408",
+  "atualizado": "2026-12-04T08:29-03:00",
   "grupos": [
    {
     "lg": "uefa.nations",
@@ -8271,8 +8679,8 @@
   "temporada": "2026-27 UEFA Nations League"
  },
  "paulista": {
-  "_rodada": "2026120407",
-  "atualizado": "2026-12-04T07:21-03:00",
+  "_rodada": "2026120408",
+  "atualizado": "2026-12-04T08:29-03:00",
   "grupos": [
    {
     "lg": "bra.camp.paulista",
@@ -8505,8 +8913,8 @@
   "temporada": "2027 Campeonato Paulista"
  },
  "portugal": {
-  "_rodada": "2026120407",
-  "atualizado": "2026-12-04T07:32-03:00",
+  "_rodada": "2026120408",
+  "atualizado": "2026-12-04T08:29-03:00",
   "grupos": [
    {
     "lg": "por.1",
@@ -8785,8 +9193,8 @@
   "temporada": "2026-27 Portuguese Primeira Liga"
  },
  "premier": {
-  "_rodada": "2026120407",
-  "atualizado": "2026-12-04T07:32-03:00",
+  "_rodada": "2026120408",
+  "atualizado": "2026-12-04T08:28-03:00",
   "grupos": [
    {
     "lg": "eng.1",
@@ -9095,8 +9503,8 @@
   "temporada": "2026-27 English Premier League"
  },
  "saudita": {
-  "_rodada": "2026120407",
-  "atualizado": "2026-12-04T07:21-03:00",
+  "_rodada": "2026120408",
+  "atualizado": "2026-12-04T08:29-03:00",
   "grupos": [
    {
     "lg": "ksa.1",
@@ -9361,8 +9769,8 @@
   "temporada": "2026-27 Saudi Pro League"
  },
  "serie-a-ita": {
-  "_rodada": "2026120407",
-  "atualizado": "2026-12-04T07:21-03:00",
+  "_rodada": "2026120408",
+  "atualizado": "2026-12-04T08:28-03:00",
   "grupos": [
    {
     "lg": "ita.1",
@@ -9675,8 +10083,8 @@
   "temporada": "2026-27 Italian Serie A"
  },
  "sul-americana": {
-  "_rodada": "2026120407",
-  "atualizado": "2026-12-04T07:32-03:00",
+  "_rodada": "2026120408",
+  "atualizado": "2026-12-04T08:28-03:00",
   "grupos": [
    {
     "lg": "conmebol.sudamericana",
@@ -10183,8 +10591,8 @@
   "temporada": "2026 CONMEBOL Sudamericana"
  },
  "turquia": {
-  "_rodada": "2026120407",
-  "atualizado": "2026-12-04T07:32-03:00",
+  "_rodada": "2026120408",
+  "atualizado": "2026-12-04T08:29-03:00",
   "grupos": [
    {
     "lg": "tur.1",
