@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04T10:57:32-03:00",
+ "atualizado": "2026-12-04T11:54:23-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -959,8 +959,30 @@
      "m": "37'",
      "n": "J. Domingues",
      "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "62'",
+     "n": "A. Al Othman",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "65'",
+     "n": "A. Bikoula",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "68'",
+     "n": "J. Domingues",
+     "k": "g"
     }
    ],
+   "placar": {
+    "casa": 1,
+    "fora": 3
+   },
    "rodada": "14ª rodada",
    "pg": "/jogo/neom-sc-x-al-kholood-04-12-2026/"
   },
@@ -990,8 +1012,24 @@
      "m": "15'",
      "n": "Y. En-Nesyri",
      "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "60'",
+     "n": "M. Hamzi",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "72'",
+     "n": "Y. En-Nesyri",
+     "k": "g"
     }
    ],
+   "placar": {
+    "casa": 2,
+    "fora": 2
+   },
    "rodada": "14ª rodada",
    "nota": "BandSports e Canal GOAT grátis no YouTube",
    "links": {
@@ -1061,9 +1099,7 @@
    "casa": "Telstar",
    "fora": "FC Groningen",
    "local": "711 Stadion, Velsen-Zuid",
-   "canais": [
-    "disney"
-   ],
+   "canais": [],
    "status": "a_confirmar",
    "eid": "401875522",
    "lg": "ned.1",
@@ -1079,13 +1115,18 @@
    "local": "Allianz Arena, München",
    "canais": [
     "sportv",
-    "onefootball"
+    "onefootball",
+    "jovempan"
    ],
    "status": "confirmado",
    "eid": "401884718",
    "lg": "ger.1",
    "ed": "20261204",
    "rodada": "12ª rodada",
+   "nota": "SporTV, OneFootball e Jovem Pan Esportes grátis no YouTube",
+   "links": {
+    "jovempan": "https://www.youtube.com/results?search_query=Jovem+Pan+Esportes+ao+vivo"
+   },
    "pg": "/jogo/bayern-de-munique-x-sc-paderborn-07-04-12-2026/"
   },
   {
@@ -1097,7 +1138,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401933793",
    "lg": "eng.fa",
    "ed": "20261204",
@@ -1219,7 +1260,7 @@
     "sportv",
     "getv"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "rodada": "Amistoso da Seleção Feminina",
    "nota": "Seleção feminina; 2º amistoso no Japão, em Okayama",
    "links": {
@@ -1356,7 +1397,7 @@
    "canais": [
     "sportynet"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401882780",
    "lg": "esp.1",
    "ed": "20261205",
@@ -1407,13 +1448,18 @@
    "fora": "Borussia Mönchengladbach",
    "local": "BayArena, Leverkusen",
    "canais": [
-    "onefootball"
+    "onefootball",
+    "goat"
    ],
    "status": "confirmado",
    "eid": "401884716",
    "lg": "ger.1",
    "ed": "20261205",
    "rodada": "12ª rodada",
+   "nota": "OneFootball e Canal GOAT grátis no YouTube",
+   "links": {
+    "goat": "https://www.youtube.com/@canalgoatbr"
+   },
    "pg": "/jogo/bayer-leverkusen-x-borussia-monchengladbach-05-12-2026/"
   },
   {
@@ -1439,13 +1485,18 @@
    "fora": "Mainz",
    "local": "Red Bull Arena, Leipzig",
    "canais": [
-    "onefootball"
+    "onefootball",
+    "goat"
    ],
    "status": "confirmado",
    "eid": "401884717",
    "lg": "ger.1",
    "ed": "20261205",
    "rodada": "12ª rodada",
+   "nota": "OneFootball e Canal GOAT grátis no YouTube",
+   "links": {
+    "goat": "https://www.youtube.com/@canalgoatbr"
+   },
    "pg": "/jogo/rb-leipzig-x-mainz-05-12-2026/"
   },
   {
@@ -1820,10 +1871,11 @@
     "espn",
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401885379",
    "lg": "por.1",
    "ed": "20261205",
+   "nota": "ESPN 4 e Disney+",
    "pg": "/jogo/c-d-nacional-x-benfica-05-12-2026/"
   },
   {
@@ -1835,7 +1887,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401875521",
    "lg": "ned.1",
    "ed": "20261205",
@@ -1851,7 +1903,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401888234",
    "lg": "tur.1",
    "ed": "20261205",
@@ -1880,13 +1932,18 @@
    "fora": "Inter de Milão",
    "local": "Stadio Benito Stirpe, Frosinone",
    "canais": [
-    "disney"
+    "disney",
+    "cazetv"
    ],
    "status": "confirmado",
    "eid": "401875023",
    "lg": "ita.1",
    "ed": "20261205",
    "rodada": "14ª rodada",
+   "nota": "Disney+ e CazéTV grátis no YouTube",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
    "pg": "/jogo/frosinone-x-inter-de-milao-05-12-2026/"
   },
   {
@@ -1910,13 +1967,19 @@
    "fora": "Werder Bremen",
    "local": "Deutsche Bank Park, Frankfurt",
    "canais": [
-    "onefootball"
+    "onefootball",
+    "sportv",
+    "cazetv"
    ],
    "status": "confirmado",
    "eid": "401884714",
    "lg": "ger.1",
    "ed": "20261205",
    "rodada": "12ª rodada",
+   "nota": "SporTV, OneFootball e CazéTV grátis no YouTube",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
    "pg": "/jogo/eintracht-frankfurt-x-werder-bremen-05-12-2026/"
   },
   {
@@ -1945,7 +2008,7 @@
    "canais": [
     "sportynet"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401882777",
    "lg": "esp.1",
    "ed": "20261205",
@@ -1982,10 +2045,11 @@
     "espn",
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401885377",
    "lg": "por.1",
    "ed": "20261205",
+   "nota": "ESPN 4 e Disney+",
    "pg": "/jogo/santa-clara-x-fc-porto-05-12-2026/"
   },
   {
@@ -1997,7 +2061,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401875527",
    "lg": "ned.1",
    "ed": "20261205",
@@ -2159,7 +2223,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401885382",
    "lg": "por.1",
    "ed": "20261205",
@@ -2189,7 +2253,7 @@
    "canais": [
     "sportynet"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401931985",
    "lg": "mex.1",
    "ed": "20261205",
@@ -2238,7 +2302,8 @@
    "fora": "Torino",
    "local": "Stadio Luigi Ferraris, Genova",
    "canais": [
-    "disney"
+    "disney",
+    "espn"
    ],
    "status": "confirmado",
    "eid": "401875017",
@@ -2285,7 +2350,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401888230",
    "lg": "tur.1",
    "ed": "20261206",
@@ -2315,11 +2380,14 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401882781",
    "lg": "esp.1",
    "ed": "20261206",
    "rodada": "15ª rodada",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
    "pg": "/jogo/osasuna-x-elche-06-12-2026/"
   },
   {
@@ -2331,7 +2399,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401875528",
    "lg": "ned.1",
    "ed": "20261206",
@@ -2361,13 +2429,15 @@
    "fora": "Fulham",
    "local": "Hill Dickinson Stadium, Liverpool",
    "canais": [
-    "disney"
+    "disney",
+    "espn"
    ],
    "status": "confirmado",
    "eid": "401879212",
    "lg": "eng.1",
    "ed": "20261206",
    "rodada": "14ª rodada",
+   "nota": "ESPN 2 e Disney+",
    "pg": "/jogo/everton-x-fulham-06-12-2026/"
   },
   {
@@ -2377,13 +2447,15 @@
    "fora": "Atalanta",
    "local": "Olimpico, Roma",
    "canais": [
-    "disney"
+    "disney",
+    "espn"
    ],
    "status": "confirmado",
    "eid": "401875029",
    "lg": "ita.1",
    "ed": "20261206",
    "rodada": "14ª rodada",
+   "nota": "ESPN 4 e Disney+",
    "pg": "/jogo/lazio-x-atalanta-06-12-2026/"
   },
   {
@@ -2393,7 +2465,8 @@
    "fora": "Sunderland",
    "local": "St. James' Park, Newcastle-upon-Tyne",
    "canais": [
-    "disney"
+    "disney",
+    "espn"
    ],
    "status": "confirmado",
    "eid": "401878748",
@@ -2412,10 +2485,13 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401876377",
    "lg": "fra.1",
    "ed": "20261206",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
    "pg": "/jogo/troyes-x-lyon-06-12-2026/"
   },
   {
@@ -2439,7 +2515,10 @@
    "fora": "Borussia Dortmund",
    "local": "Veltins Arena, Gelsenkirchen",
    "canais": [
-    "onefootball"
+    "onefootball",
+    "xsports",
+    "cazetv",
+    "sportynet"
    ],
    "status": "confirmado",
    "eid": "401884711",
@@ -2447,6 +2526,10 @@
    "ed": "20261206",
    "rodada": "12ª rodada",
    "nota": "clássico",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV",
+    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
+   },
    "pg": "/jogo/schalke-04-x-borussia-dortmund-06-12-2026/"
   },
   {
@@ -2535,9 +2618,10 @@
    "fora": "Çorum FK",
    "local": "Papara Park, Trabzon",
    "canais": [
+    "espn",
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401888366",
    "lg": "tur.1",
    "ed": "20261206",
@@ -2552,10 +2636,13 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401876380",
    "lg": "fra.1",
    "ed": "20261206",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
    "pg": "/jogo/stade-rennais-x-brest-06-12-2026/"
   },
   {
@@ -2565,13 +2652,20 @@
    "fora": "VfB Stuttgart",
    "local": "URSAPHARM-Arena an der Kaiserlinde, Spiesen-Elversberg",
    "canais": [
-    "onefootball"
+    "onefootball",
+    "goat",
+    "sportynet"
    ],
    "status": "confirmado",
    "eid": "401884710",
    "lg": "ger.1",
    "ed": "20261206",
    "rodada": "12ª rodada",
+   "nota": "OneFootball, Canal GOAT e SportyNet grátis no YouTube",
+   "links": {
+    "goat": "https://www.youtube.com/@canalgoatbr",
+    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
+   },
    "pg": "/jogo/sv-elversberg-x-vfb-stuttgart-06-12-2026/"
   },
   {
@@ -2581,7 +2675,8 @@
    "fora": "Arsenal",
    "local": "Tottenham Hotspur Stadium, London",
    "canais": [
-    "disney"
+    "disney",
+    "espn"
    ],
    "status": "confirmado",
    "eid": "401879209",
@@ -2613,13 +2708,18 @@
    "fora": "Udinese",
    "local": "Allianz Stadium, Torino",
    "canais": [
-    "disney"
+    "disney",
+    "sportynet"
    ],
    "status": "confirmado",
    "eid": "401875006",
    "lg": "ita.1",
    "ed": "20261206",
    "rodada": "14ª rodada",
+   "nota": "Disney+ e SportyNet na TV e no YouTube",
+   "links": {
+    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
+   },
    "pg": "/jogo/juventus-x-udinese-06-12-2026/"
   },
   {
@@ -2631,11 +2731,14 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401882782",
    "lg": "esp.1",
    "ed": "20261206",
    "rodada": "15ª rodada",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
    "pg": "/jogo/getafe-x-valencia-06-12-2026/"
   },
   {
@@ -2700,10 +2803,13 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401876383",
    "lg": "fra.1",
    "ed": "20261206",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
    "pg": "/jogo/marseille-x-nice-06-12-2026/"
   },
   {
@@ -2731,11 +2837,14 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401882784",
    "lg": "esp.1",
    "ed": "20261206",
    "rodada": "15ª rodada",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
    "pg": "/jogo/atletico-de-madrid-x-real-betis-06-12-2026/"
   },
   {
@@ -2777,7 +2886,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401937453",
    "lg": "arg.1",
    "ed": "20261206",
@@ -2809,7 +2918,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401937487",
    "lg": "arg.1",
    "ed": "20261206",
@@ -5529,6 +5638,136 @@
   },
   {
    "inicio": "2026-12-16T17:00:00-03:00",
+   "comp": "copa-do-rei",
+   "casa": "Antequera CF",
+   "fora": "Villarreal",
+   "local": "Estádio El Maulí, Antequera",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401938087",
+   "lg": "esp.copa_del_rey",
+   "ed": "20261216",
+   "pg": "/jogo/antequera-cf-x-villarreal-16-12-2026/"
+  },
+  {
+   "inicio": "2026-12-16T17:00:00-03:00",
+   "comp": "copa-do-rei",
+   "casa": "Arosa",
+   "fora": "Atlético de Madrid",
+   "local": "Estádio de A Lomba, Villagarcía de Arosa",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401938081",
+   "lg": "esp.copa_del_rey",
+   "ed": "20261216",
+   "pg": "/jogo/arosa-x-atletico-de-madrid-16-12-2026/"
+  },
+  {
+   "inicio": "2026-12-16T17:00:00-03:00",
+   "comp": "copa-do-rei",
+   "casa": "CE Europa",
+   "fora": "Málaga",
+   "local": "Camp Municipal de Futbol Nou Sardenya, Barcelona",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401938086",
+   "lg": "esp.copa_del_rey",
+   "ed": "20261216",
+   "pg": "/jogo/ce-europa-x-malaga-16-12-2026/"
+  },
+  {
+   "inicio": "2026-12-16T17:00:00-03:00",
+   "comp": "copa-do-rei",
+   "casa": "Castellón",
+   "fora": "Albacete",
+   "local": "Nou Estadi Castalia, Castellón",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401938088",
+   "lg": "esp.copa_del_rey",
+   "ed": "20261216",
+   "pg": "/jogo/castellon-x-albacete-16-12-2026/"
+  },
+  {
+   "inicio": "2026-12-16T17:00:00-03:00",
+   "comp": "copa-do-rei",
+   "casa": "Cádiz",
+   "fora": "Sporting Gijón",
+   "local": "Nuevo Mirandilla, La Línea de la Concepción",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401938068",
+   "lg": "esp.copa_del_rey",
+   "ed": "20261216",
+   "pg": "/jogo/cadiz-x-sporting-gijon-16-12-2026/"
+  },
+  {
+   "inicio": "2026-12-16T17:00:00-03:00",
+   "comp": "copa-do-rei",
+   "casa": "FC Andorra",
+   "fora": "Tenerife",
+   "local": "Estadi de la FAF d'Encamp, Encamp",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401938073",
+   "lg": "esp.copa_del_rey",
+   "ed": "20261216",
+   "pg": "/jogo/fc-andorra-x-tenerife-16-12-2026/"
+  },
+  {
+   "inicio": "2026-12-16T17:00:00-03:00",
+   "comp": "copa-do-rei",
+   "casa": "FC Cartagena",
+   "fora": "Sevilla",
+   "local": "Estádio Cartagonova, Cartagena",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401938072",
+   "lg": "esp.copa_del_rey",
+   "ed": "20261216",
+   "pg": "/jogo/fc-cartagena-x-sevilla-16-12-2026/"
+  },
+  {
+   "inicio": "2026-12-16T17:00:00-03:00",
+   "comp": "copa-do-rei",
+   "casa": "Girona",
+   "fora": "Alavés",
+   "local": "Estadi Montilivi, Girona",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401938085",
+   "lg": "esp.copa_del_rey",
+   "ed": "20261216",
+   "pg": "/jogo/girona-x-alaves-16-12-2026/"
+  },
+  {
+   "inicio": "2026-12-16T17:00:00-03:00",
+   "comp": "copa-do-rei",
+   "casa": "Granada",
+   "fora": "Athletic Club",
+   "local": "Nuevo Estádio de Los Cármenes, Granada",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401938070",
+   "lg": "esp.copa_del_rey",
+   "ed": "20261216",
+   "pg": "/jogo/granada-x-athletic-club-16-12-2026/"
+  },
+  {
+   "inicio": "2026-12-16T17:00:00-03:00",
+   "comp": "copa-do-rei",
+   "casa": "Mirandés",
+   "fora": "Deportivo",
+   "local": "Estádio Municipal de Anduva, Miranda de Ebro",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401938084",
+   "lg": "esp.copa_del_rey",
+   "ed": "20261216",
+   "pg": "/jogo/mirandes-x-deportivo-16-12-2026/"
+  },
+  {
+   "inicio": "2026-12-16T17:00:00-03:00",
    "comp": "coppa-italia",
    "casa": "Napoli",
    "fora": "Fiorentina",
@@ -5541,6 +5780,84 @@
    "lg": "ita.coppa_italia",
    "ed": "20261216",
    "pg": "/jogo/napoli-x-fiorentina-16-12-2026/"
+  },
+  {
+   "inicio": "2026-12-16T17:00:00-03:00",
+   "comp": "copa-do-rei",
+   "casa": "Rayo Majadahonda",
+   "fora": "Osasuna",
+   "local": "Cerro del Espino, Madrid",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401938067",
+   "lg": "esp.copa_del_rey",
+   "ed": "20261216",
+   "pg": "/jogo/rayo-majadahonda-x-osasuna-16-12-2026/"
+  },
+  {
+   "inicio": "2026-12-16T17:00:00-03:00",
+   "comp": "copa-do-rei",
+   "casa": "Real Zaragoza",
+   "fora": "Barcelona",
+   "local": "Ibercaja Estádio, Zaragoza",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401938080",
+   "lg": "esp.copa_del_rey",
+   "ed": "20261216",
+   "pg": "/jogo/real-zaragoza-x-barcelona-16-12-2026/"
+  },
+  {
+   "inicio": "2026-12-16T17:00:00-03:00",
+   "comp": "copa-do-rei",
+   "casa": "Real Ávila",
+   "fora": "Real Madrid",
+   "local": "Municipal Adolfo Suárez, Ávila",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401938083",
+   "lg": "esp.copa_del_rey",
+   "ed": "20261216",
+   "pg": "/jogo/real-avila-x-real-madrid-16-12-2026/"
+  },
+  {
+   "inicio": "2026-12-16T17:00:00-03:00",
+   "comp": "copa-do-rei",
+   "casa": "Reus FC Reddis",
+   "fora": "Real Sociedad",
+   "local": "Camp Nou Municipal, Reus",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401938082",
+   "lg": "esp.copa_del_rey",
+   "ed": "20261216",
+   "pg": "/jogo/reus-fc-reddis-x-real-sociedad-16-12-2026/"
+  },
+  {
+   "inicio": "2026-12-16T17:00:00-03:00",
+   "comp": "copa-do-rei",
+   "casa": "Sant Andreu",
+   "fora": "Valencia",
+   "local": "Narcís Sala, Barcelona",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401938069",
+   "lg": "esp.copa_del_rey",
+   "ed": "20261216",
+   "pg": "/jogo/sant-andreu-x-valencia-16-12-2026/"
+  },
+  {
+   "inicio": "2026-12-16T17:00:00-03:00",
+   "comp": "copa-do-rei",
+   "casa": "Zamora CF",
+   "fora": "Real Betis",
+   "local": "Estádio Ruta de la Plata, Zamora",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401938071",
+   "lg": "esp.copa_del_rey",
+   "ed": "20261216",
+   "pg": "/jogo/zamora-cf-x-real-betis-16-12-2026/"
   },
   {
    "inicio": "2026-12-17T11:45:00-03:00",
@@ -6389,7 +6706,18 @@
   "Mamelodi Sundowns": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/7084.png&h=80&w=80",
   "Estados Unidos": "https://flagcdn.com/w80/us.png",
   "Jamaica": "https://flagcdn.com/w80/jm.png",
-  "Palermo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2923.png&h=80&w=80"
+  "Palermo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2923.png&h=80&w=80",
+  "Castellón": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/4438.png&h=80&w=80",
+  "Albacete": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2737.png&h=80&w=80",
+  "Cádiz": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3842.png&h=80&w=80",
+  "Sporting Gijón": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3788.png&h=80&w=80",
+  "FC Andorra": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/20179.png&h=80&w=80",
+  "Tenerife": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/245.png&h=80&w=80",
+  "FC Cartagena": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/5419.png&h=80&w=80",
+  "Girona": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/9812.png&h=80&w=80",
+  "Granada": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3747.png&h=80&w=80",
+  "Mirandés": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/4515.png&h=80&w=80",
+  "Rayo Majadahonda": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/9028.png&h=80&w=80"
  },
  "logos_ligas": {
   "amistoso": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/53.png&h=80&w=80",
