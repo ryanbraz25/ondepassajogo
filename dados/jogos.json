@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05T16:25:03-03:00",
+ "atualizado": "2026-12-05T17:20:45-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -3046,6 +3046,10 @@
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 2,
+    "fora": 1
+   },
    "rodada": "12ª rodada",
    "nota": "SporTV, OneFootball e CazéTV grátis no YouTube",
    "links": {
@@ -3157,6 +3161,10 @@
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 0,
+    "fora": 3
+   },
    "rodada": "15ª rodada",
    "pg": "/jogo/sparta-rotterdam-x-nec-nijmegen-05-12-2026/"
   },
@@ -3180,8 +3188,30 @@
      "m": "47'",
      "n": "G. Veiga",
      "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "78'",
+     "n": "B. Sainz",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "85'",
+     "n": "L. Jacó",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "90+8'",
+     "n": "W. Torrão",
+     "k": "g"
     }
    ],
+   "placar": {
+    "casa": 2,
+    "fora": 2
+   },
    "nota": "ESPN 4 e Disney+",
    "pg": "/jogo/santa-clara-x-fc-porto-05-12-2026/"
   },
@@ -3222,6 +3252,20 @@
    "eid": "401876382",
    "lg": "fra.1",
    "ed": "20261205",
+   "lances": [
+    {
+     "l": "f",
+     "m": "6'",
+     "n": "A. El Ouazzani",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "25'",
+     "n": "M. Abline",
+     "k": "g"
+    }
+   ],
    "rodada": "13ª rodada",
    "pg": "/jogo/as-monaco-x-angers-05-12-2026/"
   },
@@ -3238,6 +3282,14 @@
    "eid": "401876385",
    "lg": "fra.1",
    "ed": "20261205",
+   "lances": [
+    {
+     "l": "f",
+     "m": "10'",
+     "n": "V. Sasso",
+     "k": "g"
+    }
+   ],
    "rodada": "13ª rodada",
    "pg": "/jogo/lens-x-le-havre-ac-05-12-2026/"
   },
@@ -3255,6 +3307,14 @@
    "eid": "401874788",
    "lg": "ita.1",
    "ed": "20261205",
+   "lances": [
+    {
+     "l": "f",
+     "m": "10'",
+     "n": "W. Geubbels",
+     "k": "g"
+    }
+   ],
    "rodada": "14ª rodada",
    "pg": "/jogo/napoli-x-lecce-05-12-2026/"
   },

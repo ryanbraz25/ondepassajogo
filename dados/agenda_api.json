@@ -100,6 +100,14 @@
   "fase": "2026-27-italian-serie-a",
   "fora": "Lecce",
   "inicio": "2026-12-05T16:45:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "10'",
+    "n": "W. Geubbels"
+   }
+  ],
   "lg": "ita.1",
   "local": "Stadio Diego Armando Maradona, Napoli",
   "status": "a_confirmar"
@@ -941,6 +949,10 @@
   ],
   "lg": "ned.1",
   "local": "Sparta-Stadion Het Kasteel, Rotterdam",
+  "placar": {
+   "casa": 0,
+   "fora": 3
+  },
   "status": "a_confirmar"
  },
  "espn:401875524": {
@@ -1400,6 +1412,20 @@
   "fase": "2026-27-ligue-1",
   "fora": "Angers",
   "inicio": "2026-12-05T16:45:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "6'",
+    "n": "A. El Ouazzani"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "25'",
+    "n": "M. Abline"
+   }
+  ],
   "lg": "fra.1",
   "local": "Stade Louis II, Monaco",
   "status": "a_confirmar"
@@ -1481,6 +1507,14 @@
   "fase": "2026-27-ligue-1",
   "fora": "Le Havre AC",
   "inicio": "2026-12-05T16:45:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "10'",
+    "n": "V. Sasso"
+   }
+  ],
   "lg": "fra.1",
   "local": "Stade Bollaert-Delelis, Lens",
   "status": "a_confirmar"
@@ -4573,6 +4607,10 @@
   ],
   "lg": "ger.1",
   "local": "Deutsche Bank Park, Frankfurt",
+  "placar": {
+   "casa": 2,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401884715": {
@@ -5066,10 +5104,32 @@
     "l": "f",
     "m": "47'",
     "n": "G. Veiga"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "78'",
+    "n": "B. Sainz"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "85'",
+    "n": "L. Jacó"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "90+8'",
+    "n": "W. Torrão"
    }
   ],
   "lg": "por.1",
   "local": "Estádio de São Miguel, Ponta Delgada",
+  "placar": {
+   "casa": 2,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401885378": {
