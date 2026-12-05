@@ -1,6 +1,6 @@
 {
  "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
- "atualizado": "2026-12-04T12:40:00-03:00",
+ "atualizado": "2026-12-05T00:50:00-03:00",
  "jogos": [
   {
    "data": "2026-12-03",
@@ -390,10 +390,15 @@
    "casa": "Aston Villa",
    "fora": "Crystal Palace",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "confirmado",
-   "rodada": "14ª rodada"
+   "rodada": "14ª rodada",
+   "links": {
+    "espn": "https://www.youtube.com/@espnbrasil"
+   },
+   "nota": "ESPN grátis no YouTube e Disney+"
   },
   {
    "data": "2026-12-05",
@@ -421,15 +426,16 @@
    "casa": "Bayer Leverkusen",
    "fora": "Borussia Mönchengladbach",
    "canais": [
-    "onefootball",
-    "goat"
+    "xsports",
+    "sportynet",
+    "onefootball"
    ],
    "status": "confirmado",
    "rodada": "12ª rodada",
    "links": {
-    "goat": "https://www.youtube.com/@canalgoatbr"
+    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
    },
-   "nota": "OneFootball e Canal GOAT grátis no YouTube"
+   "nota": "Xsports na TV aberta, SportyNet na TV e no YouTube e OneFootball"
   },
   {
    "data": "2026-12-05",
@@ -456,9 +462,14 @@
    "casa": "Braga",
    "fora": "Arouca",
    "canais": [
+    "espn",
     "disney"
    ],
-   "status": "confirmado"
+   "status": "confirmado",
+   "links": {
+    "espn": "https://www.youtube.com/@espnbrasil"
+   },
+   "nota": "ESPN grátis no YouTube e Disney+"
   },
   {
    "data": "2026-12-05",
@@ -665,10 +676,15 @@
    "casa": "Lille",
    "fora": "AJ Auxerre",
    "canais": [
-    "cazetv"
+    "cazetv",
+    "xsports"
    ],
    "status": "confirmado",
-   "rodada": "13ª rodada"
+   "rodada": "13ª rodada",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
+   "nota": "CazéTV grátis no YouTube e Xsports na TV aberta"
   },
   {
    "data": "2026-12-05",
@@ -703,7 +719,8 @@
     "disney"
    ],
    "status": "confirmado",
-   "rodada": "14ª rodada"
+   "rodada": "14ª rodada",
+   "nota": "ESPN 2 e Disney+"
   },
   {
    "data": "2026-12-05",
@@ -750,10 +767,15 @@
    "casa": "Paris FC",
    "fora": "Le Mans",
    "canais": [
-    "cazetv"
+    "cazetv",
+    "xsports"
    ],
    "status": "confirmado",
-   "rodada": "13ª rodada"
+   "rodada": "13ª rodada",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
+   "nota": "CazéTV grátis no YouTube e Xsports na TV aberta"
   },
   {
    "data": "2026-12-05",
@@ -891,10 +913,16 @@
    "casa": "Strasbourg",
    "fora": "Lorient",
    "canais": [
-    "cazetv"
+    "cnn",
+    "itatiaia"
    ],
    "status": "confirmado",
-   "rodada": "13ª rodada"
+   "rodada": "13ª rodada",
+   "links": {
+    "cnn": "https://www.youtube.com/live/ZyDksQJwIzc",
+    "itatiaia": "https://www.youtube.com/@itatiaiaesporte"
+   },
+   "nota": "CNN Esportes e Itatiaia grátis no YouTube"
   },
   {
    "data": "2026-12-05",
@@ -1424,7 +1452,7 @@
     "getv": "https://www.youtube.com/@getv"
    },
    "rodada": "Final",
-   "nota": "Final em jogo único",
+   "nota": "Final",
    "local": "Mané Garrincha, Brasília"
   },
   {
