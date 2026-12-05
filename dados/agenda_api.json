@@ -463,6 +463,18 @@
     "l": "c",
     "m": "23'",
     "n": "A. Oyono"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "30'",
+    "n": "T. Bobcek"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "45+2'",
+    "n": "A. Zerbin"
    }
   ],
   "lg": "ita.1",
@@ -885,6 +897,26 @@
   "fase": "regular-season",
   "fora": "NEC Nijmegen",
   "inicio": "2026-12-05T14:45:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "15'",
+    "n": "C. Bischoff"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "29'",
+    "n": "C. Bischoff"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "32'",
+    "n": "J. Monteiro"
+   }
+  ],
   "lg": "ned.1",
   "local": "Sparta-Stadion Het Kasteel, Rotterdam",
   "status": "a_confirmar"
@@ -1386,10 +1418,20 @@
     "l": "f",
     "m": "11'",
     "n": "C. Archer"
+   },
+   {
+    "k": "p",
+    "l": "c",
+    "m": "67'",
+    "n": "A. Ueda"
    }
   ],
   "lg": "fra.1",
   "local": "Decathlon Arena - Stade Pierre-Mauroy, Lille",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401876385": {
@@ -1826,6 +1868,12 @@
     "l": "c",
     "m": "30'",
     "n": "B. Fernandes"
+   },
+   {
+    "k": "p",
+    "l": "f",
+    "m": "53'",
+    "n": "J. Rudoni"
    }
   ],
   "lg": "eng.1",
@@ -4435,6 +4483,20 @@
   "fase": "2026-27-german-bundesliga",
   "fora": "Werder Bremen",
   "inicio": "2026-12-05T14:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "20'",
+    "n": "M. Schmetgens"
+   },
+   {
+    "k": "c",
+    "l": "c",
+    "m": "29'",
+    "n": "M. Friedl"
+   }
+  ],
   "lg": "ger.1",
   "local": "Deutsche Bank Park, Frankfurt",
   "status": "a_confirmar"
@@ -5551,10 +5613,20 @@
     "l": "c",
     "m": "61'",
     "n": "D. Selke"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "87'",
+    "n": "N. Dorgeles"
    }
   ],
   "lg": "tur.1",
   "local": "Basaksehir Fatih Terim Stadium, Istanbul",
+  "placar": {
+   "casa": 2,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401888235": {
@@ -8080,10 +8152,59 @@
     "l": "f",
     "m": "67'",
     "n": "W. Forrester"
+   },
+   {
+    "k": "p",
+    "l": "f",
+    "m": "120'",
+    "n": "J. Kabia"
+   },
+   {
+    "k": "p",
+    "l": "c",
+    "m": "120'",
+    "n": "G. Byers"
+   },
+   {
+    "k": "p",
+    "l": "f",
+    "m": "120'",
+    "n": "A. Connolly"
+   },
+   {
+    "k": "p",
+    "l": "c",
+    "m": "120'",
+    "n": "K. Figueroa"
+   },
+   {
+    "k": "p",
+    "l": "f",
+    "m": "120'",
+    "n": "I. El Mizouni"
+   },
+   {
+    "k": "p",
+    "l": "f",
+    "m": "120'",
+    "n": "A. Dobra"
+   },
+   {
+    "k": "p",
+    "l": "c",
+    "m": "120'",
+    "n": "J. Headley"
+   },
+   {
+    "k": "p",
+    "l": "f",
+    "m": "120'",
+    "n": "Y. Akhamrich"
    }
   ],
   "lg": "eng.fa",
   "local": "Vale Park, Stoke-on-Trent",
+  "nota": "Pênaltis: 3 x 5",
   "placar": {
    "casa": 2,
    "fora": 2
@@ -8105,6 +8226,20 @@
   "fase": "second-round",
   "fora": "Leicester City",
   "inicio": "2026-12-05T14:15:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "27'",
+    "n": "E. Riis Jakobsen"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "36'",
+    "n": "E. Riis Jakobsen"
+   }
+  ],
   "lg": "eng.fa",
   "local": "Crabble Athletic Ground, Tonbridge, Kent",
   "status": "a_confirmar"
@@ -8412,6 +8547,10 @@
   ],
   "lg": "eng.fa",
   "local": "Crown Oil Arena, Rochdale",
+  "placar": {
+   "casa": 2,
+   "fora": 3
+  },
   "status": "a_confirmar"
  },
  "espn:401933799": {
