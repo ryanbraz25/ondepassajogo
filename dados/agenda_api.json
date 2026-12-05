@@ -205,6 +205,14 @@
   "fase": "2026-27-italian-serie-a",
   "fora": "Como",
   "inicio": "2026-12-05T11:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "29'",
+    "n": "G. Varela"
+   }
+  ],
   "lg": "ita.1",
   "local": "U-Power Stadium, Monza",
   "status": "a_confirmar"
@@ -1819,10 +1827,32 @@
     "l": "c",
     "m": "17'",
     "n": "M. Caicedo"
+   },
+   {
+    "k": "v",
+    "l": "f",
+    "m": "60'",
+    "n": "B. Barcola"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "82'",
+    "n": "E. Emegha"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "87'",
+    "n": "Estêvão"
    }
   ],
   "lg": "eng.1",
   "local": "Stamford Bridge, London",
+  "placar": {
+   "casa": 3,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401879214": {
@@ -2694,10 +2724,20 @@
     "l": "f",
     "m": "55'",
     "n": "J. Coburn"
+   },
+   {
+    "k": "p",
+    "l": "f",
+    "m": "65'",
+    "n": "J. Coburn"
    }
   ],
   "lg": "eng.2",
   "local": "Vicarage Road, Watford",
+  "placar": {
+   "casa": 1,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401880115": {
@@ -2831,10 +2871,20 @@
     "l": "f",
     "m": "3'",
     "n": "R. Brewster"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "88'",
+    "n": "W. Lankshear"
    }
   ],
   "lg": "eng.2",
   "local": "Riverside Stadium, Middlesbrough",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401880120": {
@@ -2941,10 +2991,26 @@
     "l": "f",
     "m": "49'",
     "n": "Z. Vipotnik"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "62'",
+    "n": "R. Cardines"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "64'",
+    "n": "E. Ji-Sung"
    }
   ],
   "lg": "eng.2",
   "local": "Ashton Gate, Bristol",
+  "placar": {
+   "casa": 2,
+   "fora": 4
+  },
   "status": "a_confirmar"
  },
  "espn:401880124": {
@@ -2982,10 +3048,20 @@
     "l": "c",
     "m": "42'",
     "n": "C. Forino Joseph"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "53'",
+    "n": "T. Cantwell"
    }
   ],
   "lg": "eng.2",
   "local": "Toughsheet Community Stadium, Bolton",
+  "placar": {
+   "casa": 3,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401882757": {
@@ -3374,6 +3450,12 @@
     "l": "f",
     "m": "38'",
     "n": "G. Quagliata"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "47'",
+    "n": "P. Aubameyang"
    }
   ],
   "lg": "esp.1",
@@ -4021,6 +4103,14 @@
   "fase": "2026-27-german-bundesliga",
   "fora": "Borussia Mönchengladbach",
   "inicio": "2026-12-05T11:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "4'",
+    "n": "W. Mohya"
+   }
+  ],
   "lg": "ger.1",
   "local": "BayArena, Leverkusen",
   "status": "a_confirmar"
@@ -4042,6 +4132,14 @@
   "fase": "2026-27-german-bundesliga",
   "fora": "Mainz",
   "inicio": "2026-12-05T11:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "2'",
+    "n": "P. Tietz"
+   }
+  ],
   "lg": "ger.1",
   "local": "Red Bull Arena, Leipzig",
   "status": "a_confirmar"
@@ -5609,10 +5707,20 @@
     "l": "c",
     "m": "65'",
     "n": "Lázaro"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "77'",
+    "n": "N. Al-Harthi"
    }
   ],
   "lg": "ksa.1",
   "local": "King Abdullah Sport City Stadium, Buraidah",
+  "placar": {
+   "casa": 3,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401900869": {
