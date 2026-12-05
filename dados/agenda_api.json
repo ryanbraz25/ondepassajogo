@@ -221,6 +221,10 @@
   ],
   "lg": "ita.1",
   "local": "U-Power Stadium, Monza",
+  "placar": {
+   "casa": 2,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401874982": {
@@ -793,6 +797,14 @@
   "fase": "regular-season",
   "fora": "Feyenoord Rotterdam",
   "inicio": "2026-12-05T12:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "39'",
+    "n": "D. Haen"
+   }
+  ],
   "lg": "ned.1",
   "local": "Koning Willem II Stadion, Tilburg",
   "status": "a_confirmar"
@@ -1344,6 +1356,14 @@
   "fase": "2026-27-ligue-1",
   "fora": "AJ Auxerre",
   "inicio": "2026-12-05T13:15:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "11'",
+    "n": "C. Archer"
+   }
+  ],
   "lg": "fra.1",
   "local": "Decathlon Arena - Stade Pierre-Mauroy, Lille",
   "status": "a_confirmar"
@@ -1763,7 +1783,7 @@
   "eid": "401879210",
   "fase": "2026-27-english-premier-league",
   "fora": "Coventry City",
-  "inicio": "2026-12-05T12:00:00-03:00",
+  "inicio": "2026-12-05T13:35:00-03:00",
   "lg": "eng.1",
   "local": "Old Trafford, Manchester",
   "status": "a_confirmar"
@@ -1791,6 +1811,12 @@
     "l": "c",
     "m": "4'",
     "n": "D. Calvert-Lewin"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "68'",
+    "n": "Florentino"
    }
   ],
   "lg": "eng.1",
@@ -1913,6 +1939,18 @@
     "l": "f",
     "m": "13'",
     "n": "J. Mateta"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "35'",
+    "n": "Y. Pino"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "42'",
+    "n": "J. Mateta"
    }
   ],
   "lg": "eng.1",
@@ -1942,6 +1980,12 @@
     "l": "f",
     "m": "29'",
     "n": "L. Gourna-Douath"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "67'",
+    "n": "M. Belloumi"
    }
   ],
   "lg": "eng.1",
@@ -2733,6 +2777,18 @@
     "l": "c",
     "m": "24'",
     "n": "M. Mané"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "46'",
+    "n": "A. Armstrong"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "54'",
+    "n": "F. López"
    }
   ],
   "lg": "eng.2",
@@ -2881,6 +2937,12 @@
     "l": "f",
     "m": "21'",
     "n": "J. Morgan"
+   },
+   {
+    "k": "v",
+    "l": "c",
+    "m": "50'",
+    "n": "M. Dia"
    }
   ],
   "lg": "eng.2",
@@ -2904,6 +2966,14 @@
   "fase": "regular-season",
   "fora": "Wrexham",
   "inicio": "2026-12-05T12:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "61'",
+    "n": "L. O'Brien"
+   }
+  ],
   "lg": "eng.2",
   "local": "Carrow Road, Norwich",
   "status": "a_confirmar"
@@ -2970,6 +3040,18 @@
     "l": "f",
     "m": "31'",
     "n": "E. Laird"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "37'",
+    "n": "K. Grant"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "47'",
+    "n": "T. Bindon"
    }
   ],
   "lg": "eng.2",
@@ -2999,6 +3081,30 @@
     "l": "c",
     "m": "11'",
     "n": "J. Moylan"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "40'",
+    "n": "J. Moylan"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "43'",
+    "n": "R. Colwill"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "60'",
+    "n": "R. Hackett-Fairchild"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "63'",
+    "n": "R. Hackett-Fairchild"
    }
   ],
   "lg": "eng.2",
@@ -3493,6 +3599,20 @@
   "fase": "2026-27-laliga",
   "fora": "Levante",
   "inicio": "2026-12-05T12:15:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "24'",
+    "n": "J. de Frutos"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "57'",
+    "n": "Á. García"
+   }
+  ],
   "lg": "esp.1",
   "local": "Estadio de Vallecas, Madrid",
   "status": "a_confirmar"
@@ -4111,10 +4231,20 @@
     "l": "c",
     "m": "20'",
     "n": "A. Ilić"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "90+2'",
+    "n": "N. Capaldo"
    }
   ],
   "lg": "ger.1",
   "local": "Stadion An der Alten Försterei, Berlin",
+  "placar": {
+   "casa": 1,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401884713": {
@@ -4134,8 +4264,26 @@
   "fase": "2026-27-german-bundesliga",
   "fora": "FC Cologne",
   "inicio": "2026-12-05T11:30:00-03:00",
+  "lances": [
+   {
+    "k": "c",
+    "l": "c",
+    "m": "75'",
+    "n": "B. Sosa"
+   },
+   {
+    "k": "c",
+    "l": "c",
+    "m": "90+1'",
+    "n": "J. Simpson-Pusey"
+   }
+  ],
   "lg": "ger.1",
   "local": "WWK Arena, Augsburg",
+  "placar": {
+   "casa": 2,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401884714": {
@@ -4192,6 +4340,10 @@
   ],
   "lg": "ger.1",
   "local": "Europa-Park Stadion, Freiburg im Breisgau",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401884716": {
@@ -4217,10 +4369,32 @@
     "l": "f",
     "m": "4'",
     "n": "W. Mohya"
+   },
+   {
+    "k": "p",
+    "l": "c",
+    "m": "80'",
+    "n": "P. Schick"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "89'",
+    "n": "P. Schick"
+   },
+   {
+    "k": "p",
+    "l": "c",
+    "m": "90+6'",
+    "n": "P. Schick"
    }
   ],
   "lg": "ger.1",
   "local": "BayArena, Leverkusen",
+  "placar": {
+   "casa": 3,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401884717": {
@@ -4252,10 +4426,26 @@
     "l": "c",
     "m": "10'",
     "n": "R. Reitz"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "82'",
+    "n": "L. Jae-Sung"
+   },
+   {
+    "k": "c",
+    "l": "f",
+    "m": "85'",
+    "n": "M. Finkgrafe"
    }
   ],
   "lg": "ger.1",
   "local": "Red Bull Arena, Leipzig",
+  "placar": {
+   "casa": 1,
+   "fora": 3
+  },
   "status": "a_confirmar"
  },
  "espn:401884718": {
@@ -4650,6 +4840,12 @@
     "l": "f",
     "m": "3'",
     "n": "V. Pavlidis"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "21'",
+    "n": "G. Prestianni"
    }
   ],
   "lg": "por.1",
@@ -5189,6 +5385,14 @@
   "fase": "2026-27-turkish-super-lig",
   "fora": "Fenerbahce",
   "inicio": "2026-12-05T13:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "30'",
+    "n": "S. Kharebashvili"
+   }
+  ],
   "lg": "tur.1",
   "local": "Basaksehir Fatih Terim Stadium, Istanbul",
   "status": "a_confirmar"
@@ -5783,6 +5987,24 @@
     "l": "c",
     "m": "45+2'",
     "n": "Leandro Antunes"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "51'",
+    "n": "E. Acolatse"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "78'",
+    "n": "A. Diakite"
+   },
+   {
+    "k": "c",
+    "l": "f",
+    "m": "88'",
+    "n": "H. Salem"
    }
   ],
   "lg": "ksa.1",
@@ -7676,6 +7898,24 @@
     "l": "c",
     "m": "11'",
     "n": "G. Byers"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "45'",
+    "n": "G. Byers"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "60'",
+    "n": "Y. Akhamrich"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "67'",
+    "n": "W. Forrester"
    }
   ],
   "lg": "eng.fa",
@@ -7862,6 +8102,24 @@
     "l": "f",
     "m": "3'",
     "n": "M. Dennis"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "37'",
+    "n": "W. Boyle"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "60'",
+    "n": "T. Sang"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "67'",
+    "n": "E. Adeile"
    }
   ],
   "lg": "eng.fa",
@@ -7889,6 +8147,18 @@
     "l": "f",
     "m": "30'",
     "n": "H. Rodgers"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "51'",
+    "n": "C. McJannett"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "67'",
+    "n": "C. Kavanagh"
    }
   ],
   "lg": "eng.fa",
@@ -7955,6 +8225,30 @@
     "l": "c",
     "m": "17'",
     "n": "H. Boyes"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "38'",
+    "n": "J. Stones"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "49'",
+    "n": "J. Grey"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "55'",
+    "n": "J. Malcolm"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "65'",
+    "n": "J. Williams"
    }
   ],
   "lg": "eng.fa",
@@ -7982,6 +8276,18 @@
     "l": "c",
     "m": "22'",
     "n": "B. Burrowes"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "43'",
+    "n": "B. Burrowes"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "49'",
+    "n": "B. Touré"
    }
   ],
   "lg": "eng.fa",
@@ -8028,6 +8334,18 @@
     "l": "c",
     "m": "14'",
     "n": "T. Bradshaw"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "38'",
+    "n": "J. Austerfield"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "45+1'",
+    "n": "K. Spence"
    }
   ],
   "lg": "eng.fa",
@@ -8080,6 +8398,12 @@
     "l": "f",
     "m": "25'",
     "n": "J. Magennis"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "45'",
+    "n": "T. Perry"
    }
   ],
   "lg": "eng.fa",
@@ -8107,6 +8431,18 @@
     "l": "c",
     "m": "5'",
     "n": "J. Randall"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "45+3'",
+    "n": "J. Koroma"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "61'",
+    "n": "J. Koroma"
    }
   ],
   "lg": "eng.fa",
@@ -8170,6 +8506,12 @@
     "k": "g",
     "l": "c",
     "m": "14'",
+    "n": "J. Stokes"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "52'",
     "n": "J. Stokes"
    }
   ],
