@@ -445,6 +445,26 @@
   "fase": "2026-27-italian-serie-a",
   "fora": "Inter de Milão",
   "inicio": "2026-12-05T14:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "2'",
+    "n": "F. Ghedjemis"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "9'",
+    "n": "M. Thuram"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "23'",
+    "n": "A. Oyono"
+   }
+  ],
   "lg": "ita.1",
   "local": "Stadio Benito Stirpe, Frosinone",
   "status": "a_confirmar"
@@ -807,6 +827,10 @@
   ],
   "lg": "ned.1",
   "local": "Koning Willem II Stadion, Tilburg",
+  "placar": {
+   "casa": 1,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401875522": {
@@ -1784,6 +1808,26 @@
   "fase": "2026-27-english-premier-league",
   "fora": "Coventry City",
   "inicio": "2026-12-05T13:35:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "8'",
+    "n": "M. Cunha"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "10'",
+    "n": "M. Cunha"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "30'",
+    "n": "B. Fernandes"
+   }
+  ],
   "lg": "eng.1",
   "local": "Old Trafford, Manchester",
   "status": "a_confirmar"
@@ -1817,10 +1861,20 @@
     "l": "f",
     "m": "68'",
     "n": "Florentino"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "90+1'",
+    "n": "D. Calvert-Lewin"
    }
   ],
   "lg": "eng.1",
   "local": "Elland Road, Leeds",
+  "placar": {
+   "casa": 2,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401879212": {
@@ -1951,10 +2005,32 @@
     "l": "f",
     "m": "42'",
     "n": "J. Mateta"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "79'",
+    "n": "Alysson"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "84'",
+    "n": "B. Madjo"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "90+5'",
+    "n": "I. Mbaye"
    }
   ],
   "lg": "eng.1",
   "local": "Villa Park, Birmingham",
+  "placar": {
+   "casa": 3,
+   "fora": 3
+  },
   "status": "a_confirmar"
  },
  "espn:401879216": {
@@ -1990,6 +2066,10 @@
   ],
   "lg": "eng.1",
   "local": "Vitality Stadium, Bournemouth",
+  "placar": {
+   "casa": 0,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401880077": {
@@ -2789,10 +2869,20 @@
     "l": "c",
     "m": "54'",
     "n": "F. López"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "90'",
+    "n": "F. Azaz"
    }
   ],
   "lg": "eng.2",
   "local": "Molineux Stadium, Wolverhampton",
+  "placar": {
+   "casa": 4,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401880114": {
@@ -2867,6 +2957,10 @@
   ],
   "lg": "eng.2",
   "local": "bet365 Stadium, Stoke-on-Trent",
+  "placar": {
+   "casa": 1,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401880116": {
@@ -2943,10 +3037,20 @@
     "l": "c",
     "m": "50'",
     "n": "M. Dia"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "90+1'",
+    "n": "M. Johnston"
    }
   ],
   "lg": "eng.2",
   "local": "Fratton Park, Portsmouth",
+  "placar": {
+   "casa": 0,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401880118": {
@@ -2972,10 +3076,20 @@
     "l": "f",
     "m": "61'",
     "n": "L. O'Brien"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "73'",
+    "n": "R. McConville"
    }
   ],
   "lg": "eng.2",
   "local": "Carrow Road, Norwich",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401880119": {
@@ -3056,6 +3170,10 @@
   ],
   "lg": "eng.2",
   "local": "The Valley, London",
+  "placar": {
+   "casa": 2,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401880121": {
@@ -3109,6 +3227,10 @@
   ],
   "lg": "eng.2",
   "local": "Cardiff City Stadium, Cardiff",
+  "placar": {
+   "casa": 3,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401880122": {
@@ -3611,10 +3733,20 @@
     "l": "c",
     "m": "57'",
     "n": "Á. García"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "79'",
+    "n": "E. Eyong"
    }
   ],
   "lg": "esp.1",
   "local": "Estadio de Vallecas, Madrid",
+  "placar": {
+   "casa": 2,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401882780": {
@@ -4846,10 +4978,26 @@
     "l": "f",
     "m": "21'",
     "n": "G. Prestianni"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "53'",
+    "n": "V. Pavlidis"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "84'",
+    "n": "V. Pavlidis"
    }
   ],
   "lg": "por.1",
   "local": "Estádio da Madeira, Funchal",
+  "placar": {
+   "casa": 0,
+   "fora": 4
+  },
   "status": "a_confirmar"
  },
  "espn:401885380": {
@@ -5387,10 +5535,22 @@
   "inicio": "2026-12-05T13:00:00-03:00",
   "lances": [
    {
-    "k": "g",
+    "k": "c",
     "l": "c",
     "m": "30'",
-    "n": "S. Kharebashvili"
+    "n": "M. Skriniar"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "56'",
+    "n": "M. Greenwood"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "61'",
+    "n": "D. Selke"
    }
   ],
   "lg": "tur.1",
@@ -6009,6 +6169,10 @@
   ],
   "lg": "ksa.1",
   "local": "Prince Faisal bin Fahd Stadium, King Fahd International Stadium",
+  "placar": {
+   "casa": 2,
+   "fora": 6
+  },
   "status": "a_confirmar"
  },
  "espn:401900866": {
@@ -7920,6 +8084,10 @@
   ],
   "lg": "eng.fa",
   "local": "Vale Park, Stoke-on-Trent",
+  "placar": {
+   "casa": 2,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401933789": {
@@ -7966,6 +8134,10 @@
   ],
   "lg": "eng.fa",
   "local": "JobServe Community Stadium, Colchester",
+  "placar": {
+   "casa": 0,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401933791": {
@@ -8120,10 +8292,20 @@
     "l": "f",
     "m": "67'",
     "n": "E. Adeile"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "80'",
+    "n": "T. Sang"
    }
   ],
   "lg": "eng.fa",
   "local": "The Croud Meadow, Shrewsbury",
+  "placar": {
+   "casa": 3,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401933797": {
@@ -8159,10 +8341,26 @@
     "l": "f",
     "m": "67'",
     "n": "C. Kavanagh"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "83'",
+    "n": "J. Andrews"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "90+3'",
+    "n": "A. Cook"
    }
   ],
   "lg": "eng.fa",
   "local": "Blundell Park, Grimsby",
+  "placar": {
+   "casa": 3,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401933798": {
@@ -8192,6 +8390,24 @@
     "l": "c",
     "m": "25'",
     "n": "L. Hannant"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "84'",
+    "n": "D. Brown"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "89'",
+    "n": "Y. Bamba"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "109'",
+    "n": "M. Jacob"
    }
   ],
   "lg": "eng.fa",
@@ -8249,10 +8465,26 @@
     "l": "f",
     "m": "65'",
     "n": "J. Williams"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "76'",
+    "n": "H. Boateng"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "90+1'",
+    "n": "E. Embleton"
    }
   ],
   "lg": "eng.fa",
   "local": "LNER Community Stadium, York",
+  "placar": {
+   "casa": 6,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401933800": {
@@ -8292,6 +8524,10 @@
   ],
   "lg": "eng.fa",
   "local": "DW Stadium, Wigan",
+  "placar": {
+   "casa": 2,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401933801": {
@@ -8350,6 +8586,10 @@
   ],
   "lg": "eng.fa",
   "local": "AESSEAL New York Stadium, Rotherham",
+  "placar": {
+   "casa": 3,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401933815": {
@@ -8404,10 +8644,20 @@
     "l": "c",
     "m": "45'",
     "n": "T. Perry"
+   },
+   {
+    "k": "p",
+    "l": "c",
+    "m": "74'",
+    "n": "J. Gordon"
    }
   ],
   "lg": "eng.fa",
   "local": "St James Park, Exeter",
+  "placar": {
+   "casa": 3,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401933817": {
@@ -8443,10 +8693,20 @@
     "l": "c",
     "m": "61'",
     "n": "J. Koroma"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "77'",
+    "n": "J. Evans"
    }
   ],
   "lg": "eng.fa",
   "local": "SMH Group Stadium, Chesterfield",
+  "placar": {
+   "casa": 3,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401933818": {
@@ -8513,10 +8773,20 @@
     "l": "c",
     "m": "52'",
     "n": "J. Stokes"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "82'",
+    "n": "B. Andrésson"
    }
   ],
   "lg": "eng.fa",
   "local": "Madejski Stadium, Reading",
+  "placar": {
+   "casa": 2,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401937447": {
