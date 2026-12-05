@@ -110,6 +110,10 @@
   ],
   "lg": "ita.1",
   "local": "Stadio Diego Armando Maradona, Napoli",
+  "placar": {
+   "casa": 0,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401874813": {
@@ -1010,6 +1014,10 @@
   "inicio": "2026-12-05T17:00:00-03:00",
   "lg": "ned.1",
   "local": "Fortuna Sittard Stadion, Sittard",
+  "placar": {
+   "casa": 0,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401875527": {
@@ -1041,10 +1049,10 @@
     "n": "M. Meerdink"
    },
    {
-    "k": "g",
+    "k": "c",
     "l": "f",
     "m": "90+8'",
-    "n": "L. Geertruida"
+    "n": "C. Stengs"
    },
    {
     "k": "v",
@@ -1387,6 +1395,10 @@
   ],
   "lg": "fra.1",
   "local": "Stade de la Meinau, Strasbourg",
+  "placar": {
+   "casa": 0,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401876380": {
@@ -1429,6 +1441,10 @@
   "inicio": "2026-12-05T16:45:00-03:00",
   "lg": "fra.1",
   "local": "Stade Jean Bouin, Paris",
+  "placar": {
+   "casa": 0,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401876382": {
@@ -1460,10 +1476,20 @@
     "l": "c",
     "m": "25'",
     "n": "M. Abline"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "89'",
+    "n": "M. Abline"
    }
   ],
   "lg": "fra.1",
   "local": "Stade Louis II, Monaco",
+  "placar": {
+   "casa": 2,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401876383": {
@@ -1553,6 +1579,10 @@
   ],
   "lg": "fra.1",
   "local": "Stade Bollaert-Delelis, Lens",
+  "placar": {
+   "casa": 0,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401878740": {
@@ -2128,10 +2158,20 @@
     "l": "f",
     "m": "45'",
     "n": "E. Haaland"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "88'",
+    "n": "I. Thiago"
    }
   ],
   "lg": "eng.1",
   "local": "Gtech Community Stadium, Brentford",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401879215": {
@@ -4053,10 +4093,38 @@
     "l": "c",
     "m": "42'",
     "n": "Gavi"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "57'",
+    "n": "A. Gordon"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "68'",
+    "n": "Raphinha"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "81'",
+    "n": "Raphinha"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "89'",
+    "n": "W. Swedberg"
    }
   ],
   "lg": "esp.1",
   "local": "Spotify Camp Nou, Barcelona",
+  "placar": {
+   "casa": 4,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401882784": {
@@ -5333,6 +5401,18 @@
     "l": "c",
     "m": "35'",
     "n": "G. Martínez"
+   },
+   {
+    "k": "v",
+    "l": "c",
+    "m": "61'",
+    "n": "G. Martínez"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "79'",
+    "n": "G. Silva"
    }
   ],
   "lg": "por.1",
@@ -8538,6 +8618,24 @@
     "l": "c",
     "m": "56'",
     "n": "X. Benjamin"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "65'",
+    "n": "C. Stewart"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "86'",
+    "n": "C. Harries"
+   },
+   {
+    "k": "p",
+    "l": "f",
+    "m": "94'",
+    "n": "C. Stewart"
    }
   ],
   "lg": "eng.fa",
