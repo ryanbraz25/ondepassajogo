@@ -2803,6 +2803,14 @@
   "fase": "regular-season",
   "fora": "Derby County",
   "inicio": "2026-12-05T09:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "3'",
+    "n": "R. Brewster"
+   }
+  ],
   "lg": "eng.2",
   "local": "Riverside Stadium, Middlesbrough",
   "status": "a_confirmar"
@@ -2887,6 +2895,14 @@
   "fase": "regular-season",
   "fora": "Swansea City",
   "inicio": "2026-12-05T09:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "4'",
+    "n": "E. Ji-Sung"
+   }
+  ],
   "lg": "eng.2",
   "local": "Ashton Gate, Bristol",
   "status": "a_confirmar"
@@ -4825,10 +4841,20 @@
     "l": "c",
     "m": "52'",
     "n": "J. Muleka"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "90+3'",
+    "n": "E. Bars"
    }
   ],
   "lg": "tur.1",
   "local": "Medas Konya Büyüksehir Stadyumu, Konya",
+  "placar": {
+   "casa": 2,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401888233": {
@@ -5483,6 +5509,14 @@
   "fase": "2026-27-saudi-pro-league",
   "fora": "Al Fateh",
   "inicio": "2026-12-05T09:15:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "6'",
+    "n": "L. Haraslín"
+   }
+  ],
   "lg": "ksa.1",
   "local": "King Abdullah Sport City Stadium, Buraidah",
   "status": "a_confirmar"
