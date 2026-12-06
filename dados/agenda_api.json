@@ -382,6 +382,14 @@
   "fase": "2026-27-italian-serie-a",
   "fora": "Udinese",
   "inicio": "2026-12-06T14:00:00-03:00",
+  "lances": [
+   {
+    "k": "c",
+    "l": "c",
+    "m": "17'",
+    "n": "C. Kabasele"
+   }
+  ],
   "lg": "ita.1",
   "local": "Allianz Stadium, Torino",
   "status": "a_confirmar"
@@ -1684,6 +1692,26 @@
   "fase": "2026-27-ligue-1",
   "fora": "Brest",
   "inicio": "2026-12-06T13:15:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "23'",
+    "n": "G. Versini"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "34'",
+    "n": "E. Lepaul"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "37'",
+    "n": "E. Mayenda"
+   }
+  ],
   "lg": "fra.1",
   "local": "Roazhon Park, Rennes",
   "status": "a_confirmar"
@@ -2331,6 +2359,14 @@
   "fase": "2026-27-english-premier-league",
   "fora": "Arsenal",
   "inicio": "2026-12-06T13:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "37'",
+    "n": "M. Kudus"
+   }
+  ],
   "lg": "eng.1",
   "local": "Tottenham Hotspur Stadium, London",
   "status": "a_confirmar"
@@ -4665,10 +4701,26 @@
     "l": "f",
     "m": "33'",
     "n": "A. Tchouaméni"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "51'",
+    "n": "A. Laporte"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "56'",
+    "n": "D. Huijsen"
    }
   ],
   "lg": "esp.1",
   "local": "San Mamés, Bilbao",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401882849": {
@@ -5087,6 +5139,26 @@
   "fase": "2026-27-german-bundesliga",
   "fora": "VfB Stuttgart",
   "inicio": "2026-12-06T13:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "13'",
+    "n": "F. Onyeka"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "19'",
+    "n": "N. Futkeu"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "41'",
+    "n": "N. Futkeu"
+   }
+  ],
   "lg": "ger.1",
   "local": "URSAPHARM-Arena an der Kaiserlinde, Spiesen-Elversberg",
   "status": "a_confirmar"
@@ -5774,6 +5846,12 @@
     "l": "c",
     "m": "45+1'",
     "n": "Tamble"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "77'",
+    "n": "David Sousa"
    }
   ],
   "lg": "por.1",
@@ -6681,6 +6759,12 @@
     "l": "c",
     "m": "10'",
     "n": "M. Salah"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "24'",
+    "n": "A. Habesoglu"
    }
   ],
   "lg": "tur.1",
@@ -9220,6 +9304,10 @@
   ],
   "lg": "eng.fa",
   "local": "Mill Farm Sports Village, Preston",
+  "placar": {
+   "casa": 2,
+   "fora": 4
+  },
   "status": "a_confirmar"
  },
  "espn:401933794": {
@@ -9249,6 +9337,24 @@
     "l": "f",
     "m": "48'",
     "n": "M. Ross"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "55'",
+    "n": "A. Mitchell"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "85'",
+    "n": "M. Holícek"
+   },
+   {
+    "k": "v",
+    "l": "f",
+    "m": "90+7'",
+    "n": "B. Ibrahim"
    }
   ],
   "lg": "eng.fa",

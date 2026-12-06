@@ -1,7 +1,7 @@
 {
  "argentina": {
-  "_rodada": "2026120613",
-  "atualizado": "2026-12-06T13:25-03:00",
+  "_rodada": "2026120614",
+  "atualizado": "2026-12-06T14:20-03:00",
   "grupos": [
    {
     "lg": "arg.1",
@@ -472,8 +472,8 @@
   "temporada": "2026 Argentine Liga Profesional de Fútbol"
  },
  "brasileirao-a": {
-  "_rodada": "2026120613",
-  "atualizado": "2026-12-06T13:25-03:00",
+  "_rodada": "2026120614",
+  "atualizado": "2026-12-06T14:20-03:00",
   "grupos": [
    {
     "lg": "bra.1",
@@ -797,8 +797,8 @@
   "temporada": "2026 Futebol Brasileiro"
  },
  "brasileirao-b": {
-  "_rodada": "2026120613",
-  "atualizado": "2026-12-06T13:25-03:00",
+  "_rodada": "2026120614",
+  "atualizado": "2026-12-06T14:20-03:00",
   "grupos": [
    {
     "lg": "bra.2",
@@ -1111,12 +1111,28 @@
   "temporada": "2026 Brasileiro Serie B"
  },
  "bundesliga": {
-  "_rodada": "2026120613",
-  "atualizado": "2026-12-06T13:25-03:00",
+  "_rodada": "2026120614",
+  "atualizado": "2026-12-06T14:20-03:00",
   "grupos": [
    {
     "lg": "ger.1",
     "linhas": [
+     {
+      "cor": "#1d5fd1",
+      "d": 1,
+      "e": 3,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/124.png&h=80&w=80",
+      "gc": 9,
+      "gp": 19,
+      "pj": 12,
+      "pos": 1,
+      "pts": 27,
+      "sg": 10,
+      "tid": "124",
+      "time": "Borussia Dortmund",
+      "v": 8,
+      "zona": "Champions League"
+     },
      {
       "cor": "#1d5fd1",
       "d": 0,
@@ -1125,7 +1141,7 @@
       "gc": 10,
       "gp": 31,
       "pj": 12,
-      "pos": 1,
+      "pos": 2,
       "pts": 26,
       "sg": 21,
       "tid": "132",
@@ -1141,7 +1157,7 @@
       "gc": 19,
       "gp": 29,
       "pj": 12,
-      "pos": 2,
+      "pos": 3,
       "pts": 25,
       "sg": 10,
       "tid": "131",
@@ -1157,27 +1173,11 @@
       "gc": 13,
       "gp": 24,
       "pj": 12,
-      "pos": 3,
+      "pos": 4,
       "pts": 24,
       "sg": 11,
       "tid": "126",
       "time": "SC Freiburg",
-      "v": 7,
-      "zona": "Champions League"
-     },
-     {
-      "cor": "#1d5fd1",
-      "d": 1,
-      "e": 3,
-      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/124.png&h=80&w=80",
-      "gc": 9,
-      "gp": 18,
-      "pj": 11,
-      "pos": 4,
-      "pts": 24,
-      "sg": 9,
-      "tid": "124",
-      "time": "Borussia Dortmund",
       "v": 7,
       "zona": "Champions League"
      },
@@ -1343,15 +1343,15 @@
      },
      {
       "cor": "#f39aa2",
-      "d": 6,
+      "d": 7,
       "e": 4,
       "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/133.png&h=80&w=80",
-      "gc": 19,
+      "gc": 20,
       "gp": 6,
-      "pj": 11,
+      "pj": 12,
       "pos": 16,
       "pts": 7,
-      "sg": -13,
+      "sg": -14,
       "tid": "133",
       "time": "Schalke 04",
       "v": 1,
@@ -1397,8 +1397,8 @@
   "temporada": "2026-27 German Bundesliga"
  },
  "carioca": {
-  "_rodada": "2026120613",
-  "atualizado": "2026-12-06T13:25-03:00",
+  "_rodada": "2026120614",
+  "atualizado": "2026-12-06T14:20-03:00",
   "grupos": [
    {
     "lg": "bra.camp.carioca",
@@ -1583,8 +1583,8 @@
   "temporada": "2027 Campeonato Carioca"
  },
  "champions": {
-  "_rodada": "2026120613",
-  "atualizado": "2026-12-06T13:25-03:00",
+  "_rodada": "2026120614",
+  "atualizado": "2026-12-06T14:20-03:00",
   "grupos": [
    {
     "lg": "uefa.champions",
@@ -2173,8 +2173,8 @@
   "temporada": "2026-27 UEFA Champions League"
  },
  "championship": {
-  "_rodada": "2026120613",
-  "atualizado": "2026-12-06T13:25-03:00",
+  "_rodada": "2026120614",
+  "atualizado": "2026-12-06T14:20-03:00",
   "grupos": [
    {
     "lg": "eng.2",
@@ -2545,8 +2545,8 @@
   "temporada": "2026-27 English League Championship"
  },
  "conference": {
-  "_rodada": "2026120613",
-  "atualizado": "2026-12-06T13:25-03:00",
+  "_rodada": "2026120614",
+  "atualizado": "2026-12-06T14:20-03:00",
   "grupos": [
    {
     "lg": "uefa.europa.conf",
@@ -3135,8 +3135,8 @@
   "temporada": "2026-27 UEFA Conference League"
  },
  "eredivisie": {
-  "_rodada": "2026120613",
-  "atualizado": "2026-12-06T13:25-03:00",
+  "_rodada": "2026120614",
+  "atualizado": "2026-12-06T14:20-03:00",
   "grupos": [
    {
     "lg": "ned.1",
@@ -3419,8 +3419,8 @@
   "temporada": "2026-27 Dutch Eredivisie"
  },
  "eurocopa": {
-  "_rodada": "2026120613",
-  "atualizado": "2026-12-06T13:25-03:00",
+  "_rodada": "2026120614",
+  "atualizado": "2026-12-06T14:20-03:00",
   "grupos": [
    {
     "lg": "uefa.euro",
@@ -4637,8 +4637,8 @@
   "temporada": "2024 European Championship Qualifying"
  },
  "europa": {
-  "_rodada": "2026120613",
-  "atualizado": "2026-12-06T13:25-03:00",
+  "_rodada": "2026120614",
+  "atualizado": "2026-12-06T14:20-03:00",
   "grupos": [
    {
     "lg": "uefa.europa",
@@ -5227,8 +5227,8 @@
   "temporada": "2026-27 UEFA Europa League"
  },
  "laliga": {
-  "_rodada": "2026120613",
-  "atualizado": "2026-12-06T13:25-03:00",
+  "_rodada": "2026120614",
+  "atualizado": "2026-12-06T14:20-03:00",
   "grupos": [
    {
     "lg": "esp.1",
@@ -5252,13 +5252,13 @@
      {
       "cor": "#1d5fd1",
       "d": 3,
-      "e": 0,
+      "e": 1,
       "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/86.png&h=80&w=80",
-      "gc": 13,
-      "gp": 38,
-      "pj": 15,
+      "gc": 14,
+      "gp": 39,
+      "pj": 16,
       "pos": 2,
-      "pts": 36,
+      "pts": 37,
       "sg": 25,
       "tid": "86",
       "time": "Real Madrid",
@@ -5346,13 +5346,27 @@
       "zona": "Pré-Conference League"
      },
      {
+      "d": 4,
+      "e": 5,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/93.png&h=80&w=80",
+      "gc": 16,
+      "gp": 20,
+      "pj": 14,
+      "pos": 8,
+      "pts": 20,
+      "sg": 4,
+      "tid": "93",
+      "time": "Athletic Club",
+      "v": 5
+     },
+     {
       "d": 5,
       "e": 5,
       "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/96.png&h=80&w=80",
       "gc": 21,
       "gp": 22,
       "pj": 15,
-      "pos": 8,
+      "pos": 9,
       "pts": 20,
       "sg": 1,
       "tid": "96",
@@ -5360,33 +5374,19 @@
       "v": 5
      },
      {
+      "cor": "#f08a1c",
       "d": 7,
       "e": 2,
       "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/87.png&h=80&w=80",
       "gc": 35,
       "gp": 24,
       "pj": 15,
-      "pos": 9,
+      "pos": 10,
       "pts": 20,
       "sg": -11,
       "tid": "87",
       "time": "Racing Santander",
-      "v": 6
-     },
-     {
-      "cor": "#f08a1c",
-      "d": 4,
-      "e": 4,
-      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/93.png&h=80&w=80",
-      "gc": 15,
-      "gp": 19,
-      "pj": 13,
-      "pos": 10,
-      "pts": 19,
-      "sg": 4,
-      "tid": "93",
-      "time": "Athletic Club",
-      "v": 5,
+      "v": 6,
       "zona": "Europa League"
      },
      {
@@ -5543,8 +5543,8 @@
   "temporada": "2026-27 Spanish LALIGA"
  },
  "libertadores": {
-  "_rodada": "2026120613",
-  "atualizado": "2026-12-06T13:25-03:00",
+  "_rodada": "2026120614",
+  "atualizado": "2026-12-06T14:20-03:00",
   "grupos": [
    {
     "lg": "conmebol.libertadores",
@@ -6053,8 +6053,8 @@
   "temporada": "2026 CONMEBOL Libertadores"
  },
  "ligamx": {
-  "_rodada": "2026120613",
-  "atualizado": "2026-12-06T13:25-03:00",
+  "_rodada": "2026120614",
+  "atualizado": "2026-12-06T14:20-03:00",
   "grupos": [
    {
     "lg": "mex.1",
@@ -6335,8 +6335,8 @@
   "temporada": "2026-27 Liga BBVA MX"
  },
  "ligue1": {
-  "_rodada": "2026120613",
-  "atualizado": "2026-12-06T13:25-03:00",
+  "_rodada": "2026120614",
+  "atualizado": "2026-12-06T14:20-03:00",
   "grupos": [
    {
     "lg": "fra.1",
@@ -6621,8 +6621,8 @@
   "temporada": "2026-27 French Ligue 1"
  },
  "mineiro": {
-  "_rodada": "2026120613",
-  "atualizado": "2026-12-06T13:25-03:00",
+  "_rodada": "2026120614",
+  "atualizado": "2026-12-06T14:20-03:00",
   "grupos": [
    {
     "lg": "bra.camp.mineiro",
@@ -6811,8 +6811,8 @@
   "temporada": "2027 Brazilian Campeonato Mineiro"
  },
  "mls": {
-  "_rodada": "2026120613",
-  "atualizado": "2026-12-06T13:25-03:00",
+  "_rodada": "2026120614",
+  "atualizado": "2026-12-06T14:20-03:00",
   "grupos": [
    {
     "lg": "usa.1",
@@ -7287,8 +7287,8 @@
   "temporada": "2027 MLS"
  },
  "mundial": {
-  "_rodada": "2026120613",
-  "atualizado": "2026-12-06T13:25-03:00",
+  "_rodada": "2026120614",
+  "atualizado": "2026-12-06T14:20-03:00",
   "grupos": [
    {
     "lg": "fifa.cwc",
@@ -7823,8 +7823,8 @@
   "temporada": "2025 FIFA Club World Cup"
  },
  "nations": {
-  "_rodada": "2026120613",
-  "atualizado": "2026-12-06T13:25-03:00",
+  "_rodada": "2026120614",
+  "atualizado": "2026-12-06T14:20-03:00",
   "grupos": [
    {
     "lg": "uefa.nations",
@@ -8679,8 +8679,8 @@
   "temporada": "2026-27 UEFA Nations League"
  },
  "paulista": {
-  "_rodada": "2026120613",
-  "atualizado": "2026-12-06T13:25-03:00",
+  "_rodada": "2026120614",
+  "atualizado": "2026-12-06T14:20-03:00",
   "grupos": [
    {
     "lg": "bra.camp.paulista",
@@ -8913,8 +8913,8 @@
   "temporada": "2027 Campeonato Paulista"
  },
  "portugal": {
-  "_rodada": "2026120613",
-  "atualizado": "2026-12-06T13:25-03:00",
+  "_rodada": "2026120614",
+  "atualizado": "2026-12-06T14:20-03:00",
   "grupos": [
    {
     "lg": "por.1",
@@ -9193,8 +9193,8 @@
   "temporada": "2026-27 Portuguese Primeira Liga"
  },
  "premier": {
-  "_rodada": "2026120613",
-  "atualizado": "2026-12-06T13:25-03:00",
+  "_rodada": "2026120614",
+  "atualizado": "2026-12-06T14:20-03:00",
   "grupos": [
    {
     "lg": "eng.1",
@@ -9503,8 +9503,8 @@
   "temporada": "2026-27 English Premier League"
  },
  "saudita": {
-  "_rodada": "2026120613",
-  "atualizado": "2026-12-06T13:25-03:00",
+  "_rodada": "2026120614",
+  "atualizado": "2026-12-06T14:20-03:00",
   "grupos": [
    {
     "lg": "ksa.1",
@@ -9769,8 +9769,8 @@
   "temporada": "2026-27 Saudi Pro League"
  },
  "serie-a-ita": {
-  "_rodada": "2026120613",
-  "atualizado": "2026-12-06T13:25-03:00",
+  "_rodada": "2026120614",
+  "atualizado": "2026-12-06T14:20-03:00",
   "grupos": [
    {
     "lg": "ita.1",
@@ -10083,8 +10083,8 @@
   "temporada": "2026-27 Italian Serie A"
  },
  "sul-americana": {
-  "_rodada": "2026120613",
-  "atualizado": "2026-12-06T13:25-03:00",
+  "_rodada": "2026120614",
+  "atualizado": "2026-12-06T14:20-03:00",
   "grupos": [
    {
     "lg": "conmebol.sudamericana",
@@ -10591,8 +10591,8 @@
   "temporada": "2026 CONMEBOL Sudamericana"
  },
  "turquia": {
-  "_rodada": "2026120613",
-  "atualizado": "2026-12-06T13:25-03:00",
+  "_rodada": "2026120614",
+  "atualizado": "2026-12-06T14:20-03:00",
   "grupos": [
    {
     "lg": "tur.1",
