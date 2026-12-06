@@ -613,6 +613,20 @@
   "fase": "2026-27-italian-serie-a",
   "fora": "Atalanta",
   "inicio": "2026-12-06T11:00:00-03:00",
+  "lances": [
+   {
+    "k": "p",
+    "l": "f",
+    "m": "20'",
+    "n": "F. Kessié"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "27'",
+    "n": "N. Krstovic"
+   }
+  ],
   "lg": "ita.1",
   "local": "Olimpico, Roma",
   "status": "a_confirmar"
@@ -1177,6 +1191,14 @@
   "fase": "regular-season",
   "fora": "FC Twente",
   "inicio": "2026-12-06T10:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "37'",
+    "n": "V. Edvardsen"
+   }
+  ],
   "lg": "ned.1",
   "local": "De Adelaarshorst, Deventer",
   "status": "a_confirmar"
@@ -1268,6 +1290,20 @@
   "fase": "regular-season",
   "fora": "FC Utrecht",
   "inicio": "2026-12-06T10:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "39'",
+    "n": "T. Arokodare"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "45'",
+    "n": "T. Arokodare"
+   }
+  ],
   "lg": "ned.1",
   "local": "Johan Cruijff Arena, Amsterdam",
   "status": "a_confirmar"
@@ -1497,6 +1533,14 @@
   "fase": "2026-27-ligue-1",
   "fora": "Lyon",
   "inicio": "2026-12-06T11:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "23'",
+    "n": "A. Rodríguez"
+   }
+  ],
   "lg": "fra.1",
   "local": "Stade de l'Aube, Paris",
   "status": "a_confirmar"
@@ -2303,6 +2347,20 @@
   "fase": "2026-27-english-premier-league",
   "fora": "Fulham",
   "inicio": "2026-12-06T11:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "19'",
+    "n": "T. Barry"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "22'",
+    "n": "H. Larsson"
+   }
+  ],
   "lg": "eng.1",
   "local": "Hill Dickinson Stadium, Liverpool",
   "status": "a_confirmar"
@@ -3648,6 +3706,10 @@
   ],
   "lg": "eng.2",
   "local": "Turf Moor, Burnley",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401880123": {
@@ -4348,6 +4410,12 @@
     "l": "c",
     "m": "3'",
     "n": "A. Oroz"
+   },
+   {
+    "k": "p",
+    "l": "c",
+    "m": "50'",
+    "n": "A. Budimir"
    }
   ],
   "lg": "esp.1",
@@ -6117,6 +6185,24 @@
     "l": "c",
     "m": "19'",
     "n": "D. Vlahovic"
+   },
+   {
+    "k": "v",
+    "l": "f",
+    "m": "45'",
+    "n": "J. Mendes"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "53'",
+    "n": "M. Bayo"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "70'",
+    "n": "F. Miretti"
    }
   ],
   "lg": "tur.1",
@@ -8921,10 +9007,20 @@
     "l": "f",
     "m": "48'",
     "n": "J. Yates"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "67'",
+    "n": "J. Bowler"
    }
   ],
   "lg": "eng.fa",
   "local": "The Raymond McEnhill Stadium, Salisbury",
+  "placar": {
+   "casa": 0,
+   "fora": 3
+  },
   "status": "a_confirmar"
  },
  "espn:401933796": {
