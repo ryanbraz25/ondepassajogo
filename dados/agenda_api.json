@@ -637,10 +637,20 @@
     "l": "c",
     "m": "46'",
     "n": "M. Zaccagni"
+   },
+   {
+    "k": "v",
+    "l": "c",
+    "m": "74'",
+    "n": "F. Dele-Bashiru"
    }
   ],
   "lg": "ita.1",
   "local": "Olimpico, Roma",
+  "placar": {
+   "casa": 2,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401875032": {
@@ -1231,12 +1241,16 @@
    {
     "k": "g",
     "l": "c",
-    "m": "86'",
+    "m": "85'",
     "n": "R. Weijenberg"
    }
   ],
   "lg": "ned.1",
   "local": "De Adelaarshorst, Deventer",
+  "placar": {
+   "casa": 3,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401875526": {
@@ -1598,10 +1612,20 @@
     "l": "f",
     "m": "49'",
     "n": "R. Himbert"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "71'",
+    "n": "L. Maronnier"
    }
   ],
   "lg": "fra.1",
   "local": "Stade de l'Aube, Paris",
+  "placar": {
+   "casa": 1,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401876379": {
@@ -2074,6 +2098,10 @@
   ],
   "lg": "eng.1",
   "local": "St. James' Park, Newcastle-upon-Tyne",
+  "placar": {
+   "casa": 0,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401879198": {
@@ -2432,10 +2460,26 @@
     "l": "f",
     "m": "22'",
     "n": "H. Larsson"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "68'",
+    "n": "K. Dewsbury-Hall"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "82'",
+    "n": "K. Tete"
    }
   ],
   "lg": "eng.1",
   "local": "Hill Dickinson Stadium, Liverpool",
+  "placar": {
+   "casa": 2,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401879213": {
@@ -4615,6 +4659,14 @@
   "fase": "2026-27-laliga",
   "fora": "Real Madrid",
   "inicio": "2026-12-06T12:15:00-03:00",
+  "lances": [
+   {
+    "k": "v",
+    "l": "f",
+    "m": "33'",
+    "n": "A. Tchouaméni"
+   }
+  ],
   "lg": "esp.1",
   "local": "San Mamés, Bilbao",
   "status": "a_confirmar"
@@ -5066,6 +5118,10 @@
   ],
   "lg": "ger.1",
   "local": "Veltins Arena, Gelsenkirchen",
+  "placar": {
+   "casa": 0,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401884712": {
@@ -5700,6 +5756,26 @@
   "fase": "2026-27-portuguese-primeira-liga",
   "fora": "Casa Pia",
   "inicio": "2026-12-06T12:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "13'",
+    "n": "S. Pérez"
+   },
+   {
+    "k": "c",
+    "l": "c",
+    "m": "21'",
+    "n": "S. Clua"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "45+1'",
+    "n": "Tamble"
+   }
+  ],
   "lg": "por.1",
   "local": "Estádio do Rio Ave, Vila do Conde",
   "status": "a_confirmar"
@@ -5877,6 +5953,14 @@
   "fase": "2026-27-portuguese-primeira-liga",
   "fora": "Gil Vicente",
   "inicio": "2026-12-06T12:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "31'",
+    "n": "L. Zvonarek"
+   }
+  ],
   "lg": "por.1",
   "local": "Estádio José Gomes, Amadora",
   "status": "a_confirmar"
@@ -6591,6 +6675,14 @@
   "fase": "2026-27-turkish-super-lig",
   "fora": "Çorum FK",
   "inicio": "2026-12-06T13:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "10'",
+    "n": "M. Salah"
+   }
+  ],
   "lg": "tur.1",
   "local": "Papara Park, Trabzon",
   "status": "a_confirmar"
@@ -9106,6 +9198,24 @@
     "l": "f",
     "m": "18'",
     "n": "A. Lang"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "50'",
+    "n": "C. Marshall"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "55'",
+    "n": "J. Donley"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "57'",
+    "n": "G. Olley"
    }
   ],
   "lg": "eng.fa",
@@ -9127,6 +9237,20 @@
   "fase": "second-round",
   "fora": "Plymouth Argyle",
   "inicio": "2026-12-06T12:15:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "20'",
+    "n": "J. Gibson"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "48'",
+    "n": "M. Ross"
+   }
+  ],
   "lg": "eng.fa",
   "local": "Mornflake Stadium, Crewe",
   "status": "a_confirmar"
