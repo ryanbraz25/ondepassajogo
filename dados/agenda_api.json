@@ -394,10 +394,26 @@
     "l": "c",
     "m": "51'",
     "n": "N. Woltemade"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "77'",
+    "n": "K. Alajbegovic"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "80'",
+    "n": "J. Boga"
    }
   ],
   "lg": "ita.1",
   "local": "Allianz Stadium, Torino",
+  "placar": {
+   "casa": 4,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401875007": {
@@ -2409,6 +2425,10 @@
   ],
   "lg": "eng.1",
   "local": "Tottenham Hotspur Stadium, London",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401879210": {
@@ -4636,6 +4656,26 @@
   "fase": "2026-27-laliga",
   "fora": "Valencia",
   "inicio": "2026-12-06T14:30:00-03:00",
+  "lances": [
+   {
+    "k": "p",
+    "l": "f",
+    "m": "65'",
+    "n": "Pepelu"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "68'",
+    "n": "A. Danjuma"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "78'",
+    "n": "A. Danjuma"
+   }
+  ],
   "lg": "esp.1",
   "local": "Estadio Coliseum, Getafe",
   "status": "a_confirmar"
@@ -5225,6 +5265,10 @@
   ],
   "lg": "ger.1",
   "local": "URSAPHARM-Arena an der Kaiserlinde, Spiesen-Elversberg",
+  "placar": {
+   "casa": 5,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401884711": {
@@ -6021,6 +6065,14 @@
   "fase": "2026-27-portuguese-primeira-liga",
   "fora": "Vitória de Guimaraes",
   "inicio": "2026-12-06T15:00:00-03:00",
+  "lances": [
+   {
+    "k": "v",
+    "l": "c",
+    "m": "36'",
+    "n": "A. Tsoungui"
+   }
+  ],
   "lg": "por.1",
   "local": "Estádio António Coimbra da Mota, Estoril",
   "status": "a_confirmar"
@@ -10070,8 +10122,44 @@
   "fase": "eastern-conference-playoffs---semifinals",
   "fora": "FC Cincinnati",
   "inicio": "2026-12-06T14:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "64'",
+    "n": "A. Saint-Maximin"
+   },
+   {
+    "k": "v",
+    "l": "f",
+    "m": "72'",
+    "n": "J. Malatini"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "74'",
+    "n": "R. Aloko"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "89'",
+    "n": "P. Biel"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "90+4'",
+    "n": "K. Denkey"
+   }
+  ],
   "lg": "usa.1",
   "local": "Bank of America Stadium, Charlotte, North Carolina",
+  "placar": {
+   "casa": 3,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401937487": {
