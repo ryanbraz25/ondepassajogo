@@ -56,6 +56,7 @@ jobs:
         if: matrix.passo > 0
         env:
           FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "robo-avisos"
           git config user.email "robo-avisos@users.noreply.github.com"
@@ -63,6 +64,10 @@ jobs:
           for k in 1 2 3 4; do
             sleep 800
             git pull -q --rebase origin main || true
+            # post da fila do Instagram que já chegou na hora? chama o publicador (o agendamento do GitHub atrasa)
+            if python -c "import json,datetime as d,sys;f=json.load(open('site/fila/fila.json'));n=d.datetime.now(d.timezone.utc);sys.exit(0 if any(d.datetime.fromisoformat(i['quando'])<=n for i in f) else 1)" 2>/dev/null; then
+              gh workflow run instagram.yml --ref main || true
+            fi
             if [ -n "$FIREBASE_SA" ]; then
               python robo/avisos.py --inicio || echo "avisos de início falharam nesta volta"
               git add dados/avisos_inicio.json 2>/dev/null || true
