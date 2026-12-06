@@ -466,6 +466,20 @@
   "fase": "2026-27-italian-serie-a",
   "fora": "Torino",
   "inicio": "2026-12-06T08:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "13'",
+    "n": "C. Casadei"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "35'",
+    "n": "H. Traoré"
+   }
+  ],
   "lg": "ita.1",
   "local": "Stadio Luigi Ferraris, Genova",
   "status": "a_confirmar"
@@ -1104,6 +1118,14 @@
   "fase": "regular-season",
   "fora": "SC Cambuur",
   "inicio": "2026-12-06T08:15:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "54'",
+    "n": "R. El Arguioui"
+   }
+  ],
   "lg": "ned.1",
   "local": "Abe Lenstra Stadion, Heerenveen",
   "status": "a_confirmar"
@@ -3578,6 +3600,14 @@
   "fase": "regular-season",
   "fora": "Preston North End",
   "inicio": "2026-12-06T09:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "17'",
+    "n": "R. Hatate"
+   }
+  ],
   "lg": "eng.2",
   "local": "Turf Moor, Burnley",
   "status": "a_confirmar"
@@ -5984,8 +6014,38 @@
   "fase": "2026-27-turkish-super-lig",
   "fora": "Kocaelispor",
   "inicio": "2026-12-06T07:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "53'",
+    "n": "F. Ayé"
+   },
+   {
+    "k": "p",
+    "l": "c",
+    "m": "79'",
+    "n": "E. Tozlu"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "83'",
+    "n": "A. Gerxhaliu"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "90+2'",
+    "n": "M. Altunbas"
+   }
+  ],
   "lg": "tur.1",
   "local": "Erzurum Kazim Karabekir, Erzurum",
+  "placar": {
+   "casa": 2,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401888230": {
