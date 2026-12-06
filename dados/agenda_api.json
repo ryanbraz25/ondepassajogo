@@ -4674,10 +4674,20 @@
     "l": "f",
     "m": "78'",
     "n": "A. Danjuma"
+   },
+   {
+    "k": "v",
+    "l": "c",
+    "m": "90+2'",
+    "n": "S. Boselli"
    }
   ],
   "lg": "esp.1",
   "local": "Estadio Coliseum, Getafe",
+  "placar": {
+   "casa": 0,
+   "fora": 3
+  },
   "status": "a_confirmar"
  },
  "espn:401882783": {
@@ -4754,6 +4764,14 @@
   "fase": "2026-27-laliga",
   "fora": "Real Betis",
   "inicio": "2026-12-06T17:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "6'",
+    "n": "M. Pubill"
+   }
+  ],
   "lg": "esp.1",
   "local": "Riyadh Air Metropolitano, Madrid",
   "status": "a_confirmar"
@@ -6075,6 +6093,10 @@
   ],
   "lg": "por.1",
   "local": "Estádio António Coimbra da Mota, Estoril",
+  "placar": {
+   "casa": 0,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401885382": {
@@ -7447,6 +7469,20 @@
   "fase": "final",
   "fora": "Palmeiras",
   "inicio": "2026-12-06T16:00:00-03:00",
+  "lances": [
+   {
+    "k": "p",
+    "l": "f",
+    "m": "26'",
+    "n": "J. López"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "40'",
+    "n": "J. Arias"
+   }
+  ],
   "lg": "bra.copa_do_brazil",
   "local": "Arena BRB Mané Garrincha, Brasília",
   "status": "a_confirmar"
@@ -9918,8 +9954,20 @@
   "fase": "second-round",
   "fora": "Barnet",
   "inicio": "2026-12-06T14:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "112'",
+    "n": "C. Lakin"
+   }
+  ],
   "lg": "eng.fa",
   "local": "Manadon Sports Hub, Plymouth",
+  "placar": {
+   "casa": 0,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401933816": {
