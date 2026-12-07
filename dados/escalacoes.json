@@ -44973,7 +44973,7 @@
  },
  "401931987": {
   "achada": "2026-12-06T23:58-03:00",
-  "atualizada": "2026-12-07T00:56-03:00",
+  "atualizada": "2026-12-07T01:03-03:00",
   "casa": {
    "esquema": "3-4-2-1",
    "reservas": [
@@ -45077,7 +45077,11 @@
      "id": "37249",
      "n": "2",
      "nome": "J. Castillo",
-     "pos": "LM"
+     "pos": "LM",
+     "st": {
+      "am": 1,
+      "fc": 1
+     }
     },
     {
      "fp": 4,
@@ -45160,7 +45164,7 @@
      "pos": "CF-L",
      "st": {
       "fc": 3,
-      "fs": 1
+      "fs": 2
      }
     }
    ]
@@ -45342,7 +45346,8 @@
      "nome": "L. Ocampos",
      "pos": "AM",
      "st": {
-      "ch": 1
+      "ch": 1,
+      "fs": 1
      }
     },
     {
@@ -59482,7 +59487,7 @@
  },
  "401937487": {
   "achada": "2026-12-06T23:02-03:00",
-  "atualizada": "2026-12-07T00:56-03:00",
+  "atualizada": "2026-12-07T01:03-03:00",
   "casa": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -59494,6 +59499,7 @@
      "nome": "G. Cantizano",
      "pos": "SUB",
      "st": {
+      "ch": 1,
       "fs": 1,
       "imp": 1
      }
@@ -59679,7 +59685,7 @@
      "nome": "E. Copetti",
      "pos": "F",
      "st": {
-      "fs": 1,
+      "fs": 2,
       "imp": 1
      }
     },
@@ -59712,7 +59718,7 @@
    ]
   },
   "comp": "argentina",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "4-3-3",
    "reservas": [
@@ -59738,7 +59744,8 @@
      "nome": "A. Velasco",
      "pos": "SUB",
      "st": {
-      "ch": 1
+      "ch": 1,
+      "fc": 1
      }
     },
     {
