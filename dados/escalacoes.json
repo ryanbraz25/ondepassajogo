@@ -42452,11 +42452,12 @@
  },
  "401900898": {
   "achada": "2026-12-07T10:33-03:00",
-  "atualizada": "2026-12-07T13:30-03:00",
+  "atualizada": "2026-12-07T14:28-03:00",
   "casa": {
    "esquema": "4-2-3-1",
    "reservas": [
     {
+     "e": "90'",
      "fp": 0,
      "id": "373132",
      "n": "20",
@@ -42478,6 +42479,7 @@
      "pos": "SUB"
     },
     {
+     "e": "80'",
      "fp": 0,
      "id": "391947",
      "n": "90",
@@ -42485,11 +42487,16 @@
      "pos": "SUB"
     },
     {
+     "e": "68'",
      "fp": 0,
      "id": "372853",
      "n": "17",
      "nome": "A. Darisi",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "ch": 1,
+      "fs": 1
+     }
     },
     {
      "fp": 0,
@@ -42506,6 +42513,7 @@
      "pos": "SUB"
     },
     {
+     "e": "80'",
      "fp": 0,
      "id": "384215",
      "n": "7",
@@ -42528,7 +42536,8 @@
      "nome": "D. Léon",
      "pos": "G",
      "st": {
-      "df": 1
+      "df": 2,
+      "gs": 1
      }
     },
     {
@@ -42539,7 +42548,7 @@
      "pos": "RB",
      "st": {
       "fc": 1,
-      "fs": 2
+      "fs": 3
      }
     },
     {
@@ -42549,7 +42558,7 @@
      "nome": "Safwan Saud S",
      "pos": "LB",
      "st": {
-      "fs": 1
+      "fs": 2
      }
     },
     {
@@ -42559,6 +42568,7 @@
      "nome": "L. Rosier",
      "pos": "LM",
      "st": {
+      "a": 1,
       "fc": 1
      }
     },
@@ -42588,8 +42598,9 @@
      "n": "11",
      "nome": "A. Gory",
      "pos": "AM-R",
+     "s": "80'",
      "st": {
-      "ch": 1
+      "ch": 2
      }
     },
     {
@@ -42598,9 +42609,11 @@
      "n": "55",
      "nome": "M. Borrell",
      "pos": "RM",
+     "s": "90'",
      "st": {
+      "am": 1,
       "ch": 1,
-      "fc": 1
+      "fc": 2
      }
     },
     {
@@ -42610,7 +42623,10 @@
      "nome": "M. Batshuayi",
      "pos": "F",
      "st": {
-      "imp": 2
+      "cg": 2,
+      "ch": 3,
+      "g": 1,
+      "imp": 3
      }
     },
     {
@@ -42619,8 +42635,10 @@
      "n": "10",
      "nome": "N. Fekir",
      "pos": "AM",
+     "s": "80'",
      "st": {
-      "fc": 3,
+      "ch": 1,
+      "fc": 4,
       "fs": 1
      }
     },
@@ -42630,26 +42648,32 @@
      "n": "14",
      "nome": "G. N'Koudou",
      "pos": "AM-L",
+     "s": "68'",
      "st": {
       "am": 1,
       "ch": 1,
       "fc": 1,
-      "fs": 1
+      "fs": 1,
+      "imp": 1
      }
     }
    ]
   },
   "comp": "saudita",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "4-2-3-1",
    "reservas": [
     {
+     "e": "77'",
      "fp": 0,
      "id": "251570",
      "n": "39",
      "nome": "A. Al-Dossari",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fs": 1
+     }
     },
     {
      "fp": 0,
@@ -42673,6 +42697,7 @@
      "pos": "SUB"
     },
     {
+     "e": "66'",
      "fp": 0,
      "id": "363970",
      "n": "77",
@@ -42707,7 +42732,11 @@
      "id": "341472",
      "n": "1",
      "nome": "H. Al-Shanqiti",
-     "pos": "G"
+     "pos": "G",
+     "st": {
+      "df": 1,
+      "gs": 1
+     }
     },
     {
      "fp": 2,
@@ -42725,8 +42754,11 @@
      "n": "7",
      "nome": "S. Al-Shehri",
      "pos": "LB",
+     "s": "77'",
      "st": {
-      "fc": 1
+      "ch": 1,
+      "fc": 1,
+      "fs": 1
      }
     },
     {
@@ -42736,6 +42768,8 @@
      "nome": "J. Buckley",
      "pos": "LM",
      "st": {
+      "am": 1,
+      "fc": 1,
       "fs": 2
      }
     },
@@ -42759,7 +42793,9 @@
      "nome": "S. Pinas",
      "pos": "CD-L",
      "st": {
-      "fc": 1
+      "cg": 1,
+      "ch": 2,
+      "fc": 2
      }
     },
     {
@@ -42769,7 +42805,8 @@
      "nome": "C. da Costa",
      "pos": "AM-R",
      "st": {
-      "ch": 1,
+      "am": 1,
+      "ch": 2,
       "fc": 1,
       "fs": 2
      }
@@ -42789,7 +42826,12 @@
      "id": "333033",
      "n": "22",
      "nome": "J. Domingues",
-     "pos": "F"
+     "pos": "F",
+     "st": {
+      "cg": 1,
+      "ch": 1,
+      "g": 1
+     }
     },
     {
      "fp": 10,
@@ -42798,7 +42840,7 @@
      "nome": "I. Kortajarena",
      "pos": "AM",
      "st": {
-      "fc": 1,
+      "fc": 2,
       "fs": 1
      }
     },
@@ -42808,7 +42850,9 @@
      "n": "70",
      "nome": "Muhammad Sawan",
      "pos": "AM-L",
+     "s": "66'",
      "st": {
+      "ch": 1,
       "fc": 1,
       "imp": 1
      }
@@ -42817,7 +42861,44 @@
   },
   "inicio": "2026-12-07T10:40:00-03:00",
   "pg": "",
-  "subs": [],
+  "subs": [
+   {
+    "ent": "A. Bikoula",
+    "l": "f",
+    "m": "66'",
+    "sai": "Muhammad Sawan"
+   },
+   {
+    "ent": "A. Darisi",
+    "l": "c",
+    "m": "68'",
+    "sai": "G. N'Koudou"
+   },
+   {
+    "ent": "A. Al-Dossari",
+    "l": "f",
+    "m": "77'",
+    "sai": "S. Al-Shehri"
+   },
+   {
+    "ent": "A. Al Yuhaybi",
+    "l": "c",
+    "m": "80'",
+    "sai": "N. Fekir"
+   },
+   {
+    "ent": "F. Al Ghamdi",
+    "l": "c",
+    "m": "80'",
+    "sai": "A. Gory"
+   },
+   {
+    "ent": "K. Al Karani",
+    "l": "c",
+    "m": "90'",
+    "sai": "M. Borrell"
+   }
+  ],
   "time_casa": "Abha",
   "time_fora": "Al Kholood",
   "v": 3
