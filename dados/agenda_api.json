@@ -9273,6 +9273,20 @@
   "fase": "apertura---semifinals",
   "fora": "Monterrey",
   "inicio": "2026-12-06T23:07:00-03:00",
+  "lances": [
+   {
+    "k": "v",
+    "l": "f",
+    "m": "6'",
+    "n": "F. Ambríz"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "17'",
+    "n": "S. Medina"
+   }
+  ],
   "lg": "mex.1",
   "local": "Estadio Akron, Guadalajara",
   "status": "a_confirmar"
@@ -10469,6 +10483,12 @@
     "l": "c",
     "m": "11'",
     "n": "Á. Di María"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "50'",
+    "n": "V. Pizarro"
    }
   ],
   "lg": "arg.1",
@@ -10867,6 +10887,68 @@
   "inicio": "2026-12-16T15:00:00-03:00",
   "lg": "esp.copa_del_rey",
   "local": "Nou Estadi Castalia, Castellón",
+  "status": "a_confirmar"
+ },
+ "espn:401938766": {
+  "_d": "20261212",
+  "_liga": "usa.1",
+  "_logos": {
+   "Charlotte FC": "https://a.espncdn.com/i/teamlogos/soccer/500/21300.png",
+   "New England Revolution": "https://a.espncdn.com/i/teamlogos/soccer/500/189.png"
+  },
+  "canais": [
+   "appletv"
+  ],
+  "casa": "New England Revolution",
+  "comp": "mls",
+  "ed": "20261212",
+  "eid": "401938766",
+  "fase": "eastern-conference-playoffs---final",
+  "fora": "Charlotte FC",
+  "inicio": "2026-12-12T20:30:00-03:00",
+  "lg": "usa.1",
+  "local": "Gillette Stadium, Foxborough, Massachusetts",
+  "status": "a_confirmar"
+ },
+ "espn:401938809": {
+  "_d": "20261218",
+  "_liga": "usa.1",
+  "_logos": {
+   "A definir": ""
+  },
+  "canais": [
+   "appletv"
+  ],
+  "casa": "A definir",
+  "comp": "mls",
+  "ed": "20261218",
+  "eid": "401938809",
+  "fase": "mls-cup",
+  "fora": "A definir",
+  "inicio": "2026-12-18T17:00:00-03:00",
+  "lg": "usa.1",
+  "local": "",
+  "status": "a_confirmar"
+ },
+ "espn:401938810": {
+  "_d": "20261212",
+  "_liga": "usa.1",
+  "_logos": {
+   "St. Louis CITY SC": "https://a.espncdn.com/i/teamlogos/soccer/500/21812.png",
+   "Vancouver Whitecaps": "https://a.espncdn.com/i/teamlogos/soccer/500/9727.png"
+  },
+  "canais": [
+   "appletv"
+  ],
+  "casa": "Vancouver Whitecaps",
+  "comp": "mls",
+  "ed": "20261212",
+  "eid": "401938810",
+  "fase": "western-conference-playoffs---final",
+  "fora": "St. Louis CITY SC",
+  "inicio": "2026-12-12T23:00:00-03:00",
+  "lg": "usa.1",
+  "local": "BC Place, Vancouver",
   "status": "a_confirmar"
  }
 }
