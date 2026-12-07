@@ -44973,11 +44973,12 @@
  },
  "401931987": {
   "achada": "2026-12-06T23:58-03:00",
-  "atualizada": "2026-12-07T01:03-03:00",
+  "atualizada": "2026-12-07T01:59-03:00",
   "casa": {
    "esquema": "3-4-2-1",
    "reservas": [
     {
+     "e": "83'",
      "fp": 0,
      "id": "3313",
      "n": "24",
@@ -45006,11 +45007,17 @@
      "pos": "SUB"
     },
     {
+     "e": "45'",
      "fp": 0,
      "id": "387984",
      "n": "14",
      "nome": "H. Camberos",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "cg": 1,
+      "ch": 2,
+      "fs": 1
+     }
     },
     {
      "e": "26'",
@@ -45018,21 +45025,34 @@
      "id": "118717",
      "n": "30",
      "nome": "S. Sandoval",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fc": 1,
+      "fs": 1
+     }
     },
     {
+     "e": "45'",
      "fp": 0,
      "id": "147715",
      "n": "16",
      "nome": "L. Rey",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "cg": 1,
+      "ch": 2
+     }
     },
     {
+     "e": "45'",
      "fp": 0,
      "id": "260173",
      "n": "10",
      "nome": "E. Álvarez",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "ch": 1
+     }
     },
     {
      "fp": 0,
@@ -45078,9 +45098,13 @@
      "n": "2",
      "nome": "J. Castillo",
      "pos": "LM",
+     "s": "45'",
      "st": {
       "am": 1,
-      "fc": 1
+      "cg": 1,
+      "ch": 1,
+      "fc": 1,
+      "g": 1
      }
     },
     {
@@ -45090,7 +45114,8 @@
      "nome": "L. Romo",
      "pos": "CD-L",
      "st": {
-      "ch": 2
+      "ch": 4,
+      "fc": 1
      }
     },
     {
@@ -45106,6 +45131,7 @@
      "n": "23",
      "nome": "D. Aguirre",
      "pos": "CD-R",
+     "s": "45'",
      "st": {
       "fc": 1
      }
@@ -45117,7 +45143,8 @@
      "nome": "F. Gonzalez",
      "pos": "CM-R",
      "st": {
-      "fc": 1
+      "fc": 2,
+      "fs": 1
      }
     },
     {
@@ -45126,10 +45153,11 @@
      "n": "6",
      "nome": "O. Govea",
      "pos": "CM-L",
+     "s": "83'",
      "st": {
       "ch": 1,
       "fc": 1,
-      "fs": 1
+      "fs": 2
      }
     },
     {
@@ -45139,8 +45167,10 @@
      "nome": "Á. Sepúlveda",
      "pos": "F",
      "st": {
+      "a": 1,
       "ch": 1,
-      "imp": 1
+      "fc": 1,
+      "imp": 3
      }
     },
     {
@@ -45150,9 +45180,10 @@
      "nome": "R. Alvarado",
      "pos": "CF-R",
      "st": {
+      "am": 1,
       "cg": 1,
-      "ch": 2,
-      "fc": 1,
+      "ch": 3,
+      "fc": 2,
       "fs": 1
      }
     },
@@ -45162,6 +45193,7 @@
      "n": "11",
      "nome": "B. Gutiérrez",
      "pos": "CF-L",
+     "s": "45'",
      "st": {
       "fc": 3,
       "fs": 2
@@ -45172,7 +45204,7 @@
   "comp": "ligamx",
   "completa": false,
   "fora": {
-   "esquema": "4-2-3-1",
+   "esquema": "4-2-2-2",
    "reservas": [
     {
      "fp": 0,
@@ -45182,13 +45214,18 @@
      "pos": "SUB"
     },
     {
+     "e": "69'",
      "fp": 0,
      "id": "195220",
      "n": "32",
      "nome": "U. Djurdjevic",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fs": 1
+     }
     },
     {
+     "e": "69'",
      "fp": 0,
      "id": "145261",
      "n": "203",
@@ -45232,18 +45269,26 @@
      "pos": "SUB"
     },
     {
+     "e": "58'",
      "fp": 0,
      "id": "235817",
      "n": "9",
      "nome": "D. Rossi",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "ch": 1
+     }
     },
     {
+     "e": "57'",
      "fp": 0,
      "id": "207011",
      "n": "25",
      "nome": "O. Pineda",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fs": 2
+     }
     }
    ],
    "titulares": [
@@ -45254,17 +45299,21 @@
      "nome": "L. Cárdenas",
      "pos": "G",
      "st": {
-      "df": 1
+      "df": 3,
+      "gs": 1
      }
     },
     {
      "fp": 2,
-     "id": "375061",
-     "n": "18",
-     "nome": "C. Garza",
+     "id": "159263",
+     "n": "7",
+     "nome": "L. Ocampos",
      "pos": "RB",
      "st": {
-      "fs": 3
+      "am": 1,
+      "ch": 2,
+      "fc": 2,
+      "fs": 2
      }
     },
     {
@@ -45274,19 +45323,20 @@
      "nome": "G. Arteaga",
      "pos": "LB",
      "st": {
+      "ch": 1,
       "fc": 1,
       "fs": 1
      }
     },
     {
      "fp": 4,
-     "id": "298860",
-     "n": "5",
-     "nome": "F. Ambríz",
-     "pos": "LM",
+     "id": "375061",
+     "n": "18",
+     "nome": "C. Garza",
+     "pos": "CM-R",
+     "s": "57'",
      "st": {
-      "fc": 2,
-      "vm": 1
+      "fs": 3
      }
     },
     {
@@ -45296,9 +45346,11 @@
      "nome": "S. Medina",
      "pos": "CD-R",
      "st": {
+      "am": 1,
       "cg": 1,
       "ch": 1,
-      "fs": 1,
+      "fc": 1,
+      "fs": 2,
       "g": 1
      }
     },
@@ -45309,56 +45361,64 @@
      "nome": "J. Rodríguez",
      "pos": "CD-L",
      "st": {
-      "fc": 1
+      "fc": 2
      }
     },
     {
      "fp": 7,
-     "id": "276305",
-     "n": "10",
-     "nome": "L. Orellano",
+     "id": "173233",
+     "n": "8",
+     "nome": "Ó. Torres",
      "pos": "AM-R",
+     "s": "69'",
      "st": {
-      "a": 1,
-      "fc": 1,
-      "imp": 2
+      "fc": 1
      }
     },
     {
      "fp": 8,
-     "id": "173233",
-     "n": "8",
-     "nome": "Ó. Torres",
-     "pos": "RM"
-    },
-    {
-     "fp": 9,
-     "id": "261137",
-     "n": "27",
-     "nome": "R. de la Rosa",
-     "pos": "F",
-     "s": "24'"
-    },
-    {
-     "fp": 10,
-     "id": "159263",
-     "n": "7",
-     "nome": "L. Ocampos",
-     "pos": "AM",
+     "id": "298860",
+     "n": "5",
+     "nome": "F. Ambríz",
+     "pos": "CM-L",
      "st": {
-      "ch": 1,
-      "fs": 1
+      "fc": 2,
+      "vm": 1
      }
     },
     {
-     "fp": 11,
+     "fp": 9,
      "id": "117977",
      "n": "17",
      "nome": "J. Corona",
-     "pos": "AM-L",
+     "pos": "CF-L",
+     "s": "69'",
      "st": {
+      "ch": 1,
       "fs": 2,
       "imp": 1
+     }
+    },
+    {
+     "fp": 10,
+     "id": "261137",
+     "n": "27",
+     "nome": "R. de la Rosa",
+     "pos": "CF-R",
+     "s": "24'"
+    },
+    {
+     "fp": 11,
+     "id": "276305",
+     "n": "10",
+     "nome": "L. Orellano",
+     "pos": "AM-L",
+     "s": "58'",
+     "st": {
+      "a": 1,
+      "fc": 1,
+      "fs": 1,
+      "imp": 2
      }
     }
    ]
@@ -45377,6 +45437,54 @@
     "l": "c",
     "m": "26'",
     "sai": "R. Ledezma"
+   },
+   {
+    "ent": "H. Camberos",
+    "l": "c",
+    "m": "45'",
+    "sai": "D. Aguirre"
+   },
+   {
+    "ent": "E. Álvarez",
+    "l": "c",
+    "m": "45'",
+    "sai": "B. Gutiérrez"
+   },
+   {
+    "ent": "L. Rey",
+    "l": "c",
+    "m": "45'",
+    "sai": "J. Castillo"
+   },
+   {
+    "ent": "O. Pineda",
+    "l": "f",
+    "m": "57'",
+    "sai": "C. Garza"
+   },
+   {
+    "ent": "D. Rossi",
+    "l": "f",
+    "m": "58'",
+    "sai": "L. Orellano"
+   },
+   {
+    "ent": "U. Djurdjevic",
+    "l": "f",
+    "m": "69'",
+    "sai": "Ó. Torres"
+   },
+   {
+    "ent": "A. De Nigris",
+    "l": "f",
+    "m": "69'",
+    "sai": "J. Corona"
+   },
+   {
+    "ent": "M. Gómez",
+    "l": "c",
+    "m": "83'",
+    "sai": "O. Govea"
    }
   ],
   "time_casa": "Guadalajara",
