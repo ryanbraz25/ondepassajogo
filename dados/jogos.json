@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-06T23:58:41-03:00",
+ "atualizado": "2026-12-07T00:57:27-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -395,2772 +395,36 @@
  },
  "jogos": [
   {
-   "casa": "Japão",
-   "fora": "Brasil",
-   "inicio": "2026-12-05T03:00:00-03:00",
-   "comp": "amistoso",
-   "canais": [
-    "globo",
-    "sportv",
-    "getv"
-   ],
-   "status": "confirmado",
-   "rodada": "Amistoso da Seleção Feminina",
-   "nota": "Seleção feminina; 2º amistoso no Japão, em Okayama",
-   "links": {
-    "getv": "https://www.youtube.com/@getv"
-   },
-   "pg": "/jogo/japao-x-brasil-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T07:30:00-03:00",
-   "comp": "turquia",
-   "casa": "Konyaspor",
-   "fora": "Gaziantep FK",
-   "local": "Medas Konya Büyüksehir Stadyumu, Konya",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar",
-   "eid": "401888232",
-   "lg": "tur.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "c",
-     "m": "52'",
-     "n": "J. Muleka",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "90+3'",
-     "n": "E. Bars",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 2,
-    "fora": 0
-   },
-   "pg": "/jogo/konyaspor-x-gaziantep-fk-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T09:15:00-03:00",
-   "comp": "saudita",
-   "casa": "Al Fayha",
-   "fora": "Al Fateh",
-   "local": "King Abdullah Sport City Stadium, Buraidah",
-   "canais": [
-    "goat"
-   ],
-   "status": "confirmado",
-   "eid": "401900868",
-   "lg": "ksa.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "f",
-     "m": "6'",
-     "n": "L. Haraslín",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "48'",
-     "n": "Yago Souza",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "65'",
-     "n": "Lázaro",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "77'",
-     "n": "N. Al-Harthi",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 3,
-    "fora": 1
-   },
-   "nota": "Canal GOAT grátis no YouTube",
-   "links": {
-    "goat": "https://www.youtube.com/@canalgoatbr"
-   },
-   "pg": "/jogo/al-fayha-x-al-fateh-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T09:30:00-03:00",
-   "comp": "championship",
-   "casa": "Bolton Wanderers",
-   "fora": "Blackburn Rovers",
-   "local": "Toughsheet Community Stadium, Bolton",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar",
-   "eid": "401880124",
-   "lg": "eng.2",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "c",
-     "m": "25'",
-     "n": "S. Iling-Junior",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "28'",
-     "n": "R. Rodrigues",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "42'",
-     "n": "C. Forino Joseph",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "53'",
-     "n": "T. Cantwell",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 3,
-    "fora": 1
-   },
-   "pg": "/jogo/bolton-wanderers-x-blackburn-rovers-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T09:30:00-03:00",
-   "comp": "championship",
-   "casa": "Bristol City",
-   "fora": "Swansea City",
-   "local": "Ashton Gate, Bristol",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar",
-   "eid": "401880123",
-   "lg": "eng.2",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "f",
-     "m": "4'",
-     "n": "E. Ji-Sung",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "17'",
-     "n": "J. Wallace",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "39'",
-     "n": "M. Widell",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "49'",
-     "n": "Z. Vipotnik",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "62'",
-     "n": "R. Cardines",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "64'",
-     "n": "E. Ji-Sung",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 2,
-    "fora": 4
-   },
-   "pg": "/jogo/bristol-city-x-swansea-city-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T09:30:00-03:00",
-   "comp": "premier",
-   "casa": "Chelsea",
-   "fora": "Liverpool",
-   "local": "Stamford Bridge, London",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado",
-   "eid": "401879213",
-   "lg": "eng.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "c",
-     "m": "17'",
-     "n": "M. Caicedo",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "60'",
-     "n": "B. Barcola",
-     "k": "v"
-    },
-    {
-     "l": "c",
-     "m": "82'",
-     "n": "E. Emegha",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "87'",
-     "n": "Estêvão",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 3,
-    "fora": 0
-   },
-   "rodada": "14ª rodada",
-   "pg": "/jogo/chelsea-x-liverpool-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T09:30:00-03:00",
-   "comp": "championship",
-   "casa": "Middlesbrough",
-   "fora": "Derby County",
-   "local": "Riverside Stadium, Middlesbrough",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar",
-   "eid": "401880119",
-   "lg": "eng.2",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "f",
-     "m": "3'",
-     "n": "R. Brewster",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "88'",
-     "n": "W. Lankshear",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 1,
-    "fora": 1
-   },
-   "pg": "/jogo/middlesbrough-x-derby-county-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T09:30:00-03:00",
-   "comp": "championship",
-   "casa": "Watford",
-   "fora": "Millwall",
-   "local": "Vicarage Road, Watford",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar",
-   "eid": "401880114",
-   "lg": "eng.2",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "c",
-     "m": "16'",
-     "n": "E. Bove",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "55'",
-     "n": "J. Coburn",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "65'",
-     "n": "J. Coburn",
-     "k": "p"
-    }
-   ],
-   "placar": {
-    "casa": 1,
-    "fora": 2
-   },
-   "pg": "/jogo/watford-x-millwall-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T10:00:00-03:00",
-   "comp": "turquia",
-   "casa": "Amed SFK",
-   "fora": "Alanyaspor",
-   "local": "Diyarbakir Stadyumu, Diyarbakir",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar",
-   "eid": "401888365",
-   "lg": "tur.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "f",
-     "m": "1'",
-     "n": "I. Hagi",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "85'",
-     "n": "S. Ballet",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 1,
-    "fora": 1
-   },
-   "pg": "/jogo/amed-sfk-x-alanyaspor-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T10:00:00-03:00",
-   "comp": "laliga",
-   "casa": "Racing Santander",
-   "fora": "Deportivo",
-   "local": "El Sardineros, Santander",
    "canais": [
     "sportynet"
    ],
-   "status": "confirmado",
-   "eid": "401882780",
-   "lg": "esp.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "c",
-     "m": "26'",
-     "n": "S. Canales",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "38'",
-     "n": "G. Quagliata",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "47'",
-     "n": "P. Aubameyang",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 1,
-    "fora": 2
-   },
-   "rodada": "15ª rodada",
-   "nota": "SportyNet na TV e no YouTube",
-   "links": {
-    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
-   },
-   "pg": "/jogo/racing-santander-x-deportivo-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T11:00:00-03:00",
-   "comp": "serie-a-ita",
-   "casa": "Monza",
-   "fora": "Como",
-   "local": "U-Power Stadium, Monza",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado",
-   "eid": "401874975",
-   "lg": "ita.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "c",
-     "m": "29'",
-     "n": "G. Varela",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "56'",
-     "n": "R. Mangas",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 2,
-    "fora": 0
-   },
-   "rodada": "14ª rodada",
-   "nota": "ESPN 2 e Disney+",
-   "pg": "/jogo/monza-x-como-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T11:30:00-03:00",
-   "comp": "bundesliga",
-   "casa": "1. FC Union Berlin",
-   "fora": "Hamburg SV",
-   "local": "Stadion An der Alten Försterei, Berlin",
-   "canais": [
-    "onefootball"
-   ],
-   "status": "confirmado",
-   "eid": "401884712",
-   "lg": "ger.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "f",
-     "m": "17'",
-     "n": "F. Vieira",
-     "k": "p"
-    },
-    {
-     "l": "c",
-     "m": "20'",
-     "n": "A. Ilić",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "90+2'",
-     "n": "N. Capaldo",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 1,
-    "fora": 2
-   },
-   "rodada": "12ª rodada",
-   "pg": "/jogo/1-fc-union-berlin-x-hamburg-sv-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T11:30:00-03:00",
-   "comp": "bundesliga",
-   "casa": "Bayer Leverkusen",
-   "fora": "Borussia Mönchengladbach",
-   "local": "BayArena, Leverkusen",
-   "canais": [
-    "xsports",
-    "sportynet",
-    "onefootball",
-    "goat"
-   ],
-   "status": "confirmado",
-   "eid": "401884716",
-   "lg": "ger.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "f",
-     "m": "4'",
-     "n": "W. Mohya",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "80'",
-     "n": "P. Schick",
-     "k": "p"
-    },
-    {
-     "l": "c",
-     "m": "89'",
-     "n": "P. Schick",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "90+6'",
-     "n": "P. Schick",
-     "k": "p"
-    }
-   ],
-   "placar": {
-    "casa": 3,
-    "fora": 1
-   },
-   "rodada": "12ª rodada",
-   "nota": "Xsports na TV aberta, SportyNet na TV e no YouTube, Canal GOAT grátis no YouTube e OneFootball",
-   "links": {
-    "sportynet": "https://www.youtube.com/@SportyNetBrasil",
-    "goat": "https://www.youtube.com/@canalgoatbr"
-   },
-   "pg": "/jogo/bayer-leverkusen-x-borussia-monchengladbach-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T11:30:00-03:00",
-   "comp": "bundesliga",
-   "casa": "FC Augsburg",
-   "fora": "FC Cologne",
-   "local": "WWK Arena, Augsburg",
-   "canais": [
-    "onefootball"
-   ],
-   "status": "confirmado",
-   "eid": "401884713",
-   "lg": "ger.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "c",
-     "m": "75'",
-     "n": "B. Sosa",
-     "k": "c"
-    },
-    {
-     "l": "c",
-     "m": "90+1'",
-     "n": "J. Simpson-Pusey",
-     "k": "c"
-    }
-   ],
-   "placar": {
-    "casa": 2,
-    "fora": 0
-   },
-   "rodada": "12ª rodada",
-   "pg": "/jogo/fc-augsburg-x-fc-cologne-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T11:30:00-03:00",
-   "comp": "bundesliga",
-   "casa": "RB Leipzig",
-   "fora": "Mainz",
-   "local": "Red Bull Arena, Leipzig",
-   "canais": [
-    "onefootball",
-    "goat"
-   ],
-   "status": "confirmado",
-   "eid": "401884717",
-   "lg": "ger.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "f",
-     "m": "2'",
-     "n": "P. Tietz",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "10'",
-     "n": "R. Reitz",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "82'",
-     "n": "L. Jae-Sung",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "85'",
-     "n": "M. Finkgrafe",
-     "k": "c"
-    }
-   ],
-   "placar": {
-    "casa": 1,
-    "fora": 3
-   },
-   "rodada": "12ª rodada",
-   "nota": "OneFootball e Canal GOAT grátis no YouTube",
-   "links": {
-    "goat": "https://www.youtube.com/@canalgoatbr"
-   },
-   "pg": "/jogo/rb-leipzig-x-mainz-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T11:30:00-03:00",
-   "comp": "bundesliga",
-   "casa": "SC Freiburg",
-   "fora": "TSG Hoffenheim",
-   "local": "Europa-Park Stadion, Freiburg im Breisgau",
-   "canais": [
-    "onefootball"
-   ],
-   "status": "confirmado",
-   "eid": "401884715",
-   "lg": "ger.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "c",
-     "m": "26'",
-     "n": "V. Grifo",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "37'",
-     "n": "A. Daghim",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 1,
-    "fora": 1
-   },
-   "rodada": "12ª rodada",
-   "pg": "/jogo/sc-freiburg-x-tsg-hoffenheim-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T11:40:00-03:00",
-   "comp": "saudita",
-   "casa": "Al Riyadh",
-   "fora": "Al Hazem",
-   "local": "Prince Faisal bin Fahd Stadium, King Fahd International Stadium",
-   "canais": [],
-   "status": "a_confirmar",
-   "eid": "401900865",
-   "lg": "ksa.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "f",
-     "m": "5'",
-     "n": "A. Pululu",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "17'",
-     "n": "A. Pululu",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "30'",
-     "n": "A. Pululu",
-     "k": "p"
-    },
-    {
-     "l": "c",
-     "m": "42'",
-     "n": "Trézéguet",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "45+2'",
-     "n": "Leandro Antunes",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "51'",
-     "n": "E. Acolatse",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "78'",
-     "n": "A. Diakite",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "88'",
-     "n": "H. Salem",
-     "k": "c"
-    }
-   ],
-   "placar": {
-    "casa": 2,
-    "fora": 6
-   },
-   "pg": "/jogo/al-riyadh-x-al-hazem-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T12:00:00-03:00",
-   "comp": "premier",
-   "casa": "Aston Villa",
-   "fora": "Crystal Palace",
-   "local": "Villa Park, Birmingham",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado",
-   "eid": "401879215",
-   "lg": "eng.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "f",
-     "m": "13'",
-     "n": "J. Mateta",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "35'",
-     "n": "Y. Pino",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "42'",
-     "n": "J. Mateta",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "79'",
-     "n": "Alysson",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "84'",
-     "n": "B. Madjo",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "90+5'",
-     "n": "I. Mbaye",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 3,
-    "fora": 3
-   },
-   "rodada": "14ª rodada",
-   "nota": "ESPN grátis no YouTube e Disney+",
-   "links": {
-    "espn": "https://www.youtube.com/@espnbrasil"
-   },
-   "pg": "/jogo/aston-villa-x-crystal-palace-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T12:00:00-03:00",
-   "comp": "premier",
-   "casa": "Bournemouth",
-   "fora": "Hull City",
-   "local": "Vitality Stadium, Bournemouth",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado",
-   "eid": "401879216",
-   "lg": "eng.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "f",
-     "m": "29'",
-     "n": "L. Gourna-Douath",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "67'",
-     "n": "M. Belloumi",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 0,
-    "fora": 2
-   },
-   "rodada": "14ª rodada",
-   "pg": "/jogo/bournemouth-x-hull-city-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T12:00:00-03:00",
-   "comp": "championship",
-   "casa": "Cardiff City",
-   "fora": "Lincoln City",
-   "local": "Cardiff City Stadium, Cardiff",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar",
-   "eid": "401880121",
-   "lg": "eng.2",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "c",
-     "m": "11'",
-     "n": "J. Moylan",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "40'",
-     "n": "J. Moylan",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "43'",
-     "n": "R. Colwill",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "60'",
-     "n": "R. Hackett-Fairchild",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "63'",
-     "n": "R. Hackett-Fairchild",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 3,
-    "fora": 2
-   },
-   "pg": "/jogo/cardiff-city-x-lincoln-city-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T12:00:00-03:00",
-   "comp": "championship",
-   "casa": "Charlton Athletic",
-   "fora": "Birmingham City",
-   "local": "The Valley, London",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar",
-   "eid": "401880120",
-   "lg": "eng.2",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "f",
-     "m": "31'",
-     "n": "E. Laird",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "37'",
-     "n": "K. Grant",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "47'",
-     "n": "T. Bindon",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 2,
-    "fora": 1
-   },
-   "pg": "/jogo/charlton-athletic-x-birmingham-city-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T12:00:00-03:00",
-   "comp": "fa-cup",
-   "casa": "Chesterfield",
-   "fora": "Cheltenham Town",
-   "local": "SMH Group Stadium, Chesterfield",
-   "canais": [],
-   "status": "a_confirmar",
-   "eid": "401933817",
-   "lg": "eng.fa",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "c",
-     "m": "5'",
-     "n": "J. Randall",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "45+3'",
-     "n": "J. Koroma",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "61'",
-     "n": "J. Koroma",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "77'",
-     "n": "J. Evans",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 3,
-    "fora": 1
-   },
-   "rodada": "2ª fase",
-   "pg": "/jogo/chesterfield-x-cheltenham-town-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T12:00:00-03:00",
-   "comp": "fa-cup",
-   "casa": "Colchester United",
-   "fora": "Mansfield Town",
-   "local": "JobServe Community Stadium, Colchester",
-   "canais": [],
-   "status": "a_confirmar",
-   "eid": "401933790",
-   "lg": "eng.fa",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "f",
-     "m": "34'",
-     "n": "S. McLaughlin",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 0,
-    "fora": 1
-   },
-   "rodada": "2ª fase",
-   "pg": "/jogo/colchester-united-x-mansfield-town-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T12:00:00-03:00",
-   "comp": "fa-cup",
-   "casa": "Exeter City",
-   "fora": "Stevenage",
-   "local": "St James Park, Exeter",
-   "canais": [],
-   "status": "a_confirmar",
-   "eid": "401933816",
-   "lg": "eng.fa",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "c",
-     "m": "19'",
-     "n": "C. Cummins",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "25'",
-     "n": "J. Magennis",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "45'",
-     "n": "T. Perry",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "74'",
-     "n": "J. Gordon",
-     "k": "p"
-    }
-   ],
-   "placar": {
-    "casa": 3,
-    "fora": 1
-   },
-   "rodada": "2ª fase",
-   "pg": "/jogo/exeter-city-x-stevenage-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T12:00:00-03:00",
-   "comp": "fa-cup",
-   "casa": "Grimsby Town",
-   "fora": "Oldham Athletic",
-   "local": "Blundell Park, Grimsby",
-   "canais": [],
-   "status": "a_confirmar",
-   "eid": "401933797",
-   "lg": "eng.fa",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "f",
-     "m": "30'",
-     "n": "H. Rodgers",
-     "k": "c"
-    },
-    {
-     "l": "c",
-     "m": "51'",
-     "n": "C. McJannett",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "67'",
-     "n": "C. Kavanagh",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "83'",
-     "n": "J. Andrews",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "90+3'",
-     "n": "A. Cook",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 3,
-    "fora": 2
-   },
-   "rodada": "2ª fase",
-   "pg": "/jogo/grimsby-town-x-oldham-athletic-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T12:00:00-03:00",
-   "comp": "premier",
-   "casa": "Leeds",
-   "fora": "Ipswich Town",
-   "local": "Elland Road, Leeds",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado",
-   "eid": "401879211",
-   "lg": "eng.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "c",
-     "m": "4'",
-     "n": "D. Calvert-Lewin",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "68'",
-     "n": "Florentino",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "90+1'",
-     "n": "D. Calvert-Lewin",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 2,
-    "fora": 1
-   },
-   "rodada": "14ª rodada",
-   "pg": "/jogo/leeds-x-ipswich-town-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T12:00:00-03:00",
-   "comp": "championship",
-   "casa": "Norwich City",
-   "fora": "Wrexham",
-   "local": "Carrow Road, Norwich",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar",
-   "eid": "401880118",
-   "lg": "eng.2",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "f",
-     "m": "61'",
-     "n": "L. O'Brien",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "73'",
-     "n": "R. McConville",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 1,
-    "fora": 1
-   },
-   "pg": "/jogo/norwich-city-x-wrexham-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T12:00:00-03:00",
-   "comp": "fa-cup",
-   "casa": "Port Vale",
-   "fora": "Leyton Orient",
-   "local": "Vale Park, Stoke-on-Trent",
-   "canais": [],
-   "status": "a_confirmar",
-   "eid": "401933788",
-   "lg": "eng.fa",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "c",
-     "m": "11'",
-     "n": "G. Byers",
-     "k": "p"
-    },
-    {
-     "l": "c",
-     "m": "45'",
-     "n": "G. Byers",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "60'",
-     "n": "Y. Akhamrich",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "67'",
-     "n": "W. Forrester",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "120'",
-     "n": "J. Kabia",
-     "k": "p"
-    },
-    {
-     "l": "c",
-     "m": "120'",
-     "n": "G. Byers",
-     "k": "p"
-    },
-    {
-     "l": "f",
-     "m": "120'",
-     "n": "A. Connolly",
-     "k": "p"
-    },
-    {
-     "l": "c",
-     "m": "120'",
-     "n": "K. Figueroa",
-     "k": "p"
-    },
-    {
-     "l": "f",
-     "m": "120'",
-     "n": "I. El Mizouni",
-     "k": "p"
-    },
-    {
-     "l": "f",
-     "m": "120'",
-     "n": "A. Dobra",
-     "k": "p"
-    },
-    {
-     "l": "c",
-     "m": "120'",
-     "n": "J. Headley",
-     "k": "p"
-    },
-    {
-     "l": "f",
-     "m": "120'",
-     "n": "Y. Akhamrich",
-     "k": "p"
-    }
-   ],
-   "placar": {
-    "casa": 2,
-    "fora": 2
-   },
-   "nota": "Pênaltis: 3 x 5",
-   "rodada": "2ª fase",
-   "pg": "/jogo/port-vale-x-leyton-orient-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T12:00:00-03:00",
-   "comp": "championship",
-   "casa": "Portsmouth",
-   "fora": "West Bromwich Albion",
-   "local": "Fratton Park, Portsmouth",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar",
-   "eid": "401880117",
-   "lg": "eng.2",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "f",
-     "m": "21'",
-     "n": "J. Morgan",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "50'",
-     "n": "M. Dia",
-     "k": "v"
-    },
-    {
-     "l": "f",
-     "m": "90+1'",
-     "n": "M. Johnston",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 0,
-    "fora": 2
-   },
-   "pg": "/jogo/portsmouth-x-west-bromwich-albion-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T12:00:00-03:00",
-   "comp": "fa-cup",
-   "casa": "Reading",
-   "fora": "Stockport County",
-   "local": "Madejski Stadium, Reading",
-   "canais": [],
-   "status": "a_confirmar",
-   "eid": "401933819",
-   "lg": "eng.fa",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "c",
-     "m": "14'",
-     "n": "J. Stokes",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "52'",
-     "n": "J. Stokes",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "82'",
-     "n": "B. Andrésson",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 2,
-    "fora": 1
-   },
-   "rodada": "2ª fase",
-   "pg": "/jogo/reading-x-stockport-county-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T12:00:00-03:00",
-   "comp": "fa-cup",
-   "casa": "Rochdale",
-   "fora": "Newport County",
-   "local": "Crown Oil Arena, Rochdale",
-   "canais": [],
-   "status": "a_confirmar",
-   "eid": "401933798",
-   "lg": "eng.fa",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "f",
-     "m": "19'",
-     "n": "M. Dibley-Dias",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "25'",
-     "n": "L. Hannant",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "84'",
-     "n": "D. Brown",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "89'",
-     "n": "Y. Bamba",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "109'",
-     "n": "M. Jacob",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 2,
-    "fora": 3
-   },
-   "rodada": "2ª fase",
-   "pg": "/jogo/rochdale-x-newport-county-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T12:00:00-03:00",
-   "comp": "fa-cup",
-   "casa": "Rotherham United",
-   "fora": "Bristol Rovers",
-   "local": "AESSEAL New York Stadium, Rotherham",
-   "canais": [],
-   "status": "a_confirmar",
-   "eid": "401933802",
-   "lg": "eng.fa",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "c",
-     "m": "14'",
-     "n": "T. Bradshaw",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "38'",
-     "n": "J. Austerfield",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "45+1'",
-     "n": "K. Spence",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 3,
-    "fora": 0
-   },
-   "rodada": "2ª fase",
-   "pg": "/jogo/rotherham-united-x-bristol-rovers-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T12:00:00-03:00",
-   "comp": "fa-cup",
-   "casa": "Shrewsbury Town",
-   "fora": "Burton Albion",
-   "local": "The Croud Meadow, Shrewsbury",
-   "canais": [],
-   "status": "a_confirmar",
-   "eid": "401933796",
-   "lg": "eng.fa",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "f",
-     "m": "3'",
-     "n": "M. Dennis",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "37'",
-     "n": "W. Boyle",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "60'",
-     "n": "T. Sang",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "67'",
-     "n": "E. Adeile",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "80'",
-     "n": "T. Sang",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 3,
-    "fora": 2
-   },
-   "rodada": "2ª fase",
-   "pg": "/jogo/shrewsbury-town-x-burton-albion-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T12:00:00-03:00",
-   "comp": "championship",
-   "casa": "Stoke City",
-   "fora": "Queens Park Rangers",
-   "local": "bet365 Stadium, Stoke-on-Trent",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado",
-   "eid": "401880115",
-   "lg": "eng.2",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "c",
-     "m": "22'",
-     "n": "G. Hirst",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 1,
-    "fora": 0
-   },
-   "pg": "/jogo/stoke-city-x-queens-park-rangers-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T12:00:00-03:00",
-   "comp": "fa-cup",
-   "casa": "Wigan Athletic",
-   "fora": "Barnsley",
-   "local": "DW Stadium, Wigan",
-   "canais": [],
-   "status": "a_confirmar",
-   "eid": "401933800",
-   "lg": "eng.fa",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "c",
-     "m": "22'",
-     "n": "B. Burrowes",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "43'",
-     "n": "B. Burrowes",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "49'",
-     "n": "B. Touré",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 2,
-    "fora": 1
-   },
-   "rodada": "2ª fase",
-   "pg": "/jogo/wigan-athletic-x-barnsley-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T12:00:00-03:00",
-   "comp": "championship",
-   "casa": "Wolverhampton Wanderers",
-   "fora": "Southampton",
-   "local": "Molineux Stadium, Wolverhampton",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar",
-   "eid": "401880113",
-   "lg": "eng.2",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "c",
-     "m": "15'",
-     "n": "J. Stephens",
-     "k": "c"
-    },
-    {
-     "l": "c",
-     "m": "24'",
-     "n": "M. Mané",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "46'",
-     "n": "A. Armstrong",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "54'",
-     "n": "F. López",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "90'",
-     "n": "F. Azaz",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 4,
-    "fora": 1
-   },
-   "pg": "/jogo/wolverhampton-wanderers-x-southampton-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T12:00:00-03:00",
-   "comp": "fa-cup",
-   "casa": "York City",
-   "fora": "Carlisle United",
-   "local": "LNER Community Stadium, York",
-   "canais": [],
-   "status": "a_confirmar",
-   "eid": "401933799",
-   "lg": "eng.fa",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "c",
-     "m": "11'",
-     "n": "O. Pearce",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "17'",
-     "n": "H. Boyes",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "38'",
-     "n": "J. Stones",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "49'",
-     "n": "J. Grey",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "55'",
-     "n": "J. Malcolm",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "65'",
-     "n": "J. Williams",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "76'",
-     "n": "H. Boateng",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "90+1'",
-     "n": "E. Embleton",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 6,
-    "fora": 2
-   },
-   "rodada": "2ª fase",
-   "pg": "/jogo/york-city-x-carlisle-united-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T12:15:00-03:00",
-   "comp": "laliga",
-   "casa": "Rayo Vallecano",
-   "fora": "Levante",
-   "local": "Estádio de Vallecas, Madrid",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "eid": "401882779",
-   "lg": "esp.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "c",
-     "m": "24'",
-     "n": "J. de Frutos",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "57'",
-     "n": "Á. García",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "79'",
-     "n": "E. Eyong",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 2,
-    "fora": 1
-   },
-   "rodada": "15ª rodada",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "pg": "/jogo/rayo-vallecano-x-levante-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T12:30:00-03:00",
-   "comp": "portugal",
-   "casa": "C.D. Nacional",
-   "fora": "Benfica",
-   "local": "Estádio da Madeira, Funchal",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado",
-   "eid": "401885379",
-   "lg": "por.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "f",
-     "m": "3'",
-     "n": "V. Pavlidis",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "21'",
-     "n": "G. Prestianni",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "53'",
-     "n": "V. Pavlidis",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "84'",
-     "n": "V. Pavlidis",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 0,
-    "fora": 4
-   },
-   "nota": "ESPN 4 e Disney+",
-   "pg": "/jogo/c-d-nacional-x-benfica-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T12:30:00-03:00",
-   "comp": "eredivisie",
-   "casa": "Willem II",
-   "fora": "Feyenoord Rotterdam",
-   "local": "Koning Willem II Stadion, Tilburg",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado",
-   "eid": "401875521",
-   "lg": "ned.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "c",
-     "m": "39'",
-     "n": "D. Haen",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 1,
-    "fora": 0
-   },
-   "rodada": "15ª rodada",
-   "pg": "/jogo/willem-ii-x-feyenoord-rotterdam-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T13:00:00-03:00",
-   "comp": "turquia",
-   "casa": "Istanbul Basaksehir",
-   "fora": "Fenerbahce",
-   "local": "Basaksehir Fatih Terim Stadium, Istanbul",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado",
-   "eid": "401888234",
-   "lg": "tur.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "c",
-     "m": "30'",
-     "n": "M. Skriniar",
-     "k": "c"
-    },
-    {
-     "l": "f",
-     "m": "56'",
-     "n": "M. Greenwood",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "61'",
-     "n": "D. Selke",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "87'",
-     "n": "N. Dorgeles",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 2,
-    "fora": 2
-   },
-   "pg": "/jogo/istanbul-basaksehir-x-fenerbahce-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T13:15:00-03:00",
-   "comp": "ligue1",
-   "casa": "Lille",
-   "fora": "AJ Auxerre",
-   "local": "Decathlon Arena - Stade Pierre-Mauroy, Lille",
-   "canais": [
-    "cazetv",
-    "xsports"
-   ],
-   "status": "confirmado",
-   "eid": "401876384",
-   "lg": "fra.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "f",
-     "m": "11'",
-     "n": "C. Archer",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "67'",
-     "n": "A. Ueda",
-     "k": "p"
-    }
-   ],
-   "placar": {
-    "casa": 1,
-    "fora": 1
-   },
-   "rodada": "13ª rodada",
-   "nota": "CazéTV grátis no YouTube e Xsports na TV aberta",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "pg": "/jogo/lille-x-aj-auxerre-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T13:35:00-03:00",
-   "comp": "premier",
-   "casa": "Manchester United",
-   "fora": "Coventry City",
-   "local": "Old Trafford, Manchester",
-   "canais": [
-    "cazetv",
-    "disney"
-   ],
-   "status": "confirmado",
-   "eid": "401879210",
-   "lg": "eng.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "c",
-     "m": "8'",
-     "n": "M. Cunha",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "10'",
-     "n": "M. Cunha",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "30'",
-     "n": "B. Fernandes",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "53'",
-     "n": "J. Rudoni",
-     "k": "p"
-    }
-   ],
-   "placar": {
-    "casa": 3,
-    "fora": 1
-   },
-   "rodada": "14ª rodada",
-   "nota": "Disney+ e CazéTV grátis no YouTube",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "pg": "/jogo/manchester-united-x-coventry-city-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T14:00:00-03:00",
-   "comp": "serie-a-ita",
-   "casa": "Frosinone",
-   "fora": "Inter de Milão",
-   "local": "Stadio Benito Stirpe, Frosinone",
-   "canais": [
-    "disney",
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "eid": "401875023",
-   "lg": "ita.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "c",
-     "m": "2'",
-     "n": "F. Ghedjemis",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "9'",
-     "n": "M. Thuram",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "23'",
-     "n": "A. Oyono",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "30'",
-     "n": "T. Bobcek",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "45+2'",
-     "n": "A. Zerbin",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "73'",
-     "n": "P. Esposito",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "90'",
-     "n": "Luis Henrique",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "90+1'",
-     "n": "P. Esposito",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 4,
-    "fora": 4
-   },
-   "rodada": "14ª rodada",
-   "nota": "Disney+ e CazéTV grátis no YouTube",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "pg": "/jogo/frosinone-x-inter-de-milao-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T14:15:00-03:00",
-   "comp": "fa-cup",
-   "casa": "Dover Athletic",
-   "fora": "Leicester City",
-   "local": "Crabble Athletic Ground, Tonbridge, Kent",
-   "canais": [],
-   "status": "a_confirmar",
-   "eid": "401933789",
-   "lg": "eng.fa",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "f",
-     "m": "27'",
-     "n": "E. Riis Jakobsen",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "36'",
-     "n": "E. Riis Jakobsen",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "58'",
-     "n": "C. Okoli",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "61'",
-     "n": "J. Jones",
-     "k": "c"
-    },
-    {
-     "l": "f",
-     "m": "89'",
-     "n": "C. Okoli",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 0,
-    "fora": 5
-   },
-   "rodada": "2ª fase",
-   "pg": "/jogo/dover-athletic-x-leicester-city-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T14:30:00-03:00",
-   "comp": "bundesliga",
-   "casa": "Eintracht Frankfurt",
-   "fora": "Werder Bremen",
-   "local": "Deutsche Bank Park, Frankfurt",
-   "canais": [
-    "onefootball",
-    "sportv",
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "eid": "401884714",
-   "lg": "ger.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "f",
-     "m": "20'",
-     "n": "M. Schmetgens",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "29'",
-     "n": "M. Friedl",
-     "k": "c"
-    },
-    {
-     "l": "c",
-     "m": "64'",
-     "n": "F. Chaïbi",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 2,
-    "fora": 1
-   },
-   "rodada": "12ª rodada",
-   "nota": "SporTV, OneFootball e CazéTV grátis no YouTube",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "pg": "/jogo/eintracht-frankfurt-x-werder-bremen-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T14:30:00-03:00",
-   "comp": "premier",
-   "casa": "Nottingham Forest",
-   "fora": "Brighton",
-   "local": "The City Ground, Nottingham",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado",
-   "eid": "401878747",
-   "lg": "eng.1",
-   "ed": "20261205",
-   "placar": {
-    "casa": 0,
-    "fora": 0
-   },
-   "rodada": "14ª rodada",
-   "pg": "/jogo/nottingham-forest-x-brighton-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T14:30:00-03:00",
-   "comp": "laliga",
-   "casa": "Villarreal",
-   "fora": "Real Sociedad",
-   "local": "Estádio de la Cerámica, Villarreal",
-   "canais": [
-    "sportynet"
-   ],
-   "status": "confirmado",
-   "eid": "401882777",
-   "lg": "esp.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "c",
-     "m": "57'",
-     "n": "C. Romero",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "67'",
-     "n": "G. Mikautadze",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "78'",
-     "n": "L. Sucic",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "89'",
-     "n": "A. Pérez",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 3,
-    "fora": 1
-   },
-   "rodada": "15ª rodada",
-   "nota": "SportyNet na TV e no YouTube",
-   "links": {
-    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
-   },
-   "pg": "/jogo/villarreal-x-real-sociedad-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T14:45:00-03:00",
-   "comp": "eredivisie",
-   "casa": "Sparta Rotterdam",
-   "fora": "NEC Nijmegen",
-   "local": "Sparta-Stadion Het Kasteel, Rotterdam",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar",
-   "eid": "401875523",
-   "lg": "ned.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "f",
-     "m": "15'",
-     "n": "C. Bischoff",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "29'",
-     "n": "C. Bischoff",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "32'",
-     "n": "J. Monteiro",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 0,
-    "fora": 3
-   },
-   "rodada": "15ª rodada",
-   "pg": "/jogo/sparta-rotterdam-x-nec-nijmegen-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T15:00:00-03:00",
-   "comp": "portugal",
-   "casa": "Santa Clara",
-   "fora": "FC Porto",
-   "local": "Estádio de São Miguel, Ponta Delgada",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado",
-   "eid": "401885377",
-   "lg": "por.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "f",
-     "m": "47'",
-     "n": "G. Veiga",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "78'",
-     "n": "B. Sainz",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "85'",
-     "n": "L. Jacó",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "90+8'",
-     "n": "W. Torrão",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 2,
-    "fora": 2
-   },
-   "nota": "ESPN 4 e Disney+",
-   "pg": "/jogo/santa-clara-x-fc-porto-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T16:00:00-03:00",
-   "comp": "eredivisie",
-   "casa": "AZ Alkmaar",
-   "fora": "PSV Eindhoven",
-   "local": "AFAS Stadion, Alkmaar",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado",
-   "eid": "401875527",
-   "lg": "ned.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "f",
-     "m": "9'",
-     "n": "S. Mijnans",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "90+1'",
-     "n": "M. Meerdink",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "90+8'",
-     "n": "C. Stengs",
-     "k": "c"
-    },
-    {
-     "l": "c",
-     "m": "90+10'",
-     "n": "",
-     "k": "v"
-    }
-   ],
-   "placar": {
-    "casa": 1,
-    "fora": 2
-   },
-   "rodada": "15ª rodada",
-   "pg": "/jogo/az-alkmaar-x-psv-eindhoven-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T16:45:00-03:00",
-   "comp": "ligue1",
-   "casa": "AS Monaco",
-   "fora": "Angers",
-   "local": "Stade Louis II, Monaco",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "eid": "401876382",
-   "lg": "fra.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "f",
-     "m": "6'",
-     "n": "A. El Ouazzani",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "25'",
-     "n": "M. Abline",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "89'",
-     "n": "M. Abline",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 2,
-    "fora": 1
-   },
-   "rodada": "13ª rodada",
-   "pg": "/jogo/as-monaco-x-angers-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T16:45:00-03:00",
-   "comp": "ligue1",
-   "casa": "Lens",
-   "fora": "Le Havre AC",
-   "local": "Stade Bollaert-Delelis, Lens",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "eid": "401876385",
-   "lg": "fra.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "f",
-     "m": "10'",
-     "n": "V. Sasso",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 0,
-    "fora": 1
-   },
-   "rodada": "13ª rodada",
-   "pg": "/jogo/lens-x-le-havre-ac-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T16:45:00-03:00",
-   "comp": "serie-a-ita",
-   "casa": "Napoli",
-   "fora": "Lecce",
-   "local": "Stadio Diego Armando Maradona, Napoli",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado",
-   "eid": "401874788",
-   "lg": "ita.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "f",
-     "m": "10'",
-     "n": "W. Geubbels",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 0,
-    "fora": 1
-   },
-   "rodada": "14ª rodada",
-   "pg": "/jogo/napoli-x-lecce-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T16:45:00-03:00",
-   "comp": "ligue1",
-   "casa": "Paris FC",
-   "fora": "Le Mans",
-   "local": "Stade Jean Bouin, Paris",
-   "canais": [
-    "cazetv",
-    "xsports"
-   ],
-   "status": "confirmado",
-   "eid": "401876381",
-   "lg": "fra.1",
-   "ed": "20261205",
-   "placar": {
-    "casa": 0,
-    "fora": 0
-   },
-   "rodada": "13ª rodada",
-   "nota": "CazéTV grátis no YouTube e Xsports na TV aberta",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "pg": "/jogo/paris-fc-x-le-mans-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T16:45:00-03:00",
-   "comp": "ligue1",
-   "casa": "Strasbourg",
-   "fora": "Lorient",
-   "local": "Stade de la Meinau, Strasbourg",
-   "canais": [
-    "cnn",
-    "itatiaia"
-   ],
-   "status": "confirmado",
-   "eid": "401876379",
-   "lg": "fra.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "f",
-     "m": "49'",
-     "n": "M. Koné",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "58'",
-     "n": "M. Koné",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 0,
-    "fora": 2
-   },
-   "rodada": "13ª rodada",
-   "nota": "CNN Esportes e Itatiaia grátis no YouTube",
-   "links": {
-    "cnn": "https://www.youtube.com/live/ZyDksQJwIzc",
-    "itatiaia": "https://www.youtube.com/@itatiaiaesporte"
-   },
-   "pg": "/jogo/strasbourg-x-lorient-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T17:00:00-03:00",
-   "comp": "laliga",
-   "casa": "Barcelona",
-   "fora": "Celta Vigo",
-   "local": "Spotify Camp Nou, Barcelona",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "eid": "401882783",
-   "lg": "esp.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "c",
-     "m": "42'",
-     "n": "Gavi",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "57'",
-     "n": "A. Gordon",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "68'",
-     "n": "Raphinha",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "81'",
-     "n": "Raphinha",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "89'",
-     "n": "W. Swedberg",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 4,
-    "fora": 1
-   },
-   "rodada": "15ª rodada",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "pg": "/jogo/barcelona-x-celta-vigo-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T17:00:00-03:00",
-   "comp": "fa-cup",
-   "casa": "Barrow",
-   "fora": "Kidderminster Harriers",
-   "local": "SO Legal Stadium, Barrow-in-Furness",
-   "canais": [],
-   "status": "a_confirmar",
-   "eid": "401933791",
-   "lg": "eng.fa",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "c",
-     "m": "43'",
-     "n": "S. Ligendza",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "56'",
-     "n": "X. Benjamin",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "65'",
-     "n": "C. Stewart",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "86'",
-     "n": "C. Harries",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "94'",
-     "n": "C. Stewart",
-     "k": "p"
-    },
-    {
-     "l": "c",
-     "m": "110'",
-     "n": "A. Allen",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "120'",
-     "n": "K. Ward",
-     "k": "p"
-    },
-    {
-     "l": "c",
-     "m": "120'",
-     "n": "K. Mooney",
-     "k": "p"
-    },
-    {
-     "l": "f",
-     "m": "120'",
-     "n": "C. Harries",
-     "k": "p"
-    },
-    {
-     "l": "c",
-     "m": "120'",
-     "n": "R. Harper",
-     "k": "p"
-    },
-    {
-     "l": "f",
-     "m": "120'",
-     "n": "S. Austin",
-     "k": "p"
-    },
-    {
-     "l": "c",
-     "m": "120'",
-     "n": "T. Latty-Fairweather",
-     "k": "p"
-    },
-    {
-     "l": "f",
-     "m": "120'",
-     "n": "L. Love",
-     "k": "p"
-    },
-    {
-     "l": "c",
-     "m": "120'",
-     "n": "I. Cameron",
-     "k": "p"
-    }
-   ],
-   "placar": {
-    "casa": 3,
-    "fora": 3
-   },
-   "nota": "Pênaltis: 5 x 3",
-   "rodada": "2ª fase",
-   "pg": "/jogo/barrow-x-kidderminster-harriers-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T17:00:00-03:00",
-   "comp": "premier",
-   "casa": "Brentford",
-   "fora": "Manchester City",
-   "local": "Gtech Community Stadium, Brentford",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado",
-   "eid": "401879214",
-   "lg": "eng.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "f",
-     "m": "45'",
-     "n": "E. Haaland",
-     "k": "p"
-    },
-    {
-     "l": "c",
-     "m": "88'",
-     "n": "I. Thiago",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 1,
-    "fora": 1
-   },
-   "rodada": "14ª rodada",
-   "pg": "/jogo/brentford-x-manchester-city-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T17:00:00-03:00",
-   "comp": "eredivisie",
-   "casa": "Fortuna Sittard",
-   "fora": "PEC Zwolle",
-   "local": "Fortuna Sittard Stadion, Sittard",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar",
-   "eid": "401875526",
-   "lg": "ned.1",
-   "ed": "20261205",
-   "placar": {
-    "casa": 0,
-    "fora": 0
-   },
-   "rodada": "15ª rodada",
-   "pg": "/jogo/fortuna-sittard-x-pec-zwolle-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T17:30:00-03:00",
-   "comp": "portugal",
-   "casa": "Braga",
-   "fora": "Arouca",
-   "local": "Estádio Municipal de Braga, Braga",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado",
-   "eid": "401885382",
-   "lg": "por.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "c",
-     "m": "17'",
-     "n": "G. Martínez",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "26'",
-     "n": "A. Trezza",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "35'",
-     "n": "G. Martínez",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "61'",
-     "n": "G. Martínez",
-     "k": "v"
-    },
-    {
-     "l": "c",
-     "m": "79'",
-     "n": "G. Silva",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "85'",
-     "n": "Barbero",
-     "k": "p"
-    }
-   ],
-   "placar": {
-    "casa": 3,
-    "fora": 2
-   },
-   "nota": "ESPN grátis no YouTube e Disney+",
-   "links": {
-    "espn": "https://www.youtube.com/@espnbrasil"
-   },
-   "pg": "/jogo/braga-x-arouca-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-05T21:30:00-03:00",
-   "comp": "mls",
-   "casa": "New England Revolution",
-   "fora": "Columbus Crew",
-   "local": "Gillette Stadium, Foxborough, Massachusetts",
-   "canais": [
-    "appletv"
-   ],
-   "status": "confirmado",
-   "eid": "401937601",
-   "lg": "usa.1",
-   "ed": "20261205",
-   "lances": [
-    {
-     "l": "c",
-     "m": "8'",
-     "n": "J. Harrison",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "40'",
-     "n": "G. Tapia",
-     "k": "p"
-    },
-    {
-     "l": "c",
-     "m": "89'",
-     "n": "C. Gil",
-     "k": "p"
-    }
-   ],
-   "placar": {
-    "casa": 2,
-    "fora": 1
-   },
-   "pg": "/jogo/new-england-revolution-x-columbus-crew-05-12-2026/"
-  },
-  {
-   "inicio": "2026-12-06T00:00:00-03:00",
-   "comp": "ligamx",
    "casa": "Cruz Azul",
-   "fora": "Toluca",
-   "local": "Estádio Banorte, Mexico City",
-   "canais": [
-    "sportynet"
-   ],
-   "status": "confirmado",
-   "eid": "401931985",
-   "lg": "mex.1",
+   "comp": "ligamx",
    "ed": "20261205",
+   "eid": "401931985",
+   "fora": "Toluca",
+   "inicio": "2026-12-06T00:00:00-03:00",
    "lances": [
     {
+     "k": "g",
      "l": "c",
      "m": "56'",
-     "n": "G. Fernandez",
-     "k": "g"
+     "n": "G. Fernandez"
     },
     {
+     "k": "g",
      "l": "c",
      "m": "68'",
-     "n": "J. Paradela",
-     "k": "g"
+     "n": "J. Paradela"
     }
    ],
+   "lg": "mex.1",
+   "local": "Estádio Banorte, Mexico City",
    "placar": {
     "casa": 2,
     "fora": 0
    },
+   "status": "confirmado",
    "rodada": "Semifinal (volta)",
    "nota": "SportyNet no YouTube",
    "links": {
@@ -4956,6 +2220,10 @@
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 2,
+    "fora": 0
+   },
    "rodada": "Semifinal",
    "nota": "Semifinal do Clausura",
    "pg": "/jogo/rosario-central-x-boca-juniors-06-12-2026/"
@@ -4984,6 +2252,12 @@
      "l": "f",
      "m": "17'",
      "n": "S. Medina",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "45+5'",
+     "n": "J. Castillo",
      "k": "g"
     }
    ],
@@ -5627,8 +2901,7 @@
    "status": "confirmado",
    "eid": "401880101",
    "lg": "eng.2",
-   "local": "St. Mary's Stadium, Southampton",
-   "status": "confirmado",
+   "ed": "20261209",
    "pg": "/jogo/southampton-x-burnley-09-12-2026/"
   },
   {
@@ -9364,6 +6637,107 @@
    "lg": "por.1",
    "ed": "20261220",
    "pg": "/jogo/santa-clara-x-vitoria-de-guimaraes-20-12-2026/"
+  },
+  {
+   "inicio": "2026-12-21T11:45:00-03:00",
+   "comp": "saudita",
+   "casa": "Al Riyadh",
+   "fora": "Al Hilal",
+   "local": "Prince Faisal bin Fahd Stadium, King Fahd International Stadium",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401900900",
+   "lg": "ksa.1",
+   "ed": "20261221",
+   "pg": "/jogo/al-riyadh-x-al-hilal-21-12-2026/"
+  },
+  {
+   "inicio": "2026-12-21T14:00:00-03:00",
+   "comp": "turquia",
+   "casa": "Trabzonspor",
+   "fora": "Kocaelispor",
+   "local": "Papara Park, Trabzon",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401888220",
+   "lg": "tur.1",
+   "ed": "20261221",
+   "pg": "/jogo/trabzonspor-x-kocaelispor-21-12-2026/"
+  },
+  {
+   "inicio": "2026-12-21T14:30:00-03:00",
+   "comp": "saudita",
+   "casa": "Al Ittihad",
+   "fora": "Al Shabab",
+   "local": "Prince Abdullah Al-Faisal Stadium, Jeddah",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401900903",
+   "lg": "ksa.1",
+   "ed": "20261221",
+   "pg": "/jogo/al-ittihad-x-al-shabab-21-12-2026/"
+  },
+  {
+   "inicio": "2026-12-21T15:45:00-03:00",
+   "comp": "portugal",
+   "casa": "Rio Ave",
+   "fora": "Benfica",
+   "local": "Estádio do Rio Ave, Vila do Conde",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401885360",
+   "lg": "por.1",
+   "ed": "20261221",
+   "pg": "/jogo/rio-ave-x-benfica-21-12-2026/"
+  },
+  {
+   "inicio": "2026-12-21T17:00:00-03:00",
+   "comp": "laliga",
+   "casa": "Athletic Club",
+   "fora": "Real Betis",
+   "local": "San Mamés, Bilbao",
+   "canais": [
+    "cazetv"
+   ],
+   "status": "a_confirmar",
+   "eid": "401882765",
+   "lg": "esp.1",
+   "ed": "20261221",
+   "pg": "/jogo/athletic-club-x-real-betis-21-12-2026/"
+  },
+  {
+   "inicio": "2026-12-21T17:00:00-03:00",
+   "comp": "premier",
+   "casa": "Chelsea",
+   "fora": "Aston Villa",
+   "local": "Stamford Bridge, London",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401879202",
+   "lg": "eng.1",
+   "ed": "20261221",
+   "pg": "/jogo/chelsea-x-aston-villa-21-12-2026/"
+  },
+  {
+   "inicio": "2026-12-21T17:45:00-03:00",
+   "comp": "portugal",
+   "casa": "FC Famalicao",
+   "fora": "FC Porto",
+   "local": "Estádio Municipal 22 de Junho, Vila Nova de Famalicão",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401885362",
+   "lg": "por.1",
+   "ed": "20261221",
+   "pg": "/jogo/fc-famalicao-x-fc-porto-21-12-2026/"
   }
  ],
  "popularidade": {
@@ -9476,129 +6850,6 @@
   "decisivo": 5
  },
  "escudos": {
-  "Japão": "https://flagcdn.com/w80/jp.png",
-  "Brasil": "https://flagcdn.com/w80/br.png",
-  "Konyaspor": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/7648.png&h=80&w=80",
-  "Gaziantep FK": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/20070.png&h=80&w=80",
-  "Al Fayha": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21827.png&h=80&w=80",
-  "Al Fateh": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/13033.png&h=80&w=80",
-  "Bolton Wanderers": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/358.png&h=80&w=80",
-  "Blackburn Rovers": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/365.png&h=80&w=80",
-  "Bristol City": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/333.png&h=80&w=80",
-  "Swansea City": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/318.png&h=80&w=80",
-  "Chelsea": "https://r2.thesportsdb.com/images/media/team/badge/pbf4ul1782638263.png",
-  "Liverpool": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/364.png&h=80&w=80",
-  "Middlesbrough": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/369.png&h=80&w=80",
-  "Derby County": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/374.png&h=80&w=80",
-  "Watford": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/395.png&h=80&w=80",
-  "Millwall": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/391.png&h=80&w=80",
-  "Amed SFK": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/132335.png&h=80&w=80",
-  "Alanyaspor": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/9078.png&h=80&w=80",
-  "Racing Santander": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/87.png&h=80&w=80",
-  "Deportivo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/90.png&h=80&w=80",
-  "Monza": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/4007.png&h=80&w=80",
-  "Como": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2572.png&h=80&w=80",
-  "1. FC Union Berlin": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/598.png&h=80&w=80",
-  "Hamburg SV": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/127.png&h=80&w=80",
-  "Bayer Leverkusen": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/131.png&h=80&w=80",
-  "Borussia Mönchengladbach": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/268.png&h=80&w=80",
-  "FC Augsburg": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3841.png&h=80&w=80",
-  "FC Cologne": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/122.png&h=80&w=80",
-  "RB Leipzig": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/11420.png&h=80&w=80",
-  "Mainz": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2950.png&h=80&w=80",
-  "SC Freiburg": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/126.png&h=80&w=80",
-  "TSG Hoffenheim": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/7911.png&h=80&w=80",
-  "Al Riyadh": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21965.png&h=80&w=80",
-  "Al Hazem": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21964.png&h=80&w=80",
-  "Aston Villa": "https://r2.thesportsdb.com/images/media/team/badge/uwzw561787679026.png",
-  "Crystal Palace": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/384.png&h=80&w=80",
-  "Bournemouth": "https://r2.thesportsdb.com/images/media/team/badge/y08nak1534071116.png",
-  "Hull City": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/306.png&h=80&w=80",
-  "Cardiff City": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/347.png&h=80&w=80",
-  "Lincoln City": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/314.png&h=80&w=80",
-  "Charlton Athletic": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/372.png&h=80&w=80",
-  "Birmingham City": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/392.png&h=80&w=80",
-  "Chesterfield": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/343.png&h=80&w=80",
-  "Cheltenham Town": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/320.png&h=80&w=80",
-  "Colchester United": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/339.png&h=80&w=80",
-  "Mansfield Town": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/304.png&h=80&w=80",
-  "Exeter City": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/324.png&h=80&w=80",
-  "Stevenage": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/285.png&h=80&w=80",
-  "Grimsby Town": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/386.png&h=80&w=80",
-  "Oldham Athletic": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/332.png&h=80&w=80",
-  "Leeds": "https://r2.thesportsdb.com/images/media/team/badge/jcgrml1756649030.png",
-  "Ipswich Town": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/373.png&h=80&w=80",
-  "Norwich City": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/381.png&h=80&w=80",
-  "Wrexham": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/352.png&h=80&w=80",
-  "Port Vale": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/348.png&h=80&w=80",
-  "Leyton Orient": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/309.png&h=80&w=80",
-  "Portsmouth": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/385.png&h=80&w=80",
-  "West Bromwich Albion": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/383.png&h=80&w=80",
-  "Reading": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/338.png&h=80&w=80",
-  "Stockport County": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/400.png&h=80&w=80",
-  "Rochdale": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/303.png&h=80&w=80",
-  "Newport County": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/635.png&h=80&w=80",
-  "Rotherham United": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/402.png&h=80&w=80",
-  "Bristol Rovers": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/308.png&h=80&w=80",
-  "Shrewsbury Town": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/302.png&h=80&w=80",
-  "Burton Albion": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2567.png&h=80&w=80",
-  "Stoke City": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/336.png&h=80&w=80",
-  "Queens Park Rangers": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/334.png&h=80&w=80",
-  "Wigan Athletic": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/350.png&h=80&w=80",
-  "Barnsley": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/397.png&h=80&w=80",
-  "Wolverhampton Wanderers": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/380.png&h=80&w=80",
-  "Southampton": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/376.png&h=80&w=80",
-  "York City": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/315.png&h=80&w=80",
-  "Carlisle United": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/322.png&h=80&w=80",
-  "Rayo Vallecano": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/101.png&h=80&w=80",
-  "Levante": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/1538.png&h=80&w=80",
-  "C.D. Nacional": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3472.png&h=80&w=80",
-  "Benfica": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/1929.png&h=80&w=80",
-  "Willem II": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/156.png&h=80&w=80",
-  "Feyenoord Rotterdam": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/142.png&h=80&w=80",
-  "Istanbul Basaksehir": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/7914.png&h=80&w=80",
-  "Fenerbahce": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/436.png&h=80&w=80",
-  "Lille": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/166.png&h=80&w=80",
-  "AJ Auxerre": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/172.png&h=80&w=80",
-  "Manchester United": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/360.png&h=80&w=80",
-  "Coventry City": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/388.png&h=80&w=80",
-  "Frosinone": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/4057.png&h=80&w=80",
-  "Inter de Milão": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/110.png&h=80&w=80",
-  "Dover Athletic": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/293.png&h=80&w=80",
-  "Leicester City": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/375.png&h=80&w=80",
-  "Eintracht Frankfurt": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/125.png&h=80&w=80",
-  "Werder Bremen": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/137.png&h=80&w=80",
-  "Nottingham Forest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/393.png&h=80&w=80",
-  "Brighton": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/331.png&h=80&w=80",
-  "Villarreal": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/102.png&h=80&w=80",
-  "Real Sociedad": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/89.png&h=80&w=80",
-  "Sparta Rotterdam": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/151.png&h=80&w=80",
-  "NEC Nijmegen": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/147.png&h=80&w=80",
-  "Santa Clara": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/12215.png&h=80&w=80",
-  "FC Porto": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/437.png&h=80&w=80",
-  "AZ Alkmaar": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/140.png&h=80&w=80",
-  "PSV Eindhoven": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/148.png&h=80&w=80",
-  "AS Monaco": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/174.png&h=80&w=80",
-  "Angers": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/7868.png&h=80&w=80",
-  "Lens": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/175.png&h=80&w=80",
-  "Le Havre AC": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3236.png&h=80&w=80",
-  "Napoli": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/114.png&h=80&w=80",
-  "Lecce": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/113.png&h=80&w=80",
-  "Paris FC": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/6851.png&h=80&w=80",
-  "Le Mans": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2697.png&h=80&w=80",
-  "Strasbourg": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/180.png&h=80&w=80",
-  "Lorient": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/273.png&h=80&w=80",
-  "Barcelona": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/83.png&h=80&w=80",
-  "Celta Vigo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/85.png&h=80&w=80",
-  "Barrow": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/642.png&h=80&w=80",
-  "Brentford": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/337.png&h=80&w=80",
-  "Manchester City": "https://r2.thesportsdb.com/images/media/team/badge/vwpvry1467462651.png",
-  "Fortuna Sittard": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/143.png&h=80&w=80",
-  "PEC Zwolle": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2565.png&h=80&w=80",
-  "Braga": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2994.png&h=80&w=80",
-  "Arouca": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/15784.png&h=80&w=80",
-  "New England Revolution": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/189.png&h=80&w=80",
-  "Columbus Crew": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/183.png&h=80&w=80",
   "Cruz Azul": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/218.png&h=80&w=80",
   "Toluca": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/223.png&h=80&w=80",
   "Erzurum BB": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/19267.png&h=80&w=80",
@@ -9694,29 +6945,71 @@
   "Alverca": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21613.png&h=80&w=80",
   "Moreirense": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3696.png&h=80&w=80",
   "Viking FK": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/510.png&h=80&w=80",
+  "Feyenoord Rotterdam": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/142.png&h=80&w=80",
+  "Villarreal": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/102.png&h=80&w=80",
   "Sabah FK": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21922.png&h=80&w=80",
+  "Blackburn Rovers": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/365.png&h=80&w=80",
+  "Norwich City": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/381.png&h=80&w=80",
+  "Millwall": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/391.png&h=80&w=80",
   "Sheffield United": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/398.png&h=80&w=80",
+  "Queens Park Rangers": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/334.png&h=80&w=80",
+  "Wolverhampton Wanderers": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/380.png&h=80&w=80",
+  "Swansea City": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/318.png&h=80&w=80",
+  "Bolton Wanderers": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/358.png&h=80&w=80",
+  "West Bromwich Albion": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/383.png&h=80&w=80",
+  "Cardiff City": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/347.png&h=80&w=80",
+  "Wrexham": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/352.png&h=80&w=80",
+  "Charlton Athletic": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/372.png&h=80&w=80",
   "AEK Athens": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/887.png&h=80&w=80",
   "Galatasaray": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/432.png&h=80&w=80",
+  "Aston Villa": "https://r2.thesportsdb.com/images/media/team/badge/uwzw561787679026.png",
   "Paris Saint-Germain": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/160.png&h=80&w=80",
+  "Barcelona": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/83.png&h=80&w=80",
+  "Manchester City": "https://r2.thesportsdb.com/images/media/team/badge/vwpvry1467462651.png",
   "Bayern de Munique": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/132.png&h=80&w=80",
   "Slavia Prague": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/494.png&h=80&w=80",
+  "Birmingham City": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/392.png&h=80&w=80",
+  "Watford": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/395.png&h=80&w=80",
+  "Manchester United": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/360.png&h=80&w=80",
+  "RB Leipzig": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/11420.png&h=80&w=80",
+  "Napoli": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/114.png&h=80&w=80",
   "Club Brugge": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/570.png&h=80&w=80",
   "Roma": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/104.png&h=80&w=80",
   "Sporting CP": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2250.png&h=80&w=80",
   "West Ham United": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/371.png&h=80&w=80",
+  "Middlesbrough": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/369.png&h=80&w=80",
+  "Como": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2572.png&h=80&w=80",
   "Slovan Bratislava": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/521.png&h=80&w=80",
   "Shakhtar Donetsk": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/493.png&h=80&w=80",
+  "Rayo Vallecano": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/101.png&h=80&w=80",
+  "Derby County": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/374.png&h=80&w=80",
+  "Bristol City": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/333.png&h=80&w=80",
+  "Lincoln City": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/314.png&h=80&w=80",
+  "Stoke City": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/336.png&h=80&w=80",
+  "Portsmouth": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/385.png&h=80&w=80",
+  "Inter de Milão": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/110.png&h=80&w=80",
   "LASK Linz": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/4411.png&h=80&w=80",
+  "Fenerbahce": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/436.png&h=80&w=80",
+  "Lens": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/175.png&h=80&w=80",
   "Bodo/Glimt": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2980.png&h=80&w=80",
+  "Liverpool": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/364.png&h=80&w=80",
+  "FC Porto": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/437.png&h=80&w=80",
+  "PSV Eindhoven": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/148.png&h=80&w=80",
+  "Southampton": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/376.png&h=80&w=80",
+  "Lille": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/166.png&h=80&w=80",
+  "Al Riyadh": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21965.png&h=80&w=80",
   "Al Faisaly": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21446.png&h=80&w=80",
   "Al Khaleej": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21829.png&h=80&w=80",
   "Kairat Almaty": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2528.png&h=80&w=80",
   "Universitatea Craiova": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/8089.png&h=80&w=80",
   "Al Diriyah": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/131746.png&h=80&w=80",
+  "Al Fayha": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21827.png&h=80&w=80",
+  "AZ Alkmaar": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/140.png&h=80&w=80",
   "SK Sturm Graz": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3746.png&h=80&w=80",
   "Anderlecht": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/441.png&h=80&w=80",
+  "TSG Hoffenheim": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/7911.png&h=80&w=80",
   "Ararat-Armenia": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/20024.png&h=80&w=80",
+  "NEC Nijmegen": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/147.png&h=80&w=80",
   "F.C. København": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/909.png&h=80&w=80",
   "FC Lugano": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/7672.png&h=80&w=80",
   "Inter D'Escaldes": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/20703.png&h=80&w=80",
@@ -9724,22 +7017,31 @@
   "Iberia 1999": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/20025.png&h=80&w=80",
   "Red Star Belgrade": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2290.png&h=80&w=80",
   "Jagiellonia Bialystok": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/11505.png&h=80&w=80",
+  "Crystal Palace": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/384.png&h=80&w=80",
   "KuPS Kuopio": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/8169.png&h=80&w=80",
   "CSKA Sofia": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/10834.png&h=80&w=80",
   "Lincoln Red Imps": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/17856.png&h=80&w=80",
   "FC Midtjylland": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/572.png&h=80&w=80",
+  "Celta Vigo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/85.png&h=80&w=80",
   "NK Celje": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3362.png&h=80&w=80",
   "Olympiacos": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/435.png&h=80&w=80",
   "Omonia Nicosia": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/617.png&h=80&w=80",
   "Celtic": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/256.png&h=80&w=80",
   "Riga FC": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/19246.png&h=80&w=80",
+  "SC Freiburg": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/126.png&h=80&w=80",
   "Panathinaikos": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/443.png&h=80&w=80",
   "SK Brann": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/620.png&h=80&w=80",
+  "Braga": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2994.png&h=80&w=80",
   "Dinamo Zagreb": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/597.png&h=80&w=80",
   "Jablonec": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/7922.png&h=80&w=80",
   "AGF": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/7853.png&h=80&w=80",
+  "Bayer Leverkusen": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/131.png&h=80&w=80",
+  "Benfica": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/1929.png&h=80&w=80",
   "OFI Crete": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/1010.png&h=80&w=80",
+  "Bournemouth": "https://r2.thesportsdb.com/images/media/team/badge/y08nak1534071116.png",
   "Viktoria Plzen": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/11706.png&h=80&w=80",
+  "Brighton": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/331.png&h=80&w=80",
+  "AS Monaco": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/174.png&h=80&w=80",
   "Egnatia": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21943.png&h=80&w=80",
   "Kauno Zalgiris": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/20028.png&h=80&w=80",
   "FC Thun": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3024.png&h=80&w=80",
@@ -9757,29 +7059,72 @@
   "Pafos": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/22281.png&h=80&w=80",
   "RB Salzburg": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2790.png&h=80&w=80",
   "Sparta Prague": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/433.png&h=80&w=80",
+  "Real Sociedad": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/89.png&h=80&w=80",
   "Torreense": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21615.png&h=80&w=80",
   "Sint-Truidense": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/936.png&h=80&w=80",
   "Al Qadsiah": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/22022.png&h=80&w=80",
+  "Al Fateh": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/13033.png&h=80&w=80",
   "Al Hilal": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/929.png&h=80&w=80",
+  "Amed SFK": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/132335.png&h=80&w=80",
   "Al Ittihad": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2276.png&h=80&w=80",
   "Al Ahli": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/8346.png&h=80&w=80",
+  "Hamburg SV": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/127.png&h=80&w=80",
+  "AJ Auxerre": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/172.png&h=80&w=80",
   "Toulouse": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/179.png&h=80&w=80",
+  "Frosinone": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/4057.png&h=80&w=80",
+  "Arouca": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/15784.png&h=80&w=80",
   "Neom SC": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/130899.png&h=80&w=80",
   "Al Taawoun": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/18459.png&h=80&w=80",
+  "Alanyaspor": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/9078.png&h=80&w=80",
+  "Levante": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/1538.png&h=80&w=80",
   "Alavés": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/96.png&h=80&w=80",
   "Al Ettifaq": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/8363.png&h=80&w=80",
+  "Al Hazem": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21964.png&h=80&w=80",
+  "FC Augsburg": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3841.png&h=80&w=80",
+  "FC Cologne": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/122.png&h=80&w=80",
   "SC Paderborn 07": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3307.png&h=80&w=80",
+  "1. FC Union Berlin": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/598.png&h=80&w=80",
+  "Brentford": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/337.png&h=80&w=80",
+  "Ipswich Town": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/373.png&h=80&w=80",
+  "Leeds": "https://r2.thesportsdb.com/images/media/team/badge/jcgrml1756649030.png",
+  "Santa Clara": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/12215.png&h=80&w=80",
+  "Fortuna Sittard": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/143.png&h=80&w=80",
+  "Paris FC": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/6851.png&h=80&w=80",
   "Mamelodi Sundowns": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/7084.png&h=80&w=80",
+  "Lecce": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/113.png&h=80&w=80",
   "Al Nassr": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/817.png&h=80&w=80",
   "Al Shabab": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/793.png&h=80&w=80",
+  "Borussia Mönchengladbach": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/268.png&h=80&w=80",
+  "Eintracht Frankfurt": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/125.png&h=80&w=80",
+  "Chelsea": "https://r2.thesportsdb.com/images/media/team/badge/pbf4ul1782638263.png",
   "Maritimo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/552.png&h=80&w=80",
+  "Angers": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/7868.png&h=80&w=80",
+  "Strasbourg": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/180.png&h=80&w=80",
   "Bologna": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/107.png&h=80&w=80",
+  "Le Havre AC": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3236.png&h=80&w=80",
+  "Le Mans": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2697.png&h=80&w=80",
+  "PEC Zwolle": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2565.png&h=80&w=80",
+  "Racing Santander": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/87.png&h=80&w=80",
+  "New England Revolution": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/189.png&h=80&w=80",
   "Telstar": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3735.png&h=80&w=80",
   "Caykur Rizespor": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/7656.png&h=80&w=80",
+  "Istanbul Basaksehir": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/7914.png&h=80&w=80",
+  "Konyaspor": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/7648.png&h=80&w=80",
   "FC Groningen": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/145.png&h=80&w=80",
+  "Willem II": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/156.png&h=80&w=80",
+  "Lorient": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/273.png&h=80&w=80",
+  "Nottingham Forest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/393.png&h=80&w=80",
+  "Mainz": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2950.png&h=80&w=80",
+  "Deportivo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/90.png&h=80&w=80",
+  "C.D. Nacional": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3472.png&h=80&w=80",
+  "Coventry City": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/388.png&h=80&w=80",
+  "Werder Bremen": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/137.png&h=80&w=80",
   "Estados Unidos": "https://flagcdn.com/w80/us.png",
   "Jamaica": "https://flagcdn.com/w80/jm.png",
+  "Gaziantep FK": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/20070.png&h=80&w=80",
+  "Monza": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/4007.png&h=80&w=80",
   "Espanyol": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/88.png&h=80&w=80",
+  "Hull City": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/306.png&h=80&w=80",
   "Palermo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2923.png&h=80&w=80",
   "FC Cartagena": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/5419.png&h=80&w=80",
   "Real Zaragoza": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/91.png&h=80&w=80",
@@ -9792,7 +7137,8 @@
   "Rayo Majadahonda": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/9028.png&h=80&w=80",
   "Cádiz": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3842.png&h=80&w=80",
   "Sporting Gijón": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3788.png&h=80&w=80",
-  "Granada": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3747.png&h=80&w=80"
+  "Granada": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3747.png&h=80&w=80",
+  "Sparta Rotterdam": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/151.png&h=80&w=80"
  },
  "logos_ligas": {
   "amistoso": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/53.png&h=80&w=80",
@@ -9869,10 +7215,6 @@
  },
  "passados": [
   {
-   "d": "2026-11-22",
-   "n": 41
-  },
-  {
    "d": "2026-11-23",
    "n": 9
   },
@@ -9923,6 +7265,10 @@
   {
    "d": "2026-12-05",
    "n": 61
+  },
+  {
+   "d": "2026-12-06",
+   "n": 39
   }
  ],
  "push": {
