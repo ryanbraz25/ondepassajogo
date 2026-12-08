@@ -193,46 +193,46 @@ CATEGORIES:Liga Portugal
 URL:https://ondepassajogo.com.br/jogo/braga-x-arouca-05-12-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:espn-401885383@ondepassajogo.com.br
-DTSTAMP:20261206T181711Z
-LAST-MODIFIED:20261206T181711Z
-SUMMARY:Estrela 1 x 0 Gil Vicente
-DTSTART:20261206T153000Z
-DTEND:20261206T173000Z
-LOCATION:Estádio José Gomes\, Amadora
-DESCRIPTION:Liga Portugal\nDetalhes do jogo: https://ondepassajogo.com.br/j
- ogo/estrela-x-gil-vicente-06-12-2026/
-STATUS:TENTATIVE
-TRANSP:TRANSPARENT
-CATEGORIES:Liga Portugal
-URL:https://ondepassajogo.com.br/jogo/estrela-x-gil-vicente-06-12-2026/
-END:VEVENT
-BEGIN:VEVENT
 UID:espn-401885378@ondepassajogo.com.br
-DTSTAMP:20261206T181711Z
-LAST-MODIFIED:20261206T181711Z
+DTSTAMP:20261208T035845Z
+LAST-MODIFIED:20261208T035845Z
 SUMMARY:Rio Ave 2 x 2 Casa Pia
 DTSTART:20261206T153000Z
 DTEND:20261206T173000Z
 LOCATION:Estádio do Rio Ave\, Vila do Conde
 DESCRIPTION:Liga Portugal\nDetalhes do jogo: https://ondepassajogo.com.br/j
  ogo/rio-ave-x-casa-pia-06-12-2026/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Liga Portugal
 URL:https://ondepassajogo.com.br/jogo/rio-ave-x-casa-pia-06-12-2026/
 END:VEVENT
 BEGIN:VEVENT
+UID:espn-401885383@ondepassajogo.com.br
+DTSTAMP:20261208T035845Z
+LAST-MODIFIED:20261208T035845Z
+SUMMARY:Estrela 1 x 0 Gil Vicente
+DTSTART:20261206T153000Z
+DTEND:20261206T173000Z
+LOCATION:Estádio José Gomes\, Amadora
+DESCRIPTION:Liga Portugal\nDetalhes do jogo: https://ondepassajogo.com.br/j
+ ogo/estrela-x-gil-vicente-06-12-2026/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+CATEGORIES:Liga Portugal
+URL:https://ondepassajogo.com.br/jogo/estrela-x-gil-vicente-06-12-2026/
+END:VEVENT
+BEGIN:VEVENT
 UID:espn-401885381@ondepassajogo.com.br
-DTSTAMP:20261206T201603Z
-LAST-MODIFIED:20261206T201603Z
+DTSTAMP:20261208T035845Z
+LAST-MODIFIED:20261208T035845Z
 SUMMARY:Estoril 0 x 0 Vitória de Guimaraes
 DTSTART:20261206T180000Z
 DTEND:20261206T200000Z
 LOCATION:Estádio António Coimbra da Mota\, Estoril
 DESCRIPTION:Liga Portugal\nDetalhes do jogo: https://ondepassajogo.com.br/j
  ogo/estoril-x-vitoria-de-guimaraes-06-12-2026/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Liga Portugal
 URL:https://ondepassajogo.com.br/jogo/estoril-x-vitoria-de-guimaraes-06-12-
@@ -240,15 +240,15 @@ URL:https://ondepassajogo.com.br/jogo/estoril-x-vitoria-de-guimaraes-06-12-
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401885380@ondepassajogo.com.br
-DTSTAMP:20261206T230950Z
-LAST-MODIFIED:20261206T230950Z
+DTSTAMP:20261208T035845Z
+LAST-MODIFIED:20261208T035845Z
 SUMMARY:FC Famalicao 3 x 1 Académico de Viseu
 DTSTART:20261206T203000Z
 DTEND:20261206T223000Z
 LOCATION:Estádio Municipal 22 de Junho\, Vila Nova de Famalicão
 DESCRIPTION:Liga Portugal\nDetalhes do jogo: https://ondepassajogo.com.br/j
  ogo/fc-famalicao-x-academico-de-viseu-06-12-2026/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Liga Portugal
 URL:https://ondepassajogo.com.br/jogo/fc-famalicao-x-academico-de-viseu-06-
@@ -527,5 +527,38 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 CATEGORIES:Liga Portugal
 URL:https://ondepassajogo.com.br/jogo/fc-famalicao-x-fc-porto-21-12-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401885363@ondepassajogo.com.br
+DTSTAMP:20261208T035845Z
+LAST-MODIFIED:20261208T035845Z
+SUMMARY:Braga x Académico de Viseu
+DTSTART:20261222T184500Z
+DTEND:20261222T204500Z
+LOCATION:Estádio Municipal de Braga\, Braga
+DESCRIPTION:Liga Portugal\nOnde passa: Disney+ (a confirmar)\nDetalhes e on
+ de assistir: https://ondepassajogo.com.br/jogo/braga-x-academico-de-viseu-
+ 22-12-2026/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:Liga Portugal
+URL:https://ondepassajogo.com.br/jogo/braga-x-academico-de-viseu-22-12-2026
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401885358@ondepassajogo.com.br
+DTSTAMP:20261208T035845Z
+LAST-MODIFIED:20261208T035845Z
+SUMMARY:Sporting CP x Estoril
+DTSTART:20261222T204500Z
+DTEND:20261222T224500Z
+LOCATION:Estádio José Alvalade\, Lisbon
+DESCRIPTION:Liga Portugal\nOnde passa: Disney+ (a confirmar)\nDetalhes e on
+ de assistir: https://ondepassajogo.com.br/jogo/sporting-cp-x-estoril-22-12
+ -2026/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:Liga Portugal
+URL:https://ondepassajogo.com.br/jogo/sporting-cp-x-estoril-22-12-2026/
 END:VEVENT
 END:VCALENDAR
