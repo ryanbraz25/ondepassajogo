@@ -2106,6 +2106,14 @@
   "fase": "regular-season",
   "fora": "Cardiff City",
   "inicio": "2026-12-08T16:45:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "18'",
+    "n": "A. Heggebo"
+   }
+  ],
   "lg": "eng.2",
   "local": "The Hawthorns, West Bromwich",
   "status": "a_confirmar"
@@ -2169,6 +2177,14 @@
   "fase": "regular-season",
   "fora": "Sheffield United",
   "inicio": "2026-12-08T16:45:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "11'",
+    "n": "L. Cundle"
+   }
+  ],
   "lg": "eng.2",
   "local": "The Den, London",
   "status": "a_confirmar"
@@ -2190,6 +2206,14 @@
   "fase": "regular-season",
   "fora": "Norwich City",
   "inicio": "2026-12-08T16:45:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "5'",
+    "n": "H. Darling"
+   }
+  ],
   "lg": "eng.2",
   "local": "Ewood Park, Blackburn",
   "status": "a_confirmar"
@@ -2211,6 +2235,14 @@
   "fase": "regular-season",
   "fora": "Watford",
   "inicio": "2026-12-08T17:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "5'",
+    "n": "A. Priske"
+   }
+  ],
   "lg": "eng.2",
   "local": "St. Andrew's Stadium, Birmingham",
   "status": "a_confirmar"
@@ -4496,6 +4528,14 @@
   "fase": "league-phase",
   "fora": "Slavia Prague",
   "inicio": "2026-12-08T17:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "5'",
+    "n": "H. Ito"
+   }
+  ],
   "lg": "uefa.champions",
   "local": "Allianz Arena, München",
   "status": "a_confirmar"
@@ -4640,10 +4680,26 @@
     "l": "f",
     "m": "25'",
     "n": "G. Read"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "77'",
+    "n": "G. Stensness"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "87'",
+    "n": "L. Valente"
    }
   ],
   "lg": "uefa.champions",
   "local": "Viking Stadion, Stavanger",
+  "placar": {
+   "casa": 3,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401915365": {
@@ -4834,10 +4890,38 @@
     "l": "f",
     "m": "65'",
     "n": "S. Solvet"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "71'",
+    "n": "P. Gueye"
+   },
+   {
+    "k": "v",
+    "l": "c",
+    "m": "87'",
+    "n": "C. Romero"
+   },
+   {
+    "k": "v",
+    "l": "f",
+    "m": "90+5'",
+    "n": "Júnior Almeida"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "90+5'",
+    "n": "G. Mikautadze"
    }
   ],
   "lg": "uefa.champions",
   "local": "Estadio de la Cerámica, Villarreal",
+  "placar": {
+   "casa": 4,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401915485": {
