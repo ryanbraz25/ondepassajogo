@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T22:52:52-03:00",
+ "atualizado": "2026-12-08T23:48:11-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -1742,6 +1742,7 @@
    "fora": "Burnley",
    "local": "St. Mary's Stadium, Southampton",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "confirmado",
@@ -1876,9 +1877,6 @@
    "local": "Vazgen Sargsyan Republican Stadium, Yerevan",
    "status": "a_confirmar",
    "rodada": "Fase de liga - 6ª rodada",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
    "pg": "/jogo/ararat-armenia-x-nec-nijmegen-10-12-2026/"
   },
   {
@@ -2066,9 +2064,6 @@
    "local": "GSP Stadium, Nicosia",
    "status": "a_confirmar",
    "rodada": "Fase de liga - 6ª rodada",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
    "pg": "/jogo/omonia-nicosia-x-celtic-10-12-2026/"
   },
   {
@@ -2142,9 +2137,6 @@
    "local": "Roazhon Park, Rennes",
    "status": "a_confirmar",
    "rodada": "Fase de liga - 6ª rodada",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
    "pg": "/jogo/stade-rennais-x-dinamo-zagreb-10-12-2026/"
   },
   {
@@ -2356,9 +2348,6 @@
    "local": "Municipal Stadium-Poznan, Poznan",
    "status": "a_confirmar",
    "rodada": "Fase de liga - 6ª rodada",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
    "pg": "/jogo/lech-poznan-x-ferencvaros-10-12-2026/"
   },
   {
@@ -2375,9 +2364,6 @@
    "local": "Vasil Levski National Stadium, Sofia",
    "status": "a_confirmar",
    "rodada": "Fase de liga - 6ª rodada",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
    "pg": "/jogo/levski-sofia-x-lillestrom-10-12-2026/"
   },
   {
@@ -2451,9 +2437,6 @@
    "local": "Red Bull Arena Salzburg, Salzburg",
    "status": "a_confirmar",
    "rodada": "Fase de liga - 6ª rodada",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
    "pg": "/jogo/rb-salzburg-x-sparta-prague-10-12-2026/"
   },
   {
@@ -2495,7 +2478,9 @@
    "pg": "/jogo/sint-truidense-x-ajax-amsterdam-10-12-2026/"
   },
   {
-   "canais": [],
+   "canais": [
+    "sportynet"
+   ],
    "casa": "Cruz Azul",
    "comp": "ligamx",
    "ed": "20261210",
@@ -2575,7 +2560,7 @@
    "inicio": "2026-12-11T16:30:00-03:00",
    "lg": "ger.1",
    "local": "Volksparkstadion, Hamburg Norderstedt",
-   "status": "a_confirmar",
+   "status": "confirmado",
    "pg": "/jogo/hamburg-sv-x-schalke-04-11-12-2026/"
   },
   {
@@ -2796,7 +2781,7 @@
    "inicio": "2026-12-12T11:30:00-03:00",
    "lg": "ger.1",
    "local": "Signal Iduna Park, Aue",
-   "status": "a_confirmar",
+   "status": "confirmado",
    "pg": "/jogo/borussia-dortmund-x-fc-augsburg-12-12-2026/"
   },
   {
@@ -2811,7 +2796,7 @@
    "inicio": "2026-12-12T11:30:00-03:00",
    "lg": "ger.1",
    "local": "RheinEnergieStadion, Cologne",
-   "status": "a_confirmar",
+   "status": "confirmado",
    "pg": "/jogo/fc-cologne-x-rb-leipzig-12-12-2026/"
   },
   {
@@ -2826,7 +2811,7 @@
    "inicio": "2026-12-12T11:30:00-03:00",
    "lg": "ger.1",
    "local": "Home Deluxe Arena, Paderborn",
-   "status": "a_confirmar",
+   "status": "confirmado",
    "pg": "/jogo/sc-paderborn-07-x-sv-elversberg-12-12-2026/"
   },
   {
@@ -2841,7 +2826,7 @@
    "inicio": "2026-12-12T11:30:00-03:00",
    "lg": "ger.1",
    "local": "MHPArena, Stuttgart",
-   "status": "a_confirmar",
+   "status": "confirmado",
    "pg": "/jogo/vfb-stuttgart-x-1-fc-union-berlin-12-12-2026/"
   },
   {
@@ -3071,9 +3056,6 @@
   },
   {
    "canais": [
-    "globo",
-    "sportv",
-    "getv",
     "cazetv"
    ],
    "casa": "A definir",
@@ -3084,10 +3066,9 @@
    "inicio": "2026-12-12T14:00:00-03:00",
    "lg": "fifa.intercontinental_cup",
    "local": "Jassim Bin Hamad Stadium, Doha",
-   "status": "a_confirmar",
+   "status": "confirmado",
    "rodada": "Copa Intercontinental – Copa Challenger",
    "links": {
-    "getv": "https://www.youtube.com/@getv",
     "cazetv": "https://www.youtube.com/@CazeTV"
    }
   },
@@ -3131,7 +3112,7 @@
    "inicio": "2026-12-12T14:30:00-03:00",
    "lg": "ger.1",
    "local": "BORUSSIA-PARK, Mönchengladbach",
-   "status": "a_confirmar",
+   "status": "confirmado",
    "pg": "/jogo/borussia-monchengladbach-x-eintracht-frankfurt-12-12-2026/"
   },
   {
@@ -3581,7 +3562,7 @@
    "inicio": "2026-12-13T11:30:00-03:00",
    "lg": "ger.1",
    "local": "MEWA ARENA, Mainz",
-   "status": "a_confirmar",
+   "status": "confirmado",
    "pg": "/jogo/mainz-x-sc-freiburg-13-12-2026/"
   },
   {
@@ -3701,7 +3682,7 @@
    "inicio": "2026-12-13T13:30:00-03:00",
    "lg": "ger.1",
    "local": "PreZero Arena, Sinsheim",
-   "status": "a_confirmar",
+   "status": "confirmado",
    "pg": "/jogo/tsg-hoffenheim-x-bayern-de-munique-13-12-2026/"
   },
   {
@@ -3761,7 +3742,7 @@
    "inicio": "2026-12-13T15:30:00-03:00",
    "lg": "ger.1",
    "local": "Weserstadion, Bremen",
-   "status": "a_confirmar",
+   "status": "confirmado",
    "pg": "/jogo/werder-bremen-x-bayer-leverkusen-13-12-2026/"
   },
   {
@@ -3868,7 +3849,9 @@
    "pg": "/jogo/fc-porto-x-estrela-13-12-2026/"
   },
   {
-   "canais": [],
+   "canais": [
+    "sportynet"
+   ],
    "casa": "Guadalajara",
    "comp": "ligamx",
    "ed": "20261213",
@@ -4687,7 +4670,7 @@
    "inicio": "2026-12-18T16:30:00-03:00",
    "lg": "ger.1",
    "local": "Allianz Arena, München",
-   "status": "a_confirmar",
+   "status": "confirmado",
    "pg": "/jogo/bayern-de-munique-x-werder-bremen-18-12-2026/"
   },
   {
@@ -4896,7 +4879,7 @@
    "inicio": "2026-12-19T11:30:00-03:00",
    "lg": "ger.1",
    "local": "BayArena, Leverkusen",
-   "status": "a_confirmar",
+   "status": "confirmado",
    "pg": "/jogo/bayer-leverkusen-x-eintracht-frankfurt-19-12-2026/"
   },
   {
@@ -4911,7 +4894,7 @@
    "inicio": "2026-12-19T11:30:00-03:00",
    "lg": "ger.1",
    "local": "WWK Arena, Augsburg",
-   "status": "a_confirmar",
+   "status": "confirmado",
    "pg": "/jogo/fc-augsburg-x-sc-paderborn-07-19-12-2026/"
   },
   {
@@ -4926,7 +4909,7 @@
    "inicio": "2026-12-19T11:30:00-03:00",
    "lg": "ger.1",
    "local": "MEWA ARENA, Mainz",
-   "status": "a_confirmar",
+   "status": "confirmado",
    "pg": "/jogo/mainz-x-fc-cologne-19-12-2026/"
   },
   {
@@ -4941,7 +4924,7 @@
    "inicio": "2026-12-19T11:30:00-03:00",
    "lg": "ger.1",
    "local": "URSAPHARM-Arena an der Kaiserlinde, Spiesen-Elversberg",
-   "status": "a_confirmar",
+   "status": "confirmado",
    "pg": "/jogo/sv-elversberg-x-hamburg-sv-19-12-2026/"
   },
   {
@@ -5179,7 +5162,7 @@
    "inicio": "2026-12-19T14:30:00-03:00",
    "lg": "ger.1",
    "local": "Red Bull Arena, Leipzig",
-   "status": "a_confirmar",
+   "status": "confirmado",
    "pg": "/jogo/rb-leipzig-x-borussia-dortmund-19-12-2026/"
   },
   {
@@ -5454,7 +5437,7 @@
    "inicio": "2026-12-20T11:30:00-03:00",
    "lg": "ger.1",
    "local": "Europa-Park Stadion, Freiburg im Breisgau",
-   "status": "a_confirmar",
+   "status": "confirmado",
    "pg": "/jogo/sc-freiburg-x-vfb-stuttgart-20-12-2026/"
   },
   {
@@ -5527,7 +5510,7 @@
    "inicio": "2026-12-20T13:30:00-03:00",
    "lg": "ger.1",
    "local": "Stadion An der Alten Försterei, Berlin",
-   "status": "a_confirmar",
+   "status": "confirmado",
    "pg": "/jogo/1-fc-union-berlin-x-tsg-hoffenheim-20-12-2026/"
   },
   {
@@ -5617,7 +5600,7 @@
    "inicio": "2026-12-20T15:30:00-03:00",
    "lg": "ger.1",
    "local": "Veltins Arena, Gelsenkirchen",
-   "status": "a_confirmar",
+   "status": "confirmado",
    "pg": "/jogo/schalke-04-x-borussia-monchengladbach-20-12-2026/"
   },
   {
