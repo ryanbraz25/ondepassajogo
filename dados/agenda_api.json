@@ -1914,6 +1914,20 @@
   "fase": "regular-season",
   "fora": "Stoke City",
   "inicio": "2026-12-09T16:45:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "24'",
+    "n": "R. Hackett-Fairchild"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "44'",
+    "n": "F. Draper"
+   }
+  ],
   "lg": "eng.2",
   "local": "LNER Stadium, Lincoln",
   "status": "a_confirmar"
@@ -1935,6 +1949,14 @@
   "fase": "regular-season",
   "fora": "Bristol City",
   "inicio": "2026-12-09T16:45:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "19'",
+    "n": "O. Fraulo"
+   }
+  ],
   "lg": "eng.2",
   "local": "Pride Park, Derby",
   "status": "a_confirmar"
@@ -2748,10 +2770,32 @@
     "l": "f",
     "m": "45+2'",
     "n": "O. Sancet"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "64'",
+    "n": "I. Ruiz de Galarreta"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "73'",
+    "n": "A. Laporte"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "90+2'",
+    "n": "Á. Berenguer"
    }
   ],
   "lg": "esp.1",
   "local": "Estadio de Vallecas, Madrid",
+  "placar": {
+   "casa": 0,
+   "fora": 5
+  },
   "status": "a_confirmar"
  },
  "espn:401884692": {
@@ -4323,6 +4367,14 @@
   "fase": "league-phase",
   "fora": "Fenerbahce",
   "inicio": "2026-12-09T17:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "26'",
+    "n": "M. Guendouzi"
+   }
+  ],
   "lg": "uefa.champions",
   "local": "Raiffeisen Arena (Linz), Linz",
   "status": "a_confirmar"
@@ -4775,6 +4827,14 @@
   "fase": "league-phase",
   "fora": "Lille",
   "inicio": "2026-12-09T17:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "3'",
+    "n": "A. Ueda"
+   }
+  ],
   "lg": "uefa.champions",
   "local": "MHPArena, Stuttgart",
   "status": "a_confirmar"
@@ -4796,6 +4856,14 @@
   "fase": "league-phase",
   "fora": "Atlético de Madrid",
   "inicio": "2026-12-09T17:00:00-03:00",
+  "lances": [
+   {
+    "k": "p",
+    "l": "f",
+    "m": "20'",
+    "n": "A. Grimaldo"
+   }
+  ],
   "lg": "uefa.champions",
   "local": "Philips Stadion, Eindhoven",
   "status": "a_confirmar"
@@ -4817,6 +4885,44 @@
   "fase": "league-phase",
   "fora": "Real Madrid",
   "inicio": "2026-12-09T17:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "2'",
+    "n": "K. Mbappé"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "4'",
+    "n": "Y. Diomande"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "13'",
+    "n": "M. Ødegaard"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "19'",
+    "n": "K. Mbappé"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "38'",
+    "n": "V. Gyökeres"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "45+3'",
+    "n": "J. Bellingham"
+   }
+  ],
   "lg": "uefa.champions",
   "local": "Emirates Stadium, London",
   "status": "a_confirmar"
@@ -4838,6 +4944,14 @@
   "fase": "league-phase",
   "fora": "Inter de Milão",
   "inicio": "2026-12-09T17:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "44'",
+    "n": "F. Dimarco"
+   }
+  ],
   "lg": "uefa.champions",
   "local": "Signal Iduna Park, Aue",
   "status": "a_confirmar"
@@ -4880,6 +4994,20 @@
   "fase": "league-phase",
   "fora": "Bodo/Glimt",
   "inicio": "2026-12-09T17:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "20'",
+    "n": "F. Thauvin"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "34'",
+    "n": "F. Ivanovic"
+   }
+  ],
   "lg": "uefa.champions",
   "local": "Stade Bollaert-Delelis, Lens",
   "status": "a_confirmar"
