@@ -1,87 +1,7 @@
 {
  "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
- "atualizado": "2026-12-08T23:46:26-03:00",
+ "atualizado": "2026-12-09T11:47:22-03:00",
  "jogos": [
-  {
-   "data": "2026-12-07",
-   "casa": "Abha",
-   "fora": "Al Kholood",
-   "canais": [
-    "onefootball"
-   ],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-07",
-   "casa": "Kasimpasa",
-   "fora": "Goztepe",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-07",
-   "casa": "Venezia",
-   "fora": "Sassuolo",
-   "canais": [
-    "disney",
-    "espn"
-   ],
-   "status": "confirmado",
-   "rodada": "14ª rodada",
-   "links": {
-    "espn": "https://www.youtube.com/@espnbrasil"
-   },
-   "nota": "ESPN grátis no YouTube; Disney+"
-  },
-  {
-   "data": "2026-12-07",
-   "casa": "Guiseley",
-   "fora": "Notts County",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado",
-   "rodada": "2ª fase"
-  },
-  {
-   "data": "2026-12-07",
-   "casa": "Fiorentina",
-   "fora": "Cagliari",
-   "canais": [
-    "disney",
-    "sportynet"
-   ],
-   "status": "confirmado",
-   "rodada": "14ª rodada",
-   "links": {
-    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
-   },
-   "nota": "SportyNet na TV e no YouTube; Disney+"
-  },
-  {
-   "data": "2026-12-07",
-   "casa": "Sevilla",
-   "fora": "Málaga",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "rodada": "15ª rodada",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   }
-  },
-  {
-   "data": "2026-12-07",
-   "casa": "Alverca",
-   "fora": "Moreirense",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado"
-  },
   {
    "data": "2026-12-08",
    "casa": "Viking FK",
@@ -309,11 +229,12 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "links": {
     "cazetv": "https://www.youtube.com/@CazeTV"
    },
-   "rodada": "8ª rodada (jogo adiado)"
+   "rodada": "8ª rodada (jogo adiado)",
+   "nota": "CazéTV grátis no YouTube"
   },
   {
    "data": "2026-12-09",
@@ -900,9 +821,12 @@
    "canais": [
     "sportynet"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "rodada": "Final - ida",
-   "nota": "Final"
+   "nota": "Final; SportyNet na TV e no YouTube",
+   "links": {
+    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
+   }
   },
   {
    "data": "2026-12-11",
@@ -939,9 +863,15 @@
    "casa": "Hamburg SV",
    "fora": "Schalke 04",
    "canais": [
+    "sportynet",
     "onefootball"
    ],
-   "status": "confirmado"
+   "status": "confirmado",
+   "links": {
+    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
+   },
+   "rodada": "13ª rodada",
+   "nota": "SportyNet grátis no YouTube"
   },
   {
    "data": "2026-12-11",
@@ -1070,9 +1000,15 @@
    "casa": "Borussia Dortmund",
    "fora": "FC Augsburg",
    "canais": [
+    "sportynet",
     "onefootball"
    ],
-   "status": "confirmado"
+   "status": "confirmado",
+   "links": {
+    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
+   },
+   "rodada": "13ª rodada",
+   "nota": "SportyNet na TV e no YouTube"
   },
   {
    "data": "2026-12-12",
@@ -1414,9 +1350,14 @@
    "casa": "Atlético de Madrid",
    "fora": "Valencia",
    "canais": [
-    "cazetv"
+    "sportynet"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado",
+   "links": {
+    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
+   },
+   "rodada": "16ª rodada",
+   "nota": "SportyNet na TV e no YouTube"
   },
   {
    "data": "2026-12-13",
@@ -1477,9 +1418,15 @@
    "casa": "Inter de Milão",
    "fora": "Torino",
    "canais": [
+    "sportynet",
     "disney"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado",
+   "links": {
+    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
+   },
+   "rodada": "15ª rodada",
+   "nota": "SportyNet na TV e no YouTube"
   },
   {
    "data": "2026-12-13",
@@ -1522,9 +1469,14 @@
    "casa": "Deportivo",
    "fora": "Athletic Club",
    "canais": [
-    "cazetv"
+    "sportynet"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado",
+   "links": {
+    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
+   },
+   "rodada": "16ª rodada",
+   "nota": "SportyNet grátis no YouTube"
   },
   {
    "data": "2026-12-13",
@@ -1585,9 +1537,12 @@
    "casa": "TSG Hoffenheim",
    "fora": "Bayern de Munique",
    "canais": [
+    "sportynet",
     "onefootball"
    ],
-   "status": "confirmado"
+   "status": "confirmado",
+   "rodada": "13ª rodada",
+   "nota": "SportyNet na TV por assinatura"
   },
   {
    "data": "2026-12-13",
