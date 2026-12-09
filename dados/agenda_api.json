@@ -2736,6 +2736,20 @@
   "fase": "2026-27-laliga",
   "fora": "Athletic Club",
   "inicio": "2026-12-09T16:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "37'",
+    "n": "B. Gerenabarrena"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "45+2'",
+    "n": "O. Sancet"
+   }
+  ],
   "lg": "esp.1",
   "local": "Estadio de Vallecas, Madrid",
   "status": "a_confirmar"
@@ -4352,6 +4366,10 @@
   ],
   "lg": "uefa.champions",
   "local": "Národny Futbalovy Stadión, Bratislava",
+  "placar": {
+   "casa": 0,
+   "fora": 3
+  },
   "status": "a_confirmar"
  },
  "espn:401915283": {
@@ -4373,6 +4391,10 @@
   "inicio": "2026-12-09T14:45:00-03:00",
   "lg": "uefa.champions",
   "local": "Estadio La Cartuja, Sevilla",
+  "placar": {
+   "casa": 0,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401915284": {
