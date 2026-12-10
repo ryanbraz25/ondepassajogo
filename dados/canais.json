@@ -1,6 +1,6 @@
 {
  "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
- "atualizado": "2026-12-09T11:47:22-03:00",
+ "atualizado": "2026-12-09T23:45:31-03:00",
  "jogos": [
   {
    "data": "2026-12-08",
@@ -381,8 +381,12 @@
    "data": "2026-12-10",
    "casa": "Al Diriyah",
    "fora": "Al Fayha",
-   "canais": [],
-   "status": "a_confirmar"
+   "canais": [
+    "band",
+    "goat"
+   ],
+   "status": "a_confirmar",
+   "nota": "BandSports e Canal GOAT (YouTube)"
   },
   {
    "data": "2026-12-10",
@@ -414,9 +418,14 @@
    "data": "2026-12-10",
    "casa": "Ararat-Armenia",
    "fora": "NEC Nijmegen",
-   "canais": [],
+   "canais": [
+    "cazetv"
+   ],
    "status": "a_confirmar",
-   "rodada": "Fase de liga - 6ª rodada"
+   "rodada": "Fase de liga - 6ª rodada",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   }
   },
   {
    "data": "2026-12-10",
@@ -539,9 +548,14 @@
    "data": "2026-12-10",
    "casa": "Omonia Nicosia",
    "fora": "Celtic",
-   "canais": [],
+   "canais": [
+    "cazetv"
+   ],
    "status": "a_confirmar",
-   "rodada": "Fase de liga - 6ª rodada"
+   "rodada": "Fase de liga - 6ª rodada",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   }
   },
   {
    "data": "2026-12-10",
@@ -586,9 +600,14 @@
    "data": "2026-12-10",
    "casa": "Stade Rennais",
    "fora": "Dinamo Zagreb",
-   "canais": [],
+   "canais": [
+    "cazetv"
+   ],
    "status": "a_confirmar",
-   "rodada": "Fase de liga - 6ª rodada"
+   "rodada": "Fase de liga - 6ª rodada",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   }
   },
   {
    "data": "2026-12-10",
@@ -737,9 +756,14 @@
    "data": "2026-12-10",
    "casa": "Levski Sofia",
    "fora": "Lillestrom",
-   "canais": [],
+   "canais": [
+    "cazetv"
+   ],
    "status": "a_confirmar",
-   "rodada": "Fase de liga - 6ª rodada"
+   "rodada": "Fase de liga - 6ª rodada",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   }
   },
   {
    "data": "2026-12-10",
@@ -839,7 +863,10 @@
    "data": "2026-12-11",
    "casa": "Al Kholood",
    "fora": "Al Hilal",
-   "canais": [],
+   "canais": [
+    "xsports",
+    "goat"
+   ],
    "status": "a_confirmar"
   },
   {
@@ -855,8 +882,12 @@
    "data": "2026-12-11",
    "casa": "Al Ittihad",
    "fora": "Al Ahli",
-   "canais": [],
-   "status": "a_confirmar"
+   "canais": [
+    "xsports",
+    "goat"
+   ],
+   "status": "a_confirmar",
+   "nota": "clássico"
   },
   {
    "data": "2026-12-11",
@@ -864,6 +895,7 @@
    "fora": "Schalke 04",
    "canais": [
     "sportynet",
+    "sportv",
     "onefootball"
    ],
    "status": "confirmado",
@@ -871,7 +903,7 @@
     "sportynet": "https://www.youtube.com/@SportyNetBrasil"
    },
    "rodada": "13ª rodada",
-   "nota": "SportyNet grátis no YouTube"
+   "nota": "SportyNet grátis no YouTube; sportv e OneFootball"
   },
   {
    "data": "2026-12-11",
@@ -880,25 +912,32 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
+   "nota": "CazéTV grátis no YouTube"
   },
   {
    "data": "2026-12-11",
    "casa": "Udinese",
    "fora": "Frosinone",
    "canais": [
+    "espn",
     "disney"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado",
+   "nota": "ESPN 4 e Disney+"
   },
   {
    "data": "2026-12-11",
    "casa": "Bolton Wanderers",
    "fora": "Wrexham",
    "canais": [
+    "espn",
     "disney"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado"
   },
   {
    "data": "2026-12-11",
@@ -907,7 +946,11 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
+   "nota": "CazéTV grátis no YouTube"
   },
   {
    "data": "2026-12-11",
@@ -1174,25 +1217,31 @@
   },
   {
    "data": "2026-12-12",
-   "casa": "A definir",
-   "fora": "Mamelodi Sundowns",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "Copa Intercontinental – Copa Challenger"
-  },
-  {
-   "data": "2026-12-12",
    "casa": "Lecce",
    "fora": "Sassuolo",
    "canais": [
     "disney"
    ],
    "status": "a_confirmar"
+  },
+  {
+   "data": "2026-12-12",
+   "casa": "Palmeiras",
+   "fora": "Mamelodi Sundowns",
+   "canais": [
+    "globo",
+    "sportv",
+    "getv",
+    "cazetv",
+    "globoplay"
+   ],
+   "status": "confirmado",
+   "links": {
+    "getv": "https://www.youtube.com/@getv",
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
+   "rodada": "Copa Intercontinental – Copa Challenger",
+   "nota": "Vaga na final contra o PSG; Globo e sportv na TV, Globoplay; ge tv e CazéTV grátis no YouTube"
   },
   {
    "data": "2026-12-12",
