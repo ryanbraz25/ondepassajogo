@@ -3898,6 +3898,10 @@
   ],
   "lg": "ksa.1",
   "local": "Al-Awwal Park, King Fahd International Stadium",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401900857": {
@@ -4537,6 +4541,14 @@
   "fase": "league-phase",
   "fora": "Ferencvaros",
   "inicio": "2026-12-10T17:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "5'",
+    "n": "M. Agnero"
+   }
+  ],
   "lg": "uefa.europa",
   "local": "Municipal Stadium-Poznan, Poznan",
   "status": "a_confirmar"
@@ -4574,6 +4586,10 @@
   ],
   "lg": "uefa.europa",
   "local": "Stadion Z'dezele, Celje",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401915488": {
@@ -4593,6 +4609,14 @@
   "fase": "league-phase",
   "fora": "Viktoria Plzen",
   "inicio": "2026-12-10T17:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "7'",
+    "n": "J. Kroupi"
+   }
+  ],
   "lg": "uefa.europa",
   "local": "Vitality Stadium, Bournemouth",
   "status": "a_confirmar"
@@ -4656,6 +4680,14 @@
   "fase": "league-phase",
   "fora": "OFI Crete",
   "inicio": "2026-12-10T17:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "6'",
+    "n": "V. Pavlidis"
+   }
+  ],
   "lg": "uefa.europa",
   "local": "Estádio da Luz, Lisbon",
   "status": "a_confirmar"
@@ -4725,10 +4757,20 @@
     "l": "c",
     "m": "51'",
     "n": "R. Daal"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "82'",
+    "n": "B. Kovács"
    }
   ],
   "lg": "uefa.europa",
   "local": "AFAS Stadion, Alkmaar",
+  "placar": {
+   "casa": 1,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401915495": {
@@ -4748,8 +4790,26 @@
   "fase": "league-phase",
   "fora": "Celta Vigo",
   "inicio": "2026-12-10T14:45:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "70'",
+    "n": "H. Álvarez"
+   },
+   {
+    "k": "p",
+    "l": "c",
+    "m": "74'",
+    "n": "Igor Paixão"
+   }
+  ],
   "lg": "uefa.europa",
   "local": "Stade Vélodrome, Marseille",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401915496": {
@@ -4787,10 +4847,20 @@
     "l": "c",
     "m": "45+5'",
     "n": "K. Szmyt"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "64'",
+    "n": "E. Nketiah"
    }
   ],
   "lg": "uefa.europa",
   "local": "Stadion Miejski Bialystok, Bialystok",
+  "placar": {
+   "casa": 2,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401915497": {
@@ -4822,10 +4892,20 @@
     "l": "c",
     "m": "60'",
     "n": "S. Szymanski"
+   },
+   {
+    "k": "p",
+    "l": "c",
+    "m": "80'",
+    "n": "E. Lepaul"
    }
   ],
   "lg": "uefa.europa",
   "local": "Roazhon Park, Rennes",
+  "placar": {
+   "casa": 2,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401915498": {
@@ -4869,10 +4949,20 @@
     "l": "f",
     "m": "48'",
     "n": "Y. Hyun-Jun"
+   },
+   {
+    "k": "p",
+    "l": "f",
+    "m": "89'",
+    "n": "K. Høgh"
    }
   ],
   "lg": "uefa.europa",
   "local": "GSP Stadium, Nicosia",
+  "placar": {
+   "casa": 2,
+   "fora": 3
+  },
   "status": "a_confirmar"
  },
  "espn:401915499": {
@@ -4916,10 +5006,26 @@
     "l": "f",
     "m": "53'",
     "n": "J. Ekhator"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "80'",
+    "n": "R. Kolo Muani"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "87'",
+    "n": "João Victor"
    }
   ],
   "lg": "uefa.europa",
   "local": "Giulesti Stadium, Bucuresti",
+  "placar": {
+   "casa": 1,
+   "fora": 5
+  },
   "status": "a_confirmar"
  },
  "espn:401915500": {
@@ -4957,10 +5063,26 @@
     "l": "c",
     "m": "35'",
     "n": "C. França"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "72'",
+    "n": "K. Sierhuis"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "89'",
+    "n": "B. Linssen"
    }
   ],
   "lg": "uefa.europa",
   "local": "Vazgen Sargsyan Republican Stadium, Yerevan",
+  "placar": {
+   "casa": 2,
+   "fora": 3
+  },
   "status": "a_confirmar"
  },
  "espn:401915510": {
@@ -5025,10 +5147,20 @@
     "l": "f",
     "m": "55'",
     "n": "F. Asllani"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "90+2'",
+    "n": "A. Maamar"
    }
   ],
   "lg": "uefa.europa",
   "local": "Lotto Park, Brussels",
+  "placar": {
+   "casa": 1,
+   "fora": 4
+  },
   "status": "a_confirmar"
  },
  "espn:401915613": {
@@ -5532,6 +5664,10 @@
   ],
   "lg": "uefa.europa.conf",
   "local": "Europa-Park Stadion, Freiburg im Breisgau",
+  "placar": {
+   "casa": 2,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401915734": {
@@ -5575,10 +5711,32 @@
     "l": "f",
     "m": "64'",
     "n": "J. Rowe"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "75'",
+    "n": "L. Samardzic"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "88'",
+    "n": "R. Jurkovskis"
+   },
+   {
+    "k": "p",
+    "l": "f",
+    "m": "90+3'",
+    "n": "Éderson"
    }
   ],
   "lg": "uefa.europa.conf",
   "local": "Skonto Stadions, Riga",
+  "placar": {
+   "casa": 1,
+   "fora": 6
+  },
   "status": "a_confirmar"
  },
  "espn:401915735": {
@@ -5604,10 +5762,20 @@
     "l": "f",
     "m": "15'",
     "n": "S. Godoy"
+   },
+   {
+    "k": "v",
+    "l": "c",
+    "m": "84'",
+    "n": "P. Pennanen"
    }
   ],
   "lg": "uefa.europa.conf",
   "local": "Tammelan Stadion, Tampere",
+  "placar": {
+   "casa": 0,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401915736": {
@@ -5651,10 +5819,20 @@
     "l": "c",
     "m": "63'",
     "n": "E. Ünal"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "71'",
+    "n": "Z. Romero"
    }
   ],
   "lg": "uefa.europa.conf",
   "local": "Estadio Coliseum, Getafe",
+  "placar": {
+   "casa": 4,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401915737": {
@@ -5809,10 +5987,20 @@
     "l": "c",
     "m": "34'",
     "n": "P. Onuachu"
+   },
+   {
+    "k": "p",
+    "l": "c",
+    "m": "90+1'",
+    "n": "Fabinho"
    }
   ],
   "lg": "uefa.europa.conf",
   "local": "Papara Park, Trabzon",
+  "placar": {
+   "casa": 2,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401915797": {
@@ -5832,8 +6020,20 @@
   "fase": "league-phase",
   "fora": "Braga",
   "inicio": "2026-12-10T14:45:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "73'",
+    "n": "U. Mathisen"
+   }
+  ],
   "lg": "uefa.europa.conf",
   "local": "Brann Stadium, Bergen",
+  "placar": {
+   "casa": 1,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401915798": {
@@ -5865,10 +6065,26 @@
     "l": "f",
     "m": "60'",
     "n": "M. Rajovic"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "80'",
+    "n": "R. Kristensen"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "89'",
+    "n": "S. Iheanacho"
    }
   ],
   "lg": "uefa.europa.conf",
   "local": "Europa Point Stadium, Gibraltar",
+  "placar": {
+   "casa": 0,
+   "fora": 4
+  },
   "status": "a_confirmar"
  },
  "espn:401915799": {
@@ -5898,6 +6114,10 @@
   ],
   "lg": "uefa.europa.conf",
   "local": "Mikheil Meskhi Stadioni, Tbilisi",
+  "placar": {
+   "casa": 0,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401915800": {
@@ -5933,6 +6153,10 @@
   ],
   "lg": "uefa.europa.conf",
   "local": "Parken Stadium, Copenhagen",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401930977": {
