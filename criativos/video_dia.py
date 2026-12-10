@@ -1,6 +1,9 @@
 """Gera o HTML do Reels "jogos de hoje" (cortes rápidos, um jogo por vez) a partir da agenda. Uso:
-python3 video_dia.py <jogos.json> AAAA-MM-DD  ->  /tmp/vid/v_dia.html  (depois: python3 render.py v_dia)"""
+python3 video_dia.py <jogos.json> AAAA-MM-DD [/jogo/pagina-1/ /jogo/pagina-2/ ...]  ->  /tmp/vid/v_dia.html  (depois: python3 render.py v_dia)
+Sem páginas, escolhe os 7 jogos mais populares; com páginas (campo "pg" de jogos.json), usa só esses jogos.
+Jogo com status "a_confirmar" sai sem o selo GRÁTIS e com "a confirmar" embaixo do canal."""
 import json, sys
+SEL = sys.argv[3:]
 sys.argv = [sys.argv[0], sys.argv[1], sys.argv[2], "dia"]
 import importlib.util
 spec = importlib.util.spec_from_file_location("posts", "/tmp/vid/posts.py")
@@ -12,7 +15,7 @@ from datetime import datetime
 
 dia = sys.argv[2]
 d = datetime.fromisoformat(dia).date()
-js = P.jogos_do_dia(dia, 7)
+js = sorted([j for j in P.D["jogos"] if j.get("pg") in SEL], key=lambda j: j["inicio"]) if SEL else P.jogos_do_dia(dia, 7)
 hoje = d == datetime.now(P.BRT).date()
 sem = P.SEM[d.weekday()].lower().split("-")[0]
 quando = "hoje" if hoje else ("neste " if d.weekday() >= 5 else "nesta ") + sem
@@ -26,11 +29,14 @@ t0 = 2.4
 cards = []
 for i, j in enumerate(js):
     t = datetime.fromisoformat(j["inicio"]).astimezone(P.BRT)
-    cs = [P.canal(j, c) for c in j.get("canais", [])]
+    conf = j.get("status") != "a_confirmar"
+    cs = [(P.canal(j, c)[0], P.canal(j, c)[1] and conf) for c in j.get("canais", [])]
     pills = "".join(
         f"<span style='display:inline-block;margin:8px;border-radius:999px;padding:12px 30px;font:800 48px Barlow;"
         f"background:{'#ffd400' if g else '#fff'};color:#0a3d20'>{P.e(nm_)}{' · GRÁTIS' if g else ''}</span>" for nm_, g in sorted(cs, key=lambda x: not x[1])) \
         or "<span style='font:700 44px Barlow;opacity:.85'>canal a confirmar</span>"
+    if cs and not conf:
+        pills += "<div style='font:700 38px Barlow;opacity:.85;margin-top:6px'>a confirmar</div>"
     comp = P.D["competicoes"][j["comp"]].get("curto") or P.D["competicoes"][j["comp"]]["nome"]
     a = t0 + i * corte
     cards.append(f"""add(`<div style="text-align:center;padding:0 60px">
@@ -40,7 +46,7 @@ for i, j in enumerate(js):
  <div>{pills}</div></div>`,'top:470px',[[{a:.2f},{{o:0,x:260}}],[{a+.18:.2f},{{o:1,x:0}},'out'],[{a+corte-.12:.2f},{{o:1,x:0}}],[{a+corte:.2f},{{o:0,x:-260}},'inout']]);
 add(`<div class="center"><div style="font:800 40px Barlow;background:rgba(0,0,0,.25);border-radius:999px;padding:10px 28px">{i+1}/{n}</div></div>`,'top:300px',[[{a:.2f},{{o:0}}],[{a+.1:.2f},{{o:1}}],[{a+corte-.1:.2f},{{o:1}}],[{a+corte:.2f},{{o:0}}]]);""")
 fim = t0 + n * corte
-gr = sum(1 for j in js if any(P.canal(j, c)[1] for c in j.get("canais", [])))
+gr = sum(1 for j in js if j.get("status") != "a_confirmar" and any(P.canal(j, c)[1] for c in j.get("canais", [])))
 html = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"></head><body><div id="stage"></div>
 <script src="engine.js"></script><script src="common.js"></script><script>
 const DUR={fim + 2.9:.2f};
