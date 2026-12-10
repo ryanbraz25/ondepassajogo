@@ -1,184 +1,7 @@
 {
  "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
- "atualizado": "2026-12-09T23:45:31-03:00",
+ "atualizado": "2026-12-10T11:47:31-03:00",
  "jogos": [
-  {
-   "data": "2026-12-08",
-   "casa": "Viking FK",
-   "fora": "Feyenoord Rotterdam",
-   "canais": [
-    "tnt",
-    "hbomax"
-   ],
-   "status": "confirmado",
-   "rodada": "Fase de liga - 6ª rodada",
-   "nota": "Space e HBO Max"
-  },
-  {
-   "data": "2026-12-08",
-   "casa": "Villarreal",
-   "fora": "Sabah FK",
-   "canais": [
-    "tnt",
-    "hbomax"
-   ],
-   "status": "confirmado",
-   "rodada": "Fase de liga - 6ª rodada",
-   "nota": "TNT e HBO Max"
-  },
-  {
-   "data": "2026-12-08",
-   "casa": "Blackburn Rovers",
-   "fora": "Norwich City",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-08",
-   "casa": "Millwall",
-   "fora": "Sheffield United",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-08",
-   "casa": "Queens Park Rangers",
-   "fora": "Wolverhampton Wanderers",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-08",
-   "casa": "Swansea City",
-   "fora": "Bolton Wanderers",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-08",
-   "casa": "West Bromwich Albion",
-   "fora": "Cardiff City",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-08",
-   "casa": "Wrexham",
-   "fora": "Charlton Athletic",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-08",
-   "casa": "AEK Athens",
-   "fora": "Galatasaray",
-   "canais": [
-    "hbomax"
-   ],
-   "status": "confirmado",
-   "rodada": "Fase de liga - 6ª rodada"
-  },
-  {
-   "data": "2026-12-08",
-   "casa": "Aston Villa",
-   "fora": "Paris Saint-Germain",
-   "canais": [
-    "tnt",
-    "hbomax"
-   ],
-   "status": "confirmado",
-   "rodada": "Fase de liga - 6ª rodada",
-   "links": {
-    "tnt": "https://www.youtube.com/@TNTSportsBR"
-   },
-   "nota": "TNT Sports grátis no YouTube e HBO Max"
-  },
-  {
-   "data": "2026-12-08",
-   "casa": "Barcelona",
-   "fora": "Manchester City",
-   "canais": [
-    "sbt",
-    "tnt",
-    "hbomax"
-   ],
-   "status": "confirmado",
-   "rodada": "Fase de liga - 6ª rodada",
-   "nota": "SBT na TV aberta; TNT e HBO Max"
-  },
-  {
-   "data": "2026-12-08",
-   "casa": "Bayern de Munique",
-   "fora": "Slavia Prague",
-   "canais": [
-    "hbomax"
-   ],
-   "status": "confirmado",
-   "rodada": "Fase de liga - 6ª rodada"
-  },
-  {
-   "data": "2026-12-08",
-   "casa": "Birmingham City",
-   "fora": "Watford",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-08",
-   "casa": "Manchester United",
-   "fora": "RB Leipzig",
-   "canais": [
-    "tnt",
-    "hbomax"
-   ],
-   "status": "confirmado",
-   "rodada": "Fase de liga - 6ª rodada",
-   "nota": "Space e HBO Max"
-  },
-  {
-   "data": "2026-12-08",
-   "casa": "Napoli",
-   "fora": "Club Brugge",
-   "canais": [
-    "hbomax"
-   ],
-   "status": "confirmado",
-   "rodada": "Fase de liga - 6ª rodada"
-  },
-  {
-   "data": "2026-12-08",
-   "casa": "Roma",
-   "fora": "Sporting CP",
-   "canais": [
-    "hbomax"
-   ],
-   "status": "confirmado",
-   "rodada": "Fase de liga - 6ª rodada"
-  },
-  {
-   "data": "2026-12-08",
-   "casa": "West Ham United",
-   "fora": "Middlesbrough",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado"
-  },
   {
    "data": "2026-12-09",
    "casa": "Palmeiras",
@@ -385,7 +208,7 @@
     "band",
     "goat"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "nota": "BandSports e Canal GOAT (YouTube)"
   },
   {
@@ -460,11 +283,12 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "links": {
     "cazetv": "https://www.youtube.com/@CazeTV"
    },
-   "rodada": "Fase de liga - 6ª rodada"
+   "rodada": "Fase de liga - 6ª rodada",
+   "nota": "CazéTV grátis no YouTube"
   },
   {
    "data": "2026-12-10",
@@ -486,11 +310,12 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "links": {
     "cazetv": "https://www.youtube.com/@CazeTV"
    },
-   "rodada": "Fase de liga - 6ª rodada"
+   "rodada": "Fase de liga - 6ª rodada",
+   "nota": "CazéTV grátis no YouTube"
   },
   {
    "data": "2026-12-10",
@@ -525,11 +350,12 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "links": {
     "cazetv": "https://www.youtube.com/@CazeTV"
    },
-   "rodada": "Fase de liga - 6ª rodada"
+   "rodada": "Fase de liga - 6ª rodada",
+   "nota": "CazéTV grátis no YouTube"
   },
   {
    "data": "2026-12-10",
@@ -564,11 +390,12 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "links": {
     "cazetv": "https://www.youtube.com/@CazeTV"
    },
-   "rodada": "Fase de liga - 6ª rodada"
+   "rodada": "Fase de liga - 6ª rodada",
+   "nota": "CazéTV grátis no YouTube"
   },
   {
    "data": "2026-12-10",
@@ -647,7 +474,7 @@
    "status": "confirmado",
    "links": {
     "cazetv": "https://www.youtube.com/@CazeTV",
-    "cnn": "https://www.youtube.com/results?search_query=CNN+Esportes+ao+vivo",
+    "cnn": "https://www.youtube.com/watch?v=DdbmWJtjWZc",
     "itatiaia": "https://www.youtube.com/results?search_query=Itatiaia+Esporte+ao+vivo"
    },
    "rodada": "6ª rodada",
@@ -660,11 +487,12 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "links": {
     "cazetv": "https://www.youtube.com/@CazeTV"
    },
-   "rodada": "Fase de liga - 6ª rodada"
+   "rodada": "Fase de liga - 6ª rodada",
+   "nota": "CazéTV grátis no YouTube"
   },
   {
    "data": "2026-12-10",
@@ -673,11 +501,12 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "links": {
     "cazetv": "https://www.youtube.com/@CazeTV"
    },
-   "rodada": "Fase de liga - 6ª rodada"
+   "rodada": "Fase de liga - 6ª rodada",
+   "nota": "CazéTV grátis no YouTube"
   },
   {
    "data": "2026-12-10",
@@ -686,11 +515,12 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "links": {
     "cazetv": "https://www.youtube.com/@CazeTV"
    },
-   "rodada": "Fase de liga - 6ª rodada"
+   "rodada": "Fase de liga - 6ª rodada",
+   "nota": "CazéTV grátis no YouTube"
   },
   {
    "data": "2026-12-10",
@@ -785,11 +615,12 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "links": {
     "cazetv": "https://www.youtube.com/@CazeTV"
    },
-   "rodada": "Fase de liga - 6ª rodada"
+   "rodada": "Fase de liga - 6ª rodada",
+   "nota": "CazéTV grátis no YouTube"
   },
   {
    "data": "2026-12-10",
@@ -910,13 +741,18 @@
    "casa": "AJ Auxerre",
    "fora": "Toulouse",
    "canais": [
-    "cazetv"
+    "cazetv",
+    "cnn",
+    "itatiaia"
    ],
    "status": "confirmado",
    "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
+    "cazetv": "https://www.youtube.com/@CazeTV",
+    "cnn": "https://www.youtube.com/channel/UCxERJM046RIRgl5cH-ss3yw",
+    "itatiaia": "https://www.youtube.com/results?search_query=Itatiaia+Esporte+ao+vivo"
    },
-   "nota": "CazéTV grátis no YouTube"
+   "nota": "CazéTV, CNN Esportes e Itatiaia grátis no YouTube",
+   "rodada": "14ª rodada"
   },
   {
    "data": "2026-12-11",
@@ -1020,7 +856,12 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
+   "rodada": "16ª rodada",
+   "nota": "CazéTV grátis no YouTube"
   },
   {
    "data": "2026-12-12",
@@ -1177,7 +1018,12 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
+   "rodada": "16ª rodada",
+   "nota": "CazéTV grátis no YouTube"
   },
   {
    "data": "2026-12-12",
@@ -1275,7 +1121,12 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
+   "rodada": "16ª rodada",
+   "nota": "CazéTV grátis no YouTube"
   },
   {
    "data": "2026-12-12",
@@ -1356,7 +1207,12 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
+   "rodada": "16ª rodada",
+   "nota": "CazéTV grátis no YouTube"
   },
   {
    "data": "2026-12-12",
@@ -1366,6 +1222,17 @@
     "disney"
    ],
    "status": "a_confirmar"
+  },
+  {
+   "data": "2026-12-12",
+   "casa": "Rosario Central",
+   "fora": "River Plate",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "rodada": "Final do Torneo Clausura",
+   "nota": "Final"
   },
   {
    "data": "2026-12-13",
