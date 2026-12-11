@@ -38029,200 +38029,188 @@
  },
  "401938871": {
   "achada": "2026-12-10T23:48-03:00",
-  "atualizada": "2026-12-10T23:48-03:00",
+  "atualizada": "2026-12-11T00:45-03:00",
   "casa": {
    "esquema": "5-3-2",
    "reservas": [
     {
-     "e": "?",
      "fp": 0,
      "id": "215512",
      "n": "14",
      "nome": "J. Calero",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "304424",
      "n": "12",
      "nome": "A. Montes",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "303844",
      "n": "18",
      "nome": "L. Romero",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "228300",
      "n": "11",
      "nome": "O. Ebere",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "318342",
      "n": "5",
      "nome": "J. Orozco",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "266587",
      "n": "23",
      "nome": "K. Mier",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "207549",
      "n": "7",
      "nome": "N. Ibáñez",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "136124",
      "n": "3",
      "nome": "O. Campos",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "291186",
      "n": "17",
      "nome": "A. García",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "285862",
      "n": "16",
      "nome": "Á. Márquez",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     }
    ],
    "titulares": [
     {
-     "e": "?",
      "fp": 1,
      "id": "224752",
      "n": "1",
      "nome": "A. Gudiño",
      "pos": "G",
-     "s": "?"
+     "st": {
+      "df": 1,
+      "gs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 2,
      "id": "215785",
      "n": "2",
      "nome": "A. Mozo",
-     "pos": "RB",
-     "s": "?"
+     "pos": "RB"
     },
     {
-     "e": "?",
      "fp": 3,
      "id": "257640",
      "n": "29",
      "nome": "R. Rotondi",
      "pos": "LB",
-     "s": "?"
+     "st": {
+      "fs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 4,
      "id": "192166",
      "n": "33",
      "nome": "G. Piovi",
      "pos": "CD-L",
-     "s": "?"
+     "st": {
+      "am": 1,
+      "fc": 2
+     }
     },
     {
-     "e": "?",
      "fp": 5,
      "id": "276942",
      "n": "6",
      "nome": "É. Lira",
      "pos": "CD",
-     "s": "?"
+     "st": {
+      "fs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 6,
      "id": "270229",
      "n": "4",
      "nome": "W. Ditta",
      "pos": "CD-R",
-     "s": "?"
+     "st": {
+      "ch": 1,
+      "fs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 7,
-     "id": "219001",
-     "n": "8",
-     "nome": "A. Palavecino",
-     "pos": "CM-R",
-     "s": "?"
+     "id": "239990",
+     "n": "19",
+     "nome": "C. Rodríguez",
+     "pos": "CM-R"
     },
     {
-     "e": "?",
      "fp": 8,
      "id": "336641",
      "n": "10",
      "nome": "A. Montaño",
      "pos": "CM",
-     "s": "?"
+     "st": {
+      "ch": 2,
+      "fs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 9,
-     "id": "115447",
-     "n": "21",
-     "nome": "G. Fernandez",
-     "pos": "CF-L",
-     "s": "?"
-    },
-    {
-     "e": "?",
-     "fp": 10,
      "id": "277270",
      "n": "20",
      "nome": "J. Paradela",
-     "pos": "CF-R",
-     "s": "?"
+     "pos": "CF-L"
     },
     {
-     "e": "?",
+     "fp": 10,
+     "id": "115447",
+     "n": "21",
+     "nome": "G. Fernandez",
+     "pos": "CF-R",
+     "st": {
+      "cg": 2,
+      "ch": 4,
+      "fc": 1
+     }
+    },
+    {
      "fp": 11,
-     "id": "239990",
-     "n": "19",
-     "nome": "C. Rodríguez",
+     "id": "219001",
+     "n": "8",
+     "nome": "A. Palavecino",
      "pos": "CM-L",
-     "s": "?"
+     "st": {
+      "fc": 1
+     }
     }
    ]
   },
@@ -38232,195 +38220,184 @@
    "esquema": "3-4-2-1",
    "reservas": [
     {
-     "e": "?",
      "fp": 0,
      "id": "260173",
      "n": "10",
      "nome": "E. Álvarez",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "361206",
      "n": "56",
      "nome": "A. Chávez",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "303577",
      "n": "11",
      "nome": "B. Gutiérrez",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "277191",
      "n": "33",
      "nome": "J. Carillo",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "194182",
      "n": "13",
      "nome": "Ó. Whalley",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "276398",
      "n": "19",
      "nome": "K. Castañeda",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "147715",
      "n": "16",
      "nome": "L. Rey",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "228352",
      "n": "17",
      "nome": "R. Marín",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "260311",
      "n": "57",
      "nome": "J. Hernández",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "387984",
      "n": "14",
      "nome": "H. Camberos",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     }
    ],
    "titulares": [
     {
-     "e": "?",
      "fp": 1,
      "id": "290899",
      "n": "1",
      "nome": "R. Rangel",
      "pos": "G",
-     "s": "?"
+     "st": {
+      "df": 3
+     }
     },
     {
-     "e": "?",
      "fp": 2,
      "id": "3313",
      "n": "24",
      "nome": "M. Gómez",
-     "pos": "M",
-     "s": "?"
+     "pos": "RM",
+     "st": {
+      "fc": 1
+     }
     },
     {
-     "e": "?",
      "fp": 3,
      "id": "37249",
      "n": "2",
      "nome": "J. Castillo",
-     "pos": "M",
-     "s": "?"
+     "pos": "LM",
+     "st": {
+      "cg": 1,
+      "ch": 1,
+      "g": 1
+     }
     },
     {
-     "e": "?",
      "fp": 4,
      "id": "242614",
      "n": "7",
      "nome": "L. Romo",
-     "pos": "D",
-     "s": "?"
+     "pos": "CD-L"
     },
     {
-     "e": "?",
      "fp": 5,
      "id": "290889",
      "n": "3",
      "nome": "D. Campillo",
-     "pos": "D",
-     "s": "?"
+     "pos": "CD"
     },
     {
-     "e": "?",
      "fp": 6,
      "id": "133111",
      "n": "23",
      "nome": "D. Aguirre",
-     "pos": "D",
-     "s": "?"
+     "pos": "CD-R"
     },
     {
-     "e": "?",
      "fp": 7,
      "id": "131697",
      "n": "28",
      "nome": "F. Gonzalez",
-     "pos": "M",
-     "s": "?"
+     "pos": "CM-R",
+     "st": {
+      "fs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 8,
      "id": "190901",
      "n": "6",
      "nome": "O. Govea",
-     "pos": "M",
-     "s": "?"
+     "pos": "CM-L",
+     "st": {
+      "am": 1,
+      "fc": 2,
+      "fs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 9,
      "id": "151850",
      "n": "9",
      "nome": "Á. Sepúlveda",
      "pos": "F",
-     "s": "?"
+     "st": {
+      "fc": 1,
+      "fs": 1,
+      "imp": 1
+     }
     },
     {
-     "e": "?",
      "fp": 10,
      "id": "194308",
      "n": "25",
      "nome": "R. Alvarado",
-     "pos": "M",
-     "s": "?"
+     "pos": "CF-R",
+     "st": {
+      "fs": 2
+     }
     },
     {
-     "e": "?",
      "fp": 11,
      "id": "118717",
      "n": "30",
      "nome": "S. Sandoval",
-     "pos": "M",
-     "s": "?"
+     "pos": "CF-L",
+     "st": {
+      "cg": 1,
+      "ch": 1
+     }
     }
    ]
   },

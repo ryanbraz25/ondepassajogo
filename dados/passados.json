@@ -89,6 +89,30 @@
 },
 "status": "a_confirmar"
 },
+"/jogo/abha-x-al-riyadh-10-12-2026/": {
+"canais": [],
+"casa": "Abha",
+"comp": "saudita",
+"ed": "20261210",
+"eid": "401900862",
+"fora": "Al Riyadh",
+"inicio": "2026-12-10T09:30:00-03:00",
+"lances": [
+{
+"k": "v",
+"l": "f",
+"m": "45+1'",
+"n": "V. Lekhal"
+}
+],
+"lg": "ksa.1",
+"local": "Prince Sultan bin Abdulaziz Sports City Stadium, Abha",
+"placar": {
+"casa": 0,
+"fora": 0
+},
+"status": "a_confirmar"
+},
 "/jogo/abha-x-al-shabab-26-11-2026/": {
 "canais": [],
 "casa": "Abha",
@@ -358,6 +382,36 @@
 "fora": 4
 },
 "rodada": "2ª fase",
+"status": "a_confirmar"
+},
+"/jogo/agf-x-fc-twente-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "AGF",
+"comp": "conference",
+"ed": "20261210",
+"eid": "401915795",
+"fora": "FC Twente",
+"inicio": "2026-12-10T17:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "71'",
+"n": "F. Emmery"
+}
+],
+"lg": "uefa.europa.conf",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Cepheus Park Randers, Randers",
+"placar": {
+"casa": 1,
+"fora": 0
+},
+"rodada": "Fase de liga - 6ª rodada",
 "status": "a_confirmar"
 },
 "/jogo/aj-auxerre-x-marseille-29-11-2026/": {
@@ -643,6 +697,40 @@
 },
 "status": "confirmado"
 },
+"/jogo/al-diriyah-x-al-fayha-10-12-2026/": {
+"canais": [
+"band",
+"goat"
+],
+"casa": "Al Diriyah",
+"comp": "saudita",
+"ed": "20261210",
+"eid": "401900856",
+"fora": "Al Fayha",
+"inicio": "2026-12-10T14:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "25'",
+"n": "Hugo Moura"
+},
+{
+"k": "g",
+"l": "c",
+"m": "44'",
+"n": "D. Núñez"
+}
+],
+"lg": "ksa.1",
+"local": "Al-Awwal Park, King Fahd International Stadium",
+"nota": "BandSports e Canal GOAT (YouTube)",
+"placar": {
+"casa": 1,
+"fora": 1
+},
+"status": "confirmado"
+},
 "/jogo/al-ettifaq-x-al-hilal-28-11-2026/": {
 "canais": [
 "goat",
@@ -739,6 +827,48 @@
 "fora": 2
 },
 "status": "confirmado"
+},
+"/jogo/al-faisaly-x-al-khaleej-10-12-2026/": {
+"canais": [],
+"casa": "Al Faisaly",
+"comp": "saudita",
+"ed": "20261210",
+"eid": "401900439",
+"fora": "Al Khaleej",
+"inicio": "2026-12-10T11:45:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "36'",
+"n": "A. Mendy"
+},
+{
+"k": "g",
+"l": "c",
+"m": "45+1'",
+"n": "A. Mendy"
+},
+{
+"k": "g",
+"l": "f",
+"m": "69'",
+"n": "A. Fulgini"
+},
+{
+"k": "g",
+"l": "c",
+"m": "74'",
+"n": "A. Girotto"
+}
+],
+"lg": "ksa.1",
+"local": "Al Majma'a Sport City Stadium, Al Majma'ah",
+"placar": {
+"casa": 3,
+"fora": 1
+},
+"status": "a_confirmar"
 },
 "/jogo/al-fateh-x-al-riyadh-26-11-2026/": {
 "canais": [],
@@ -1639,6 +1769,60 @@
 "rodada": "2ª fase",
 "status": "confirmado"
 },
+"/jogo/anderlecht-x-tsg-hoffenheim-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Anderlecht",
+"comp": "europa",
+"ed": "20261210",
+"eid": "401915511",
+"fora": "TSG Hoffenheim",
+"inicio": "2026-12-10T14:45:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "22'",
+"n": "A. Hlozek"
+},
+{
+"k": "g",
+"l": "f",
+"m": "29'",
+"n": "F. Asllani"
+},
+{
+"k": "g",
+"l": "f",
+"m": "43'",
+"n": "F. Asllani"
+},
+{
+"k": "g",
+"l": "f",
+"m": "55'",
+"n": "F. Asllani"
+},
+{
+"k": "g",
+"l": "c",
+"m": "90+2'",
+"n": "A. Maamar"
+}
+],
+"lg": "uefa.europa",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Lotto Park, Brussels",
+"placar": {
+"casa": 1,
+"fora": 4
+},
+"rodada": "Fase de liga - 6ª rodada",
+"status": "a_confirmar"
+},
 "/jogo/angers-x-lens-28-11-2026/": {
 "canais": [
 "cazetv"
@@ -1736,6 +1920,60 @@
 },
 "rodada": "2ª fase",
 "status": "confirmado"
+},
+"/jogo/ararat-armenia-x-nec-nijmegen-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Ararat-Armenia",
+"comp": "europa",
+"ed": "20261210",
+"eid": "401915500",
+"fora": "NEC Nijmegen",
+"inicio": "2026-12-10T14:45:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "6'",
+"n": "C. França"
+},
+{
+"k": "g",
+"l": "f",
+"m": "32'",
+"n": "N. Lebreton"
+},
+{
+"k": "g",
+"l": "c",
+"m": "35'",
+"n": "C. França"
+},
+{
+"k": "g",
+"l": "f",
+"m": "72'",
+"n": "K. Sierhuis"
+},
+{
+"k": "g",
+"l": "f",
+"m": "89'",
+"n": "B. Linssen"
+}
+],
+"lg": "uefa.europa",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Vazgen Sargsyan Republican Stadium, Yerevan",
+"placar": {
+"casa": 2,
+"fora": 3
+},
+"rodada": "Fase de liga - 6ª rodada",
+"status": "a_confirmar"
 },
 "/jogo/argentina-x-costa-rica-17-11-2026/": {
 "canais": [
@@ -2867,6 +3105,42 @@
 "rodada": "15ª rodada",
 "status": "confirmado"
 },
+"/jogo/az-alkmaar-x-sk-sturm-graz-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "AZ Alkmaar",
+"comp": "europa",
+"ed": "20261210",
+"eid": "401915494",
+"fora": "SK Sturm Graz",
+"inicio": "2026-12-10T14:45:00-03:00",
+"lances": [
+{
+"k": "v",
+"l": "c",
+"m": "51'",
+"n": "R. Daal"
+},
+{
+"k": "g",
+"l": "c",
+"m": "82'",
+"n": "B. Kovács"
+}
+],
+"lg": "uefa.europa",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "AFAS Stadion, Alkmaar",
+"placar": {
+"casa": 1,
+"fora": 0
+},
+"rodada": "Fase de liga - 6ª rodada",
+"status": "a_confirmar"
+},
 "/jogo/badajoz-x-tenerife-18-11-2026/": {
 "canais": [],
 "casa": "Badajoz",
@@ -3252,6 +3526,59 @@
 "rodada": "2ª fase",
 "status": "a_confirmar"
 },
+"/jogo/bayer-leverkusen-x-besiktas-10-12-2026/": {
+"canais": [
+"cazetv",
+"cnn",
+"itatiaia"
+],
+"casa": "Bayer Leverkusen",
+"comp": "europa",
+"ed": "20261210",
+"eid": "401915492",
+"fora": "Besiktas",
+"inicio": "2026-12-10T17:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "18'",
+"n": "A. Moreira"
+},
+{
+"k": "g",
+"l": "c",
+"m": "55'",
+"n": "C. Kofane"
+},
+{
+"k": "g",
+"l": "c",
+"m": "86'",
+"n": "J. Quansah"
+},
+{
+"k": "g",
+"l": "c",
+"m": "90+1'",
+"n": "J. Quansah"
+}
+],
+"lg": "uefa.europa",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV",
+"cnn": "https://www.youtube.com/watch?v=DdbmWJtjWZc",
+"itatiaia": "https://www.youtube.com/results?search_query=Itatiaia+Esporte+ao+vivo"
+},
+"local": "BayArena, Leverkusen",
+"nota": "CazéTV, CNN Esportes e Itatiaia grátis no YouTube",
+"placar": {
+"casa": 4,
+"fora": 0
+},
+"rodada": "6ª rodada",
+"status": "confirmado"
+},
 "/jogo/bayer-leverkusen-x-borussia-monchengladbach-05-12-2026/": {
 "canais": [
 "xsports",
@@ -3505,6 +3832,73 @@
 "casa": 4,
 "fora": 0
 },
+"status": "confirmado"
+},
+"/jogo/benfica-x-ofi-crete-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Benfica",
+"comp": "europa",
+"ed": "20261210",
+"eid": "401915491",
+"fora": "OFI Crete",
+"inicio": "2026-12-10T17:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "6'",
+"n": "V. Pavlidis"
+},
+{
+"k": "g",
+"l": "c",
+"m": "12'",
+"n": "C. Echeverri"
+},
+{
+"k": "g",
+"l": "c",
+"m": "29'",
+"n": "A. Bah"
+},
+{
+"k": "g",
+"l": "c",
+"m": "49'",
+"n": "F. Aursnes"
+},
+{
+"k": "g",
+"l": "c",
+"m": "52'",
+"n": "A. Schjelderup"
+},
+{
+"k": "g",
+"l": "f",
+"m": "66'",
+"n": "T. Fountas"
+},
+{
+"k": "g",
+"l": "c",
+"m": "82'",
+"n": "D. Lukébakio"
+}
+],
+"lg": "uefa.europa",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Estádio da Luz, Lisbon",
+"nota": "CazéTV grátis no YouTube",
+"placar": {
+"casa": 6,
+"fora": 1
+},
+"rodada": "Fase de liga - 6ª rodada",
 "status": "confirmado"
 },
 "/jogo/besiktas-x-galatasaray-30-11-2026/": {
@@ -4436,6 +4830,61 @@
 "rodada": "12ª rodada",
 "status": "a_confirmar"
 },
+"/jogo/bournemouth-x-viktoria-plzen-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Bournemouth",
+"comp": "europa",
+"ed": "20261210",
+"eid": "401915488",
+"fora": "Viktoria Plzen",
+"inicio": "2026-12-10T17:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "7'",
+"n": "J. Kroupi"
+},
+{
+"k": "g",
+"l": "f",
+"m": "17'",
+"n": "C. Kabongo"
+},
+{
+"k": "g",
+"l": "c",
+"m": "40'",
+"n": "A. Adli"
+},
+{
+"k": "g",
+"l": "f",
+"m": "46'",
+"n": "F. Prebsl"
+},
+{
+"k": "g",
+"l": "f",
+"m": "66'",
+"n": "T. Paliscák"
+}
+],
+"lg": "uefa.europa",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Vitality Stadium, Bournemouth",
+"nota": "CazéTV grátis no YouTube",
+"placar": {
+"casa": 2,
+"fora": 3
+},
+"rodada": "Fase de liga - 6ª rodada",
+"status": "confirmado"
+},
 "/jogo/braga-x-arouca-05-12-2026/": {
 "canais": [
 "espn",
@@ -4723,6 +5172,55 @@
 "casa": 1,
 "fora": 0
 },
+"status": "confirmado"
+},
+"/jogo/brighton-x-as-monaco-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Brighton",
+"comp": "conference",
+"ed": "20261210",
+"eid": "401915732",
+"fora": "AS Monaco",
+"inicio": "2026-12-10T17:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "6'",
+"n": "I. Osman"
+},
+{
+"k": "g",
+"l": "c",
+"m": "54'",
+"n": "Y. Ayari"
+},
+{
+"k": "g",
+"l": "f",
+"m": "73'",
+"n": "E. Diop"
+},
+{
+"k": "g",
+"l": "f",
+"m": "75'",
+"n": "E. Diop"
+}
+],
+"lg": "uefa.europa.conf",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "American Express Stadium, Falmer",
+"nota": "CazéTV grátis no YouTube",
+"placar": {
+"casa": 2,
+"fora": 2
+},
+"rodada": "Fase de liga - 6ª rodada",
 "status": "confirmado"
 },
 "/jogo/brighton-x-newcastle-29-11-2026/": {
@@ -6727,6 +7225,39 @@
 },
 "status": "a_confirmar"
 },
+"/jogo/cruz-azul-x-guadalajara-10-12-2026/": {
+"canais": [
+"sportynet"
+],
+"casa": "Cruz Azul",
+"comp": "ligamx",
+"ed": "20261210",
+"eid": "401938871",
+"fora": "Guadalajara",
+"inicio": "2026-12-10T23:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "11'",
+"n": "J. Castillo"
+},
+{
+"k": "g",
+"l": "c",
+"m": "55'",
+"n": "G. Fernandez"
+}
+],
+"lg": "mex.1",
+"links": {
+"sportynet": "https://www.youtube.com/@SportyNetBrasil"
+},
+"local": "Estádio Banorte, Mexico City",
+"nota": "Final; SportyNet na TV e no YouTube",
+"rodada": "Final - ida",
+"status": "confirmado"
+},
 "/jogo/cruz-azul-x-leon-30-11-2026/": {
 "canais": [
 "sportynet"
@@ -7318,6 +7849,60 @@
 "rodada": "2ª fase",
 "status": "a_confirmar"
 },
+"/jogo/egnatia-x-kauno-zalgiris-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Egnatia",
+"comp": "conference",
+"ed": "20261210",
+"eid": "401915629",
+"fora": "Kauno Zalgiris",
+"inicio": "2026-12-10T17:00:00-03:00",
+"lances": [
+{
+"k": "v",
+"l": "f",
+"m": "7'",
+"n": "L. Kastrati"
+},
+{
+"k": "g",
+"l": "c",
+"m": "23'",
+"n": "D. Adjessa"
+},
+{
+"k": "c",
+"l": "c",
+"m": "59'",
+"n": "M. Burba"
+},
+{
+"k": "g",
+"l": "f",
+"m": "66'",
+"n": "G. Debeljuh"
+},
+{
+"k": "g",
+"l": "c",
+"m": "90+4'",
+"n": "G. Smajli"
+}
+],
+"lg": "uefa.europa.conf",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Air Albania Stadium, Tirana",
+"placar": {
+"casa": 3,
+"fora": 1
+},
+"rodada": "Fase de liga - 6ª rodada",
+"status": "a_confirmar"
+},
 "/jogo/egnatia-x-lincoln-red-imps-26-11-2026/": {
 "canais": [
 "cazetv"
@@ -7889,6 +8474,42 @@
 },
 "status": "a_confirmar"
 },
+"/jogo/f-c-kbenhavn-x-fc-lugano-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "F.C. København",
+"comp": "conference",
+"ed": "20261210",
+"eid": "401915800",
+"fora": "FC Lugano",
+"inicio": "2026-12-10T14:45:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "5'",
+"n": "D. Moncada"
+},
+{
+"k": "g",
+"l": "c",
+"m": "10'",
+"n": "A. Cornelius"
+}
+],
+"lg": "uefa.europa.conf",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Parken Stadium, Copenhagen",
+"placar": {
+"casa": 1,
+"fora": 1
+},
+"rodada": "Fase de liga - 6ª rodada",
+"status": "a_confirmar"
+},
 "/jogo/fc-augsburg-x-fc-cologne-05-12-2026/": {
 "canais": [
 "onefootball"
@@ -8383,6 +9004,60 @@
 "fora": 0
 },
 "status": "confirmado"
+},
+"/jogo/fc-thun-x-kaa-gent-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "FC Thun",
+"comp": "conference",
+"ed": "20261210",
+"eid": "401915794",
+"fora": "KAA Gent",
+"inicio": "2026-12-10T17:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "21'",
+"n": "N. Reichmuth"
+},
+{
+"k": "g",
+"l": "c",
+"m": "30'",
+"n": "N. Reichmuth"
+},
+{
+"k": "g",
+"l": "f",
+"m": "34'",
+"n": "I. Cisse"
+},
+{
+"k": "g",
+"l": "f",
+"m": "36'",
+"n": "Tiago Araújo"
+},
+{
+"k": "g",
+"l": "f",
+"m": "74'",
+"n": "S. van der Heyden"
+}
+],
+"lg": "uefa.europa.conf",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Stockhorn Arena, Thun",
+"placar": {
+"casa": 2,
+"fora": 3
+},
+"rodada": "Fase de liga - 6ª rodada",
+"status": "a_confirmar"
 },
 "/jogo/fc-twente-x-willem-ii-22-11-2026/": {
 "canais": [],
@@ -9305,6 +9980,60 @@
 },
 "status": "a_confirmar"
 },
+"/jogo/getafe-x-inter-d-escaldes-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Getafe",
+"comp": "conference",
+"ed": "20261210",
+"eid": "401915736",
+"fora": "Inter D'Escaldes",
+"inicio": "2026-12-10T14:45:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "22'",
+"n": "Faysal Choaib"
+},
+{
+"k": "g",
+"l": "c",
+"m": "54'",
+"n": "R. Terrats"
+},
+{
+"k": "g",
+"l": "c",
+"m": "60'",
+"n": "R. Terrats"
+},
+{
+"k": "g",
+"l": "c",
+"m": "63'",
+"n": "E. Ünal"
+},
+{
+"k": "g",
+"l": "c",
+"m": "71'",
+"n": "Z. Romero"
+}
+],
+"lg": "uefa.europa.conf",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Estádio Coliseum, Getafe",
+"placar": {
+"casa": 4,
+"fora": 1
+},
+"rodada": "Fase de liga - 6ª rodada",
+"status": "a_confirmar"
+},
 "/jogo/getafe-x-valencia-06-12-2026/": {
 "canais": [
 "cazetv"
@@ -9943,6 +10672,60 @@
 "rodada": "2ª fase",
 "status": "confirmado"
 },
+"/jogo/hajduk-split-x-fc-nordsjlland-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Hajduk Split",
+"comp": "conference",
+"ed": "20261210",
+"eid": "401915792",
+"fora": "FC Nordsjælland",
+"inicio": "2026-12-10T17:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "34'",
+"n": "M. Brink Christensen"
+},
+{
+"k": "v",
+"l": "c",
+"m": "45+2'",
+"n": "D. Hadzikadunic"
+},
+{
+"k": "p",
+"l": "f",
+"m": "45+4'",
+"n": "I. Adel"
+},
+{
+"k": "g",
+"l": "f",
+"m": "68'",
+"n": "H. Boe Rasmussen"
+},
+{
+"k": "g",
+"l": "f",
+"m": "75'",
+"n": "R. Norheim"
+}
+],
+"lg": "uefa.europa.conf",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Stadion Poljud, Split",
+"placar": {
+"casa": 0,
+"fora": 4
+},
+"rodada": "Fase de liga - 6ª rodada",
+"status": "a_confirmar"
+},
 "/jogo/hajduk-split-x-sint-truidense-26-11-2026/": {
 "canais": [
 "cazetv"
@@ -10011,6 +10794,67 @@
 "rodada": "11ª rodada",
 "status": "confirmado"
 },
+"/jogo/hapoel-be-er-x-juventus-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Hapoel Be'er",
+"comp": "europa",
+"ed": "20261210",
+"eid": "401915499",
+"fora": "Juventus",
+"inicio": "2026-12-10T14:45:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "1'",
+"n": "J. Ekhator"
+},
+{
+"k": "g",
+"l": "f",
+"m": "7'",
+"n": "N. González"
+},
+{
+"k": "g",
+"l": "f",
+"m": "32'",
+"n": "R. Kolo Muani"
+},
+{
+"k": "g",
+"l": "f",
+"m": "53'",
+"n": "J. Ekhator"
+},
+{
+"k": "g",
+"l": "f",
+"m": "80'",
+"n": "R. Kolo Muani"
+},
+{
+"k": "g",
+"l": "c",
+"m": "87'",
+"n": "João Victor"
+}
+],
+"lg": "uefa.europa",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Giulesti Stadium, Bucuresti",
+"nota": "CazéTV grátis no YouTube",
+"placar": {
+"casa": 1,
+"fora": 5
+},
+"rodada": "Fase de liga - 6ª rodada",
+"status": "confirmado"
+},
 "/jogo/heart-of-midlothian-x-as-monaco-26-11-2026/": {
 "canais": [
 "cazetv"
@@ -10064,6 +10908,36 @@
 },
 "rodada": "4ª rodada (fase de liga)",
 "status": "confirmado"
+},
+"/jogo/heart-of-midlothian-x-borac-banja-luka-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Heart of Midlothian",
+"comp": "conference",
+"ed": "20261210",
+"eid": "401915793",
+"fora": "Borac Banja Luka",
+"inicio": "2026-12-10T17:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "90+3'",
+"n": "J. McPake"
+}
+],
+"lg": "uefa.europa.conf",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Tynecastle Park, Edinburgh",
+"placar": {
+"casa": 1,
+"fora": 0
+},
+"rodada": "Fase de liga - 6ª rodada",
+"status": "a_confirmar"
 },
 "/jogo/heerenveen-x-sc-cambuur-06-12-2026/": {
 "canais": [
@@ -10311,6 +11185,36 @@
 },
 "rodada": "4ª rodada (fase de liga)",
 "status": "confirmado"
+},
+"/jogo/iberia-1999-x-red-star-belgrade-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Iberia 1999",
+"comp": "conference",
+"ed": "20261210",
+"eid": "401915799",
+"fora": "Red Star Belgrade",
+"inicio": "2026-12-10T14:45:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "60'",
+"n": "M. Abu Fani"
+}
+],
+"lg": "uefa.europa.conf",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Mikheil Meskhi Stadioni, Tbilisi",
+"placar": {
+"casa": 0,
+"fora": 1
+},
+"rodada": "Fase de liga - 6ª rodada",
+"status": "a_confirmar"
 },
 "/jogo/instituto-cordoba-x-huracan-22-11-2026/": {
 "canais": [
@@ -10853,6 +11757,55 @@
 "rodada": "4ª rodada (fase de liga)",
 "status": "confirmado"
 },
+"/jogo/jagiellonia-bialystok-x-crystal-palace-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Jagiellonia Bialystok",
+"comp": "europa",
+"ed": "20261210",
+"eid": "401915496",
+"fora": "Crystal Palace",
+"inicio": "2026-12-10T14:45:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "16'",
+"n": "J. Larsen"
+},
+{
+"k": "g",
+"l": "c",
+"m": "22'",
+"n": "O. Sow"
+},
+{
+"k": "p",
+"l": "c",
+"m": "45+5'",
+"n": "K. Szmyt"
+},
+{
+"k": "g",
+"l": "f",
+"m": "64'",
+"n": "E. Nketiah"
+}
+],
+"lg": "uefa.europa",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Stadion Miejski Bialystok, Bialystok",
+"nota": "CazéTV grátis no YouTube",
+"placar": {
+"casa": 2,
+"fora": 2
+},
+"rodada": "Fase de liga - 6ª rodada",
+"status": "confirmado"
+},
 "/jogo/japao-x-brasil-05-12-2026/": {
 "canais": [
 "globo",
@@ -11202,6 +12155,48 @@
 "rodada": "4ª rodada (fase de liga)",
 "status": "confirmado"
 },
+"/jogo/kairat-almaty-x-universitatea-craiova-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Kairat Almaty",
+"comp": "conference",
+"ed": "20261210",
+"eid": "401915737",
+"fora": "Universitatea Craiova",
+"inicio": "2026-12-10T12:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "6'",
+"n": "S. Baiaram"
+},
+{
+"k": "g",
+"l": "f",
+"m": "12'",
+"n": "N. Stevanovic"
+},
+{
+"k": "g",
+"l": "f",
+"m": "78'",
+"n": "C. Mora"
+}
+],
+"lg": "uefa.europa.conf",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Almaty Ortalyk Stadium, Almaty",
+"placar": {
+"casa": 0,
+"fora": 3
+},
+"rodada": "Fase de liga - 6ª rodada",
+"status": "a_confirmar"
+},
 "/jogo/kasimpasa-x-alanyaspor-22-11-2026/": {
 "canais": [],
 "casa": "Kasimpasa",
@@ -11418,6 +12413,42 @@
 "casa": 2,
 "fora": 0
 },
+"status": "a_confirmar"
+},
+"/jogo/kups-kuopio-x-cska-sofia-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "KuPS Kuopio",
+"comp": "conference",
+"ed": "20261210",
+"eid": "401915735",
+"fora": "CSKA Sofia",
+"inicio": "2026-12-10T14:45:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "15'",
+"n": "S. Godoy"
+},
+{
+"k": "v",
+"l": "c",
+"m": "84'",
+"n": "P. Pennanen"
+}
+],
+"lg": "uefa.europa.conf",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Tammelan Stadion, Tampere",
+"placar": {
+"casa": 0,
+"fora": 1
+},
+"rodada": "Fase de liga - 6ª rodada",
 "status": "a_confirmar"
 },
 "/jogo/lafc-x-st-louis-city-sc-28-11-2026/": {
@@ -11724,6 +12755,57 @@
 "rodada": "13ª rodada",
 "status": "confirmado"
 },
+"/jogo/lech-poznan-x-ferencvaros-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Lech Poznan",
+"comp": "europa",
+"ed": "20261210",
+"eid": "401915486",
+"fora": "Ferencvaros",
+"inicio": "2026-12-10T17:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "5'",
+"n": "M. Agnero"
+},
+{
+"k": "g",
+"l": "f",
+"m": "37'",
+"n": "L. Joseph"
+},
+{
+"k": "c",
+"l": "c",
+"m": "56'",
+"n": "T. Raemaekers"
+},
+{
+"k": "v",
+"l": "f",
+"m": "63'",
+"n": "N. Zohoré"
+},
+{
+"k": "v",
+"l": "f",
+"m": "86'",
+"n": ""
+}
+],
+"lg": "uefa.europa",
+"local": "Municipal Stadium-Poznan, Poznan",
+"placar": {
+"casa": 2,
+"fora": 1
+},
+"rodada": "Fase de liga - 6ª rodada",
+"status": "a_confirmar"
+},
 "/jogo/leeds-x-coventry-city-28-11-2026/": {
 "canais": [
 "disney",
@@ -12021,6 +13103,66 @@
 "rodada": "14ª rodada",
 "status": "confirmado"
 },
+"/jogo/levski-sofia-x-lillestrom-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Levski Sofia",
+"comp": "europa",
+"ed": "20261210",
+"eid": "401915510",
+"fora": "Lillestrom",
+"inicio": "2026-12-10T17:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "7'",
+"n": "Serginho"
+},
+{
+"k": "g",
+"l": "f",
+"m": "21'",
+"n": "T. Lehne Olsen"
+},
+{
+"k": "g",
+"l": "c",
+"m": "49'",
+"n": "E. El Moubarik"
+},
+{
+"k": "g",
+"l": "f",
+"m": "71'",
+"n": "Y. Ibrahimaj"
+},
+{
+"k": "g",
+"l": "f",
+"m": "76'",
+"n": "G. Nyheim"
+},
+{
+"k": "g",
+"l": "c",
+"m": "89'",
+"n": "K. Dimitrov"
+}
+],
+"lg": "uefa.europa",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Vasil Levski National Stadium, Sofia",
+"placar": {
+"casa": 3,
+"fora": 3
+},
+"rodada": "Fase de liga - 6ª rodada",
+"status": "a_confirmar"
+},
 "/jogo/lille-x-aj-auxerre-05-12-2026/": {
 "canais": [
 "cazetv",
@@ -12185,6 +13327,54 @@
 "casa": 0,
 "fora": 1
 },
+"status": "a_confirmar"
+},
+"/jogo/lincoln-red-imps-x-fc-midtjylland-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Lincoln Red Imps",
+"comp": "conference",
+"ed": "20261210",
+"eid": "401915798",
+"fora": "FC Midtjylland",
+"inicio": "2026-12-10T14:45:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "17'",
+"n": "F. Etim"
+},
+{
+"k": "g",
+"l": "f",
+"m": "60'",
+"n": "M. Rajovic"
+},
+{
+"k": "g",
+"l": "f",
+"m": "80'",
+"n": "R. Kristensen"
+},
+{
+"k": "g",
+"l": "f",
+"m": "89'",
+"n": "S. Iheanacho"
+}
+],
+"lg": "uefa.europa.conf",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Europa Point Stadium, Gibraltar",
+"placar": {
+"casa": 0,
+"fora": 4
+},
+"rodada": "Fase de liga - 6ª rodada",
 "status": "a_confirmar"
 },
 "/jogo/liverpool-x-fc-porto-09-12-2026/": {
@@ -12428,6 +13618,54 @@
 },
 "rodada": "5ª rodada (fase de liga)",
 "status": "confirmado"
+},
+"/jogo/lyon-x-union-st-gilloise-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Lyon",
+"comp": "europa",
+"ed": "20261210",
+"eid": "401915485",
+"fora": "Union St.-Gilloise",
+"inicio": "2026-12-10T17:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "22'",
+"n": "G. Smith"
+},
+{
+"k": "g",
+"l": "c",
+"m": "33'",
+"n": "K. Boudache"
+},
+{
+"k": "g",
+"l": "c",
+"m": "62'",
+"n": "C. Tolisso"
+},
+{
+"k": "g",
+"l": "f",
+"m": "83'",
+"n": "M. Sylla"
+}
+],
+"lg": "uefa.europa",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Groupama Stadium, Lyon",
+"placar": {
+"casa": 2,
+"fora": 2
+},
+"rodada": "Fase de liga - 6ª rodada",
+"status": "a_confirmar"
 },
 "/jogo/mainz-x-1-fc-union-berlin-28-11-2026/": {
 "canais": [
@@ -12818,6 +14056,43 @@
 },
 "status": "confirmado"
 },
+"/jogo/marseille-x-celta-vigo-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Marseille",
+"comp": "europa",
+"ed": "20261210",
+"eid": "401915495",
+"fora": "Celta Vigo",
+"inicio": "2026-12-10T14:45:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "70'",
+"n": "H. Álvarez"
+},
+{
+"k": "p",
+"l": "c",
+"m": "74'",
+"n": "Igor Paixão"
+}
+],
+"lg": "uefa.europa",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Stade Vélodrome, Marseille",
+"nota": "CazéTV grátis no YouTube",
+"placar": {
+"casa": 1,
+"fora": 1
+},
+"rodada": "Fase de liga - 6ª rodada",
+"status": "confirmado"
+},
 "/jogo/marseille-x-le-mans-22-11-2026/": {
 "canais": [
 "cazetv"
@@ -13104,6 +14379,49 @@
 "rodada": "14ª rodada",
 "status": "confirmado"
 },
+"/jogo/milan-x-sunderland-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Milan",
+"comp": "europa",
+"ed": "20261210",
+"eid": "401915493",
+"fora": "Sunderland",
+"inicio": "2026-12-10T17:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "12'",
+"n": "G. Ramos"
+},
+{
+"k": "g",
+"l": "c",
+"m": "34'",
+"n": "A. Jashari"
+},
+{
+"k": "g",
+"l": "c",
+"m": "38'",
+"n": "F. Camarda"
+}
+],
+"lg": "uefa.europa",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "San Siro, Milano",
+"nota": "CazéTV grátis no YouTube",
+"placar": {
+"casa": 3,
+"fora": 0
+},
+"rodada": "Fase de liga - 6ª rodada",
+"status": "confirmado"
+},
 "/jogo/millwall-x-burnley-28-11-2026/": {
 "canais": [
 "disney"
@@ -13322,6 +14640,36 @@
 },
 "rodada": "35ª rodada",
 "status": "confirmado"
+},
+"/jogo/mjallby-aif-x-pafos-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Mjällby AIF",
+"comp": "conference",
+"ed": "20261210",
+"eid": "401915628",
+"fora": "Pafos",
+"inicio": "2026-12-10T17:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "21'",
+"n": "A. Silva"
+}
+],
+"lg": "uefa.europa.conf",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Olympia, Helsingborg",
+"placar": {
+"casa": 0,
+"fora": 1
+},
+"rodada": "Fase de liga - 6ª rodada",
+"status": "a_confirmar"
 },
 "/jogo/monterrey-x-america-26-11-2026/": {
 "canais": [
@@ -14020,6 +15368,42 @@
 },
 "status": "confirmado"
 },
+"/jogo/nk-celje-x-olympiacos-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "NK Celje",
+"comp": "europa",
+"ed": "20261210",
+"eid": "401915487",
+"fora": "Olympiacos",
+"inicio": "2026-12-10T14:45:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "25'",
+"n": "B. Verbic"
+},
+{
+"k": "g",
+"l": "f",
+"m": "48'",
+"n": "J. Silva"
+}
+],
+"lg": "uefa.europa",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Stadion Z'dezele, Celje",
+"placar": {
+"casa": 1,
+"fora": 1
+},
+"rodada": "Fase de liga - 6ª rodada",
+"status": "a_confirmar"
+},
 "/jogo/norwich-city-x-cardiff-city-21-11-2026/": {
 "canais": [],
 "casa": "Norwich City",
@@ -14312,6 +15696,60 @@
 },
 "rodada": "5ª rodada (fase de liga)",
 "status": "confirmado"
+},
+"/jogo/omonia-nicosia-x-celtic-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Omonia Nicosia",
+"comp": "europa",
+"ed": "20261210",
+"eid": "401915498",
+"fora": "Celtic",
+"inicio": "2026-12-10T14:45:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "11'",
+"n": "M. Tankovic"
+},
+{
+"k": "g",
+"l": "f",
+"m": "23'",
+"n": "C. Durán"
+},
+{
+"k": "g",
+"l": "c",
+"m": "34'",
+"n": "Ewandro"
+},
+{
+"k": "g",
+"l": "f",
+"m": "48'",
+"n": "Y. Hyun-Jun"
+},
+{
+"k": "p",
+"l": "f",
+"m": "89'",
+"n": "K. Høgh"
+}
+],
+"lg": "uefa.europa",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "GSP Stadium, Nicosia",
+"placar": {
+"casa": 2,
+"fora": 3
+},
+"rodada": "Fase de liga - 6ª rodada",
+"status": "a_confirmar"
 },
 "/jogo/orlando-city-sc-x-fc-cincinnati-19-11-2026/": {
 "canais": [
@@ -16021,6 +17459,33 @@
 "rodada": "5ª rodada (fase de liga)",
 "status": "confirmado"
 },
+"/jogo/rb-salzburg-x-sparta-prague-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "RB Salzburg",
+"comp": "europa",
+"ed": "20261210",
+"eid": "401915489",
+"fora": "Sparta Prague",
+"inicio": "2026-12-10T17:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "43'",
+"n": "N. Veratschnig"
+}
+],
+"lg": "uefa.europa",
+"local": "Red Bull Arena Salzburg, Salzburg",
+"placar": {
+"casa": 1,
+"fora": 0
+},
+"rodada": "Fase de liga - 6ª rodada",
+"status": "a_confirmar"
+},
 "/jogo/reading-x-stockport-county-05-12-2026/": {
 "canais": [],
 "casa": "Reading",
@@ -16435,6 +17900,60 @@
 "rodada": "14ª rodada",
 "status": "confirmado"
 },
+"/jogo/real-sociedad-x-torreense-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Real Sociedad",
+"comp": "europa",
+"ed": "20261210",
+"eid": "401915490",
+"fora": "Torreense",
+"inicio": "2026-12-10T17:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "43'",
+"n": "J. Aguirre"
+},
+{
+"k": "g",
+"l": "f",
+"m": "67'",
+"n": "M. Abubakari"
+},
+{
+"k": "g",
+"l": "c",
+"m": "73'",
+"n": "T. Kubo"
+},
+{
+"k": "g",
+"l": "c",
+"m": "75'",
+"n": "T. Kubo"
+},
+{
+"k": "g",
+"l": "c",
+"m": "86'",
+"n": "O. Óskarsson"
+}
+],
+"lg": "uefa.europa",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Reale Arena, San Sebastian",
+"placar": {
+"casa": 3,
+"fora": 2
+},
+"rodada": "Fase de liga - 6ª rodada",
+"status": "a_confirmar"
+},
 "/jogo/real-zaragoza-x-burgos-03-12-2026/": {
 "canais": [
 "disney"
@@ -16687,6 +18206,73 @@
 "fora": 1
 },
 "rodada": "2ª fase",
+"status": "confirmado"
+},
+"/jogo/riga-fc-x-atalanta-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Riga FC",
+"comp": "conference",
+"ed": "20261210",
+"eid": "401915734",
+"fora": "Atalanta",
+"inicio": "2026-12-10T14:45:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "14'",
+"n": "Éderson"
+},
+{
+"k": "g",
+"l": "f",
+"m": "38'",
+"n": "J. Rowe"
+},
+{
+"k": "g",
+"l": "f",
+"m": "53'",
+"n": "C. De Ketelaere"
+},
+{
+"k": "g",
+"l": "f",
+"m": "64'",
+"n": "J. Rowe"
+},
+{
+"k": "g",
+"l": "f",
+"m": "75'",
+"n": "L. Samardzic"
+},
+{
+"k": "g",
+"l": "c",
+"m": "88'",
+"n": "R. Jurkovskis"
+},
+{
+"k": "p",
+"l": "f",
+"m": "90+3'",
+"n": "Éderson"
+}
+],
+"lg": "uefa.europa.conf",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Skonto Stadions, Riga",
+"nota": "CazéTV grátis no YouTube",
+"placar": {
+"casa": 1,
+"fora": 6
+},
+"rodada": "Fase de liga - 6ª rodada",
 "status": "confirmado"
 },
 "/jogo/rio-ave-x-casa-pia-06-12-2026/": {
@@ -17834,6 +19420,48 @@
 "rodada": "4ª rodada (fase de liga)",
 "status": "confirmado"
 },
+"/jogo/sc-freiburg-x-panathinaikos-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "SC Freiburg",
+"comp": "conference",
+"ed": "20261210",
+"eid": "401915733",
+"fora": "Panathinaikos",
+"inicio": "2026-12-10T14:45:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "32'",
+"n": "E. Rastoder"
+},
+{
+"k": "g",
+"l": "c",
+"m": "49'",
+"n": "M. Ginter"
+},
+{
+"k": "g",
+"l": "c",
+"m": "53'",
+"n": "I. Matanovic"
+}
+],
+"lg": "uefa.europa.conf",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Europa-Park Stadion, Freiburg im Breisgau",
+"placar": {
+"casa": 2,
+"fora": 1
+},
+"rodada": "Fase de liga - 6ª rodada",
+"status": "a_confirmar"
+},
 "/jogo/sc-freiburg-x-rb-leipzig-29-11-2026/": {
 "canais": [
 "goat",
@@ -18380,6 +20008,42 @@
 "rodada": "Data FIFA",
 "status": "confirmado"
 },
+"/jogo/sint-truidense-x-ajax-amsterdam-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Sint-Truidense",
+"comp": "conference",
+"ed": "20261210",
+"eid": "401915630",
+"fora": "Ajax Amsterdam",
+"inicio": "2026-12-10T17:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "52'",
+"n": "S. Bazdar"
+},
+{
+"k": "g",
+"l": "c",
+"m": "82'",
+"n": "S. Bazdar"
+}
+],
+"lg": "uefa.europa.conf",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Daio Wasabi Stayen Stadium, Sint-Truiden",
+"placar": {
+"casa": 2,
+"fora": 0
+},
+"rodada": "Fase de liga - 6ª rodada",
+"status": "a_confirmar"
+},
 "/jogo/sk-brann-x-agf-26-11-2026/": {
 "canais": [
 "cazetv"
@@ -18433,6 +20097,36 @@
 },
 "rodada": "4ª rodada (fase de liga)",
 "status": "confirmado"
+},
+"/jogo/sk-brann-x-braga-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "SK Brann",
+"comp": "conference",
+"ed": "20261210",
+"eid": "401915797",
+"fora": "Braga",
+"inicio": "2026-12-10T14:45:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "73'",
+"n": "U. Mathisen"
+}
+],
+"lg": "uefa.europa.conf",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Brann Stadium, Bergen",
+"placar": {
+"casa": 1,
+"fora": 0
+},
+"rodada": "Fase de liga - 6ª rodada",
+"status": "a_confirmar"
 },
 "/jogo/slavia-prague-x-villarreal-25-11-2026/": {
 "canais": [
@@ -19044,6 +20738,48 @@
 "fora": 3
 },
 "status": "confirmado"
+},
+"/jogo/stade-rennais-x-dinamo-zagreb-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Stade Rennais",
+"comp": "europa",
+"ed": "20261210",
+"eid": "401915497",
+"fora": "Dinamo Zagreb",
+"inicio": "2026-12-10T14:45:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "15'",
+"n": "D. Rodríguez"
+},
+{
+"k": "g",
+"l": "c",
+"m": "60'",
+"n": "S. Szymanski"
+},
+{
+"k": "p",
+"l": "c",
+"m": "80'",
+"n": "E. Lepaul"
+}
+],
+"lg": "uefa.europa",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Roazhon Park, Rennes",
+"placar": {
+"casa": 2,
+"fora": 1
+},
+"rodada": "Fase de liga - 6ª rodada",
+"status": "a_confirmar"
 },
 "/jogo/stoke-city-x-birmingham-city-21-11-2026/": {
 "canais": [],
@@ -19964,6 +21700,42 @@
 "casa": 1,
 "fora": 0
 },
+"status": "a_confirmar"
+},
+"/jogo/trabzonspor-x-jablonec-10-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Trabzonspor",
+"comp": "conference",
+"ed": "20261210",
+"eid": "401915796",
+"fora": "Jablonec",
+"inicio": "2026-12-10T14:45:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "34'",
+"n": "P. Onuachu"
+},
+{
+"k": "p",
+"l": "c",
+"m": "90+1'",
+"n": "Fabinho"
+}
+],
+"lg": "uefa.europa.conf",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Papara Park, Trabzon",
+"placar": {
+"casa": 2,
+"fora": 0
+},
+"rodada": "Fase de liga - 6ª rodada",
 "status": "a_confirmar"
 },
 "/jogo/troyes-x-le-havre-ac-20-11-2026/": {
