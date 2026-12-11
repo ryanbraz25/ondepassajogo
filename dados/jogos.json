@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T16:53:28-03:00",
+ "atualizado": "2026-12-11T17:48:43-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -2418,6 +2418,12 @@
      "m": "11'",
      "n": "M. Sylla",
      "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "45+4'",
+     "n": "H. Hee-Chan",
+     "k": "g"
     }
    ],
    "rodada": "13ª rodada",
@@ -2471,6 +2477,18 @@
      "m": "3'",
      "n": "F. Ghedjemis",
      "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "10'",
+     "n": "R. Schmid",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "32'",
+     "n": "J. Abankwah",
+     "k": "g"
     }
    ],
    "nota": "ESPN 4 e Disney+",
@@ -2490,6 +2508,14 @@
    "eid": "401880099",
    "lg": "eng.2",
    "ed": "20261211",
+   "lances": [
+    {
+     "l": "c",
+     "m": "39'",
+     "n": "S. Iling-Junior",
+     "k": "g"
+    }
+   ],
    "pg": "/jogo/bolton-wanderers-x-wrexham-11-12-2026/"
   },
   {
@@ -2524,6 +2550,14 @@
    "eid": "401885375",
    "lg": "por.1",
    "ed": "20261211",
+   "lances": [
+    {
+     "l": "f",
+     "m": "20'",
+     "n": "Barbero",
+     "k": "p"
+    }
+   ],
    "pg": "/jogo/academico-de-viseu-x-arouca-11-12-2026/"
   },
   {
@@ -2943,6 +2977,24 @@
   },
   {
    "inicio": "2026-12-12T13:00:00-03:00",
+   "comp": "saudita",
+   "casa": "Al Nassr",
+   "fora": "Al Shabab",
+   "local": "Al-Awwal Park, King Fahd International Stadium",
+   "canais": [
+    "goat",
+    "sportv",
+    "band"
+   ],
+   "status": "a_confirmar",
+   "eid": "401900858",
+   "lg": "ksa.1",
+   "ed": "20261212",
+   "nota": "Band, sportv 3 e Canal GOAT (a confirmar)",
+   "pg": "/jogo/al-nassr-x-al-shabab-12-12-2026/"
+  },
+  {
+   "inicio": "2026-12-12T13:00:00-03:00",
    "comp": "turquia",
    "casa": "Eyupspor",
    "fora": "Galatasaray",
@@ -3016,24 +3068,6 @@
     "cazetv": "https://www.youtube.com/@CazeTV"
    },
    "pg": "/jogo/palmeiras-x-mamelodi-sundowns-12-12-2026/"
-  },
-  {
-   "inicio": "2026-12-12T14:30:00-03:00",
-   "comp": "saudita",
-   "casa": "Al Nassr",
-   "fora": "Al Shabab",
-   "local": "Al-Awwal Park, King Fahd International Stadium",
-   "canais": [
-    "goat",
-    "sportv",
-    "band"
-   ],
-   "status": "a_confirmar",
-   "eid": "401900858",
-   "lg": "ksa.1",
-   "ed": "20261212",
-   "nota": "Band, sportv 3 e Canal GOAT (a confirmar)",
-   "pg": "/jogo/al-nassr-x-al-shabab-12-12-2026/"
   },
   {
    "inicio": "2026-12-12T14:30:00-03:00",
@@ -6049,6 +6083,8 @@
   "Santa Clara": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/12215.png&h=80&w=80",
   "FC Utrecht": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/153.png&h=80&w=80",
   "Fortuna Sittard": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/143.png&h=80&w=80",
+  "Al Nassr": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/817.png&h=80&w=80",
+  "Al Shabab": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/793.png&h=80&w=80",
   "Eyupspor": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/20729.png&h=80&w=80",
   "Galatasaray": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/432.png&h=80&w=80",
   "Paris Saint-Germain": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/160.png&h=80&w=80",
@@ -6057,8 +6093,6 @@
   "Sassuolo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3997.png&h=80&w=80",
   "Palmeiras": "https://r2.thesportsdb.com/images/media/team/badge/vsqwqp1473538105.png",
   "Mamelodi Sundowns": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/7084.png&h=80&w=80",
-  "Al Nassr": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/817.png&h=80&w=80",
-  "Al Shabab": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/793.png&h=80&w=80",
   "Borussia Mönchengladbach": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/268.png&h=80&w=80",
   "Eintracht Frankfurt": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/125.png&h=80&w=80",
   "Manchester City": "https://r2.thesportsdb.com/images/media/team/badge/vwpvry1467462651.png",
