@@ -1,6 +1,6 @@
 {
  "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
- "atualizado": "2026-12-10T11:47:31-03:00",
+ "atualizado": "2026-12-10T23:45:13-03:00",
  "jogos": [
   {
    "data": "2026-12-09",
@@ -698,7 +698,7 @@
     "xsports",
     "goat"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado"
   },
   {
    "data": "2026-12-11",
@@ -707,7 +707,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado"
   },
   {
    "data": "2026-12-11",
@@ -717,7 +717,7 @@
     "xsports",
     "goat"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "nota": "clássico"
   },
   {
@@ -795,7 +795,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado"
   },
   {
    "data": "2026-12-12",
@@ -829,15 +829,18 @@
    "casa": "Stoke City",
    "fora": "West Bromwich Albion",
    "canais": [
-    "disney"
+    "disney",
+    "espn"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado"
   },
   {
    "data": "2026-12-12",
    "casa": "Neom SC",
    "fora": "Al Taawoun",
-   "canais": [],
+   "canais": [
+    "goat"
+   ],
    "status": "a_confirmar"
   },
   {
@@ -868,9 +871,10 @@
    "casa": "Cagliari",
    "fora": "Venezia",
    "canais": [
-    "disney"
+    "disney",
+    "espn"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado"
   },
   {
    "data": "2026-12-12",
@@ -899,6 +903,7 @@
    "casa": "FC Cologne",
    "fora": "RB Leipzig",
    "canais": [
+    "sportv",
     "onefootball"
    ],
    "status": "confirmado"
@@ -917,6 +922,7 @@
    "casa": "VfB Stuttgart",
    "fora": "1. FC Union Berlin",
    "canais": [
+    "goat",
     "onefootball"
    ],
    "status": "confirmado"
@@ -953,6 +959,7 @@
    "casa": "Fulham",
    "fora": "Brentford",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "confirmado"
@@ -962,15 +969,21 @@
    "casa": "Ipswich Town",
    "fora": "Newcastle",
    "canais": [
+    "espn",
     "disney"
    ],
-   "status": "confirmado"
+   "status": "confirmado",
+   "links": {
+    "espn": "https://www.youtube.com/@espnbrasil"
+   },
+   "nota": "ESPN grátis no YouTube; Disney+"
   },
   {
    "data": "2026-12-12",
    "casa": "Liverpool",
    "fora": "Leeds",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "confirmado"
@@ -1048,9 +1061,10 @@
    "casa": "Eyupspor",
    "fora": "Galatasaray",
    "canais": [
-    "disney"
+    "disney",
+    "espn"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado"
   },
   {
    "data": "2026-12-12",
@@ -1059,16 +1073,21 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
+   "nota": "clássico"
   },
   {
    "data": "2026-12-12",
    "casa": "Lecce",
    "fora": "Sassuolo",
    "canais": [
-    "disney"
+    "disney",
+    "espn"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado"
   },
   {
    "data": "2026-12-12",
@@ -1093,7 +1112,11 @@
    "data": "2026-12-12",
    "casa": "Al Nassr",
    "fora": "Al Shabab",
-   "canais": [],
+   "canais": [
+    "goat",
+    "sportv",
+    "band"
+   ],
    "status": "a_confirmar"
   },
   {
@@ -1101,15 +1124,18 @@
    "casa": "Borussia Mönchengladbach",
    "fora": "Eintracht Frankfurt",
    "canais": [
+    "jovempan",
     "onefootball"
    ],
-   "status": "confirmado"
+   "status": "confirmado",
+   "nota": "Jovem Pan Esportes grátis no YouTube; OneFootball"
   },
   {
    "data": "2026-12-12",
    "casa": "Manchester City",
    "fora": "Chelsea",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "confirmado"
@@ -1153,7 +1179,11 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
+   "nota": "CazéTV grátis no YouTube"
   },
   {
    "data": "2026-12-12",
@@ -1162,16 +1192,21 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
+   "nota": "CazéTV grátis no YouTube"
   },
   {
    "data": "2026-12-12",
    "casa": "Como",
    "fora": "Bologna",
    "canais": [
-    "disney"
+    "disney",
+    "espn"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado"
   },
   {
    "data": "2026-12-12",
@@ -1180,7 +1215,11 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
+   "nota": "CazéTV grátis no YouTube"
   },
   {
    "data": "2026-12-12",
@@ -1189,7 +1228,11 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
+   "nota": "CazéTV grátis no YouTube"
   },
   {
    "data": "2026-12-12",
@@ -1219,20 +1262,42 @@
    "casa": "Gil Vicente",
    "fora": "Sporting CP",
    "canais": [
-    "disney"
+    "disney",
+    "espn"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado"
   },
   {
    "data": "2026-12-12",
    "casa": "Rosario Central",
    "fora": "River Plate",
    "canais": [
+    "espn",
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "rodada": "Final do Torneo Clausura",
    "nota": "Final"
+  },
+  {
+   "data": "2026-12-12",
+   "casa": "New England Revolution",
+   "fora": "Charlotte FC",
+   "canais": [
+    "appletv"
+   ],
+   "status": "confirmado",
+   "rodada": "Playoffs da MLS – final de conferência"
+  },
+  {
+   "data": "2026-12-12",
+   "casa": "Vancouver Whitecaps",
+   "fora": "St. Louis CITY SC",
+   "canais": [
+    "appletv"
+   ],
+   "status": "confirmado",
+   "rodada": "Playoffs da MLS – final de conferência"
   },
   {
    "data": "2026-12-13",
@@ -1539,7 +1604,11 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
+   "nota": "CazéTV grátis no YouTube"
   },
   {
    "data": "2026-12-13",
