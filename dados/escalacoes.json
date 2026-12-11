@@ -9094,7 +9094,7 @@
  },
  "401900857": {
   "achada": "2026-12-11T09:16-03:00",
-  "atualizada": "2026-12-11T10:16-03:00",
+  "atualizada": "2026-12-11T11:12-03:00",
   "casa": {
    "esquema": "3-5-2",
    "reservas": [
@@ -9127,6 +9127,7 @@
      "pos": "SUB"
     },
     {
+     "e": "74'",
      "fp": 0,
      "id": "324942",
      "n": "15",
@@ -9142,6 +9143,7 @@
      "pos": "SUB"
     },
     {
+     "e": "74'",
      "fp": 0,
      "id": "286249",
      "n": "9",
@@ -9226,6 +9228,7 @@
      "n": "12",
      "nome": "Y. Al-Shahrani",
      "pos": "CD-R",
+     "s": "74'",
      "st": {
       "ch": 1,
       "fc": 1
@@ -9263,7 +9266,8 @@
      "pos": "CF-L",
      "st": {
       "cg": 1,
-      "ch": 6
+      "ch": 6,
+      "fc": 1
      }
     },
     {
@@ -9272,10 +9276,11 @@
      "n": "32",
      "nome": "M. Retegui",
      "pos": "CF-R",
+     "s": "74'",
      "st": {
       "cg": 1,
       "ch": 3,
-      "fc": 3,
+      "fc": 2,
       "fs": 1,
       "g": 1
      }
@@ -9344,6 +9349,7 @@
      "pos": "SUB"
     },
     {
+     "e": "74'",
      "fp": 0,
      "id": "367369",
      "n": "16",
@@ -9374,7 +9380,7 @@
      "pos": "G",
      "st": {
       "df": 5,
-      "fs": 2,
+      "fs": 1,
       "gs": 1
      }
     },
@@ -9400,7 +9406,10 @@
      "id": "422231",
      "n": "78",
      "nome": "A. Abdulrahman Al Suwailem",
-     "pos": "CD-L"
+     "pos": "CD-L",
+     "st": {
+      "fs": 1
+     }
     },
     {
      "fp": 5,
@@ -9452,6 +9461,7 @@
      "n": "10",
      "nome": "L. Haraslín",
      "pos": "CF-L",
+     "s": "74'",
      "st": {
       "cg": 1,
       "ch": 2,
@@ -9500,6 +9510,24 @@
     "l": "c",
     "m": "63'",
     "sai": "T. Al-Ammar"
+   },
+   {
+    "ent": "M. Al-Qahtani",
+    "l": "c",
+    "m": "74'",
+    "sai": "Y. Al-Shahrani"
+   },
+   {
+    "ent": "A. Al-Salem",
+    "l": "c",
+    "m": "74'",
+    "sai": "M. Retegui"
+   },
+   {
+    "ent": "A. Al Khaibari",
+    "l": "f",
+    "m": "74'",
+    "sai": "L. Haraslín"
    }
   ],
   "time_casa": "Al Qadsiah",
@@ -9974,459 +10002,6 @@
   ],
   "time_casa": "Abha",
   "time_fora": "Al Riyadh",
-  "v": 3
- },
- "401900898": {
-  "achada": "2026-12-07T10:33-03:00",
-  "atualizada": "2026-12-07T14:28-03:00",
-  "casa": {
-   "esquema": "4-2-3-1",
-   "reservas": [
-    {
-     "e": "90'",
-     "fp": 0,
-     "id": "373132",
-     "n": "20",
-     "nome": "K. Al Karani",
-     "pos": "SUB"
-    },
-    {
-     "fp": 0,
-     "id": "341474",
-     "n": "6",
-     "nome": "F. Al Sibyani",
-     "pos": "SUB"
-    },
-    {
-     "fp": 0,
-     "id": "302344",
-     "n": "8",
-     "nome": "N. Al-Daajani",
-     "pos": "SUB"
-    },
-    {
-     "e": "80'",
-     "fp": 0,
-     "id": "391947",
-     "n": "90",
-     "nome": "A. Al Yuhaybi",
-     "pos": "SUB"
-    },
-    {
-     "e": "68'",
-     "fp": 0,
-     "id": "372853",
-     "n": "17",
-     "nome": "A. Darisi",
-     "pos": "SUB",
-     "st": {
-      "ch": 1,
-      "fs": 1
-     }
-    },
-    {
-     "fp": 0,
-     "id": "372814",
-     "n": "29",
-     "nome": "M. Dawran",
-     "pos": "SUB"
-    },
-    {
-     "fp": 0,
-     "id": "282090",
-     "n": "26",
-     "nome": "M. Malaika",
-     "pos": "SUB"
-    },
-    {
-     "e": "80'",
-     "fp": 0,
-     "id": "384215",
-     "n": "7",
-     "nome": "F. Al Ghamdi",
-     "pos": "SUB"
-    },
-    {
-     "fp": 0,
-     "id": "280862",
-     "n": "37",
-     "nome": "A. Hindi",
-     "pos": "SUB"
-    }
-   ],
-   "titulares": [
-    {
-     "fp": 1,
-     "id": "164165",
-     "n": "16",
-     "nome": "D. Léon",
-     "pos": "G",
-     "st": {
-      "df": 2,
-      "gs": 1
-     }
-    },
-    {
-     "fp": 2,
-     "id": "286049",
-     "n": "23",
-     "nome": "M. Al-Dawsari",
-     "pos": "RB",
-     "st": {
-      "fc": 1,
-      "fs": 3
-     }
-    },
-    {
-     "fp": 3,
-     "id": "380200",
-     "n": "80",
-     "nome": "Safwan Saud S",
-     "pos": "LB",
-     "st": {
-      "fs": 2
-     }
-    },
-    {
-     "fp": 4,
-     "id": "276127",
-     "n": "32",
-     "nome": "L. Rosier",
-     "pos": "LM",
-     "st": {
-      "a": 1,
-      "fc": 1
-     }
-    },
-    {
-     "fp": 5,
-     "id": "357591",
-     "n": "19",
-     "nome": "A. Al Fahad",
-     "pos": "CD-R",
-     "st": {
-      "fs": 1
-     }
-    },
-    {
-     "fp": 6,
-     "id": "125188",
-     "n": "22",
-     "nome": "A. Diallo",
-     "pos": "CD-L",
-     "st": {
-      "fc": 1
-     }
-    },
-    {
-     "fp": 7,
-     "id": "238392",
-     "n": "11",
-     "nome": "A. Gory",
-     "pos": "AM-R",
-     "s": "80'",
-     "st": {
-      "ch": 2
-     }
-    },
-    {
-     "fp": 8,
-     "id": "395382",
-     "n": "55",
-     "nome": "M. Borrell",
-     "pos": "RM",
-     "s": "90'",
-     "st": {
-      "am": 1,
-      "ch": 1,
-      "fc": 2
-     }
-    },
-    {
-     "fp": 9,
-     "id": "156479",
-     "n": "44",
-     "nome": "M. Batshuayi",
-     "pos": "F",
-     "st": {
-      "cg": 2,
-      "ch": 3,
-      "g": 1,
-      "imp": 3
-     }
-    },
-    {
-     "fp": 10,
-     "id": "189025",
-     "n": "10",
-     "nome": "N. Fekir",
-     "pos": "AM",
-     "s": "80'",
-     "st": {
-      "ch": 1,
-      "fc": 4,
-      "fs": 1
-     }
-    },
-    {
-     "fp": 11,
-     "id": "192055",
-     "n": "14",
-     "nome": "G. N'Koudou",
-     "pos": "AM-L",
-     "s": "68'",
-     "st": {
-      "am": 1,
-      "ch": 1,
-      "fc": 1,
-      "fs": 1,
-      "imp": 1
-     }
-    }
-   ]
-  },
-  "comp": "saudita",
-  "completa": true,
-  "fora": {
-   "esquema": "4-2-3-1",
-   "reservas": [
-    {
-     "e": "77'",
-     "fp": 0,
-     "id": "251570",
-     "n": "39",
-     "nome": "A. Al-Dossari",
-     "pos": "SUB",
-     "st": {
-      "fs": 1
-     }
-    },
-    {
-     "fp": 0,
-     "id": "383187",
-     "n": "47",
-     "nome": "A. Al Obaid",
-     "pos": "SUB"
-    },
-    {
-     "fp": 0,
-     "id": "372852",
-     "n": "26",
-     "nome": "Yaseen Al Zubaidi",
-     "pos": "SUB"
-    },
-    {
-     "fp": 0,
-     "id": "412840",
-     "n": "24",
-     "nome": "A. Adi",
-     "pos": "SUB"
-    },
-    {
-     "e": "66'",
-     "fp": 0,
-     "id": "363970",
-     "n": "77",
-     "nome": "A. Bikoula",
-     "pos": "SUB"
-    },
-    {
-     "fp": 0,
-     "id": "418987",
-     "n": "52",
-     "nome": "R. Jaman",
-     "pos": "SUB"
-    },
-    {
-     "fp": 0,
-     "id": "395521",
-     "n": "67",
-     "nome": "M. Al Rashdi",
-     "pos": "SUB"
-    },
-    {
-     "fp": 0,
-     "id": "371757",
-     "n": "30",
-     "nome": "M. Alshammari",
-     "pos": "SUB"
-    }
-   ],
-   "titulares": [
-    {
-     "fp": 1,
-     "id": "341472",
-     "n": "1",
-     "nome": "H. Al-Shanqiti",
-     "pos": "G",
-     "st": {
-      "df": 1,
-      "gs": 1
-     }
-    },
-    {
-     "fp": 2,
-     "id": "367538",
-     "n": "15",
-     "nome": "R. Solan",
-     "pos": "RB",
-     "st": {
-      "fs": 1
-     }
-    },
-    {
-     "fp": 3,
-     "id": "373162",
-     "n": "7",
-     "nome": "S. Al-Shehri",
-     "pos": "LB",
-     "s": "77'",
-     "st": {
-      "ch": 1,
-      "fc": 1,
-      "fs": 1
-     }
-    },
-    {
-     "fp": 4,
-     "id": "243599",
-     "n": "6",
-     "nome": "J. Buckley",
-     "pos": "LM",
-     "st": {
-      "am": 1,
-      "fc": 1,
-      "fs": 2
-     }
-    },
-    {
-     "fp": 5,
-     "id": "310407",
-     "n": "5",
-     "nome": "E. Utkus",
-     "pos": "CD-R",
-     "st": {
-      "cg": 1,
-      "ch": 1,
-      "fc": 1,
-      "fs": 1
-     }
-    },
-    {
-     "fp": 6,
-     "id": "251758",
-     "n": "38",
-     "nome": "S. Pinas",
-     "pos": "CD-L",
-     "st": {
-      "cg": 1,
-      "ch": 2,
-      "fc": 2
-     }
-    },
-    {
-     "fp": 7,
-     "id": "390696",
-     "n": "11",
-     "nome": "C. da Costa",
-     "pos": "AM-R",
-     "st": {
-      "am": 1,
-      "ch": 2,
-      "fc": 1,
-      "fs": 2
-     }
-    },
-    {
-     "fp": 8,
-     "id": "266701",
-     "n": "8",
-     "nome": "S. Cissé",
-     "pos": "RM",
-     "st": {
-      "fs": 1
-     }
-    },
-    {
-     "fp": 9,
-     "id": "333033",
-     "n": "22",
-     "nome": "J. Domingues",
-     "pos": "F",
-     "st": {
-      "cg": 1,
-      "ch": 1,
-      "g": 1
-     }
-    },
-    {
-     "fp": 10,
-     "id": "325009",
-     "n": "10",
-     "nome": "I. Kortajarena",
-     "pos": "AM",
-     "st": {
-      "fc": 2,
-      "fs": 1
-     }
-    },
-    {
-     "fp": 11,
-     "id": "373174",
-     "n": "70",
-     "nome": "Muhammad Sawan",
-     "pos": "AM-L",
-     "s": "66'",
-     "st": {
-      "ch": 1,
-      "fc": 1,
-      "imp": 1
-     }
-    }
-   ]
-  },
-  "inicio": "2026-12-07T10:40:00-03:00",
-  "pg": "",
-  "subs": [
-   {
-    "ent": "A. Bikoula",
-    "l": "f",
-    "m": "66'",
-    "sai": "Muhammad Sawan"
-   },
-   {
-    "ent": "A. Darisi",
-    "l": "c",
-    "m": "68'",
-    "sai": "G. N'Koudou"
-   },
-   {
-    "ent": "A. Al-Dossari",
-    "l": "f",
-    "m": "77'",
-    "sai": "S. Al-Shehri"
-   },
-   {
-    "ent": "A. Al Yuhaybi",
-    "l": "c",
-    "m": "80'",
-    "sai": "N. Fekir"
-   },
-   {
-    "ent": "F. Al Ghamdi",
-    "l": "c",
-    "m": "80'",
-    "sai": "A. Gory"
-   },
-   {
-    "ent": "K. Al Karani",
-    "l": "c",
-    "m": "90'",
-    "sai": "M. Borrell"
-   }
-  ],
-  "time_casa": "Abha",
-  "time_fora": "Al Kholood",
   "v": 3
  },
  "401915281": {
