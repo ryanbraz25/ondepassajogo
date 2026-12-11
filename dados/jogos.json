@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T22:51:49-03:00",
+ "atualizado": "2026-12-10T23:47:22-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -2792,6 +2792,14 @@
    "eid": "401938871",
    "lg": "mex.1",
    "ed": "20261210",
+   "lances": [
+    {
+     "l": "f",
+     "m": "11'",
+     "n": "J. Castillo",
+     "k": "g"
+    }
+   ],
    "rodada": "Final - ida",
    "nota": "Final; SportyNet na TV e no YouTube",
    "links": {
@@ -2822,7 +2830,7 @@
     "xsports",
     "goat"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401900859",
    "lg": "ksa.1",
    "ed": "20261211",
@@ -2837,7 +2845,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401888364",
    "lg": "tur.1",
    "ed": "20261211",
@@ -2853,7 +2861,7 @@
     "xsports",
     "goat"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401900860",
    "lg": "ksa.1",
    "ed": "20261211",
@@ -2967,7 +2975,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401885375",
    "lg": "por.1",
    "ed": "20261211",
@@ -3020,7 +3028,8 @@
   },
   {
    "canais": [
-    "disney"
+    "disney",
+    "espn"
    ],
    "casa": "Stoke City",
    "comp": "championship",
@@ -3030,11 +3039,13 @@
    "inicio": "2026-12-12T09:30:00-03:00",
    "lg": "eng.2",
    "local": "bet365 Stadium, Stoke-on-Trent",
-   "status": "a_confirmar",
+   "status": "confirmado",
    "pg": "/jogo/stoke-city-x-west-bromwich-albion-12-12-2026/"
   },
   {
-   "canais": [],
+   "canais": [
+    "goat"
+   ],
    "casa": "Neom SC",
    "comp": "saudita",
    "ed": "20261212",
@@ -3083,7 +3094,8 @@
   },
   {
    "canais": [
-    "disney"
+    "disney",
+    "espn"
    ],
    "casa": "Cagliari",
    "comp": "serie-a-ita",
@@ -3093,7 +3105,7 @@
    "inicio": "2026-12-12T11:00:00-03:00",
    "lg": "ita.1",
    "local": "Unipol Domus, Cagliari",
-   "status": "a_confirmar",
+   "status": "confirmado",
    "pg": "/jogo/cagliari-x-venezia-12-12-2026/"
   },
   {
@@ -3132,6 +3144,7 @@
   },
   {
    "canais": [
+    "sportv",
     "onefootball"
    ],
    "casa": "FC Cologne",
@@ -3162,6 +3175,7 @@
   },
   {
    "canais": [
+    "goat",
     "onefootball"
    ],
    "casa": "VfB Stuttgart",
@@ -3222,6 +3236,7 @@
   },
   {
    "canais": [
+    "espn",
     "disney"
    ],
    "casa": "Fulham",
@@ -3237,6 +3252,7 @@
   },
   {
    "canais": [
+    "espn",
     "disney"
    ],
    "casa": "Ipswich Town",
@@ -3248,10 +3264,15 @@
    "lg": "eng.1",
    "local": "Portman Road, Ipswich",
    "status": "confirmado",
+   "nota": "ESPN grátis no YouTube; Disney+",
+   "links": {
+    "espn": "https://www.youtube.com/@espnbrasil"
+   },
    "pg": "/jogo/ipswich-town-x-newcastle-12-12-2026/"
   },
   {
    "canais": [
+    "espn",
     "disney"
    ],
    "casa": "Liverpool",
@@ -3377,7 +3398,8 @@
   },
   {
    "canais": [
-    "disney"
+    "disney",
+    "espn"
    ],
    "casa": "Eyupspor",
    "comp": "turquia",
@@ -3387,7 +3409,7 @@
    "inicio": "2026-12-12T13:00:00-03:00",
    "lg": "tur.1",
    "local": "Esenyurt Necmi Kadioglu Stadi, Istanbul",
-   "status": "a_confirmar",
+   "status": "confirmado",
    "pg": "/jogo/eyupspor-x-galatasaray-12-12-2026/"
   },
   {
@@ -3402,12 +3424,17 @@
    "inicio": "2026-12-12T13:15:00-03:00",
    "lg": "fra.1",
    "local": "Parc des Princes, Paris",
-   "status": "a_confirmar",
+   "status": "confirmado",
+   "nota": "clássico",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
    "pg": "/jogo/paris-saint-germain-x-paris-fc-12-12-2026/"
   },
   {
    "canais": [
-    "disney"
+    "disney",
+    "espn"
    ],
    "casa": "Lecce",
    "comp": "serie-a-ita",
@@ -3417,7 +3444,7 @@
    "inicio": "2026-12-12T14:00:00-03:00",
    "lg": "ita.1",
    "local": "Via Del Mare, Lecce",
-   "status": "a_confirmar",
+   "status": "confirmado",
    "pg": "/jogo/lecce-x-sassuolo-12-12-2026/"
   },
   {
@@ -3446,7 +3473,11 @@
    "pg": "/jogo/palmeiras-x-mamelodi-sundowns-12-12-2026/"
   },
   {
-   "canais": [],
+   "canais": [
+    "goat",
+    "sportv",
+    "band"
+   ],
    "casa": "Al Nassr",
    "comp": "saudita",
    "ed": "20261212",
@@ -3460,6 +3491,7 @@
   },
   {
    "canais": [
+    "jovempan",
     "onefootball"
    ],
    "casa": "Borussia Mönchengladbach",
@@ -3471,10 +3503,12 @@
    "lg": "ger.1",
    "local": "BORUSSIA-PARK, Mönchengladbach",
    "status": "confirmado",
+   "nota": "Jovem Pan Esportes grátis no YouTube; OneFootball",
    "pg": "/jogo/borussia-monchengladbach-x-eintracht-frankfurt-12-12-2026/"
   },
   {
    "canais": [
+    "espn",
     "disney"
    ],
    "casa": "Manchester City",
@@ -3550,7 +3584,11 @@
    "inicio": "2026-12-12T16:45:00-03:00",
    "lg": "fra.1",
    "local": "Stade Raymond Kopa, Angers",
-   "status": "a_confirmar",
+   "status": "confirmado",
+   "nota": "CazéTV grátis no YouTube",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
    "pg": "/jogo/angers-x-strasbourg-12-12-2026/"
   },
   {
@@ -3565,12 +3603,17 @@
    "inicio": "2026-12-12T16:45:00-03:00",
    "lg": "fra.1",
    "local": "Stade Francis-Le Blé, Brest",
-   "status": "a_confirmar",
+   "status": "confirmado",
+   "nota": "CazéTV grátis no YouTube",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
    "pg": "/jogo/brest-x-troyes-12-12-2026/"
   },
   {
    "canais": [
-    "disney"
+    "disney",
+    "espn"
    ],
    "casa": "Como",
    "comp": "serie-a-ita",
@@ -3580,7 +3623,7 @@
    "inicio": "2026-12-12T16:45:00-03:00",
    "lg": "ita.1",
    "local": "Giuseppe Sinigaglia, Como",
-   "status": "a_confirmar",
+   "status": "confirmado",
    "pg": "/jogo/como-x-bologna-12-12-2026/"
   },
   {
@@ -3595,7 +3638,11 @@
    "inicio": "2026-12-12T16:45:00-03:00",
    "lg": "fra.1",
    "local": "Stade Océane, Le Havre",
-   "status": "a_confirmar",
+   "status": "confirmado",
+   "nota": "CazéTV grátis no YouTube",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
    "pg": "/jogo/le-havre-ac-x-le-mans-12-12-2026/"
   },
   {
@@ -3610,7 +3657,11 @@
    "inicio": "2026-12-12T16:45:00-03:00",
    "lg": "fra.1",
    "local": "Allianz Riviera, Nice",
-   "status": "a_confirmar",
+   "status": "confirmado",
+   "nota": "CazéTV grátis no YouTube",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
    "pg": "/jogo/nice-x-lens-12-12-2026/"
   },
   {
@@ -3650,7 +3701,8 @@
   },
   {
    "canais": [
-    "disney"
+    "disney",
+    "espn"
    ],
    "casa": "Gil Vicente",
    "comp": "portugal",
@@ -3660,11 +3712,12 @@
    "inicio": "2026-12-12T17:30:00-03:00",
    "lg": "por.1",
    "local": "Estádio Cidade de Barcelos, Barcelos",
-   "status": "a_confirmar",
+   "status": "confirmado",
    "pg": "/jogo/gil-vicente-x-sporting-cp-12-12-2026/"
   },
   {
    "canais": [
+    "espn",
     "disney"
    ],
    "casa": "Rosario Central",
@@ -3675,7 +3728,7 @@
    "inicio": "2026-12-12T19:00:00-03:00",
    "lg": "arg.1",
    "local": "Estádio Único Diego Armando Maradona, La Plata",
-   "status": "a_confirmar",
+   "status": "confirmado",
    "rodada": "Final do Torneo Clausura",
    "nota": "Final",
    "pg": "/jogo/rosario-central-x-river-plate-12-12-2026/"
@@ -3692,7 +3745,8 @@
    "inicio": "2026-12-12T20:30:00-03:00",
    "lg": "usa.1",
    "local": "Gillette Stadium, Foxborough, Massachusetts",
-   "status": "a_confirmar",
+   "status": "confirmado",
+   "rodada": "Playoffs da MLS – final de conferência",
    "pg": "/jogo/new-england-revolution-x-charlotte-fc-12-12-2026/"
   },
   {
@@ -3707,7 +3761,8 @@
    "inicio": "2026-12-12T23:00:00-03:00",
    "lg": "usa.1",
    "local": "BC Place, Vancouver",
-   "status": "a_confirmar",
+   "status": "confirmado",
+   "rodada": "Playoffs da MLS – final de conferência",
    "pg": "/jogo/vancouver-whitecaps-x-st-louis-city-sc-12-12-2026/"
   },
   {
@@ -4206,7 +4261,11 @@
    "inicio": "2026-12-13T17:00:00-03:00",
    "lg": "esp.1",
    "local": "Santiago Bernabéu, Madrid",
-   "status": "a_confirmar",
+   "status": "confirmado",
+   "nota": "CazéTV grátis no YouTube",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
    "pg": "/jogo/real-madrid-x-osasuna-13-12-2026/"
   },
   {
