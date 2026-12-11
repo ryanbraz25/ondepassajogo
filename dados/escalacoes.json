@@ -1072,7 +1072,7 @@
  },
  "401880099": {
   "achada": "2026-12-11T17:48-03:00",
-  "atualizada": "2026-12-11T19:47-03:00",
+  "atualizada": "2026-12-11T20:42-03:00",
   "casa": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -1141,7 +1141,10 @@
      "id": "272245",
      "n": "11",
      "nome": "T. Gale",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "ch": 1
+     }
     }
    ],
    "titulares": [
@@ -1275,7 +1278,7 @@
    ]
   },
   "comp": "championship",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "3-1-4-2",
    "reservas": [
@@ -1401,9 +1404,9 @@
      "pos": "CD",
      "st": {
       "cg": 1,
-      "ch": 1,
+      "ch": 2,
       "fc": 1,
-      "imp": 1
+      "imp": 2
      }
     },
     {
@@ -6622,7 +6625,7 @@
  },
  "401882773": {
   "achada": "2026-12-11T17:48-03:00",
-  "atualizada": "2026-12-11T19:47-03:00",
+  "atualizada": "2026-12-11T20:42-03:00",
   "casa": {
    "esquema": "4-1-4-1",
    "reservas": [
@@ -6786,6 +6789,7 @@
      "nome": "V. Chust",
      "pos": "CD-R",
      "st": {
+      "ch": 2,
       "fc": 3
      }
     },
@@ -6805,9 +6809,9 @@
      "pos": "RM",
      "st": {
       "cg": 1,
-      "ch": 2,
+      "ch": 3,
       "fc": 2,
-      "fs": 2
+      "fs": 3
      }
     },
     {
@@ -6859,7 +6863,7 @@
    ]
   },
   "comp": "laliga",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -6891,7 +6895,10 @@
      "id": "254270",
      "n": "21",
      "nome": "C. Ejuke",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fc": 1
+     }
     },
     {
      "fp": 0,
@@ -8017,7 +8024,7 @@
  },
  "401885375": {
   "achada": "2026-12-11T17:48-03:00",
-  "atualizada": "2026-12-11T19:47-03:00",
+  "atualizada": "2026-12-11T20:42-03:00",
   "casa": {
    "esquema": "4-3-3",
    "reservas": [
@@ -8051,6 +8058,7 @@
      "pos": "SUB"
     },
     {
+     "e": "72'",
      "fp": 0,
      "id": "297367",
      "n": "22",
@@ -8077,7 +8085,11 @@
      "id": "286966",
      "n": "75",
      "nome": "Robinho",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "ch": 1,
+      "fc": 1
+     }
     },
     {
      "fp": 0,
@@ -8087,11 +8099,17 @@
      "pos": "SUB"
     },
     {
+     "e": "81'",
      "fp": 0,
      "id": "358463",
      "n": "77",
      "nome": "Paulinho",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "cg": 1,
+      "ch": 2,
+      "fs": 1
+     }
     },
     {
      "fp": 0,
@@ -8101,11 +8119,15 @@
      "pos": "SUB"
     },
     {
+     "e": "72'",
      "fp": 0,
      "id": "416642",
      "n": "45",
      "nome": "A. Mestanza",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "ch": 1
+     }
     }
    ],
    "titulares": [
@@ -8116,7 +8138,7 @@
      "nome": "Ewerton",
      "pos": "G",
      "st": {
-      "df": 1,
+      "df": 2,
       "gs": 1
      }
     },
@@ -8164,7 +8186,7 @@
      "nome": "A. Correia",
      "pos": "CD-R",
      "st": {
-      "fs": 1
+      "fs": 2
      }
     },
     {
@@ -8184,6 +8206,7 @@
      "n": "14",
      "nome": "S. Messeguem",
      "pos": "RM",
+     "s": "81'",
      "st": {
       "ch": 2,
       "fc": 1,
@@ -8196,6 +8219,7 @@
      "n": "8",
      "nome": "C. Kahraman",
      "pos": "LM",
+     "s": "72'",
      "st": {
       "cg": 1,
       "ch": 1,
@@ -8210,8 +8234,8 @@
      "pos": "F",
      "st": {
       "cg": 1,
-      "ch": 4,
-      "fc": 1
+      "ch": 5,
+      "fc": 2
      }
     },
     {
@@ -8222,9 +8246,11 @@
      "pos": "RF",
      "st": {
       "am": 1,
-      "ch": 2,
+      "cg": 1,
+      "ch": 3,
       "fc": 3,
-      "fs": 1
+      "fs": 1,
+      "g": 1
      }
     },
     {
@@ -8233,6 +8259,7 @@
      "n": "10",
      "nome": "Á. Zamora",
      "pos": "LF",
+     "s": "72'",
      "st": {
       "ch": 1,
       "fs": 2
@@ -8241,7 +8268,7 @@
    ]
   },
   "comp": "portugal",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -8274,6 +8301,7 @@
      "pos": "SUB"
     },
     {
+     "e": "72'",
      "fp": 0,
      "id": "374219",
      "n": "2",
@@ -8281,6 +8309,7 @@
      "pos": "SUB"
     },
     {
+     "e": "72'",
      "fp": 0,
      "id": "285232",
      "n": "21",
@@ -8340,7 +8369,8 @@
      "nome": "I. De Arruabarrena",
      "pos": "G",
      "st": {
-      "df": 2
+      "df": 3,
+      "gs": 1
      }
     },
     {
@@ -8349,6 +8379,7 @@
      "n": "28",
      "nome": "T. Esgaio",
      "pos": "RB",
+     "s": "72'",
      "st": {
       "am": 1,
       "fc": 2
@@ -8381,7 +8412,10 @@
      "id": "191899",
      "n": "15",
      "nome": "J. Sánchez",
-     "pos": "CD-R"
+     "pos": "CD-R",
+     "st": {
+      "fc": 1
+     }
     },
     {
      "fp": 6,
@@ -8400,7 +8434,8 @@
      "nome": "A. Trezza",
      "pos": "AM-R",
      "st": {
-      "ch": 1,
+      "cg": 1,
+      "ch": 3,
       "fc": 2,
       "fs": 1,
       "imp": 1
@@ -8414,7 +8449,7 @@
      "pos": "RM",
      "st": {
       "fc": 1,
-      "fs": 1
+      "fs": 3
      }
     },
     {
@@ -8439,8 +8474,9 @@
      "n": "14",
      "nome": "L. Hyun-Ju",
      "pos": "AM",
+     "s": "72'",
      "st": {
-      "fc": 1
+      "fc": 2
      }
     },
     {
@@ -8479,6 +8515,36 @@
     "l": "f",
     "m": "69'",
     "sai": "Barbero"
+   },
+   {
+    "ent": "N. Mortimer",
+    "l": "c",
+    "m": "72'",
+    "sai": "Á. Zamora"
+   },
+   {
+    "ent": "A. Mestanza",
+    "l": "c",
+    "m": "72'",
+    "sai": "C. Kahraman"
+   },
+   {
+    "ent": "M. Flores",
+    "l": "f",
+    "m": "72'",
+    "sai": "L. Hyun-Ju"
+   },
+   {
+    "ent": "L. Shahar",
+    "l": "f",
+    "m": "72'",
+    "sai": "T. Esgaio"
+   },
+   {
+    "ent": "Paulinho",
+    "l": "c",
+    "m": "81'",
+    "sai": "S. Messeguem"
    }
   ],
   "time_casa": "Académico de Viseu",
