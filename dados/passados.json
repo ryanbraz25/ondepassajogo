@@ -181,6 +181,38 @@
 },
 "status": "confirmado"
 },
+"/jogo/academico-de-viseu-x-arouca-11-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Académico de Viseu",
+"comp": "portugal",
+"ed": "20261211",
+"eid": "401885375",
+"fora": "Arouca",
+"inicio": "2026-12-11T17:15:00-03:00",
+"lances": [
+{
+"k": "p",
+"l": "f",
+"m": "20'",
+"n": "Barbero"
+},
+{
+"k": "g",
+"l": "c",
+"m": "81'",
+"n": "João Guilherme"
+}
+],
+"lg": "por.1",
+"local": "Estádio do Fontelo, Viseu",
+"placar": {
+"casa": 1,
+"fora": 1
+},
+"status": "confirmado"
+},
 "/jogo/ado-den-haag-x-excelsior-06-12-2026/": {
 "canais": [
 "disney"
@@ -457,6 +489,47 @@
 "fora": 2
 },
 "status": "a_confirmar"
+},
+"/jogo/aj-auxerre-x-toulouse-11-12-2026/": {
+"canais": [
+"cazetv",
+"cnn",
+"itatiaia"
+],
+"casa": "AJ Auxerre",
+"comp": "ligue1",
+"ed": "20261211",
+"eid": "401876375",
+"fora": "Toulouse",
+"inicio": "2026-12-11T16:45:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "49'",
+"n": "I. Diallo"
+},
+{
+"k": "c",
+"l": "c",
+"m": "79'",
+"n": "C. Tapé"
+}
+],
+"lg": "fra.1",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV",
+"cnn": "https://www.youtube.com/channel/UCxERJM046RIRgl5cH-ss3yw",
+"itatiaia": "https://www.youtube.com/results?search_query=Itatiaia+Esporte+ao+vivo"
+},
+"local": "Stade de l'Abbé-Deschamps, Auxerre",
+"nota": "CazéTV, CNN Esportes e Itatiaia grátis no YouTube",
+"placar": {
+"casa": 1,
+"fora": 1
+},
+"rodada": "14ª rodada",
+"status": "confirmado"
 },
 "/jogo/ajax-amsterdam-x-ado-den-haag-22-11-2026/": {
 "canais": [],
@@ -1019,6 +1092,40 @@
 "rodada": "14ª rodada",
 "status": "confirmado"
 },
+"/jogo/al-ittihad-x-al-ahli-11-12-2026/": {
+"canais": [
+"xsports",
+"goat"
+],
+"casa": "Al Ittihad",
+"comp": "saudita",
+"ed": "20261211",
+"eid": "401900860",
+"fora": "Al Ahli",
+"inicio": "2026-12-11T14:30:00-03:00",
+"lances": [
+{
+"k": "p",
+"l": "f",
+"m": "10'",
+"n": "I. Toney"
+},
+{
+"k": "p",
+"l": "c",
+"m": "80'",
+"n": "S. Bergwijn"
+}
+],
+"lg": "ksa.1",
+"local": "King Abdullah Sports City, Jeddah",
+"nota": "clássico",
+"placar": {
+"casa": 1,
+"fora": 1
+},
+"status": "confirmado"
+},
 "/jogo/al-ittihad-x-neom-sc-27-11-2026/": {
 "canais": [
 "xsports",
@@ -1101,6 +1208,51 @@
 "rodada": "14ª rodada",
 "status": "confirmado"
 },
+"/jogo/al-kholood-x-al-hilal-11-12-2026/": {
+"canais": [
+"xsports",
+"goat"
+],
+"casa": "Al Kholood",
+"comp": "saudita",
+"ed": "20261211",
+"eid": "401900859",
+"fora": "Al Hilal",
+"inicio": "2026-12-11T11:50:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "33'",
+"n": "I. Kortajarena"
+},
+{
+"k": "p",
+"l": "f",
+"m": "65'",
+"n": "O. Watkins"
+},
+{
+"k": "g",
+"l": "f",
+"m": "83'",
+"n": "O. Watkins"
+},
+{
+"k": "g",
+"l": "c",
+"m": "90+2'",
+"n": "I. Kortajarena"
+}
+],
+"lg": "ksa.1",
+"local": "Al-Hazm Club Stadium, Al-Rass",
+"placar": {
+"casa": 2,
+"fora": 2
+},
+"status": "confirmado"
+},
 "/jogo/al-kholood-x-al-khaleej-27-11-2026/": {
 "canais": [],
 "casa": "Al Kholood",
@@ -1169,6 +1321,42 @@
 },
 "rodada": "14ª rodada",
 "status": "confirmado"
+},
+"/jogo/al-qadsiah-x-al-fateh-11-12-2026/": {
+"canais": [],
+"casa": "Al Qadsiah",
+"comp": "saudita",
+"ed": "20261211",
+"eid": "401900857",
+"fora": "Al Fateh",
+"inicio": "2026-12-11T08:40:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "27'",
+"n": "M. Retegui"
+},
+{
+"k": "g",
+"l": "f",
+"m": "40'",
+"n": "M. Batna"
+},
+{
+"k": "g",
+"l": "c",
+"m": "90'",
+"n": "M. Al-Qahtani"
+}
+],
+"lg": "ksa.1",
+"local": "Aramco Stadium, Khobar",
+"placar": {
+"casa": 2,
+"fora": 1
+},
+"status": "a_confirmar"
 },
 "/jogo/al-qadsiah-x-al-fayha-27-11-2026/": {
 "canais": [
@@ -4498,6 +4686,33 @@
 },
 "status": "a_confirmar"
 },
+"/jogo/bolton-wanderers-x-wrexham-11-12-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "Bolton Wanderers",
+"comp": "championship",
+"ed": "20261211",
+"eid": "401880099",
+"fora": "Wrexham",
+"inicio": "2026-12-11T17:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "39'",
+"n": "S. Iling-Junior"
+}
+],
+"lg": "eng.2",
+"local": "Toughsheet Community Stadium, Bolton",
+"placar": {
+"casa": 1,
+"fora": 0
+},
+"status": "confirmado"
+},
 "/jogo/borac-banja-luka-x-atalanta-26-11-2026/": {
 "canais": [
 "cazetv"
@@ -7000,6 +7215,56 @@
 "rodada": "35ª rodada",
 "status": "confirmado"
 },
+"/jogo/corum-fk-x-amed-sfk-11-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Çorum FK",
+"comp": "turquia",
+"ed": "20261211",
+"eid": "401888364",
+"fora": "Amed SFK",
+"inicio": "2026-12-11T14:00:00-03:00",
+"lances": [
+{
+"k": "c",
+"l": "f",
+"m": "18'",
+"n": "Ç. Söyüncü"
+},
+{
+"k": "g",
+"l": "f",
+"m": "39'",
+"n": "G. Orban"
+},
+{
+"k": "v",
+"l": "c",
+"m": "45+3'",
+"n": "J. Ramírez"
+},
+{
+"k": "g",
+"l": "f",
+"m": "51'",
+"n": "G. Orban"
+},
+{
+"k": "g",
+"l": "f",
+"m": "63'",
+"n": "S. Ballet"
+}
+],
+"lg": "tur.1",
+"local": "Çorum Sehir Stadyumu, Çorum",
+"placar": {
+"casa": 0,
+"fora": 4
+},
+"status": "confirmado"
+},
 "/jogo/corum-fk-x-kocaelispor-29-11-2026/": {
 "canais": [
 "disney"
@@ -8076,6 +8341,28 @@
 "fora": 3
 },
 "rodada": "14ª rodada",
+"status": "confirmado"
+},
+"/jogo/elche-x-sevilla-11-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Elche",
+"comp": "laliga",
+"ed": "20261211",
+"eid": "401882773",
+"fora": "Sevilla",
+"inicio": "2026-12-11T17:00:00-03:00",
+"lg": "esp.1",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Estádio Martínez Valero, Elche",
+"nota": "CazéTV grátis no YouTube",
+"placar": {
+"casa": 0,
+"fora": 0
+},
 "status": "confirmado"
 },
 "/jogo/eldense-x-tenerife-02-12-2026/": {
@@ -10808,6 +11095,57 @@
 "fora": 0
 },
 "rodada": "11ª rodada",
+"status": "confirmado"
+},
+"/jogo/hamburg-sv-x-schalke-04-11-12-2026/": {
+"canais": [
+"sportynet",
+"sportv",
+"onefootball"
+],
+"casa": "Hamburg SV",
+"comp": "bundesliga",
+"ed": "20261211",
+"eid": "401884704",
+"fora": "Schalke 04",
+"inicio": "2026-12-11T16:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "10'",
+"n": "K. Karaman"
+},
+{
+"k": "g",
+"l": "f",
+"m": "11'",
+"n": "M. Sylla"
+},
+{
+"k": "g",
+"l": "f",
+"m": "45+4'",
+"n": "H. Hee-Chan"
+},
+{
+"k": "g",
+"l": "c",
+"m": "83'",
+"n": "S. Bornauw"
+}
+],
+"lg": "ger.1",
+"links": {
+"sportynet": "https://www.youtube.com/@SportyNetBrasil"
+},
+"local": "Volksparkstadion, Hamburg Norderstedt",
+"nota": "sportv 3 e OneFootball; SportyNet grátis no YouTube",
+"placar": {
+"casa": 1,
+"fora": 3
+},
+"rodada": "13ª rodada",
 "status": "confirmado"
 },
 "/jogo/hapoel-be-er-x-juventus-10-12-2026/": {
@@ -21966,6 +22304,58 @@
 "fora": 0
 },
 "rodada": "13ª rodada",
+"status": "confirmado"
+},
+"/jogo/udinese-x-frosinone-11-12-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "Udinese",
+"comp": "serie-a-ita",
+"ed": "20261211",
+"eid": "401874775",
+"fora": "Frosinone",
+"inicio": "2026-12-11T16:45:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "3'",
+"n": "F. Ghedjemis"
+},
+{
+"k": "g",
+"l": "f",
+"m": "10'",
+"n": "R. Schmid"
+},
+{
+"k": "g",
+"l": "c",
+"m": "32'",
+"n": "J. Abankwah"
+},
+{
+"k": "g",
+"l": "c",
+"m": "75'",
+"n": "N. Zaniolo"
+},
+{
+"k": "g",
+"l": "f",
+"m": "90+3'",
+"n": "I. Monterisi"
+}
+],
+"lg": "ita.1",
+"local": "Stadio Friuli, Udine",
+"nota": "ESPN 4 e Disney+",
+"placar": {
+"casa": 2,
+"fora": 3
+},
 "status": "confirmado"
 },
 "/jogo/union-st-gilloise-x-lech-poznan-26-11-2026/": {
