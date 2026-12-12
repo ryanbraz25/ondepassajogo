@@ -224,6 +224,14 @@
   "fase": "2026-27-italian-serie-a",
   "fora": "Bologna",
   "inicio": "2026-12-12T16:45:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "31'",
+    "n": "L. Ferguson"
+   }
+  ],
   "lg": "ita.1",
   "local": "Giuseppe Sinigaglia, Como",
   "status": "a_confirmar"
@@ -738,6 +746,20 @@
   "fase": "regular-season",
   "fora": "Excelsior",
   "inicio": "2026-12-12T17:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "2'",
+    "n": "A. Sliti"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "22'",
+    "n": "M. Dominguez"
+   }
+  ],
   "lg": "ned.1",
   "local": "MAC³PARK Stadion, Zwolle",
   "status": "a_confirmar"
@@ -928,6 +950,14 @@
   "fase": "2026-27-ligue-1",
   "fora": "Lens",
   "inicio": "2026-12-12T16:45:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "13'",
+    "n": "F. Sotoca"
+   }
+  ],
   "lg": "fra.1",
   "local": "Allianz Riviera, Nice",
   "status": "a_confirmar"
@@ -970,6 +1000,14 @@
   "fase": "2026-27-ligue-1",
   "fora": "Le Mans",
   "inicio": "2026-12-12T16:45:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "18'",
+    "n": "J. Maja"
+   }
+  ],
   "lg": "fra.1",
   "local": "Stade Océane, Le Havre",
   "status": "a_confirmar"
@@ -1051,6 +1089,14 @@
   "fase": "2026-27-ligue-1",
   "fora": "Strasbourg",
   "inicio": "2026-12-12T16:45:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "45+1'",
+    "n": "A. El Ouazzani"
+   }
+  ],
   "lg": "fra.1",
   "local": "Stade Raymond Kopa, Angers",
   "status": "a_confirmar"
@@ -3213,6 +3259,14 @@
   "fase": "2026-27-laliga",
   "fora": "Racing Santander",
   "inicio": "2026-12-12T17:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "30'",
+    "n": "Y. Zabiri"
+   }
+  ],
   "lg": "esp.1",
   "local": "Estadio La Cartuja, Sevilla",
   "status": "a_confirmar"
@@ -4122,10 +4176,20 @@
     "l": "c",
     "m": "51'",
     "n": "S. Bamba"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "90+1'",
+    "n": "J. Blesa"
    }
   ],
   "lg": "por.1",
   "local": "Estádio do Marítimo, Funchal",
+  "placar": {
+   "casa": 1,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401885372": {
@@ -5680,10 +5744,39 @@
     "l": "c",
     "m": "120'",
     "n": "Maurício"
+   },
+   {
+    "k": "p",
+    "l": "c",
+    "m": "120'",
+    "n": "A. Pereira"
+   },
+   {
+    "k": "p",
+    "l": "f",
+    "m": "120'",
+    "n": "T. Zwane"
+   },
+   {
+    "k": "p",
+    "l": "c",
+    "m": "120'",
+    "n": "M. Freitas"
+   },
+   {
+    "k": "p",
+    "l": "f",
+    "m": "120'",
+    "n": "M. Allende"
    }
   ],
   "lg": "fifa.intercontinental_cup",
   "local": "Jassim Bin Hamad Stadium, Doha",
+  "nota": "Pênaltis: 4 x 5",
+  "placar": {
+   "casa": 0,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401938067": {
