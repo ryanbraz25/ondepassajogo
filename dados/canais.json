@@ -1,178 +1,7 @@
 {
  "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
- "atualizado": "2026-12-11T11:44:43-03:00",
+ "atualizado": "2026-12-11T23:47:14-03:00",
  "jogos": [
-  {
-   "data": "2026-12-09",
-   "casa": "Palmeiras",
-   "fora": "Toluca",
-   "canais": [
-    "globo",
-    "sportv",
-    "getv",
-    "cazetv",
-    "globoplay"
-   ],
-   "status": "confirmado",
-   "links": {
-    "getv": "https://www.youtube.com/@getv",
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "nota": "Globo e sportv na TV, Globoplay; ge tv e CazéTV grátis no YouTube",
-   "rodada": "Copa Intercontinental – Dérbi das Américas"
-  },
-  {
-   "data": "2026-12-09",
-   "casa": "Real Betis",
-   "fora": "Como",
-   "canais": [
-    "tnt",
-    "hbomax"
-   ],
-   "status": "confirmado",
-   "rodada": "Fase de liga - 6ª rodada",
-   "nota": "TNT e HBO Max"
-  },
-  {
-   "data": "2026-12-09",
-   "casa": "Slovan Bratislava",
-   "fora": "Shakhtar Donetsk",
-   "canais": [
-    "tnt",
-    "hbomax"
-   ],
-   "status": "confirmado",
-   "rodada": "Fase de liga - 6ª rodada",
-   "nota": "Space e HBO Max"
-  },
-  {
-   "data": "2026-12-09",
-   "casa": "Rayo Vallecano",
-   "fora": "Athletic Club",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "8ª rodada (jogo adiado)",
-   "nota": "CazéTV grátis no YouTube"
-  },
-  {
-   "data": "2026-12-09",
-   "casa": "Derby County",
-   "fora": "Bristol City",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-09",
-   "casa": "Lincoln City",
-   "fora": "Stoke City",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-09",
-   "casa": "Preston North End",
-   "fora": "Portsmouth",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-09",
-   "casa": "Arsenal",
-   "fora": "Real Madrid",
-   "canais": [
-    "hbomax"
-   ],
-   "status": "confirmado",
-   "rodada": "Fase de liga - 6ª rodada"
-  },
-  {
-   "data": "2026-12-09",
-   "casa": "Borussia Dortmund",
-   "fora": "Inter de Milão",
-   "canais": [
-    "hbomax"
-   ],
-   "status": "confirmado",
-   "rodada": "Fase de liga - 6ª rodada"
-  },
-  {
-   "data": "2026-12-09",
-   "casa": "LASK Linz",
-   "fora": "Fenerbahce",
-   "canais": [
-    "hbomax"
-   ],
-   "status": "confirmado",
-   "rodada": "Fase de liga - 6ª rodada"
-  },
-  {
-   "data": "2026-12-09",
-   "casa": "Lens",
-   "fora": "Bodo/Glimt",
-   "canais": [
-    "hbomax"
-   ],
-   "status": "confirmado",
-   "rodada": "Fase de liga - 6ª rodada"
-  },
-  {
-   "data": "2026-12-09",
-   "casa": "Liverpool",
-   "fora": "FC Porto",
-   "canais": [
-    "tnt",
-    "hbomax"
-   ],
-   "status": "confirmado",
-   "rodada": "Fase de liga - 6ª rodada",
-   "links": {
-    "tnt": "https://www.youtube.com/@TNTSportsBR"
-   },
-   "nota": "TNT na TV e no YouTube; HBO Max"
-  },
-  {
-   "data": "2026-12-09",
-   "casa": "PSV Eindhoven",
-   "fora": "Atlético de Madrid",
-   "canais": [
-    "tnt",
-    "hbomax"
-   ],
-   "status": "confirmado",
-   "rodada": "Fase de liga - 6ª rodada",
-   "nota": "Space e HBO Max"
-  },
-  {
-   "data": "2026-12-09",
-   "casa": "Southampton",
-   "fora": "Burnley",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-09",
-   "casa": "VfB Stuttgart",
-   "fora": "Lille",
-   "canais": [
-    "hbomax"
-   ],
-   "status": "confirmado",
-   "rodada": "Fase de liga - 6ª rodada"
-  },
   {
    "data": "2026-12-10",
    "casa": "Abha",
@@ -841,7 +670,10 @@
    "canais": [
     "goat"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado",
+   "links": {
+    "goat": "https://www.youtube.com/@canalgoatbr"
+   }
   },
   {
    "data": "2026-12-12",
@@ -889,6 +721,7 @@
    "fora": "FC Augsburg",
    "canais": [
     "sportynet",
+    "xsports",
     "onefootball"
    ],
    "status": "confirmado",
@@ -896,26 +729,35 @@
     "sportynet": "https://www.youtube.com/@SportyNetBrasil"
    },
    "rodada": "13ª rodada",
-   "nota": "SportyNet na TV e no YouTube"
+   "nota": "SportyNet na TV e no YouTube; Xsports"
   },
   {
    "data": "2026-12-12",
    "casa": "FC Cologne",
    "fora": "RB Leipzig",
    "canais": [
+    "romariotv",
     "sportv",
     "onefootball"
    ],
-   "status": "confirmado"
+   "status": "confirmado",
+   "links": {
+    "romariotv": "https://www.youtube.com/@RomarioTVoficial"
+   },
+   "nota": "Romário TV grátis no YouTube; sportv na TV"
   },
   {
    "data": "2026-12-12",
    "casa": "SC Paderborn 07",
    "fora": "SV Elversberg",
    "canais": [
+    "goat",
     "onefootball"
    ],
-   "status": "confirmado"
+   "status": "confirmado",
+   "links": {
+    "goat": "https://www.youtube.com/@canalgoatbr"
+   }
   },
   {
    "data": "2026-12-12",
@@ -925,7 +767,10 @@
     "goat",
     "onefootball"
    ],
-   "status": "confirmado"
+   "status": "confirmado",
+   "links": {
+    "goat": "https://www.youtube.com/@canalgoatbr"
+   }
   },
   {
    "data": "2026-12-12",
@@ -1071,7 +916,8 @@
    "casa": "Paris Saint-Germain",
    "fora": "Paris FC",
    "canais": [
-    "cazetv"
+    "cazetv",
+    "xsports"
    ],
    "status": "confirmado",
    "links": {
@@ -1113,12 +959,14 @@
    "casa": "Al Nassr",
    "fora": "Al Shabab",
    "canais": [
-    "goat",
-    "sportv",
-    "band"
+    "band",
+    "goat"
    ],
-   "status": "a_confirmar",
-   "nota": "Band, sportv 3 e Canal GOAT (a confirmar)"
+   "status": "confirmado",
+   "nota": "Band na TV aberta; Canal GOAT no YouTube",
+   "links": {
+    "goat": "https://www.youtube.com/@canalgoatbr"
+   }
   },
   {
    "data": "2026-12-12",
@@ -1129,7 +977,10 @@
     "onefootball"
    ],
    "status": "confirmado",
-   "nota": "Jovem Pan Esportes grátis no YouTube; OneFootball"
+   "nota": "Jovem Pan Esportes grátis no YouTube; OneFootball",
+   "links": {
+    "jovempan": "https://www.youtube.com/@jovempanesportes"
+   }
   },
   {
    "data": "2026-12-12",
@@ -1323,9 +1174,11 @@
    "casa": "Lazio",
    "fora": "Roma",
    "canais": [
+    "espn",
     "disney"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado",
+   "nota": "clássico"
   },
   {
    "data": "2026-12-13",
@@ -1426,7 +1279,10 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   }
   },
   {
    "data": "2026-12-13",
@@ -1503,7 +1359,10 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   }
   },
   {
    "data": "2026-12-13",
@@ -1524,7 +1383,7 @@
    ],
    "status": "confirmado",
    "rodada": "13ª rodada",
-   "nota": "SportyNet na TV por assinatura"
+   "nota": "SportyNet só na TV por assinatura"
   },
   {
    "data": "2026-12-13",
@@ -1542,7 +1401,10 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   }
   },
   {
    "data": "2026-12-13",
@@ -1587,16 +1449,21 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
+   "nota": "clássico"
   },
   {
    "data": "2026-12-13",
    "casa": "Napoli",
    "fora": "Milan",
    "canais": [
+    "espn",
     "disney"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado"
   },
   {
    "data": "2026-12-13",
