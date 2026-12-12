@@ -246,6 +246,10 @@
   ],
   "lg": "ita.1",
   "local": "Giuseppe Sinigaglia, Como",
+  "placar": {
+   "casa": 2,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401874836": {
@@ -774,6 +778,10 @@
   ],
   "lg": "ned.1",
   "local": "MAC³PARK Stadion, Zwolle",
+  "placar": {
+   "casa": 0,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401875516": {
@@ -1044,6 +1052,10 @@
   ],
   "lg": "fra.1",
   "local": "Stade Océane, Le Havre",
+  "placar": {
+   "casa": 2,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401876374": {
@@ -1063,8 +1075,20 @@
   "fase": "2026-27-ligue-1",
   "fora": "Troyes",
   "inicio": "2026-12-12T16:45:00-03:00",
+  "lances": [
+   {
+    "k": "p",
+    "l": "f",
+    "m": "90+10'",
+    "n": "K. Diawara"
+   }
+  ],
   "lg": "fra.1",
   "local": "Stade Francis-Le Blé, Brest",
+  "placar": {
+   "casa": 0,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401876375": {
@@ -1133,6 +1157,10 @@
   ],
   "lg": "fra.1",
   "local": "Stade Raymond Kopa, Angers",
+  "placar": {
+   "casa": 1,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401878731": {
@@ -3309,6 +3337,10 @@
   ],
   "lg": "esp.1",
   "local": "Estadio La Cartuja, Sevilla",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401882776": {
@@ -4249,8 +4281,38 @@
   "fase": "2026-27-portuguese-primeira-liga",
   "fora": "Sporting CP",
   "inicio": "2026-12-12T17:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "49'",
+    "n": "R. Zalazar"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "68'",
+    "n": "G. Inácio"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "73'",
+    "n": "R. Zalazar"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "77'",
+    "n": "R. Zalazar"
+   }
+  ],
   "lg": "por.1",
   "local": "Estádio Cidade de Barcelos, Barcelos",
+  "placar": {
+   "casa": 0,
+   "fora": 4
+  },
   "status": "a_confirmar"
  },
  "espn:401885373": {

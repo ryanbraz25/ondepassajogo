@@ -1151,236 +1151,264 @@
  },
  "401874821": {
   "achada": "2026-12-12T18:40-03:00",
-  "atualizada": "2026-12-12T18:40-03:00",
+  "atualizada": "2026-12-12T19:35-03:00",
   "casa": {
    "esquema": "4-2-3-1",
    "reservas": [
     {
-     "e": "?",
+     "e": "45'",
      "fp": 0,
      "id": "297084",
      "n": "27",
      "nome": "Y. Couto",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
+     "e": "53'",
      "fp": 0,
      "id": "364742",
      "n": "11",
      "nome": "A. Diao",
      "pos": "SUB",
-     "s": "?"
+     "st": {
+      "ch": 3,
+      "fs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "411276",
      "n": "54",
      "nome": "M. Papaccioli",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "380970",
      "n": "15",
      "nome": "A. Lahdo",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "181060",
      "n": "18",
      "nome": "E. Goldaniga",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "387723",
      "n": "30",
      "nome": "M. Liberali",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
+     "e": "45'",
      "fp": 0,
      "id": "192146",
      "n": "3",
      "nome": "Á. Valle",
      "pos": "SUB",
-     "s": "?"
+     "st": {
+      "cg": 1,
+      "ch": 1,
+      "fs": 1,
+      "g": 1
+     }
     },
     {
-     "e": "?",
+     "e": "63'",
      "fp": 0,
      "id": "309241",
      "n": "5",
      "nome": "M. Perrone",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "252372",
      "n": "13",
      "nome": "A. Dossena",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "115025",
      "n": "22",
      "nome": "M. Vigorito",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "325553",
      "n": "53",
      "nome": "W. Kambwala",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
+     "e": "89'",
      "fp": 0,
      "id": "323273",
      "n": "28",
      "nome": "I. Smolcic",
      "pos": "SUB",
-     "s": "?"
+     "st": {
+      "fc": 1
+     }
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "265912",
      "n": "8",
      "nome": "M. Caqueret",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "108662",
      "n": "97",
      "nome": "R. Sánchez",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     }
    ],
    "titulares": [
     {
-     "e": "?",
      "fp": 1,
      "id": "214740",
      "n": "1",
      "nome": "J. Butez",
      "pos": "G",
-     "s": "?"
+     "st": {
+      "df": 2,
+      "gs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 2,
      "id": "227784",
      "n": "99",
      "nome": "T. Chalobah",
      "pos": "RB",
-     "s": "?"
+     "st": {
+      "fs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 3,
      "id": "317233",
      "n": "16",
      "nome": "Kaiki",
      "pos": "LB",
-     "s": "?"
+     "s": "45'",
+     "st": {
+      "fc": 1,
+      "fs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 4,
      "id": "276822",
      "n": "21",
      "nome": "S. Ricci",
      "pos": "LM",
-     "s": "?"
+     "s": "63'",
+     "st": {
+      "ch": 1,
+      "fs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 5,
-     "id": "175887",
-     "n": "2",
-     "nome": "M. Kempf",
-     "pos": "CD-R",
-     "s": "?"
-    },
-    {
-     "e": "?",
-     "fp": 6,
      "id": "380318",
      "n": "4",
      "nome": "J. Ramón",
-     "pos": "CD-L",
-     "s": "?"
+     "pos": "CD-R",
+     "st": {
+      "cg": 1,
+      "ch": 2,
+      "fc": 1,
+      "fs": 1,
+      "g": 1
+     }
     },
     {
-     "e": "?",
+     "fp": 6,
+     "id": "175887",
+     "n": "2",
+     "nome": "M. Kempf",
+     "pos": "CD-L",
+     "st": {
+      "cg": 1,
+      "ch": 2,
+      "fc": 2,
+      "fs": 1
+     }
+    },
+    {
      "fp": 7,
      "id": "337858",
      "n": "42",
      "nome": "J. Addai",
      "pos": "AM-R",
-     "s": "?"
+     "s": "53'",
+     "st": {
+      "am": 1,
+      "fc": 3,
+      "fs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 8,
      "id": "291285",
      "n": "7",
      "nome": "L. Da Cunha",
      "pos": "RM",
-     "s": "?"
+     "st": {
+      "cg": 1,
+      "ch": 1,
+      "fc": 1
+     }
     },
     {
-     "e": "?",
      "fp": 9,
      "id": "262071",
      "n": "9",
      "nome": "T. Douvikas",
      "pos": "F",
-     "s": "?"
+     "st": {
+      "a": 1,
+      "cg": 1,
+      "ch": 2,
+      "fc": 2,
+      "fs": 4,
+      "imp": 1
+     }
     },
     {
-     "e": "?",
      "fp": 10,
      "id": "337970",
      "n": "10",
      "nome": "N. Paz",
      "pos": "AM",
-     "s": "?"
+     "s": "89'",
+     "st": {
+      "a": 1,
+      "ch": 3,
+      "fc": 2
+     }
     },
     {
-     "e": "?",
      "fp": 11,
      "id": "311475",
      "n": "20",
      "nome": "M. Baturina",
      "pos": "AM-L",
-     "s": "?"
+     "s": "45'",
+     "st": {
+      "fc": 1,
+      "fs": 3
+     }
     }
    ]
   },
@@ -1390,237 +1418,325 @@
    "esquema": "3-4-3",
    "reservas": [
     {
-     "e": "?",
+     "e": "70'",
      "fp": 0,
      "id": "228333",
      "n": "6",
      "nome": "N. Moro",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
+     "e": "83'",
      "fp": 0,
      "id": "410325",
      "n": "18",
      "nome": "M. Libra",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "388880",
      "n": "25",
      "nome": "M. Pessina",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "68070",
      "n": "29",
      "nome": "L. De Silvestri",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "365160",
      "n": "8",
      "nome": "M. Amondarain",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
+     "e": "60'",
      "fp": 0,
      "id": "361818",
      "n": "5",
      "nome": "E. Helland",
      "pos": "SUB",
-     "s": "?"
+     "st": {
+      "fc": 1
+     }
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "285438",
      "n": "91",
      "nome": "R. Piccoli",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "272867",
      "n": "14",
      "nome": "T. Heggem",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
+     "e": "60'",
      "fp": 0,
      "id": "180956",
      "n": "10",
      "nome": "F. Bernardeschi",
      "pos": "SUB",
-     "s": "?"
+     "st": {
+      "ch": 1,
+      "fc": 1,
+      "imp": 1
+     }
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "410822",
      "n": "72",
      "nome": "U. Happonen",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "355997",
      "n": "11",
      "nome": "S. Mbangula",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "226211",
      "n": "9",
      "nome": "A. Dovbyk",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
+     "e": "70'",
      "fp": 0,
      "id": "331770",
      "n": "23",
      "nome": "R. Alhassane",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "320947",
      "n": "17",
      "nome": "O. El Azzouzi",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     }
    ],
    "titulares": [
     {
-     "e": "?",
      "fp": 1,
      "id": "179358",
      "n": "1",
      "nome": "L. Skorupski",
      "pos": "G",
-     "s": "?"
+     "st": {
+      "df": 2,
+      "gs": 2
+     }
     },
     {
-     "e": "?",
      "fp": 2,
      "id": "291560",
      "n": "20",
      "nome": "N. Zortea",
      "pos": "RM",
-     "s": "?"
+     "st": {
+      "ch": 1,
+      "fc": 3,
+      "fs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 3,
      "id": "261616",
      "n": "33",
      "nome": "J. Miranda",
      "pos": "LM",
-     "s": "?"
+     "s": "70'",
+     "st": {
+      "a": 1,
+      "cg": 1,
+      "ch": 2,
+      "fc": 1,
+      "fs": 3
+     }
     },
     {
-     "e": "?",
      "fp": 4,
      "id": "304222",
      "n": "3",
      "nome": "A. Theate",
      "pos": "CD-L",
-     "s": "?"
+     "st": {
+      "am": 1,
+      "fc": 1
+     }
     },
     {
-     "e": "?",
      "fp": 5,
      "id": "250707",
      "n": "16",
      "nome": "N. Casale",
      "pos": "CD",
-     "s": "?"
+     "s": "60'",
+     "st": {
+      "am": 1,
+      "ch": 1,
+      "fc": 1,
+      "fs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 6,
      "id": "91873",
      "n": "36",
      "nome": "M. Darmian",
      "pos": "CD-R",
-     "s": "?"
+     "st": {
+      "fc": 2,
+      "fs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 7,
-     "id": "276654",
-     "n": "4",
-     "nome": "T. Pobega",
-     "pos": "CM-R",
-     "s": "?"
-    },
-    {
-     "e": "?",
-     "fp": 8,
      "id": "202429",
      "n": "19",
      "nome": "L. Ferguson",
-     "pos": "CM-L",
-     "s": "?"
+     "pos": "CM-R",
+     "s": "83'",
+     "st": {
+      "cg": 1,
+      "ch": 1,
+      "fc": 1,
+      "fs": 2,
+      "g": 1
+     }
     },
     {
-     "e": "?",
+     "fp": 8,
+     "id": "276654",
+     "n": "4",
+     "nome": "T. Pobega",
+     "pos": "CM-L",
+     "s": "70'",
+     "st": {
+      "am": 1,
+      "fc": 1
+     }
+    },
+    {
      "fp": 9,
      "id": "238407",
      "n": "21",
      "nome": "J. Odgaard",
      "pos": "F",
-     "s": "?"
+     "st": {
+      "ch": 2,
+      "fc": 3,
+      "fs": 1,
+      "imp": 2
+     }
     },
     {
-     "e": "?",
      "fp": 10,
      "id": "234426",
      "n": "7",
      "nome": "R. Orsolini",
      "pos": "CF-R",
-     "s": "?"
+     "s": "60'",
+     "st": {
+      "cg": 1,
+      "ch": 2,
+      "fs": 1,
+      "imp": 4
+     }
     },
     {
-     "e": "?",
      "fp": 11,
      "id": "287790",
      "n": "28",
      "nome": "N. Cambiaghi",
      "pos": "CF-L",
-     "s": "?"
+     "st": {
+      "ch": 2,
+      "fc": 1,
+      "fs": 4,
+      "imp": 1
+     }
     }
    ]
   },
   "inicio": "2026-12-12T16:45:00-03:00",
   "pg": "",
-  "subs": [],
+  "subs": [
+   {
+    "ent": "Á. Valle",
+    "l": "c",
+    "m": "45'",
+    "sai": "Kaiki"
+   },
+   {
+    "ent": "Y. Couto",
+    "l": "c",
+    "m": "45'",
+    "sai": "M. Baturina"
+   },
+   {
+    "ent": "A. Diao",
+    "l": "c",
+    "m": "53'",
+    "sai": "J. Addai"
+   },
+   {
+    "ent": "E. Helland",
+    "l": "f",
+    "m": "60'",
+    "sai": "N. Casale"
+   },
+   {
+    "ent": "F. Bernardeschi",
+    "l": "f",
+    "m": "60'",
+    "sai": "R. Orsolini"
+   },
+   {
+    "ent": "M. Perrone",
+    "l": "c",
+    "m": "63'",
+    "sai": "S. Ricci"
+   },
+   {
+    "ent": "R. Alhassane",
+    "l": "f",
+    "m": "70'",
+    "sai": "J. Miranda"
+   },
+   {
+    "ent": "N. Moro",
+    "l": "f",
+    "m": "70'",
+    "sai": "T. Pobega"
+   },
+   {
+    "ent": "M. Libra",
+    "l": "f",
+    "m": "83'",
+    "sai": "L. Ferguson"
+   },
+   {
+    "ent": "I. Smolcic",
+    "l": "c",
+    "m": "89'",
+    "sai": "N. Paz"
+   }
+  ],
   "time_casa": "Como",
   "time_fora": "Bologna",
   "v": 3
@@ -2710,191 +2826,197 @@
  },
  "401875515": {
   "achada": "2026-12-12T18:40-03:00",
-  "atualizada": "2026-12-12T18:40-03:00",
+  "atualizada": "2026-12-12T19:35-03:00",
   "casa": {
    "esquema": "4-2-3-1",
    "reservas": [
     {
-     "e": "?",
+     "e": "27'",
      "fp": 0,
      "id": "297340",
      "n": "22",
      "nome": "I. Cissoko",
      "pos": "SUB",
-     "s": "?"
+     "st": {
+      "fs": 2
+     }
     },
     {
-     "e": "?",
+     "e": "78'",
      "fp": 0,
      "id": "272329",
      "n": "25",
      "nome": "T. Oosting",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "295628",
      "n": "4",
      "nome": "T. Velthuis",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "408620",
      "n": "26",
      "nome": "J. Pereira Da Gama",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "330425",
      "n": "16",
      "nome": "T. De Graaff",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
+     "e": "53'",
      "fp": 0,
      "id": "241527",
      "n": "10",
      "nome": "K. Kostons",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "403548",
      "n": "6",
      "nome": "J. Bürger",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "321101",
      "n": "41",
      "nome": "D. Verduin",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
+     "e": "27'",
      "fp": 0,
      "id": "224786",
      "n": "2",
      "nome": "S. Floranus",
      "pos": "SUB",
-     "s": "?"
+     "st": {
+      "fc": 1,
+      "fs": 1
+     }
     }
    ],
    "titulares": [
     {
-     "e": "?",
      "fp": 1,
      "id": "263619",
      "n": "1",
      "nome": "J. Schendelaar",
      "pos": "G",
-     "s": "?"
+     "st": {
+      "df": 7,
+      "gs": 2
+     }
     },
     {
-     "e": "?",
      "fp": 2,
      "id": "333618",
      "n": "3",
      "nome": "O. Aertssen",
-     "pos": "RB",
-     "s": "?"
+     "pos": "RB"
     },
     {
-     "e": "?",
      "fp": 3,
      "id": "333760",
      "n": "33",
      "nome": "D. Van Der Haar",
      "pos": "LB",
-     "s": "?"
+     "s": "27'"
     },
     {
-     "e": "?",
      "fp": 4,
      "id": "313342",
      "n": "8",
      "nome": "T. Sommer",
      "pos": "LM",
-     "s": "?"
+     "s": "53'"
     },
     {
-     "e": "?",
      "fp": 5,
      "id": "271210",
      "n": "28",
      "nome": "S. Graves",
      "pos": "CD-R",
-     "s": "?"
+     "s": "78'",
+     "st": {
+      "ch": 1
+     }
     },
     {
-     "e": "?",
      "fp": 6,
      "id": "131354",
      "n": "24",
      "nome": "N. Viergever",
      "pos": "CD-L",
-     "s": "?"
+     "st": {
+      "fc": 1
+     }
     },
     {
-     "e": "?",
      "fp": 7,
      "id": "286854",
      "n": "11",
      "nome": "D. Mbayo",
      "pos": "AM-R",
-     "s": "?"
+     "st": {
+      "cg": 2,
+      "ch": 7,
+      "fs": 3
+     }
     },
     {
-     "e": "?",
      "fp": 8,
      "id": "415365",
      "n": "37",
      "nome": "G. Van Der Wal",
      "pos": "RM",
-     "s": "?"
+     "st": {
+      "ch": 2,
+      "fc": 1
+     }
     },
     {
-     "e": "?",
      "fp": 9,
      "id": "276819",
      "n": "17",
      "nome": "S. van Hooijdonk",
      "pos": "F",
-     "s": "?"
+     "st": {
+      "ch": 4,
+      "fs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 10,
      "id": "215159",
      "n": "7",
      "nome": "Y. Namli",
      "pos": "AM",
-     "s": "?"
+     "st": {
+      "cg": 2,
+      "ch": 4,
+      "fs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 11,
      "id": "279756",
      "n": "9",
      "nome": "E. Sörensen",
      "pos": "AM-L",
-     "s": "?"
+     "s": "27'",
+     "st": {
+      "fs": 1
+     }
     }
    ]
   },
@@ -2904,201 +3026,264 @@
    "esquema": "4-3-3",
    "reservas": [
     {
-     "e": "?",
+     "e": "67'",
      "fp": 0,
      "id": "388590",
      "n": "24",
      "nome": "G. Cairo",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "403896",
      "n": "22",
      "nome": "O. Turay",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
+     "e": "74'",
      "fp": 0,
      "id": "344197",
      "n": "28",
      "nome": "N. Groen",
      "pos": "SUB",
-     "s": "?"
+     "st": {
+      "cg": 1,
+      "ch": 1
+     }
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "288895",
      "n": "16",
      "nome": "C. Biai",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "5326203",
      "n": "34",
      "nome": "Q. Kraaivanger",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
+     "e": "67'",
      "fp": 0,
      "id": "372025",
      "n": "2",
      "nome": "E. Da Silva Moreira",
      "pos": "SUB",
-     "s": "?"
+     "st": {
+      "ch": 1
+     }
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "365032",
      "n": "18",
      "nome": "V. Sulzbacher",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "278383",
      "n": "15",
      "nome": "S. Janssen",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "188055",
      "n": "11",
      "nome": "A. Jahanbakhsh",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
+     "e": "74'",
      "fp": 0,
      "id": "387986",
      "n": "21",
      "nome": "I. Silva Timas",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     }
    ],
    "titulares": [
     {
-     "e": "?",
      "fp": 1,
      "id": "196688",
      "n": "1",
      "nome": "S. van Gassel",
      "pos": "G",
-     "s": "?"
+     "st": {
+      "df": 4
+     }
     },
     {
-     "e": "?",
      "fp": 2,
      "id": "212769",
      "n": "5",
      "nome": "G. Bijl",
      "pos": "RB",
-     "s": "?"
+     "s": "67'",
+     "st": {
+      "am": 1,
+      "fc": 2
+     }
     },
     {
-     "e": "?",
      "fp": 3,
      "id": "366388",
      "n": "12",
      "nome": "K. Bos",
      "pos": "LB",
-     "s": "?"
+     "st": {
+      "fc": 3
+     }
     },
     {
-     "e": "?",
      "fp": 4,
      "id": "321080",
      "n": "20",
      "nome": "L. Hartjes",
      "pos": "CM",
-     "s": "?"
+     "st": {
+      "cg": 1,
+      "ch": 1
+     }
     },
     {
-     "e": "?",
      "fp": 5,
      "id": "305597",
      "n": "3",
      "nome": "R. Meissen",
      "pos": "CD-R",
-     "s": "?"
+     "st": {
+      "ch": 1,
+      "fc": 2
+     }
     },
     {
-     "e": "?",
      "fp": 6,
      "id": "386880",
      "n": "14",
      "nome": "J. Plug",
-     "pos": "CD-L",
-     "s": "?"
+     "pos": "CD-L"
     },
     {
-     "e": "?",
      "fp": 7,
      "id": "343207",
      "n": "8",
      "nome": "I. Yegoian",
      "pos": "RM",
-     "s": "?"
+     "st": {
+      "a": 2,
+      "am": 1,
+      "ch": 1,
+      "fc": 2,
+      "fs": 2
+     }
     },
     {
-     "e": "?",
      "fp": 8,
      "id": "328957",
      "n": "6",
      "nome": "D. Van Vianen",
      "pos": "LM",
-     "s": "?"
+     "s": "67'"
     },
     {
-     "e": "?",
      "fp": 9,
      "id": "340197",
      "n": "9",
      "nome": "M. Dominguez",
      "pos": "F",
-     "s": "?"
+     "s": "74'",
+     "st": {
+      "cg": 3,
+      "ch": 6,
+      "fc": 1,
+      "fs": 1,
+      "g": 1
+     }
     },
     {
-     "e": "?",
      "fp": 10,
      "id": "388327",
      "n": "7",
      "nome": "A. Sliti",
      "pos": "RF",
-     "s": "?"
+     "s": "74'",
+     "st": {
+      "cg": 4,
+      "ch": 4,
+      "g": 1
+     }
     },
     {
-     "e": "?",
      "fp": 11,
      "id": "321905",
      "n": "30",
      "nome": "Á. Þorsteinsson",
      "pos": "LF",
-     "s": "?"
+     "st": {
+      "cg": 2,
+      "ch": 3
+     }
     }
    ]
   },
   "inicio": "2026-12-12T17:00:00-03:00",
   "pg": "",
-  "subs": [],
+  "subs": [
+   {
+    "ent": "S. Floranus",
+    "l": "c",
+    "m": "27'",
+    "sai": "D. Van Der Haar"
+   },
+   {
+    "ent": "I. Cissoko",
+    "l": "c",
+    "m": "27'",
+    "sai": "E. Sörensen"
+   },
+   {
+    "ent": "K. Kostons",
+    "l": "c",
+    "m": "53'",
+    "sai": "T. Sommer"
+   },
+   {
+    "ent": "E. Da Silva Moreira",
+    "l": "f",
+    "m": "67'",
+    "sai": "G. Bijl"
+   },
+   {
+    "ent": "G. Cairo",
+    "l": "f",
+    "m": "67'",
+    "sai": "D. Van Vianen"
+   },
+   {
+    "ent": "I. Silva Timas",
+    "l": "f",
+    "m": "74'",
+    "sai": "A. Sliti"
+   },
+   {
+    "ent": "N. Groen",
+    "l": "f",
+    "m": "74'",
+    "sai": "M. Dominguez"
+   },
+   {
+    "ent": "T. Oosting",
+    "l": "c",
+    "m": "78'",
+    "sai": "S. Graves"
+   }
+  ],
   "time_casa": "PEC Zwolle",
   "time_fora": "Excelsior",
   "v": 3
@@ -4075,23 +4260,32 @@
  },
  "401876371": {
   "achada": "2026-12-12T17:42-03:00",
-  "atualizada": "2026-12-12T18:40-03:00",
+  "atualizada": "2026-12-12T19:35-03:00",
   "casa": {
    "esquema": "3-4-2-1",
    "reservas": [
     {
+     "e": "71'",
      "fp": 0,
      "id": "282597",
      "n": "21",
      "nome": "I. Jansson",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fc": 1,
+      "fs": 1
+     }
     },
     {
+     "e": "71'",
      "fp": 0,
      "id": "265234",
      "n": "2",
      "nome": "A. Abdi",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "ch": 1
+     }
     },
     {
      "fp": 0,
@@ -4108,6 +4302,7 @@
      "pos": "SUB"
     },
     {
+     "e": "72'",
      "fp": 0,
      "id": "176816",
      "n": "8",
@@ -4129,6 +4324,7 @@
      "pos": "SUB"
     },
     {
+     "e": "87'",
      "fp": 0,
      "id": "3117261",
      "n": "35",
@@ -4149,70 +4345,120 @@
      "id": "241029",
      "n": "23",
      "nome": "Y. Diouf",
-     "pos": "G"
+     "pos": "G",
+     "st": {
+      "df": 3,
+      "fs": 1,
+      "gs": 2
+     }
     },
     {
      "fp": 2,
      "id": "232089",
      "n": "92",
      "nome": "J. Clauss",
-     "pos": "RM"
+     "pos": "RM",
+     "st": {
+      "cg": 1,
+      "ch": 1,
+      "g": 1
+     }
     },
     {
      "fp": 3,
      "id": "298030",
      "n": "27",
      "nome": "N. Nkounkou",
-     "pos": "LM"
+     "pos": "LM",
+     "s": "71'",
+     "st": {
+      "ch": 1,
+      "fc": 1,
+      "fs": 1
+     }
     },
     {
      "fp": 4,
      "id": "236957",
      "n": "5",
      "nome": "M. Abdelmoneim",
-     "pos": "CD-L"
+     "pos": "CD-L",
+     "st": {
+      "fc": 1
+     }
     },
     {
      "fp": 5,
      "id": "255192",
      "n": "55",
      "nome": "Y. Ndayishimiye",
-     "pos": "CD"
+     "pos": "CD",
+     "st": {
+      "ch": 1,
+      "fc": 1,
+      "fs": 1
+     }
     },
     {
      "fp": 6,
      "id": "305669",
      "n": "36",
      "nome": "A. Seidu",
-     "pos": "CD-R"
+     "pos": "CD-R",
+     "st": {
+      "am": 1,
+      "fc": 2,
+      "fs": 2
+     }
     },
     {
      "fp": 7,
      "id": "357425",
      "n": "39",
      "nome": "D. Coulibaly",
-     "pos": "CM-R"
+     "pos": "CM-R",
+     "s": "87'",
+     "st": {
+      "ch": 4,
+      "fs": 1
+     }
     },
     {
      "fp": 8,
      "id": "164895",
      "n": "28",
      "nome": "A. Witsel",
-     "pos": "CM-L"
+     "pos": "CM-L",
+     "s": "72'",
+     "st": {
+      "cg": 1,
+      "ch": 3
+     }
     },
     {
      "fp": 9,
      "id": "311118",
      "n": "11",
      "nome": "E. Wahi",
-     "pos": "F"
+     "pos": "F",
+     "st": {
+      "cg": 1,
+      "ch": 2,
+      "fc": 1,
+      "fs": 2,
+      "imp": 3
+     }
     },
     {
      "fp": 10,
      "id": "239905",
      "n": "7",
      "nome": "G. Hein",
-     "pos": "CF-R"
+     "pos": "CF-R",
+     "st": {
+      "ch": 2,
+      "fs": 1
+     }
     },
     {
      "fp": 11,
@@ -4220,8 +4466,11 @@
      "n": "9",
      "nome": "M. Amoura",
      "pos": "CF-L",
+     "s": "71'",
      "st": {
-      "ch": 1
+      "ch": 1,
+      "fc": 2,
+      "fs": 1
      }
     }
    ]
@@ -4239,6 +4488,7 @@
      "pos": "SUB"
     },
     {
+     "e": "65'",
      "fp": 0,
      "id": "228557",
      "n": "21",
@@ -4267,11 +4517,16 @@
      "pos": "SUB"
     },
     {
+     "e": "65'",
      "fp": 0,
      "id": "308246",
      "n": "19",
      "nome": "A. Sima",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "ch": 1,
+      "fc": 1
+     }
     },
     {
      "fp": 0,
@@ -4288,6 +4543,7 @@
      "pos": "SUB"
     },
     {
+     "e": "80'",
      "fp": 0,
      "id": "181946",
      "n": "2",
@@ -4301,14 +4557,23 @@
      "id": "344517",
      "n": "40",
      "nome": "R. Risser",
-     "pos": "G"
+     "pos": "G",
+     "st": {
+      "df": 2,
+      "fs": 1,
+      "gs": 1
+     }
     },
     {
      "fp": 2,
      "id": "286011",
      "n": "23",
      "nome": "S. Abdulhamid",
-     "pos": "RM"
+     "pos": "RM",
+     "s": "80'",
+     "st": {
+      "fc": 1
+     }
     },
     {
      "fp": 3,
@@ -4322,85 +4587,180 @@
      "id": "277327",
      "n": "20",
      "nome": "J. Todibo",
-     "pos": "CD-L"
+     "pos": "CD-L",
+     "st": {
+      "fc": 1
+     }
     },
     {
      "fp": 5,
      "id": "329484",
      "n": "6",
      "nome": "S. Baidoo",
-     "pos": "CD"
+     "pos": "CD",
+     "st": {
+      "cg": 1,
+      "ch": 2,
+      "fc": 2,
+      "g": 1
+     }
     },
     {
      "fp": 6,
      "id": "350577",
      "n": "25",
      "nome": "P. Ganiou",
-     "pos": "CD-R"
+     "pos": "CD-R",
+     "st": {
+      "am": 1,
+      "ch": 1,
+      "fc": 2,
+      "fs": 2
+     }
     },
     {
      "fp": 7,
      "id": "341720",
      "n": "8",
      "nome": "Y. Titraoui",
-     "pos": "CM-R"
+     "pos": "CM-R",
+     "st": {
+      "ch": 1,
+      "fc": 2,
+      "fs": 1
+     }
     },
     {
      "fp": 8,
      "id": "387061",
      "n": "5",
      "nome": "A. Bulatovic",
-     "pos": "CM-L"
+     "pos": "CM-L",
+     "s": "65'",
+     "st": {
+      "cg": 1,
+      "ch": 1,
+      "fc": 1
+     }
     },
     {
      "fp": 9,
      "id": "215687",
      "n": "7",
      "nome": "F. Sotoca",
-     "pos": "F"
+     "pos": "F",
+     "st": {
+      "cg": 3,
+      "ch": 7,
+      "fs": 1,
+      "g": 1
+     }
     },
     {
      "fp": 10,
      "id": "156898",
      "n": "10",
      "nome": "F. Thauvin",
-     "pos": "CF-R"
+     "pos": "CF-R",
+     "st": {
+      "a": 1,
+      "fs": 3
+     }
     },
     {
      "fp": 11,
      "id": "364180",
      "n": "29",
      "nome": "F. Ivanovic",
-     "pos": "CF-L"
+     "pos": "CF-L",
+     "s": "65'",
+     "st": {
+      "ch": 1,
+      "fc": 2,
+      "fs": 1
+     }
     }
    ]
   },
   "inicio": "2026-12-12T16:45:00-03:00",
   "pg": "",
-  "subs": [],
+  "subs": [
+   {
+    "ent": "A. Haidara",
+    "l": "f",
+    "m": "65'",
+    "sai": "A. Bulatovic"
+   },
+   {
+    "ent": "A. Sima",
+    "l": "f",
+    "m": "65'",
+    "sai": "F. Ivanovic"
+   },
+   {
+    "ent": "A. Abdi",
+    "l": "c",
+    "m": "71'",
+    "sai": "N. Nkounkou"
+   },
+   {
+    "ent": "I. Jansson",
+    "l": "c",
+    "m": "71'",
+    "sai": "M. Amoura"
+   },
+   {
+    "ent": "M. Sanson",
+    "l": "c",
+    "m": "72'",
+    "sai": "A. Witsel"
+   },
+   {
+    "ent": "R. Aguilar",
+    "l": "f",
+    "m": "80'",
+    "sai": "S. Abdulhamid"
+   },
+   {
+    "ent": "X. Mandza Tsiendi",
+    "l": "c",
+    "m": "87'",
+    "sai": "D. Coulibaly"
+   }
+  ],
   "time_casa": "Nice",
   "time_fora": "Lens",
   "v": 3
  },
  "401876373": {
   "achada": "2026-12-12T17:42-03:00",
-  "atualizada": "2026-12-12T18:40-03:00",
+  "atualizada": "2026-12-12T19:35-03:00",
   "casa": {
    "esquema": "4-2-3-1",
    "reservas": [
     {
+     "e": "68'",
      "fp": 0,
      "id": "340583",
      "n": "6",
      "nome": "J. Mwanga",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "ch": 1
+     }
     },
     {
+     "e": "76'",
      "fp": 0,
      "id": "319285",
      "n": "7",
      "nome": "A. Richardson",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "cg": 1,
+      "ch": 1,
+      "fs": 1
+     }
     },
     {
      "fp": 0,
@@ -4417,18 +4777,28 @@
      "pos": "SUB"
     },
     {
+     "e": "77'",
      "fp": 0,
      "id": "392475",
      "n": "33",
      "nome": "L. Moussier",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fc": 1,
+      "imp": 1
+     }
     },
     {
+     "e": "77'",
      "fp": 0,
      "id": "346519",
      "n": "26",
      "nome": "S. Ebonog",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fc": 1,
+      "fs": 4
+     }
     },
     {
      "fp": 0,
@@ -4438,11 +4808,19 @@
      "pos": "SUB"
     },
     {
+     "e": "63'",
      "fp": 0,
      "id": "371557",
      "n": "44",
      "nome": "I. Bouneb",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "cg": 1,
+      "ch": 1,
+      "fc": 1,
+      "fs": 1,
+      "g": 1
+     }
     },
     {
      "fp": 0,
@@ -4458,77 +4836,127 @@
      "id": "255780",
      "n": "16",
      "nome": "A. Bodart",
-     "pos": "G"
+     "pos": "G",
+     "st": {
+      "df": 4
+     }
     },
     {
      "fp": 2,
      "id": "329755",
      "n": "12",
      "nome": "E. Jelert",
-     "pos": "RB"
+     "pos": "RB",
+     "st": {
+      "fs": 4
+     }
     },
     {
      "fp": 3,
      "id": "3132216",
      "n": "20",
      "nome": "D. Ouziad",
-     "pos": "LB"
+     "pos": "LB",
+     "st": {
+      "fc": 1
+     }
     },
     {
      "fp": 4,
      "id": "291982",
      "n": "14",
      "nome": "R. Ndiaye",
-     "pos": "LM"
+     "pos": "LM",
+     "s": "77'",
+     "st": {
+      "ch": 1,
+      "fc": 1
+     }
     },
     {
      "fp": 5,
      "id": "138563",
      "n": "23",
      "nome": "V. Sasso",
-     "pos": "CD-R"
+     "pos": "CD-R",
+     "s": "68'"
     },
     {
      "fp": 6,
      "id": "246847",
      "n": "5",
      "nome": "A. Touba",
-     "pos": "CD-L"
+     "pos": "CD-L",
+     "st": {
+      "am": 1,
+      "fc": 1,
+      "fs": 2
+     }
     },
     {
      "fp": 7,
      "id": "3140852",
      "n": "11",
      "nome": "H. Dongopandji",
-     "pos": "AM-R"
+     "pos": "AM-R",
+     "s": "76'",
+     "st": {
+      "am": 1,
+      "fc": 2,
+      "fs": 2
+     }
     },
     {
      "fp": 8,
      "id": "258270",
      "n": "15",
      "nome": "A. Seko",
-     "pos": "RM"
+     "pos": "RM",
+     "st": {
+      "ch": 1,
+      "fs": 1
+     }
     },
     {
      "fp": 9,
      "id": "243514",
      "n": "9",
      "nome": "J. Maja",
-     "pos": "F"
+     "pos": "F",
+     "s": "77'",
+     "st": {
+      "cg": 2,
+      "ch": 3,
+      "fc": 1,
+      "fs": 2,
+      "g": 1
+     }
     },
     {
      "fp": 10,
      "id": "325043",
      "n": "17",
      "nome": "K. Mizuta",
-     "pos": "AM"
+     "pos": "AM",
+     "s": "63'",
+     "st": {
+      "a": 1,
+      "cg": 1,
+      "ch": 1,
+      "fc": 3
+     }
     },
     {
      "fp": 11,
      "id": "399434",
      "n": "30",
      "nome": "S. Nakamura",
-     "pos": "AM-L"
+     "pos": "AM-L",
+     "st": {
+      "ch": 1,
+      "fc": 1,
+      "fs": 2
+     }
     }
    ]
   },
@@ -4538,11 +4966,17 @@
    "esquema": "3-1-4-2",
    "reservas": [
     {
+     "e": "58'",
      "fp": 0,
      "id": "407614",
      "n": "20",
      "nome": "W. Harhouz",
-     "pos": ""
+     "pos": "",
+     "st": {
+      "ch": 1,
+      "fc": 1,
+      "imp": 1
+     }
     },
     {
      "fp": 0,
@@ -4552,25 +4986,39 @@
      "pos": ""
     },
     {
+     "e": "76'",
      "fp": 0,
      "id": "223376",
      "n": "13",
      "nome": "H. Diallo",
-     "pos": ""
+     "pos": "",
+     "st": {
+      "fc": 1
+     }
     },
     {
+     "e": "67'",
      "fp": 0,
      "id": "397394",
      "n": "15",
      "nome": "N. Boissé",
-     "pos": ""
+     "pos": "",
+     "st": {
+      "am": 1,
+      "fc": 1
+     }
     },
     {
+     "e": "67'",
      "fp": 0,
      "id": "357006",
      "n": "28",
      "nome": "E. Colas",
-     "pos": ""
+     "pos": "",
+     "st": {
+      "fc": 1,
+      "fs": 1
+     }
     },
     {
      "fp": 0,
@@ -4580,11 +5028,18 @@
      "pos": ""
     },
     {
+     "e": "58'",
      "fp": 0,
      "id": "232335",
      "n": "9",
      "nome": "A. Rabillard",
-     "pos": ""
+     "pos": "",
+     "st": {
+      "am": 1,
+      "ch": 2,
+      "fc": 4,
+      "imp": 1
+     }
     },
     {
      "fp": 0,
@@ -4607,90 +5062,203 @@
      "id": "233308",
      "n": "98",
      "nome": "N. Kocik",
-     "pos": "G"
+     "pos": "G",
+     "st": {
+      "df": 3,
+      "gs": 2
+     }
     },
     {
      "fp": 2,
      "id": "262482",
      "n": "18",
      "nome": "L. Buades",
-     "pos": "RM"
+     "pos": "RM",
+     "s": "67'",
+     "st": {
+      "fs": 2
+     }
     },
     {
      "fp": 3,
      "id": "331636",
      "n": "22",
      "nome": "L. Calodat",
-     "pos": "LM"
+     "pos": "LM",
+     "st": {
+      "ch": 1,
+      "fs": 3
+     }
     },
     {
      "fp": 4,
      "id": "223117",
      "n": "17",
      "nome": "S. Yohou",
-     "pos": "CD"
+     "pos": "CD",
+     "st": {
+      "fc": 1
+     }
     },
     {
      "fp": 5,
      "id": "382872",
      "n": "26",
      "nome": "R. Bamba",
-     "pos": "CD-R"
+     "pos": "CD-R",
+     "st": {
+      "cg": 1,
+      "ch": 2,
+      "fc": 1
+     }
     },
     {
      "fp": 6,
      "id": "393721",
      "n": "5",
      "nome": "H. Voyer",
-     "pos": "CD-L"
+     "pos": "CD-L",
+     "st": {
+      "fc": 2,
+      "fs": 2
+     }
     },
     {
      "fp": 7,
      "id": "315460",
      "n": "10",
      "nome": "J. Vercruysse",
-     "pos": "CM-R"
+     "pos": "CM-R",
+     "s": "58'",
+     "st": {
+      "am": 1,
+      "fc": 1,
+      "fs": 3
+     }
     },
     {
      "fp": 8,
      "id": "330722",
      "n": "29",
      "nome": "L. Bretelle",
-     "pos": "SW"
+     "pos": "SW",
+     "st": {
+      "fc": 2
+     }
     },
     {
      "fp": 9,
      "id": "233702",
      "n": "25",
      "nome": "D. Guèye",
-     "pos": "CF-R"
+     "pos": "CF-R",
+     "s": "58'",
+     "st": {
+      "cg": 1,
+      "ch": 3,
+      "fc": 5,
+      "fs": 1,
+      "imp": 1
+     }
     },
     {
      "fp": 10,
      "id": "268720",
      "n": "14",
      "nome": "L. Mafouta",
-     "pos": "CF-L"
+     "pos": "CF-L",
+     "s": "76'",
+     "st": {
+      "ch": 1,
+      "fs": 1
+     }
     },
     {
      "fp": 11,
      "id": "273021",
      "n": "23",
      "nome": "D. Traoré",
-     "pos": "CM-L"
+     "pos": "CM-L",
+     "s": "67'",
+     "st": {
+      "cg": 1,
+      "ch": 4,
+      "fc": 1
+     }
     }
    ]
   },
   "inicio": "2026-12-12T16:45:00-03:00",
   "pg": "",
-  "subs": [],
+  "subs": [
+   {
+    "ent": "A. Rabillard",
+    "l": "f",
+    "m": "58'",
+    "sai": "J. Vercruysse"
+   },
+   {
+    "ent": "W. Harhouz",
+    "l": "f",
+    "m": "58'",
+    "sai": "D. Guèye"
+   },
+   {
+    "ent": "I. Bouneb",
+    "l": "c",
+    "m": "63'",
+    "sai": "K. Mizuta"
+   },
+   {
+    "ent": "N. Boissé",
+    "l": "f",
+    "m": "67'",
+    "sai": "L. Buades"
+   },
+   {
+    "ent": "E. Colas",
+    "l": "f",
+    "m": "67'",
+    "sai": "D. Traoré"
+   },
+   {
+    "ent": "J. Mwanga",
+    "l": "c",
+    "m": "68'",
+    "sai": "V. Sasso"
+   },
+   {
+    "ent": "H. Diallo",
+    "l": "f",
+    "m": "76'",
+    "sai": "L. Mafouta"
+   },
+   {
+    "ent": "A. Richardson",
+    "l": "c",
+    "m": "76'",
+    "sai": "H. Dongopandji"
+   },
+   {
+    "ent": "S. Ebonog",
+    "l": "c",
+    "m": "77'",
+    "sai": "R. Ndiaye"
+   },
+   {
+    "ent": "L. Moussier",
+    "l": "c",
+    "m": "77'",
+    "sai": "J. Maja"
+   }
+  ],
   "time_casa": "Le Havre AC",
   "time_fora": "Le Mans",
   "v": 3
  },
  "401876374": {
   "achada": "2026-12-12T18:40-03:00",
-  "atualizada": "2026-12-12T18:40-03:00",
+  "atualizada": "2026-12-12T19:35-03:00",
   "casa": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -4702,11 +5270,16 @@
      "pos": "SUB"
     },
     {
+     "e": "62'",
      "fp": 0,
      "id": "367360",
      "n": "11",
      "nome": "N. Edjouma",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "ch": 1,
+      "fs": 1
+     }
     },
     {
      "fp": 0,
@@ -4716,6 +5289,7 @@
      "pos": "SUB"
     },
     {
+     "e": "84'",
      "fp": 0,
      "id": "398380",
      "n": "39",
@@ -4730,25 +5304,40 @@
      "pos": "SUB"
     },
     {
+     "e": "74'",
      "fp": 0,
      "id": "330412",
      "n": "23",
      "nome": "K. Doumbia",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "cg": 1,
+      "ch": 1,
+      "fs": 1
+     }
     },
     {
+     "e": "62'",
      "fp": 0,
      "id": "365783",
      "n": "9",
      "nome": "P. Mboup",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "imp": 1
+     }
     },
     {
+     "e": "74'",
      "fp": 0,
      "id": "164187",
      "n": "70",
      "nome": "K. Lala",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fc": 1,
+      "fs": 1
+     }
     },
     {
      "fp": 0,
@@ -4764,77 +5353,128 @@
      "id": "286433",
      "n": "1",
      "nome": "E. Selvik",
-     "pos": "G"
+     "pos": "G",
+     "st": {
+      "df": 1
+     }
     },
     {
      "fp": 2,
      "id": "363150",
      "n": "20",
      "nome": "L. Zogbe",
-     "pos": "RB"
+     "pos": "RB",
+     "s": "74'",
+     "st": {
+      "am": 1,
+      "fc": 1
+     }
     },
     {
      "fp": 3,
      "id": "324572",
      "n": "2",
      "nome": "B. Locko",
-     "pos": "LB"
+     "pos": "LB",
+     "st": {
+      "fc": 1,
+      "fs": 1
+     }
     },
     {
      "fp": 4,
      "id": "250377",
      "n": "8",
      "nome": "H. Magnetti",
-     "pos": "LM"
+     "pos": "LM",
+     "st": {
+      "ch": 1,
+      "fc": 3
+     }
     },
     {
      "fp": 5,
      "id": "215574",
      "n": "29",
      "nome": "L. Tousart",
-     "pos": "CD-R"
+     "pos": "CD-R",
+     "st": {
+      "fs": 1
+     }
     },
     {
      "fp": 6,
      "id": "180174",
      "n": "4",
      "nome": "G. Lloris",
-     "pos": "CD-L"
+     "pos": "CD-L",
+     "st": {
+      "fc": 1
+     }
     },
     {
      "fp": 7,
      "id": "359402",
      "n": "10",
      "nome": "G. Versini",
-     "pos": "AM-R"
+     "pos": "AM-R",
+     "s": "74'",
+     "st": {
+      "ch": 1,
+      "fc": 1,
+      "fs": 1
+     }
     },
     {
      "fp": 8,
      "id": "291850",
      "n": "13",
      "nome": "J. Chotard",
-     "pos": "RM"
+     "pos": "RM",
+     "s": "84'",
+     "st": {
+      "am": 1,
+      "ch": 1,
+      "fc": 1
+     }
     },
     {
      "fp": 9,
      "id": "192015",
      "n": "19",
      "nome": "L. Ajorque",
-     "pos": "F"
+     "pos": "F",
+     "st": {
+      "cg": 5,
+      "ch": 5,
+      "fc": 3,
+      "imp": 1
+     }
     },
     {
      "fp": 10,
      "id": "355998",
      "n": "7",
      "nome": "J. Nonge",
-     "pos": "AM"
+     "pos": "AM",
+     "s": "62'",
+     "st": {
+      "fc": 4,
+      "fs": 2
+     }
     },
     {
      "fp": 11,
      "id": "259960",
      "n": "17",
      "nome": "M. Baldé",
-     "pos": "AM-L"
+     "pos": "AM-L",
+     "s": "62'",
+     "st": {
+      "cg": 2,
+      "ch": 4,
+      "fs": 1
+     }
     }
    ]
   },
@@ -4851,18 +5491,26 @@
      "pos": "SUB"
     },
     {
+     "e": "71'",
      "fp": 0,
      "id": "403998",
      "n": "37",
      "nome": "C. Batola",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "imp": 1
+     }
     },
     {
+     "e": "80'",
      "fp": 0,
      "id": "298511",
      "n": "7",
      "nome": "K. Diawara",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fs": 2
+     }
     },
     {
      "fp": 0,
@@ -4913,28 +5561,42 @@
      "id": "206835",
      "n": "40",
      "nome": "H. Konaté",
-     "pos": "G"
+     "pos": "G",
+     "st": {
+      "df": 8
+     }
     },
     {
      "fp": 2,
      "id": "334281",
      "n": "2",
      "nome": "L. Maronnier",
-     "pos": "RB"
+     "pos": "RB",
+     "st": {
+      "fs": 1
+     }
     },
     {
      "fp": 3,
      "id": "408780",
      "n": "3",
      "nome": "A. Ouzenadji",
-     "pos": "LB"
+     "pos": "LB",
+     "st": {
+      "fc": 1
+     }
     },
     {
      "fp": 4,
      "id": "323058",
      "n": "29",
      "nome": "D. Karim",
-     "pos": "DM"
+     "pos": "DM",
+     "st": {
+      "ch": 1,
+      "fc": 2,
+      "fs": 3
+     }
     },
     {
      "fp": 5,
@@ -4948,48 +5610,121 @@
      "id": "112988",
      "n": "4",
      "nome": "M. Diaz",
-     "pos": "CD-L"
+     "pos": "CD-L",
+     "st": {
+      "am": 1,
+      "fc": 1,
+      "fs": 2
+     }
     },
     {
      "fp": 7,
      "id": "386387",
      "n": "10",
      "nome": "M. Ifnaoui",
-     "pos": "RM"
+     "pos": "RM",
+     "s": "80'",
+     "st": {
+      "ch": 1,
+      "fs": 1
+     }
     },
     {
      "fp": 8,
      "id": "270173",
      "n": "17",
      "nome": "A. Mille",
-     "pos": "CM-R"
+     "pos": "CM-R",
+     "st": {
+      "am": 1,
+      "ch": 1,
+      "fc": 4,
+      "fs": 2
+     }
     },
     {
      "fp": 9,
      "id": "287514",
      "n": "23",
      "nome": "T. Nkada",
-     "pos": "F"
+     "pos": "F",
+     "s": "71'",
+     "st": {
+      "ch": 2
+     }
     },
     {
      "fp": 10,
      "id": "346359",
      "n": "8",
      "nome": "M. Diop",
-     "pos": "CM-L"
+     "pos": "CM-L",
+     "st": {
+      "fs": 4
+     }
     },
     {
      "fp": 11,
      "id": "351379",
      "n": "22",
      "nome": "H. Picard",
-     "pos": "LM"
+     "pos": "LM",
+     "st": {
+      "am": 1,
+      "cg": 1,
+      "ch": 5,
+      "fc": 1,
+      "fs": 1
+     }
     }
    ]
   },
   "inicio": "2026-12-12T16:45:00-03:00",
   "pg": "",
-  "subs": [],
+  "subs": [
+   {
+    "ent": "N. Edjouma",
+    "l": "c",
+    "m": "62'",
+    "sai": "J. Nonge"
+   },
+   {
+    "ent": "P. Mboup",
+    "l": "c",
+    "m": "62'",
+    "sai": "M. Baldé"
+   },
+   {
+    "ent": "C. Batola",
+    "l": "f",
+    "m": "71'",
+    "sai": "T. Nkada"
+   },
+   {
+    "ent": "K. Lala",
+    "l": "c",
+    "m": "74'",
+    "sai": "L. Zogbe"
+   },
+   {
+    "ent": "K. Doumbia",
+    "l": "c",
+    "m": "74'",
+    "sai": "G. Versini"
+   },
+   {
+    "ent": "K. Diawara",
+    "l": "f",
+    "m": "80'",
+    "sai": "M. Ifnaoui"
+   },
+   {
+    "ent": "D. N'Guessan",
+    "l": "c",
+    "m": "84'",
+    "sai": "J. Chotard"
+   }
+  ],
   "time_casa": "Brest",
   "time_fora": "Troyes",
   "v": 3
@@ -5488,23 +6223,32 @@
  },
  "401876376": {
   "achada": "2026-12-12T17:42-03:00",
-  "atualizada": "2026-12-12T18:40-03:00",
+  "atualizada": "2026-12-12T19:35-03:00",
   "casa": {
-   "esquema": "4-2-3-1",
+   "esquema": "5-3-2",
    "reservas": [
     {
+     "e": "67'",
      "fp": 0,
      "id": "412871",
      "n": "11",
      "nome": "H. Djibirin",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fc": 2
+     }
     },
     {
+     "e": "67'",
      "fp": 0,
      "id": "403232",
      "n": "9",
      "nome": "P. Peter",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fc": 1,
+      "fs": 1
+     }
     },
     {
      "fp": 0,
@@ -5514,11 +6258,16 @@
      "pos": "SUB"
     },
     {
+     "e": "28'",
      "fp": 0,
      "id": "394476",
      "n": "20",
      "nome": "M. Louãr",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "am": 1,
+      "fc": 1
+     }
     },
     {
      "fp": 0,
@@ -5562,77 +6311,118 @@
      "id": "131743",
      "n": "1",
      "nome": "A. Lopes",
-     "pos": "G"
+     "pos": "G",
+     "st": {
+      "df": 4
+     }
     },
     {
      "fp": 2,
-     "id": "412232",
-     "n": "4",
-     "nome": "O. Camara",
-     "pos": "RB"
+     "id": "218703",
+     "n": "2",
+     "nome": "C. Arcus",
+     "pos": "RB",
+     "st": {
+      "am": 1,
+      "fc": 2,
+      "fs": 1
+     }
     },
     {
      "fp": 3,
      "id": "377899",
      "n": "17",
      "nome": "J. Kalulu Kyatengwa",
-     "pos": "LB"
+     "pos": "LB",
+     "st": {
+      "fc": 6,
+      "fs": 3
+     }
     },
     {
      "fp": 4,
-     "id": "196234",
-     "n": "8",
-     "nome": "B. van den Boomen",
-     "pos": "LM"
-    },
-    {
-     "fp": 5,
-     "id": "356211",
-     "n": "24",
-     "nome": "E. Biumla",
-     "pos": "CD-R"
-    },
-    {
-     "fp": 6,
      "id": "191712",
      "n": "21",
      "nome": "J. Lefort",
-     "pos": "CD-L"
+     "pos": "CD-L",
+     "st": {
+      "am": 1,
+      "fc": 1,
+      "fs": 2
+     }
+    },
+    {
+     "fp": 5,
+     "id": "412232",
+     "n": "4",
+     "nome": "O. Camara",
+     "pos": "CD"
+    },
+    {
+     "fp": 6,
+     "id": "356211",
+     "n": "24",
+     "nome": "E. Biumla",
+     "pos": "CD-R",
+     "s": "28'",
+     "st": {
+      "am": 1,
+      "fc": 1
+     }
     },
     {
      "fp": 7,
      "id": "338006",
      "n": "14",
      "nome": "Y. Belkhdim",
-     "pos": "AM-R"
+     "pos": "CM-R",
+     "st": {
+      "fc": 1
+     }
     },
     {
      "fp": 8,
      "id": "206993",
      "n": "93",
      "nome": "H. Belkebla",
-     "pos": "RM"
+     "pos": "CM"
     },
     {
      "fp": 9,
-     "id": "301262",
-     "n": "19",
-     "nome": "A. El Ouazzani",
-     "pos": "F"
-    },
-    {
-     "fp": 10,
-     "id": "218703",
-     "n": "2",
-     "nome": "C. Arcus",
-     "pos": "AM"
-    },
-    {
-     "fp": 11,
      "id": "314388",
      "n": "10",
      "nome": "A. Sbaï",
-     "pos": "AM-L"
+     "pos": "CF-L",
+     "s": "67'",
+     "st": {
+      "a": 1,
+      "fs": 1
+     }
+    },
+    {
+     "fp": 10,
+     "id": "301262",
+     "n": "19",
+     "nome": "A. El Ouazzani",
+     "pos": "CF-R",
+     "s": "67'",
+     "st": {
+      "cg": 2,
+      "ch": 2,
+      "fs": 1,
+      "g": 1
+     }
+    },
+    {
+     "fp": 11,
+     "id": "196234",
+     "n": "8",
+     "nome": "B. van den Boomen",
+     "pos": "CM-L",
+     "st": {
+      "fc": 4,
+      "imp": 1
+     }
     }
    ]
   },
@@ -5642,13 +6432,19 @@
    "esquema": "4-2-3-1",
    "reservas": [
     {
+     "e": "84'",
      "fp": 0,
      "id": "3117410",
      "n": "30",
      "nome": "J. Ortega Conde",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "ch": 1,
+      "imp": 1
+     }
     },
     {
+     "e": "66'",
      "fp": 0,
      "id": "303787",
      "n": "11",
@@ -5656,11 +6452,15 @@
      "pos": "SUB"
     },
     {
+     "e": "66'",
      "fp": 0,
      "id": "368325",
      "n": "23",
      "nome": "Diogo Sousa",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fc": 1
+     }
     },
     {
      "fp": 0,
@@ -5670,11 +6470,15 @@
      "pos": "SUB"
     },
     {
+     "e": "87'",
      "fp": 0,
      "id": "350501",
      "n": "7",
      "nome": "S. Amo-Ameyaw",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fs": 1
+     }
     },
     {
      "fp": 0,
@@ -5698,11 +6502,18 @@
      "pos": "SUB"
     },
     {
+     "e": "45'",
      "fp": 0,
      "id": "377782",
      "n": "36",
      "nome": "Oso",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "am": 1,
+      "cg": 1,
+      "ch": 1,
+      "fs": 2
+     }
     }
    ],
    "titulares": [
@@ -5711,83 +6522,187 @@
      "id": "304256",
      "n": "1",
      "nome": "F. Jørgensen",
-     "pos": "G"
+     "pos": "G",
+     "st": {
+      "df": 1,
+      "gs": 1
+     }
     },
     {
      "fp": 2,
      "id": "359934",
      "n": "24",
      "nome": "L. Høgsberg",
-     "pos": "RB"
+     "pos": "RB",
+     "st": {
+      "cg": 1,
+      "ch": 1,
+      "fc": 1,
+      "fs": 1
+     }
     },
     {
      "fp": 3,
      "id": "335877",
      "n": "15",
      "nome": "M. Del Blanco",
-     "pos": "LB"
+     "pos": "LB",
+     "s": "45'",
+     "st": {
+      "am": 1,
+      "ch": 1,
+      "fc": 1,
+      "fs": 1
+     }
     },
     {
      "fp": 4,
      "id": "353378",
      "n": "21",
      "nome": "P. Diop",
-     "pos": "LM"
+     "pos": "LM",
+     "s": "66'",
+     "st": {
+      "fc": 1,
+      "fs": 1
+     }
     },
     {
      "fp": 5,
      "id": "362926",
      "n": "4",
      "nome": "J. Mitchell",
-     "pos": "CD-R"
+     "pos": "CD-R",
+     "st": {
+      "am": 1,
+      "fc": 1
+     }
     },
     {
      "fp": 6,
      "id": "224074",
      "n": "31",
      "nome": "K. Coulibaly",
-     "pos": "CD-L"
+     "pos": "CD-L",
+     "st": {
+      "fs": 1
+     }
     },
     {
      "fp": 7,
      "id": "379012",
      "n": "80",
      "nome": "G. Yassine",
-     "pos": "AM-R"
+     "pos": "AM-R",
+     "s": "87'",
+     "st": {
+      "cg": 1,
+      "ch": 2,
+      "fc": 3,
+      "fs": 9
+     }
     },
     {
      "fp": 8,
      "id": "378491",
      "n": "29",
      "nome": "S. El Mourabet",
-     "pos": "RM"
+     "pos": "RM",
+     "st": {
+      "cg": 2,
+      "ch": 4,
+      "imp": 1
+     }
     },
     {
      "fp": 9,
      "id": "362794",
      "n": "40",
      "nome": "C. Harder",
-     "pos": "F"
+     "pos": "F",
+     "st": {
+      "ch": 3
+     }
     },
     {
      "fp": 10,
      "id": "290230",
      "n": "10",
      "nome": "G. Reyna",
-     "pos": "AM"
+     "pos": "AM",
+     "s": "66'",
+     "st": {
+      "ch": 1,
+      "fc": 1,
+      "fs": 2
+     }
     },
     {
      "fp": 11,
      "id": "348301",
      "n": "20",
      "nome": "M. Godo",
-     "pos": "AM-L"
+     "pos": "AM-L",
+     "s": "84'",
+     "st": {
+      "ch": 1,
+      "fs": 1
+     }
     }
    ]
   },
   "inicio": "2026-12-12T16:45:00-03:00",
   "pg": "",
-  "subs": [],
+  "subs": [
+   {
+    "ent": "M. Louãr",
+    "l": "c",
+    "m": "28'",
+    "sai": "E. Biumla"
+   },
+   {
+    "ent": "Oso",
+    "l": "f",
+    "m": "45'",
+    "sai": "M. Del Blanco"
+   },
+   {
+    "ent": "S. Nanasi",
+    "l": "f",
+    "m": "66'",
+    "sai": "G. Reyna"
+   },
+   {
+    "ent": "Diogo Sousa",
+    "l": "f",
+    "m": "66'",
+    "sai": "P. Diop"
+   },
+   {
+    "ent": "P. Peter",
+    "l": "c",
+    "m": "67'",
+    "sai": "A. El Ouazzani"
+   },
+   {
+    "ent": "H. Djibirin",
+    "l": "c",
+    "m": "67'",
+    "sai": "A. Sbaï"
+   },
+   {
+    "ent": "J. Ortega Conde",
+    "l": "f",
+    "m": "84'",
+    "sai": "M. Godo"
+   },
+   {
+    "ent": "S. Amo-Ameyaw",
+    "l": "f",
+    "m": "87'",
+    "sai": "G. Yassine"
+   }
+  ],
   "time_casa": "Angers",
   "time_fora": "Strasbourg",
   "v": 3
@@ -16709,200 +17624,208 @@
  },
  "401882775": {
   "achada": "2026-12-12T18:40-03:00",
-  "atualizada": "2026-12-12T18:40-03:00",
+  "atualizada": "2026-12-12T19:35-03:00",
   "casa": {
    "esquema": "4-2-3-1",
    "reservas": [
     {
-     "e": "?",
      "fp": 0,
      "id": "279790",
      "n": "19",
      "nome": "T. Parrott",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "292222",
      "n": "14",
      "nome": "I. Losada",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
+     "e": "60'",
      "fp": 0,
      "id": "178978",
      "n": "2",
      "nome": "H. Bellerín",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "411284",
      "n": "27",
      "nome": "J. Morante",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "283827",
      "n": "15",
      "nome": "Á. Fidalgo",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
+     "e": "60'",
      "fp": 0,
      "id": "268601",
      "n": "24",
      "nome": "A. Ruibal",
      "pos": "SUB",
-     "s": "?"
+     "st": {
+      "a": 1
+     }
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "390091",
      "n": "31",
      "nome": "M. González",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "359912",
      "n": "6",
      "nome": "F. Bernal",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "279660",
      "n": "13",
      "nome": "D. Conde",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "269655",
      "n": "23",
      "nome": "J. Firpo",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     }
    ],
    "titulares": [
     {
-     "e": "?",
      "fp": 1,
      "id": "283892",
      "n": "1",
      "nome": "Á. Valles",
      "pos": "G",
-     "s": "?"
+     "st": {
+      "df": 3,
+      "gs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 2,
      "id": "395941",
      "n": "12",
      "nome": "Á. Ortiz",
      "pos": "RB",
-     "s": "?"
+     "s": "60'",
+     "st": {
+      "ch": 1,
+      "fs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 3,
      "id": "213050",
      "n": "11",
      "nome": "F. García",
      "pos": "LB",
-     "s": "?"
+     "st": {
+      "ch": 2
+     }
     },
     {
-     "e": "?",
      "fp": 4,
      "id": "242008",
      "n": "21",
      "nome": "M. Roca",
-     "pos": "RM",
-     "s": "?"
+     "pos": "LM",
+     "st": {
+      "ch": 1,
+      "fc": 2
+     }
     },
     {
-     "e": "?",
      "fp": 5,
      "id": "145078",
      "n": "5",
      "nome": "M. Bartra",
      "pos": "CD-R",
-     "s": "?"
+     "st": {
+      "fc": 1
+     }
     },
     {
-     "e": "?",
      "fp": 6,
      "id": "181530",
      "n": "3",
      "nome": "D. Llorente",
-     "pos": "CD-L",
-     "s": "?"
+     "pos": "CD-L"
     },
     {
-     "e": "?",
      "fp": 7,
      "id": "70224",
      "n": "17",
      "nome": "R. Riquelme",
      "pos": "AM-R",
-     "s": "?"
+     "s": "60'",
+     "st": {
+      "ch": 2,
+      "imp": 1
+     }
     },
     {
-     "e": "?",
      "fp": 8,
      "id": "322908",
      "n": "18",
      "nome": "N. Deossa",
-     "pos": "LM",
-     "s": "?"
+     "pos": "RM",
+     "st": {
+      "ch": 2
+     }
     },
     {
-     "e": "?",
      "fp": 9,
      "id": "336809",
      "n": "9",
      "nome": "C. Hernández",
      "pos": "F",
-     "s": "?"
+     "st": {
+      "cg": 2,
+      "ch": 7,
+      "fc": 1,
+      "fs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 10,
      "id": "143564",
      "n": "22",
      "nome": "Isco",
      "pos": "AM",
-     "s": "?"
+     "st": {
+      "cg": 2,
+      "ch": 2,
+      "fc": 1,
+      "fs": 1,
+      "g": 1
+     }
     },
     {
-     "e": "?",
      "fp": 11,
      "id": "300912",
      "n": "10",
      "nome": "A. Ezzalzouli",
      "pos": "AM-L",
-     "s": "?"
+     "st": {
+      "cg": 1,
+      "ch": 2,
+      "imp": 1
+     }
     }
    ]
   },
@@ -16912,201 +17835,206 @@
    "esquema": "4-2-3-1",
    "reservas": [
     {
-     "e": "?",
      "fp": 0,
      "id": "289439",
      "n": "7",
      "nome": "G. Guliashvili",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "279699",
      "n": "6",
      "nome": "Í. Sainz",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "400222",
      "n": "1",
      "nome": "S. Eriksson",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "333927",
      "n": "24",
      "nome": "J. Belocian",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "222365",
      "n": "12",
      "nome": "A. Villalibre",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "3100788",
      "n": "38",
      "nome": "H. Pérez Sañudo",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "334268",
      "n": "9",
      "nome": "Juan Carlos Arana",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "259839",
      "n": "4",
      "nome": "Manu",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "3128976",
      "n": "33",
      "nome": "J. Castellanos Del Olmo",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "330545",
      "n": "23",
      "nome": "I. Martín",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     }
    ],
    "titulares": [
     {
-     "e": "?",
      "fp": 1,
      "id": "323970",
      "n": "13",
      "nome": "J. Agirrezabala",
      "pos": "G",
-     "s": "?"
+     "st": {
+      "df": 4,
+      "gs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 2,
      "id": "178237",
      "n": "17",
      "nome": "J. Salinas",
-     "pos": "RB",
-     "s": "?"
+     "pos": "RB"
     },
     {
-     "e": "?",
      "fp": 3,
      "id": "242007",
      "n": "3",
      "nome": "A. Martín",
      "pos": "LB",
-     "s": "?"
+     "st": {
+      "ch": 1
+     }
     },
     {
-     "e": "?",
      "fp": 4,
      "id": "286604",
      "n": "8",
      "nome": "A. Almeida",
      "pos": "LM",
-     "s": "?"
+     "st": {
+      "fc": 1,
+      "fs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 5,
      "id": "361455",
      "n": "22",
      "nome": "Pedro Felipe ",
      "pos": "CD-R",
-     "s": "?"
+     "st": {
+      "fc": 1
+     }
     },
     {
-     "e": "?",
      "fp": 6,
      "id": "367499",
      "n": "16",
      "nome": "F. González",
      "pos": "CD-L",
-     "s": "?"
+     "st": {
+      "am": 1,
+      "fc": 1
+     }
     },
     {
-     "e": "?",
      "fp": 7,
      "id": "417258",
      "n": "19",
      "nome": "I. Luque",
-     "pos": "AM-R",
-     "s": "?"
+     "pos": "AM-R"
     },
     {
-     "e": "?",
      "fp": 8,
      "id": "107960",
      "n": "18",
      "nome": "M. Prati",
-     "pos": "RM",
-     "s": "?"
+     "pos": "RM"
     },
     {
-     "e": "?",
      "fp": 9,
      "id": "390389",
      "n": "21",
      "nome": "Y. Zabiri",
      "pos": "F",
-     "s": "?"
+     "st": {
+      "cg": 4,
+      "ch": 5,
+      "fc": 1,
+      "fs": 1,
+      "g": 1
+     }
     },
     {
-     "e": "?",
      "fp": 10,
      "id": "125383",
      "n": "20",
      "nome": "S. Canales",
      "pos": "AM",
-     "s": "?"
+     "st": {
+      "ch": 1,
+      "fs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 11,
      "id": "284699",
      "n": "10",
      "nome": "I. Vicente",
      "pos": "AM-L",
-     "s": "?"
+     "st": {
+      "a": 1,
+      "ch": 1,
+      "fs": 1
+     }
     }
    ]
   },
   "inicio": "2026-12-12T17:00:00-03:00",
   "pg": "",
-  "subs": [],
+  "subs": [
+   {
+    "ent": "A. Ruibal",
+    "l": "c",
+    "m": "60'",
+    "sai": "R. Riquelme"
+   },
+   {
+    "ent": "H. Bellerín",
+    "l": "c",
+    "m": "60'",
+    "sai": "Á. Ortiz"
+   }
+  ],
   "time_casa": "Real Betis",
   "time_fora": "Racing Santander",
   "v": 3
@@ -20912,434 +21840,421 @@
  },
  "401885372": {
   "achada": "2026-12-12T16:46-03:00",
-  "atualizada": "2026-12-12T18:40-03:00",
+  "atualizada": "2026-12-12T19:35-03:00",
   "casa": {
-   "esquema": "4-2-3-1",
+   "esquema": "4-3-3",
    "reservas": [
     {
-     "e": "?",
      "fp": 0,
      "id": "407341",
      "n": "27",
      "nome": "A. Moreira",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "358444",
      "n": "7",
      "nome": "T. Touré",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "202301",
      "n": "94",
      "nome": "S. Portugal",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "345529",
      "n": "8",
      "nome": "M. Bamba",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "382870",
      "n": "9",
      "nome": "W. França",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "409513",
      "n": "82",
      "nome": "G. Maia",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "123865",
      "n": "23",
      "nome": "H. Hernández",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "266675",
      "n": "26",
      "nome": "Weverson",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "358927",
      "n": "32",
      "nome": "M. Fernández",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "400593",
      "n": "2",
      "nome": "J. Silva",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "379497",
      "n": "19",
      "nome": "G. Gomes",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "303866",
      "n": "11",
      "nome": "J. Mendes",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     }
    ],
    "titulares": [
     {
-     "e": "?",
      "fp": 1,
      "id": "266667",
      "n": "30",
      "nome": "Lucão",
      "pos": "G",
-     "s": "?"
+     "st": {
+      "df": 3
+     }
     },
     {
-     "e": "?",
      "fp": 2,
      "id": "169400",
      "n": "47",
      "nome": "R. Esgaio",
      "pos": "RB",
-     "s": "?"
+     "st": {
+      "am": 1,
+      "fc": 1,
+      "fs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 3,
      "id": "402224",
      "n": "45",
      "nome": "D. Moreira",
      "pos": "LB",
-     "s": "?"
+     "st": {
+      "fc": 2,
+      "fs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 4,
      "id": "338296",
      "n": "6",
      "nome": "Zé Carlos",
-     "pos": "LM",
-     "s": "?"
+     "pos": "CM",
+     "st": {
+      "fc": 1,
+      "fs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 5,
      "id": "354375",
      "n": "3",
      "nome": "A. Espigares",
      "pos": "CD-R",
-     "s": "?"
+     "st": {
+      "fc": 1
+     }
     },
     {
-     "e": "?",
      "fp": 6,
      "id": "183070",
      "n": "39",
      "nome": "Buatu",
      "pos": "CD-L",
-     "s": "?"
+     "st": {
+      "fc": 1
+     }
     },
     {
-     "e": "?",
      "fp": 7,
-     "id": "172285",
-     "n": "77",
-     "nome": "Murilo",
-     "pos": "AM-R",
-     "s": "?"
+     "id": "332042",
+     "n": "10",
+     "nome": "S. García",
+     "pos": "RM",
+     "st": {
+      "cg": 1,
+      "ch": 2,
+      "fc": 2,
+      "fs": 2
+     }
     },
     {
-     "e": "?",
      "fp": 8,
      "id": "364640",
      "n": "86",
      "nome": "D. Prioste",
-     "pos": "RM",
-     "s": "?"
+     "pos": "LM",
+     "st": {
+      "fs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 9,
      "id": "223292",
      "n": "99",
      "nome": "M. Kaba",
      "pos": "F",
-     "s": "?"
+     "st": {
+      "fc": 2
+     }
     },
     {
-     "e": "?",
      "fp": 10,
-     "id": "332042",
-     "n": "10",
-     "nome": "S. García",
-     "pos": "AM",
-     "s": "?"
+     "id": "172285",
+     "n": "77",
+     "nome": "Murilo",
+     "pos": "RF",
+     "st": {
+      "ch": 1,
+      "fs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 11,
      "id": "405552",
      "n": "20",
      "nome": "G. Martins",
-     "pos": "AM-L",
-     "s": "?"
+     "pos": "LF",
+     "st": {
+      "fc": 1
+     }
     }
    ]
   },
   "comp": "portugal",
   "completa": false,
   "fora": {
-   "esquema": "4-2-3-1",
+   "esquema": "4-3-3",
    "reservas": [
     {
-     "e": "?",
      "fp": 0,
      "id": "287494",
      "n": "17",
      "nome": "R. Zalazar",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "361429",
      "n": "31",
      "nome": "Luis Guilherme",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "307930",
      "n": "21",
      "nome": "P. Lima",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "105237",
      "n": "55",
      "nome": "I. Ba",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "177898",
      "n": "1",
      "nome": "R. Silva",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "386592",
      "n": "77",
      "nome": "I. Doumbia",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "373759",
      "n": "28",
      "nome": "J. Derry",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "328535",
      "n": "19",
      "nome": "N. Irankunda",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "300514",
      "n": "13",
      "nome": "G. Vagiannidis",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "266318",
      "n": "7",
      "nome": "F. Ioannidis",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "329031",
      "n": "41",
      "nome": "D. Callai",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "314473",
      "n": "6",
      "nome": "Z. Debast",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     }
    ],
    "titulares": [
     {
-     "e": "?",
      "fp": 1,
      "id": "332352",
      "n": "30",
      "nome": "Kaique",
      "pos": "G",
-     "s": "?"
+     "st": {
+      "df": 1
+     }
     },
     {
-     "e": "?",
      "fp": 2,
      "id": "333209",
      "n": "22",
      "nome": "I. Fresneda",
      "pos": "RB",
-     "s": "?"
+     "st": {
+      "fs": 2
+     }
     },
     {
-     "e": "?",
      "fp": 3,
      "id": "287025",
      "n": "20",
      "nome": "M. Araújo",
      "pos": "LB",
-     "s": "?"
+     "st": {
+      "fc": 1,
+      "fs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 4,
-     "id": "355408",
-     "n": "4",
-     "nome": "S. Andersen",
-     "pos": "LM",
-     "s": "?"
+     "id": "331426",
+     "n": "5",
+     "nome": "S. Altimira",
+     "pos": "CM",
+     "st": {
+      "fc": 1,
+      "fs": 2
+     }
     },
     {
-     "e": "?",
      "fp": 5,
      "id": "398054",
      "n": "73",
      "nome": "E. Felicíssimo",
      "pos": "CD-R",
-     "s": "?"
+     "st": {
+      "fs": 2
+     }
     },
     {
-     "e": "?",
      "fp": 6,
      "id": "304106",
      "n": "25",
      "nome": "G. Inácio",
-     "pos": "CD-L",
-     "s": "?"
+     "pos": "CD-L"
     },
     {
-     "e": "?",
      "fp": 7,
-     "id": "296969",
-     "n": "10",
-     "nome": "G. Catamo",
-     "pos": "AM-R",
-     "s": "?"
-    },
-    {
-     "e": "?",
-     "fp": 8,
-     "id": "331426",
-     "n": "5",
-     "nome": "S. Altimira",
+     "id": "392622",
+     "n": "8",
+     "nome": "J. Simões",
      "pos": "RM",
-     "s": "?"
+     "st": {
+      "am": 1,
+      "cg": 1,
+      "ch": 1,
+      "fc": 1
+     }
     },
     {
-     "e": "?",
+     "fp": 8,
+     "id": "355408",
+     "n": "4",
+     "nome": "S. Andersen",
+     "pos": "LM"
+    },
+    {
      "fp": 9,
      "id": "272722",
      "n": "97",
      "nome": "L. Suárez",
      "pos": "F",
-     "s": "?"
+     "st": {
+      "cg": 1,
+      "ch": 2,
+      "fc": 1,
+      "fs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 10,
-     "id": "392622",
-     "n": "8",
-     "nome": "J. Simões",
-     "pos": "AM",
-     "s": "?"
+     "id": "296969",
+     "n": "10",
+     "nome": "G. Catamo",
+     "pos": "RF",
+     "st": {
+      "cg": 1,
+      "ch": 2,
+      "fc": 3,
+      "fs": 2
+     }
     },
     {
-     "e": "?",
      "fp": 11,
      "id": "414123",
      "n": "58",
      "nome": "F. Gonçalves",
-     "pos": "AM-L",
-     "s": "?"
+     "pos": "LF",
+     "st": {
+      "fs": 1
+     }
     }
    ]
   },
@@ -51983,6 +52898,446 @@
   ],
   "time_casa": "Palmeiras",
   "time_fora": "Mamelodi Sundowns",
+  "v": 3
+ },
+ "401938808": {
+  "achada": "2026-12-12T19:35-03:00",
+  "atualizada": "2026-12-12T19:35-03:00",
+  "casa": {
+   "esquema": "4-2-3-1",
+   "reservas": [
+    {
+     "e": "?",
+     "fp": 0,
+     "id": "172427",
+     "n": "28",
+     "nome": "G. Fernández",
+     "pos": "SUB",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 0,
+     "id": "338923",
+     "n": "24",
+     "nome": "J. Gimenez",
+     "pos": "SUB",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 0,
+     "id": "270968",
+     "n": "2",
+     "nome": "S. Zaracho",
+     "pos": "SUB",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 0,
+     "id": "255382",
+     "n": "15",
+     "nome": "F. Mallo",
+     "pos": "SUB",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 0,
+     "id": "363477",
+     "n": "88",
+     "nome": "A. Rodríguez",
+     "pos": "SUB",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 0,
+     "id": "195621",
+     "n": "23",
+     "nome": "J. Ledesma",
+     "pos": "SUB",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 0,
+     "id": "199960",
+     "n": "6",
+     "nome": "J. Komar",
+     "pos": "SUB",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 0,
+     "id": "271226",
+     "n": "16",
+     "nome": "T. Badaloni",
+     "pos": "SUB",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 0,
+     "id": "255295",
+     "n": "8",
+     "nome": "J. Campaz",
+     "pos": "SUB",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 0,
+     "id": "414503",
+     "n": "42",
+     "nome": "E. Verón",
+     "pos": "SUB",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 0,
+     "id": "202499",
+     "n": "33",
+     "nome": "A. Soto",
+     "pos": "SUB",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 0,
+     "id": "114906",
+     "n": "9",
+     "nome": "M. Ruben",
+     "pos": "SUB",
+     "s": "?"
+    }
+   ],
+   "titulares": [
+    {
+     "e": "?",
+     "fp": 1,
+     "id": "176808",
+     "n": "1",
+     "nome": "A. Werner",
+     "pos": "G",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 2,
+     "id": "262567",
+     "n": "32",
+     "nome": "E. Coronel",
+     "pos": "RB",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 3,
+     "id": "307599",
+     "n": "3",
+     "nome": "A. Sández",
+     "pos": "LB",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 4,
+     "id": "289076",
+     "n": "20",
+     "nome": "V. Pizarro",
+     "pos": "LM",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 5,
+     "id": "400123",
+     "n": "46",
+     "nome": "I. Ovando",
+     "pos": "CD-R",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 6,
+     "id": "285885",
+     "n": "13",
+     "nome": "G. Ávila",
+     "pos": "CD-L",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 7,
+     "id": "335238",
+     "n": "18",
+     "nome": "J. Fernández",
+     "pos": "AM-R",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 8,
+     "id": "300115",
+     "n": "5",
+     "nome": "F. Ibarra",
+     "pos": "RM",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 9,
+     "id": "241544",
+     "n": "22",
+     "nome": "E. Copetti",
+     "pos": "F",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 10,
+     "id": "108223",
+     "n": "11",
+     "nome": "Á. Di María",
+     "pos": "AM",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 11,
+     "id": "383012",
+     "n": "26",
+     "nome": "G. Cantizano",
+     "pos": "AM-L",
+     "s": "?"
+    }
+   ]
+  },
+  "comp": "argentina",
+  "completa": false,
+  "fora": {
+   "esquema": "4-2-3-1",
+   "reservas": [
+    {
+     "e": "?",
+     "fp": 0,
+     "id": "421516",
+     "n": "44",
+     "nome": "L. Silva",
+     "pos": "SUB",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 0,
+     "id": "421410",
+     "n": "25",
+     "nome": "L. Pereyra",
+     "pos": "SUB",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 0,
+     "id": "371487",
+     "n": "2",
+     "nome": "T. Palacio",
+     "pos": "SUB",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 0,
+     "id": "280381",
+     "n": "18",
+     "nome": "L. Beltrán",
+     "pos": "SUB",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 0,
+     "id": "268525",
+     "n": "3",
+     "nome": "F. Ortega",
+     "pos": "SUB",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 0,
+     "id": "197052",
+     "n": "19",
+     "nome": "R. Borré",
+     "pos": "SUB",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 0,
+     "id": "164158",
+     "n": "24",
+     "nome": "J. Meza",
+     "pos": "SUB",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 0,
+     "id": "219086",
+     "n": "28",
+     "nome": "L. Martínez Quarta",
+     "pos": "SUB",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 0,
+     "id": "199775",
+     "n": "8",
+     "nome": "M. Arambarri",
+     "pos": "SUB",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 0,
+     "id": "272319",
+     "n": "15",
+     "nome": "F. Vera",
+     "pos": "SUB",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 0,
+     "id": "254324",
+     "n": "33",
+     "nome": "E. Centuríon",
+     "pos": "SUB",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 0,
+     "id": "208642",
+     "n": "20",
+     "nome": "G. González",
+     "pos": "SUB",
+     "s": "?"
+    }
+   ],
+   "titulares": [
+    {
+     "e": "?",
+     "fp": 1,
+     "id": "361402",
+     "n": "41",
+     "nome": "S. Beltrán",
+     "pos": "G",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 2,
+     "id": "228262",
+     "n": "29",
+     "nome": "G. Montiel",
+     "pos": "RB",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 3,
+     "id": "157557",
+     "n": "21",
+     "nome": "M. Acuña",
+     "pos": "LB",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 4,
+     "id": "413765",
+     "n": "27",
+     "nome": "S. Espíndola",
+     "pos": "LM",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 5,
+     "id": "119289",
+     "n": "30",
+     "nome": "N. Otamendi",
+     "pos": "CD-R",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 6,
+     "id": "382912",
+     "n": "13",
+     "nome": "L. Rivero",
+     "pos": "CD-L",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 7,
+     "id": "307332",
+     "n": "26",
+     "nome": "T. Galván",
+     "pos": "AM-R",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 8,
+     "id": "402601",
+     "n": "50",
+     "nome": "T. Andrada",
+     "pos": "RM",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 9,
+     "id": "195334",
+     "n": "9",
+     "nome": "S. Driussi",
+     "pos": "F",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 10,
+     "id": "195681",
+     "n": "10",
+     "nome": "Á. Correa",
+     "pos": "AM",
+     "s": "?"
+    },
+    {
+     "e": "?",
+     "fp": 11,
+     "id": "277208",
+     "n": "23",
+     "nome": "T. Almada",
+     "pos": "AM-L",
+     "s": "?"
+    }
+   ]
+  },
+  "inicio": "2026-12-12T19:00:00-03:00",
+  "pg": "",
+  "subs": [],
+  "time_casa": "Rosario Central",
+  "time_fora": "River Plate",
   "v": 3
  },
  "401938871": {
