@@ -1,6 +1,6 @@
 {
  "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
- "atualizado": "2026-12-11T23:47:14-03:00",
+ "atualizado": "2026-12-12T12:20:00-03:00",
  "jogos": [
   {
    "data": "2026-12-10",
@@ -797,7 +797,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado"
   },
   {
    "data": "2026-12-12",
@@ -973,12 +973,14 @@
    "casa": "Borussia Mönchengladbach",
    "fora": "Eintracht Frankfurt",
    "canais": [
+    "goat",
     "jovempan",
     "onefootball"
    ],
    "status": "confirmado",
-   "nota": "Jovem Pan Esportes grátis no YouTube; OneFootball",
+   "nota": "Canal GOAT e Jovem Pan Esportes grátis no YouTube; OneFootball",
    "links": {
+    "goat": "https://www.youtube.com/@canalgoatbr",
     "jovempan": "https://www.youtube.com/@jovempanesportes"
    }
   },
@@ -1136,10 +1138,15 @@
    "casa": "New England Revolution",
    "fora": "Charlotte FC",
    "canais": [
-    "appletv"
+    "appletv",
+    "tnt"
    ],
    "status": "confirmado",
-   "rodada": "Playoffs da MLS – final de conferência"
+   "rodada": "Playoffs da MLS – final de conferência",
+   "links": {
+    "tnt": "https://www.youtube.com/@TNTSportsBR"
+   },
+   "nota": "Apple TV; TNT Sports grátis no YouTube"
   },
   {
    "data": "2026-12-12",
