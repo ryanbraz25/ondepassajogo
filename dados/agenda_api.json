@@ -201,6 +201,10 @@
   "inicio": "2026-12-12T11:00:00-03:00",
   "lg": "ita.1",
   "local": "Unipol Domus, Cagliari",
+  "placar": {
+   "casa": 0,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401874821": {
@@ -717,6 +721,14 @@
   "fase": "regular-season",
   "fora": "Fortuna Sittard",
   "inicio": "2026-12-12T12:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "6'",
+    "n": "Y. Cathline"
+   }
+  ],
   "lg": "ned.1",
   "local": "Stadion Galgenwaard, Utrecht",
   "status": "a_confirmar"
@@ -1233,6 +1245,26 @@
   "fase": "2026-27-english-premier-league",
   "fora": "Newcastle",
   "inicio": "2026-12-12T12:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "1'",
+    "n": "M. Fernandez-Pardo"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "7'",
+    "n": "M. Fernandez-Pardo"
+   },
+   {
+    "k": "c",
+    "l": "f",
+    "m": "9'",
+    "n": "D. O'Shea"
+   }
+  ],
   "lg": "eng.1",
   "local": "Portman Road, Ipswich",
   "status": "a_confirmar"
@@ -1506,6 +1538,20 @@
   "fase": "2026-27-english-premier-league",
   "fora": "Brentford",
   "inicio": "2026-12-12T12:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "5'",
+    "n": "J. Anthony"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "12'",
+    "n": "K. Lewis-Potter"
+   }
+  ],
   "lg": "eng.1",
   "local": "Craven Cottage, London",
   "status": "a_confirmar"
@@ -2148,6 +2194,26 @@
   "fase": "regular-season",
   "fora": "Burnley",
   "inicio": "2026-12-12T12:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "20'",
+    "n": "J. Ayew"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "22'",
+    "n": "B. Brereton Díaz"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "35'",
+    "n": "J. Ayew"
+   }
+  ],
   "lg": "eng.2",
   "local": "Bramall Lane, Sheffield",
   "status": "a_confirmar"
@@ -2319,6 +2385,14 @@
   "fase": "regular-season",
   "fora": "Swansea City",
   "inicio": "2026-12-12T12:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "40'",
+    "n": "K. Grant"
+   }
+  ],
   "lg": "eng.2",
   "local": "The Valley, London",
   "status": "a_confirmar"
@@ -2340,6 +2414,14 @@
   "fase": "regular-season",
   "fora": "Southampton",
   "inicio": "2026-12-12T12:00:00-03:00",
+  "lances": [
+   {
+    "k": "v",
+    "l": "f",
+    "m": "24'",
+    "n": "C. Jander"
+   }
+  ],
   "lg": "eng.2",
   "local": "Cardiff City Stadium, Cardiff",
   "status": "a_confirmar"
@@ -2625,6 +2707,14 @@
   "fase": "2026-27-laliga",
   "fora": "Rayo Vallecano",
   "inicio": "2026-12-12T12:15:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "18'",
+    "n": "N. Pépé"
+   }
+  ],
   "lg": "esp.1",
   "local": "Estadio de la Cerámica, Villarreal",
   "status": "a_confirmar"
@@ -2745,10 +2835,20 @@
     "l": "f",
     "m": "90+3'",
     "n": "A. Sivera"
+   },
+   {
+    "k": "p",
+    "l": "f",
+    "m": "90+12'",
+    "n": "T. Martínez"
    }
   ],
   "lg": "esp.1",
   "local": "Estadi Ciutat de València, Manises",
+  "placar": {
+   "casa": 3,
+   "fora": 3
+  },
   "status": "a_confirmar"
  },
  "espn:401882772": {
@@ -3066,6 +3166,32 @@
   "fase": "2026-27-german-bundesliga",
   "fora": "SV Elversberg",
   "inicio": "2026-12-12T11:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "43'",
+    "n": "L. Petkov"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "45+1'",
+    "n": "F. Onyeka"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "49'",
+    "n": "N. Futkeu"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "51'",
+    "n": "F. Onyeka"
+   }
+  ],
   "lg": "ger.1",
   "local": "Home Deluxe Arena, Paderborn",
   "status": "a_confirmar"
@@ -3114,6 +3240,24 @@
     "l": "c",
     "m": "5'",
     "n": "M. Moore"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "32'",
+    "n": "M. Moore"
+   },
+   {
+    "k": "p",
+    "l": "c",
+    "m": "36'",
+    "n": "S. El Mala"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "45'",
+    "n": "C. Baumgartner"
    }
   ],
   "lg": "ger.1",
@@ -3251,6 +3395,20 @@
   "fase": "2026-27-german-bundesliga",
   "fora": "1. FC Union Berlin",
   "inicio": "2026-12-12T11:30:00-03:00",
+  "lances": [
+   {
+    "k": "v",
+    "l": "f",
+    "m": "36'",
+    "n": "D. Köhn"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "37'",
+    "n": "C. Führich"
+   }
+  ],
   "lg": "ger.1",
   "local": "MHPArena, Stuttgart",
   "status": "a_confirmar"
@@ -3278,6 +3436,30 @@
     "l": "c",
     "m": "17'",
     "n": "J. Bah"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "27'",
+    "n": "F. Silva"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "36'",
+    "n": "F. Nmecha"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "41'",
+    "n": "S. Guirassy"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "46'",
+    "n": "A. Kade"
    }
   ],
   "lg": "ger.1",
