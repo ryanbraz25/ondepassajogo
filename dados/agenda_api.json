@@ -2115,6 +2115,14 @@
   "fase": "regular-season",
   "fora": "West Bromwich Albion",
   "inicio": "2026-12-12T09:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "15'",
+    "n": "E. Galbraith"
+   }
+  ],
   "lg": "eng.2",
   "local": "bet365 Stadium, Stoke-on-Trent",
   "status": "a_confirmar"
@@ -2157,6 +2165,14 @@
   "fase": "regular-season",
   "fora": "Watford",
   "inicio": "2026-12-12T09:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "4'",
+    "n": "I. Chair"
+   }
+  ],
   "lg": "eng.2",
   "local": "MATRADE Loftus Road, London",
   "status": "a_confirmar"
@@ -2178,6 +2194,14 @@
   "fase": "regular-season",
   "fora": "Middlesbrough",
   "inicio": "2026-12-12T09:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "24'",
+    "n": "L. Castledine"
+   }
+  ],
   "lg": "eng.2",
   "local": "Deepdale, Preston",
   "status": "a_confirmar"
@@ -3718,10 +3742,20 @@
     "l": "f",
     "m": "8'",
     "n": "H. Hajradinovic"
+   },
+   {
+    "k": "v",
+    "l": "c",
+    "m": "88'",
+    "n": "M. Yumlu"
    }
   ],
   "lg": "tur.1",
   "local": "Erzurum Kazim Karabekir, Erzurum",
+  "placar": {
+   "casa": 0,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401888222": {
