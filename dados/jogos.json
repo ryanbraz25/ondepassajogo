@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T13:55:09-03:00",
+ "atualizado": "2026-12-12T14:51:11-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -1388,6 +1388,10 @@
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 0,
+    "fora": 1
+   },
    "pg": "/jogo/blackburn-rovers-x-derby-county-12-12-2026/"
   },
   {
@@ -1441,6 +1445,10 @@
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 4,
+    "fora": 1
+   },
    "pg": "/jogo/cardiff-city-x-southampton-12-12-2026/"
   },
   {
@@ -1504,6 +1512,10 @@
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 0,
+    "fora": 2
+   },
    "pg": "/jogo/fulham-x-brentford-12-12-2026/"
   },
   {
@@ -1564,6 +1576,10 @@
    "eid": "401878743",
    "lg": "eng.1",
    "ed": "20261212",
+   "placar": {
+    "casa": 0,
+    "fora": 0
+   },
    "pg": "/jogo/liverpool-x-leeds-12-12-2026/"
   },
   {
@@ -1587,6 +1603,10 @@
      "k": "c"
     }
    ],
+   "placar": {
+    "casa": 0,
+    "fora": 1
+   },
    "pg": "/jogo/portsmouth-x-birmingham-city-12-12-2026/"
   },
   {
@@ -1655,6 +1675,10 @@
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 2,
+    "fora": 0
+   },
    "pg": "/jogo/west-ham-united-x-bristol-city-12-12-2026/"
   },
   {
@@ -1684,6 +1708,10 @@
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 1,
+    "fora": 1
+   },
    "pg": "/jogo/wolverhampton-wanderers-x-millwall-12-12-2026/"
   },
   {
@@ -1705,8 +1733,24 @@
      "m": "18'",
      "n": "N. Pépé",
      "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "81'",
+     "n": "P. Díaz",
+     "k": "v"
+    },
+    {
+     "l": "c",
+     "m": "90+1'",
+     "n": "P. Gueye",
+     "k": "g"
     }
    ],
+   "placar": {
+    "casa": 2,
+    "fora": 0
+   },
    "rodada": "16ª rodada",
    "nota": "CazéTV grátis no YouTube",
    "links": {
@@ -1733,8 +1777,18 @@
      "m": "37'",
      "n": "T. Brito",
      "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "90+1'",
+     "n": "J. Holsgrove",
+     "k": "g"
     }
    ],
+   "placar": {
+    "casa": 2,
+    "fora": 0
+   },
    "pg": "/jogo/estoril-x-santa-clara-12-12-2026/"
   },
   {
@@ -1758,6 +1812,10 @@
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 1,
+    "fora": 0
+   },
    "pg": "/jogo/fc-utrecht-x-fortuna-sittard-12-12-2026/"
   },
   {
@@ -1779,6 +1837,18 @@
      "l": "f",
      "m": "28'",
      "n": "D. Podence",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "58'",
+     "n": "C. Ronaldo",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "84'",
+     "n": "S. Costa",
      "k": "g"
     }
    ],
@@ -1820,6 +1890,12 @@
      "m": "34'",
      "n": "G. Sara",
      "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "83'",
+     "n": "R. Nhaga",
+     "k": "g"
     }
    ],
    "pg": "/jogo/eyupspor-x-galatasaray-12-12-2026/"
@@ -1844,6 +1920,12 @@
      "m": "10'",
      "n": "Vitinha",
      "k": "p"
+    },
+    {
+     "l": "c",
+     "m": "42'",
+     "n": "Q. Ndjantou",
+     "k": "g"
     }
    ],
    "nota": "clássico",
@@ -1866,6 +1948,14 @@
    "eid": "401874982",
    "lg": "ita.1",
    "ed": "20261212",
+   "lances": [
+    {
+     "l": "f",
+     "m": "34'",
+     "n": "K. Thorstvedt",
+     "k": "g"
+    }
+   ],
    "pg": "/jogo/lecce-x-sassuolo-12-12-2026/"
   },
   {
@@ -1908,6 +1998,14 @@
    "eid": "401884705",
    "lg": "ger.1",
    "ed": "20261212",
+   "lances": [
+    {
+     "l": "c",
+     "m": "6'",
+     "n": "F. Neuhaus",
+     "k": "g"
+    }
+   ],
    "nota": "Canal GOAT e Jovem Pan Esportes grátis no YouTube; OneFootball",
    "links": {
     "goat": "https://www.youtube.com/@canalgoatbr",
@@ -1944,6 +2042,14 @@
    "eid": "401882770",
    "lg": "esp.1",
    "ed": "20261212",
+   "lances": [
+    {
+     "l": "f",
+     "m": "15'",
+     "n": "F. López",
+     "k": "g"
+    }
+   ],
    "rodada": "16ª rodada",
    "nota": "CazéTV grátis no YouTube",
    "links": {

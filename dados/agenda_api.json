@@ -287,6 +287,14 @@
   "fase": "2026-27-italian-serie-a",
   "fora": "Sassuolo",
   "inicio": "2026-12-12T14:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "34'",
+    "n": "K. Thorstvedt"
+   }
+  ],
   "lg": "ita.1",
   "local": "Via Del Mare, Lecce",
   "status": "a_confirmar"
@@ -731,6 +739,10 @@
   ],
   "lg": "ned.1",
   "local": "Stadion Galgenwaard, Utrecht",
+  "placar": {
+   "casa": 1,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401875518": {
@@ -855,6 +867,12 @@
     "l": "c",
     "m": "10'",
     "n": "Vitinha"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "42'",
+    "n": "Q. Ndjantou"
    }
   ],
   "lg": "fra.1",
@@ -1234,6 +1252,10 @@
   "inicio": "2026-12-12T12:00:00-03:00",
   "lg": "eng.1",
   "local": "Anfield, Liverpool",
+  "placar": {
+   "casa": 0,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401878744": {
@@ -1566,6 +1588,10 @@
   ],
   "lg": "eng.1",
   "local": "Craven Cottage, London",
+  "placar": {
+   "casa": 0,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401879207": {
@@ -2147,6 +2173,10 @@
   ],
   "lg": "eng.2",
   "local": "Molineux Stadium, Wolverhampton",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401880090": {
@@ -2182,6 +2212,10 @@
   ],
   "lg": "eng.2",
   "local": "London Stadium, London",
+  "placar": {
+   "casa": 2,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401880091": {
@@ -2397,6 +2431,10 @@
   ],
   "lg": "eng.2",
   "local": "Fratton Park, Portsmouth",
+  "placar": {
+   "casa": 0,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401880096": {
@@ -2516,6 +2554,10 @@
   ],
   "lg": "eng.2",
   "local": "Cardiff City Stadium, Cardiff",
+  "placar": {
+   "casa": 4,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401880099": {
@@ -2578,6 +2620,10 @@
   ],
   "lg": "eng.2",
   "local": "Ewood Park, Blackburn",
+  "placar": {
+   "casa": 0,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401882757": {
@@ -2813,10 +2859,26 @@
     "l": "c",
     "m": "18'",
     "n": "N. Pépé"
+   },
+   {
+    "k": "v",
+    "l": "f",
+    "m": "81'",
+    "n": "P. Díaz"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "90+1'",
+    "n": "P. Gueye"
    }
   ],
   "lg": "esp.1",
   "local": "Estadio de la Cerámica, Villarreal",
+  "placar": {
+   "casa": 2,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401882768": {
@@ -2878,6 +2940,14 @@
   "fase": "2026-27-laliga",
   "fora": "Barcelona",
   "inicio": "2026-12-12T14:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "15'",
+    "n": "F. López"
+   }
+  ],
   "lg": "esp.1",
   "local": "La Rosaleda, Malaga",
   "status": "a_confirmar"
@@ -3452,6 +3522,14 @@
   "fase": "2026-27-german-bundesliga",
   "fora": "Eintracht Frankfurt",
   "inicio": "2026-12-12T14:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "6'",
+    "n": "F. Neuhaus"
+   }
+  ],
   "lg": "ger.1",
   "local": "BORUSSIA-PARK, Mönchengladbach",
   "status": "a_confirmar"
@@ -3950,10 +4028,20 @@
     "l": "c",
     "m": "37'",
     "n": "T. Brito"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "90+1'",
+    "n": "J. Holsgrove"
    }
   ],
   "lg": "por.1",
   "local": "Estádio António Coimbra da Mota, Estoril",
+  "placar": {
+   "casa": 2,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401885374": {
@@ -4366,6 +4454,12 @@
     "l": "f",
     "m": "34'",
     "n": "G. Sara"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "83'",
+    "n": "R. Nhaga"
    }
   ],
   "lg": "tur.1",
@@ -4750,6 +4844,18 @@
     "l": "f",
     "m": "28'",
     "n": "D. Podence"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "58'",
+    "n": "C. Ronaldo"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "84'",
+    "n": "S. Costa"
    }
   ],
   "lg": "ksa.1",
