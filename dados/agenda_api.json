@@ -297,6 +297,10 @@
   ],
   "lg": "ita.1",
   "local": "Via Del Mare, Lecce",
+  "placar": {
+   "casa": 0,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401874996": {
@@ -672,8 +676,32 @@
   "fase": "regular-season",
   "fora": "Go Ahead Eagles",
   "inicio": "2026-12-12T14:45:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "56'",
+    "n": "D. Vente"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "77'",
+    "n": "M. Rivera"
+   },
+   {
+    "k": "p",
+    "l": "c",
+    "m": "88'",
+    "n": "J. Trenskow"
+   }
+  ],
   "lg": "ned.1",
   "local": "Abe Lenstra Stadion, Heerenveen",
+  "placar": {
+   "casa": 3,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401875514": {
@@ -1245,10 +1273,38 @@
     "l": "c",
     "m": "52'",
     "n": "E. Haaland"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "62'",
+    "n": "I. Ndiaye"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "74'",
+    "n": "M. Rogers"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "78'",
+    "n": "C. Palmer"
+   },
+   {
+    "k": "c",
+    "l": "c",
+    "m": "84'",
+    "n": "L. Colwill"
    }
   ],
   "lg": "eng.1",
   "local": "Etihad Stadium, Manchester",
+  "placar": {
+   "casa": 3,
+   "fora": 3
+  },
   "status": "a_confirmar"
  },
  "espn:401878743": {
@@ -2976,10 +3032,32 @@
     "l": "f",
     "m": "45+4'",
     "n": "Raphinha"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "76'",
+    "n": "G. Jesus"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "80'",
+    "n": "G. Jesus"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "85'",
+    "n": "K. Adeyemi"
    }
   ],
   "lg": "esp.1",
   "local": "La Rosaleda, Malaga",
+  "placar": {
+   "casa": 0,
+   "fora": 6
+  },
   "status": "a_confirmar"
  },
  "espn:401882771": {
@@ -3564,10 +3642,26 @@
     "l": "f",
     "m": "36'",
     "n": "Y. Ebnoutalib"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "67'",
+    "n": "W. Mohya"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "79'",
+    "n": "J. Maluze"
    }
   ],
   "lg": "ger.1",
   "local": "BORUSSIA-PARK, Mönchengladbach",
+  "placar": {
+   "casa": 2,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401884706": {
@@ -4022,6 +4116,12 @@
     "l": "f",
     "m": "19'",
     "n": "Tamble"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "51'",
+    "n": "S. Bamba"
    }
   ],
   "lg": "por.1",
@@ -5550,6 +5650,38 @@
   "fase": "playoff",
   "fora": "Mamelodi Sundowns",
   "inicio": "2026-12-12T14:00:00-03:00",
+  "lances": [
+   {
+    "k": "p",
+    "l": "f",
+    "m": "120'",
+    "n": "I. Rayners"
+   },
+   {
+    "k": "p",
+    "l": "c",
+    "m": "120'",
+    "n": "V. Roque"
+   },
+   {
+    "k": "p",
+    "l": "f",
+    "m": "120'",
+    "n": "M. Khoza"
+   },
+   {
+    "k": "p",
+    "l": "f",
+    "m": "120'",
+    "n": "M. Mvala"
+   },
+   {
+    "k": "p",
+    "l": "c",
+    "m": "120'",
+    "n": "Maurício"
+   }
+  ],
   "lg": "fifa.intercontinental_cup",
   "local": "Jassim Bin Hamad Stadium, Doha",
   "status": "a_confirmar"
