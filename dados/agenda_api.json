@@ -26,6 +26,10 @@
   ],
   "lg": "ita.1",
   "local": "Ennio Tardini, Parma",
+  "placar": {
+   "casa": 1,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401874766": {
@@ -1021,6 +1025,14 @@
   "fase": "regular-season",
   "fora": "SC Cambuur",
   "inicio": "2026-12-13T16:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "14'",
+    "n": "J. Brandt"
+   }
+  ],
   "lg": "ned.1",
   "local": "Johan Cruijff Arena, Amsterdam",
   "status": "a_confirmar"
@@ -2126,6 +2138,14 @@
   "fase": "2026-27-english-premier-league",
   "fora": "Manchester United",
   "inicio": "2026-12-13T16:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "35'",
+    "n": "J. Mateta"
+   }
+  ],
   "lg": "eng.1",
   "local": "Selhurst Park, London",
   "status": "a_confirmar"
@@ -3458,10 +3478,26 @@
     "l": "c",
     "m": "36'",
     "n": "C. Soler"
+   },
+   {
+    "k": "p",
+    "l": "c",
+    "m": "63'",
+    "n": "M. Oyarzabal"
+   },
+   {
+    "k": "v",
+    "l": "f",
+    "m": "88'",
+    "n": "Davinchi"
    }
   ],
   "lg": "esp.1",
   "local": "Reale Arena, San Sebastian",
+  "placar": {
+   "casa": 2,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401882769": {
@@ -4036,6 +4072,20 @@
   "fase": "2026-27-german-bundesliga",
   "fora": "Bayer Leverkusen",
   "inicio": "2026-12-13T15:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "26'",
+    "n": "C. Kofane"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "51'",
+    "n": "A. Moreira"
+   }
+  ],
   "lg": "ger.1",
   "local": "Weserstadion, Bremen",
   "status": "a_confirmar"
@@ -4609,6 +4659,12 @@
     "l": "c",
     "m": "37'",
     "n": "Samu"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "52'",
+    "n": "D. Camara"
    }
   ],
   "lg": "por.1",

@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-13T15:53:39-03:00",
+ "atualizado": "2026-12-13T16:50:56-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -3456,6 +3456,10 @@
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 1,
+    "fora": 0
+   },
    "nota": "ESPN grátis no YouTube",
    "links": {
     "espn": "https://www.youtube.com/@espnbrasil"
@@ -3481,8 +3485,24 @@
      "m": "36'",
      "n": "C. Soler",
      "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "63'",
+     "n": "M. Oyarzabal",
+     "k": "p"
+    },
+    {
+     "l": "f",
+     "m": "88'",
+     "n": "Davinchi",
+     "k": "v"
     }
    ],
+   "placar": {
+    "casa": 2,
+    "fora": 0
+   },
    "links": {
     "cazetv": "https://www.youtube.com/@CazeTV"
    },
@@ -3513,6 +3533,12 @@
      "m": "37'",
      "n": "Samu",
      "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "52'",
+     "n": "D. Camara",
+     "k": "g"
     }
    ],
    "pg": "/jogo/vitoria-de-guimaraes-x-alverca-13-12-2026/"
@@ -3531,6 +3557,20 @@
    "eid": "401884702",
    "lg": "ger.1",
    "ed": "20261213",
+   "lances": [
+    {
+     "l": "f",
+     "m": "26'",
+     "n": "C. Kofane",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "51'",
+     "n": "A. Moreira",
+     "k": "g"
+    }
+   ],
    "links": {
     "cazetv": "https://www.youtube.com/@CazeTV"
    },
@@ -3549,6 +3589,14 @@
    "eid": "401875520",
    "lg": "ned.1",
    "ed": "20261213",
+   "lances": [
+    {
+     "l": "c",
+     "m": "14'",
+     "n": "J. Brandt",
+     "k": "g"
+    }
+   ],
    "pg": "/jogo/ajax-amsterdam-x-sc-cambuur-13-12-2026/"
   },
   {
@@ -3564,6 +3612,14 @@
    "eid": "401879207",
    "lg": "eng.1",
    "ed": "20261213",
+   "lances": [
+    {
+     "l": "c",
+     "m": "35'",
+     "n": "J. Mateta",
+     "k": "g"
+    }
+   ],
    "pg": "/jogo/crystal-palace-x-manchester-united-13-12-2026/"
   },
   {
