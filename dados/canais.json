@@ -1,121 +1,7 @@
 {
  "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
- "atualizado": "2026-12-12T23:55:00-03:00",
+ "atualizado": "2026-12-13T12:20:00-03:00",
  "jogos": [
-  {
-   "data": "2026-12-11",
-   "casa": "AJ Auxerre",
-   "fora": "Toulouse",
-   "canais": [
-    "cazetv",
-    "cnn",
-    "itatiaia"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV",
-    "cnn": "https://www.youtube.com/channel/UCxERJM046RIRgl5cH-ss3yw",
-    "itatiaia": "https://www.youtube.com/results?search_query=Itatiaia+Esporte+ao+vivo"
-   },
-   "nota": "CazéTV, CNN Esportes e Itatiaia grátis no YouTube",
-   "rodada": "14ª rodada"
-  },
-  {
-   "data": "2026-12-11",
-   "casa": "Académico de Viseu",
-   "fora": "Arouca",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-11",
-   "casa": "Al Ittihad",
-   "fora": "Al Ahli",
-   "canais": [
-    "xsports",
-    "goat"
-   ],
-   "status": "confirmado",
-   "nota": "clássico"
-  },
-  {
-   "data": "2026-12-11",
-   "casa": "Al Kholood",
-   "fora": "Al Hilal",
-   "canais": [
-    "xsports",
-    "goat"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-11",
-   "casa": "Al Qadsiah",
-   "fora": "Al Fateh",
-   "canais": [],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-11",
-   "casa": "Bolton Wanderers",
-   "fora": "Wrexham",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-11",
-   "casa": "Elche",
-   "fora": "Sevilla",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "nota": "CazéTV grátis no YouTube"
-  },
-  {
-   "data": "2026-12-11",
-   "casa": "Hamburg SV",
-   "fora": "Schalke 04",
-   "canais": [
-    "sportynet",
-    "sportv",
-    "onefootball"
-   ],
-   "status": "confirmado",
-   "links": {
-    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
-   },
-   "rodada": "13ª rodada",
-   "nota": "sportv 3 e OneFootball; SportyNet grátis no YouTube"
-  },
-  {
-   "data": "2026-12-11",
-   "casa": "Udinese",
-   "fora": "Frosinone",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado",
-   "nota": "ESPN 4 e Disney+"
-  },
-  {
-   "data": "2026-12-11",
-   "casa": "Çorum FK",
-   "fora": "Amed SFK",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado"
-  },
   {
    "data": "2026-12-12",
    "casa": "Al Ettifaq",
@@ -671,13 +557,10 @@
    "casa": "Arsenal",
    "fora": "Bournemouth",
    "canais": [
-    "cazetv",
+    "espn",
     "disney"
    ],
    "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
    "nota": "líder"
   },
   {
@@ -811,7 +694,10 @@
    ],
    "status": "a_confirmar",
    "rodada": "Final - volta",
-   "nota": "Final"
+   "nota": "Final",
+   "links": {
+    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
+   }
   },
   {
    "data": "2026-12-13",
@@ -1033,7 +919,11 @@
     "sportynet",
     "disney"
    ],
-   "status": "a_confirmar"
+   "status": "a_confirmar",
+   "links": {
+    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
+   },
+   "nota": "SportyNet na TV e no YouTube"
   },
   {
    "data": "2026-12-14",
@@ -1081,9 +971,13 @@
    "casa": "Juventus",
    "fora": "Monza",
    "canais": [
+    "cazetv",
     "disney"
    ],
-   "status": "a_confirmar"
+   "status": "a_confirmar",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   }
   },
   {
    "data": "2026-12-15",
