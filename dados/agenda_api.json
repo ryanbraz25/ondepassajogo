@@ -440,8 +440,26 @@
   "fase": "2026-27-italian-serie-a",
   "fora": "Milan",
   "inicio": "2026-12-13T16:45:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "46'",
+    "n": "C. Pulisic"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "52'",
+    "n": "S. McTominay"
+   }
+  ],
   "lg": "ita.1",
   "local": "Stadio Diego Armando Maradona, Napoli",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401875032": {
@@ -1053,6 +1071,10 @@
   ],
   "lg": "ned.1",
   "local": "Johan Cruijff Arena, Amsterdam",
+  "placar": {
+   "casa": 2,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401876368": {
@@ -1094,6 +1116,10 @@
   ],
   "lg": "fra.1",
   "local": "Groupama Stadium, Lyon",
+  "placar": {
+   "casa": 1,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401876369": {
@@ -2198,6 +2224,10 @@
   ],
   "lg": "eng.1",
   "local": "Selhurst Park, London",
+  "placar": {
+   "casa": 2,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401879208": {
@@ -3573,6 +3603,24 @@
     "l": "c",
     "m": "23'",
     "n": "K. Mbappé"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "51'",
+    "n": "B. Silva"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "69'",
+    "n": "A. Güler"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "77'",
+    "n": "Vinícius Júnior"
    }
   ],
   "lg": "esp.1",
@@ -4793,6 +4841,26 @@
   "fase": "2026-27-portuguese-primeira-liga",
   "fora": "Estrela",
   "inicio": "2026-12-13T17:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "30'",
+    "n": "K. Höög Jansson"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "39'",
+    "n": "V. Froholdt"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "48'",
+    "n": "V. Froholdt"
+   }
+  ],
   "lg": "por.1",
   "local": "Estádio do Dragão, Porto",
   "status": "a_confirmar"
@@ -6302,8 +6370,16 @@
   "fase": "2026-international-friendly",
   "fora": "Jamaica",
   "inicio": "2026-12-13T17:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "28'",
+    "n": "C. Sullivan"
+   }
+  ],
   "lg": "fifa.friendly",
-  "local": "Chase Stadium, Fort Lauderdale, Florida",
+  "local": "Inter Miami CF Stadium, Fort Lauderdale, Florida",
   "status": "a_confirmar"
  },
  "espn:401931554": {
