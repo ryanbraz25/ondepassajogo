@@ -54159,7 +54159,7 @@
  },
  "401938810": {
   "achada": "2026-12-12T23:58-03:00",
-  "atualizada": "2026-12-13T00:30-03:00",
+  "atualizada": "2026-12-13T01:25-03:00",
   "casa": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -54178,6 +54178,7 @@
      "pos": "SUB"
     },
     {
+     "e": "50'",
      "fp": 0,
      "id": "315920",
      "n": "8",
@@ -54233,21 +54234,30 @@
      "id": "272338",
      "n": "1",
      "nome": "Y. Takaoka",
-     "pos": "G"
+     "pos": "G",
+     "st": {
+      "df": 2
+     }
     },
     {
      "fp": 2,
      "id": "341727",
      "n": "18",
      "nome": "É. Ocampo",
-     "pos": "RB"
+     "pos": "RB",
+     "st": {
+      "fc": 1
+     }
     },
     {
      "fp": 3,
      "id": "338836",
      "n": "28",
      "nome": "T. Johnson",
-     "pos": "LB"
+     "pos": "LB",
+     "st": {
+      "fs": 1
+     }
     },
     {
      "fp": 4,
@@ -54265,7 +54275,11 @@
      "id": "256476",
      "n": "33",
      "nome": "T. Blackmon",
-     "pos": "CD-R"
+     "pos": "CD-R",
+     "st": {
+      "fc": 2,
+      "fs": 2
+     }
     },
     {
      "fp": 6,
@@ -54282,14 +54296,23 @@
      "id": "173404",
      "n": "25",
      "nome": "R. Gauld",
-     "pos": "AM-R"
+     "pos": "AM-R",
+     "st": {
+      "fc": 1,
+      "fs": 1,
+      "imp": 1
+     }
     },
     {
      "fp": 8,
      "id": "371482",
      "n": "59",
      "nome": "J. Badwal",
-     "pos": "RM"
+     "pos": "RM",
+     "s": "50'",
+     "st": {
+      "fs": 1
+     }
     },
     {
      "fp": 9,
@@ -54299,7 +54322,8 @@
      "pos": "F",
      "st": {
       "cg": 1,
-      "ch": 1,
+      "ch": 4,
+      "fc": 1,
       "g": 1
      }
     },
@@ -54308,7 +54332,10 @@
      "id": "123465",
      "n": "13",
      "nome": "T. Müller",
-     "pos": "AM"
+     "pos": "AM",
+     "st": {
+      "ch": 1
+     }
     },
     {
      "fp": 11,
@@ -54318,6 +54345,7 @@
      "pos": "AM-L",
      "st": {
       "a": 1,
+      "ch": 4,
       "fs": 1
      }
     }
@@ -54326,7 +54354,7 @@
   "comp": "mls",
   "completa": false,
   "fora": {
-   "esquema": "3-4-3",
+   "esquema": "3-4-1-2",
    "reservas": [
     {
      "fp": 0,
@@ -54409,14 +54437,23 @@
      "id": "312934",
      "n": "6",
      "nome": "C. Wallem",
-     "pos": "RM"
+     "pos": "RM",
+     "st": {
+      "ch": 1
+     }
     },
     {
      "fp": 3,
      "id": "252749",
      "n": "14",
      "nome": "T. Totland",
-     "pos": "LM"
+     "pos": "LM",
+     "st": {
+      "cg": 1,
+      "ch": 2,
+      "fc": 1,
+      "imp": 1
+     }
     },
     {
      "fp": 4,
@@ -54430,7 +54467,10 @@
      "id": "198189",
      "n": "32",
      "nome": "T. Baumgartl",
-     "pos": "CD"
+     "pos": "CD",
+     "st": {
+      "ch": 1
+     }
     },
     {
      "fp": 6,
@@ -54439,7 +54479,7 @@
      "nome": "L. MacNaughton",
      "pos": "CD-R",
      "st": {
-      "fc": 1
+      "fc": 2
      }
     },
     {
@@ -54454,15 +54494,19 @@
      "id": "304164",
      "n": "24",
      "nome": "D. Edelman",
-     "pos": "CM-L"
+     "pos": "CM-L",
+     "st": {
+      "fs": 1
+     }
     },
     {
      "fp": 9,
-     "id": "288791",
-     "n": "9",
-     "nome": "R. Navarro",
-     "pos": "F",
+     "id": "239736",
+     "n": "23",
+     "nome": "A. Matan",
+     "pos": "AM",
      "st": {
+      "cg": 1,
       "ch": 1,
       "fs": 1
      }
@@ -54474,21 +54518,36 @@
      "nome": "S. Becher",
      "pos": "CF-R",
      "st": {
-      "ch": 1
+      "ch": 1,
+      "fc": 1,
+      "fs": 2
      }
     },
     {
      "fp": 11,
-     "id": "239736",
-     "n": "23",
-     "nome": "A. Matan",
-     "pos": "CF-L"
+     "id": "288791",
+     "n": "9",
+     "nome": "R. Navarro",
+     "pos": "CF-L",
+     "st": {
+      "ch": 2,
+      "fc": 2,
+      "fs": 2,
+      "imp": 2
+     }
     }
    ]
   },
   "inicio": "2026-12-12T23:00:00-03:00",
   "pg": "",
-  "subs": [],
+  "subs": [
+   {
+    "ent": "O. Larraz",
+    "l": "c",
+    "m": "50'",
+    "sai": "J. Badwal"
+   }
+  ],
   "time_casa": "Vancouver Whitecaps",
   "time_fora": "St. Louis CITY SC",
   "v": 3
