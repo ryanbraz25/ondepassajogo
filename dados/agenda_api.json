@@ -326,10 +326,20 @@
     "l": "f",
     "m": "45+4'",
     "n": ""
+   },
+   {
+    "k": "p",
+    "l": "c",
+    "m": "73'",
+    "n": "M. Zaccagni"
    }
   ],
   "lg": "ita.1",
   "local": "Olimpico, Roma",
+  "placar": {
+   "casa": 2,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401875016": {
@@ -724,10 +734,26 @@
     "l": "c",
     "m": "82'",
     "n": "R. Pepi"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "90'",
+    "n": "Rui Mendes"
+   },
+   {
+    "k": "p",
+    "l": "c",
+    "m": "90+3'",
+    "n": "R. Pepi"
    }
   ],
   "lg": "ned.1",
   "local": "Philips Stadion, Eindhoven",
+  "placar": {
+   "casa": 4,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401875515": {
@@ -813,6 +839,20 @@
   "fase": "regular-season",
   "fora": "Feyenoord Rotterdam",
   "inicio": "2026-12-13T10:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "3'",
+    "n": "J. Ondrejka"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "25'",
+    "n": "B. Willumsson"
+   }
+  ],
   "lg": "ned.1",
   "local": "Euroborg, Groningen",
   "status": "a_confirmar"
@@ -3309,6 +3349,32 @@
   "fase": "2026-27-laliga",
   "fora": "Valencia",
   "inicio": "2026-12-13T10:00:00-03:00",
+  "lances": [
+   {
+    "k": "c",
+    "l": "c",
+    "m": "18'",
+    "n": "Copete"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "29'",
+    "n": "U. Sadiq"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "34'",
+    "n": "A. Grimaldo"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "44'",
+    "n": "A. Danjuma"
+   }
+  ],
   "lg": "esp.1",
   "local": "Riyadh Air Metropolitano, Madrid",
   "status": "a_confirmar"
@@ -4563,6 +4629,14 @@
   "fase": "2026-27-turkish-super-lig",
   "fora": "Konyaspor",
   "inicio": "2026-12-13T10:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "24'",
+    "n": "Juan"
+   }
+  ],
   "lg": "tur.1",
   "local": "Göztepe Gürsel Aksel Stadi, Izmir",
   "status": "a_confirmar"
@@ -4584,6 +4658,14 @@
   "fase": "2026-27-turkish-super-lig",
   "fora": "Istanbul Basaksehir",
   "inicio": "2026-12-13T10:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "30'",
+    "n": "T. Talha Sanuc"
+   }
+  ],
   "lg": "tur.1",
   "local": "Estadio Caykur Didi, Rize",
   "status": "a_confirmar"
