@@ -16,6 +16,14 @@
   "fase": "2026-27-italian-serie-a",
   "fora": "Fiorentina",
   "inicio": "2026-12-13T14:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "38'",
+    "n": "N. Elphege"
+   }
+  ],
   "lg": "ita.1",
   "local": "Ennio Tardini, Parma",
   "status": "a_confirmar"
@@ -992,6 +1000,10 @@
   ],
   "lg": "ned.1",
   "local": "AFAS Stadion, Alkmaar",
+  "placar": {
+   "casa": 0,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401875520": {
@@ -1063,6 +1075,24 @@
     "l": "f",
     "m": "29'",
     "n": "F. Balogun"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "45+3'",
+    "n": "E. Lepaul"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "67'",
+    "n": "F. Balogun"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "73'",
+    "n": "A. Nordin"
    }
   ],
   "lg": "fra.1",
@@ -2119,6 +2149,12 @@
     "l": "f",
     "m": "18'",
     "n": "J. Manzambi"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "49'",
+    "n": "N. Jackson"
    }
   ],
   "lg": "eng.1",
@@ -3585,10 +3621,20 @@
     "l": "c",
     "m": "19'",
     "n": "B. Nsongo"
+   },
+   {
+    "k": "c",
+    "l": "f",
+    "m": "85'",
+    "n": "D. Villares"
    }
   ],
   "lg": "esp.1",
   "local": "Riazor, La Coruña",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401882775": {
@@ -4142,6 +4188,12 @@
     "l": "c",
     "m": "19'",
     "n": "A. Hlozek"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "29'",
+    "n": "N. Brown"
    }
   ],
   "lg": "ger.1",
@@ -4580,6 +4632,10 @@
   ],
   "lg": "por.1",
   "local": "Estádio Comendador Joaquim de Almeida Freitas, Moreira de Conegos",
+  "placar": {
+   "casa": 2,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401885371": {
@@ -4744,6 +4800,10 @@
   ],
   "lg": "por.1",
   "local": "Estádio Municipal de Rio Maior, Rio Maior",
+  "placar": {
+   "casa": 0,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401888214": {
@@ -5006,6 +5066,18 @@
     "l": "c",
     "m": "44'",
     "n": "M. Skriniar"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "46'",
+    "n": "V. Muriqi"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "51'",
+    "n": "M. Greenwood"
    }
   ],
   "lg": "tur.1",
