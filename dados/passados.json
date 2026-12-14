@@ -666,6 +666,50 @@
 "rodada": "15ª rodada",
 "status": "confirmado"
 },
+"/jogo/ajax-amsterdam-x-sc-cambuur-13-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Ajax Amsterdam",
+"comp": "eredivisie",
+"ed": "20261213",
+"eid": "401875520",
+"fora": "SC Cambuur",
+"inicio": "2026-12-13T16:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "14'",
+"n": "J. Brandt"
+},
+{
+"k": "g",
+"l": "f",
+"m": "47'",
+"n": "M. Costarelli"
+},
+{
+"k": "g",
+"l": "c",
+"m": "79'",
+"n": "O. Edvardsen"
+},
+{
+"k": "v",
+"l": "f",
+"m": "84'",
+"n": "I. Baouf"
+}
+],
+"lg": "ned.1",
+"local": "Johan Cruijff Arena, Amsterdam",
+"placar": {
+"casa": 2,
+"fora": 1
+},
+"status": "a_confirmar"
+},
 "/jogo/al-ahli-x-al-faisaly-04-12-2026/": {
 "canais": [
 "sportv"
@@ -2439,6 +2483,58 @@
 "rodada": "5ª rodada",
 "status": "confirmado"
 },
+"/jogo/arsenal-x-bournemouth-13-12-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "Arsenal",
+"comp": "premier",
+"ed": "20261213",
+"eid": "401878746",
+"fora": "Bournemouth",
+"inicio": "2026-12-13T11:00:00-03:00",
+"lances": [
+{
+"k": "p",
+"l": "c",
+"m": "9'",
+"n": "K. Havertz"
+},
+{
+"k": "g",
+"l": "f",
+"m": "32'",
+"n": "J. Hill"
+},
+{
+"k": "p",
+"l": "c",
+"m": "52'",
+"n": "M. Ødegaard"
+},
+{
+"k": "g",
+"l": "c",
+"m": "56'",
+"n": "B. Guimarães"
+},
+{
+"k": "g",
+"l": "c",
+"m": "75'",
+"n": "M. Ødegaard"
+}
+],
+"lg": "eng.1",
+"local": "Emirates Stadium, London",
+"nota": "líder",
+"placar": {
+"casa": 4,
+"fora": 1
+},
+"status": "confirmado"
+},
 "/jogo/arsenal-x-manchester-city-29-11-2026/": {
 "canais": [
 "espn",
@@ -3129,6 +3225,61 @@
 "rodada": "15ª rodada",
 "status": "confirmado"
 },
+"/jogo/atletico-de-madrid-x-valencia-13-12-2026/": {
+"canais": [
+"sportynet"
+],
+"casa": "Atlético de Madrid",
+"comp": "laliga",
+"ed": "20261213",
+"eid": "401882776",
+"fora": "Valencia",
+"inicio": "2026-12-13T10:00:00-03:00",
+"lances": [
+{
+"k": "c",
+"l": "c",
+"m": "18'",
+"n": "Copete"
+},
+{
+"k": "g",
+"l": "f",
+"m": "29'",
+"n": "U. Sadiq"
+},
+{
+"k": "g",
+"l": "c",
+"m": "34'",
+"n": "A. Grimaldo"
+},
+{
+"k": "g",
+"l": "f",
+"m": "44'",
+"n": "A. Danjuma"
+},
+{
+"k": "v",
+"l": "f",
+"m": "87'",
+"n": "H. Duro"
+}
+],
+"lg": "esp.1",
+"links": {
+"sportynet": "https://www.youtube.com/@SportyNetBrasil"
+},
+"local": "Riyadh Air Metropolitano, Madrid",
+"nota": "SportyNet na TV e no YouTube",
+"placar": {
+"casa": 2,
+"fora": 2
+},
+"rodada": "16ª rodada",
+"status": "confirmado"
+},
 "/jogo/atletico-de-madrid-x-viking-fk-25-11-2026/": {
 "canais": [
 "hbomax"
@@ -3393,6 +3544,32 @@
 "fora": 0
 },
 "rodada": "Fase de liga",
+"status": "a_confirmar"
+},
+"/jogo/az-alkmaar-x-nec-nijmegen-13-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "AZ Alkmaar",
+"comp": "eredivisie",
+"ed": "20261213",
+"eid": "401875519",
+"fora": "NEC Nijmegen",
+"inicio": "2026-12-13T12:45:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "32'",
+"n": "B. Linssen"
+}
+],
+"lg": "ned.1",
+"local": "AFAS Stadion, Alkmaar",
+"placar": {
+"casa": 0,
+"fora": 1
+},
 "status": "a_confirmar"
 },
 "/jogo/az-alkmaar-x-psv-eindhoven-05-12-2026/": {
@@ -5755,6 +5932,45 @@
 "rodada": "Fase de liga - 6ª rodada",
 "status": "confirmado"
 },
+"/jogo/brighton-x-everton-13-12-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "Brighton",
+"comp": "premier",
+"ed": "20261213",
+"eid": "401878745",
+"fora": "Everton",
+"inicio": "2026-12-13T11:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "21'",
+"n": "P. Gross"
+},
+{
+"k": "g",
+"l": "c",
+"m": "61'",
+"n": "C. Kostoulas"
+},
+{
+"k": "g",
+"l": "f",
+"m": "72'",
+"n": "T. Dibling"
+}
+],
+"lg": "eng.1",
+"local": "American Express Stadium, Falmer",
+"placar": {
+"casa": 2,
+"fora": 1
+},
+"status": "confirmado"
+},
 "/jogo/brighton-x-newcastle-29-11-2026/": {
 "canais": [
 "espn",
@@ -6330,6 +6546,64 @@
 "fora": 1
 },
 "status": "confirmado"
+},
+"/jogo/casa-pia-x-c-d-nacional-13-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Casa Pia",
+"comp": "portugal",
+"ed": "20261213",
+"eid": "401885374",
+"fora": "C.D. Nacional",
+"inicio": "2026-12-13T12:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "45'",
+"n": "M. Jensen"
+}
+],
+"lg": "por.1",
+"local": "Estádio Municipal de Rio Maior, Rio Maior",
+"placar": {
+"casa": 0,
+"fora": 1
+},
+"status": "a_confirmar"
+},
+"/jogo/caykur-rizespor-x-istanbul-basaksehir-13-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Caykur Rizespor",
+"comp": "turquia",
+"ed": "20261213",
+"eid": "401888225",
+"fora": "Istanbul Basaksehir",
+"inicio": "2026-12-13T10:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "30'",
+"n": "T. Talha Sanuc"
+},
+{
+"k": "g",
+"l": "c",
+"m": "60'",
+"n": "G. Borrelli"
+}
+],
+"lg": "tur.1",
+"local": "Estádio Caykur Didi, Rize",
+"placar": {
+"casa": 2,
+"fora": 0
+},
+"status": "a_confirmar"
 },
 "/jogo/caykur-rizespor-x-kasimpasa-27-11-2026/": {
 "canais": [
@@ -7754,6 +8028,63 @@
 },
 "status": "a_confirmar"
 },
+"/jogo/coventry-city-x-aston-villa-13-12-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "Coventry City",
+"comp": "premier",
+"ed": "20261213",
+"eid": "401879208",
+"fora": "Aston Villa",
+"inicio": "2026-12-13T13:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "13'",
+"n": "N. Jackson"
+},
+{
+"k": "g",
+"l": "f",
+"m": "18'",
+"n": "J. Manzambi"
+},
+{
+"k": "g",
+"l": "f",
+"m": "49'",
+"n": "N. Jackson"
+},
+{
+"k": "g",
+"l": "f",
+"m": "78'",
+"n": "Alysson"
+},
+{
+"k": "g",
+"l": "f",
+"m": "80'",
+"n": "Alysson"
+},
+{
+"k": "g",
+"l": "f",
+"m": "89'",
+"n": "N. Jackson"
+}
+],
+"lg": "eng.1",
+"local": "Coventry Building Society Arena, Coventry",
+"placar": {
+"casa": 0,
+"fora": 6
+},
+"status": "confirmado"
+},
 "/jogo/coventry-city-x-crystal-palace-21-11-2026/": {
 "canais": [
 "disney"
@@ -8217,6 +8548,44 @@
 "rodada": "12ª rodada",
 "status": "confirmado"
 },
+"/jogo/crystal-palace-x-manchester-united-13-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Crystal Palace",
+"comp": "premier",
+"ed": "20261213",
+"eid": "401879207",
+"fora": "Manchester United",
+"inicio": "2026-12-13T16:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "35'",
+"n": "J. Mateta"
+},
+{
+"k": "g",
+"l": "c",
+"m": "59'",
+"n": "J. Mateta"
+},
+{
+"k": "g",
+"l": "f",
+"m": "81'",
+"n": "B. Mbeumo"
+}
+],
+"lg": "eng.1",
+"local": "Selhurst Park, London",
+"placar": {
+"casa": 2,
+"fora": 1
+},
+"status": "confirmado"
+},
 "/jogo/crystal-palace-x-real-sociedad-26-11-2026/": {
 "canais": [
 "cazetv"
@@ -8369,6 +8738,42 @@
 "fora": 1
 },
 "status": "a_confirmar"
+},
+"/jogo/deportivo-x-athletic-club-13-12-2026/": {
+"canais": [
+"sportynet"
+],
+"casa": "Deportivo",
+"comp": "laliga",
+"ed": "20261213",
+"eid": "401882774",
+"fora": "Athletic Club",
+"inicio": "2026-12-13T12:15:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "19'",
+"n": "B. Nsongo"
+},
+{
+"k": "c",
+"l": "f",
+"m": "85'",
+"n": "D. Villares"
+}
+],
+"lg": "esp.1",
+"links": {
+"sportynet": "https://www.youtube.com/@SportyNetBrasil"
+},
+"local": "Riazor, La Coruña",
+"placar": {
+"casa": 1,
+"fora": 1
+},
+"rodada": "16ª rodada",
+"status": "confirmado"
 },
 "/jogo/deportivo-x-barcelona-29-11-2026/": {
 "canais": [
@@ -9012,6 +9417,51 @@
 "fora": 0
 },
 "rodada": "14ª rodada",
+"status": "confirmado"
+},
+"/jogo/estados-unidos-x-jamaica-13-12-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "Estados Unidos",
+"comp": "amistoso",
+"ed": "20261213",
+"eid": "401930977",
+"fora": "Jamaica",
+"inicio": "2026-12-13T17:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "28'",
+"n": "C. Sullivan"
+},
+{
+"k": "g",
+"l": "c",
+"m": "54'",
+"n": "J. Hall"
+},
+{
+"k": "g",
+"l": "c",
+"m": "76'",
+"n": "C. Sullivan"
+},
+{
+"k": "g",
+"l": "c",
+"m": "90+1'",
+"n": "C. Cowell"
+}
+],
+"lg": "fifa.friendly",
+"local": "Inter Miami CF Stadium, Fort Lauderdale, Florida",
+"placar": {
+"casa": 4,
+"fora": 0
+},
 "status": "confirmado"
 },
 "/jogo/estoril-x-santa-clara-12-12-2026/": {
@@ -9786,6 +10236,93 @@
 },
 "status": "a_confirmar"
 },
+"/jogo/fc-groningen-x-feyenoord-rotterdam-13-12-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "FC Groningen",
+"comp": "eredivisie",
+"ed": "20261213",
+"eid": "401875518",
+"fora": "Feyenoord Rotterdam",
+"inicio": "2026-12-13T10:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "3'",
+"n": "J. Ondrejka"
+},
+{
+"k": "g",
+"l": "c",
+"m": "25'",
+"n": "B. Willumsson"
+},
+{
+"k": "g",
+"l": "c",
+"m": "31'",
+"n": "J. Ondrejka"
+},
+{
+"k": "g",
+"l": "f",
+"m": "40'",
+"n": "G. Zechiël"
+},
+{
+"k": "g",
+"l": "f",
+"m": "45+2'",
+"n": "M. Mármol"
+},
+{
+"k": "g",
+"l": "f",
+"m": "47'",
+"n": "A. Hadj Moussa"
+},
+{
+"k": "g",
+"l": "c",
+"m": "58'",
+"n": "T. Van Bergen"
+},
+{
+"k": "g",
+"l": "c",
+"m": "84'",
+"n": "T. Van Bergen"
+},
+{
+"k": "g",
+"l": "c",
+"m": "87'",
+"n": "B. Willumsson"
+},
+{
+"k": "g",
+"l": "f",
+"m": "90'",
+"n": "J. Moder"
+},
+{
+"k": "g",
+"l": "f",
+"m": "90+4'",
+"n": "S. Steijn"
+}
+],
+"lg": "ned.1",
+"local": "Euroborg, Groningen",
+"placar": {
+"casa": 6,
+"fora": 5
+},
+"status": "confirmado"
+},
 "/jogo/fc-groningen-x-heerenveen-21-11-2026/": {
 "canais": [],
 "casa": "FC Groningen",
@@ -9901,6 +10438,61 @@
 "fora": 2
 },
 "rodada": "4ª rodada (fase de liga)",
+"status": "confirmado"
+},
+"/jogo/fc-porto-x-estrela-13-12-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "FC Porto",
+"comp": "portugal",
+"ed": "20261213",
+"eid": "401885369",
+"fora": "Estrela",
+"inicio": "2026-12-13T17:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "30'",
+"n": "K. Höög Jansson"
+},
+{
+"k": "g",
+"l": "c",
+"m": "39'",
+"n": "V. Froholdt"
+},
+{
+"k": "g",
+"l": "c",
+"m": "48'",
+"n": "V. Froholdt"
+},
+{
+"k": "g",
+"l": "f",
+"m": "67'",
+"n": "I. Stoica"
+},
+{
+"k": "g",
+"l": "c",
+"m": "85'",
+"n": "S. Aghehowa"
+}
+],
+"lg": "por.1",
+"links": {
+"espn": "https://www.youtube.com/@espnbrasil"
+},
+"local": "Estádio do Dragão, Porto",
+"nota": "ESPN grátis no YouTube",
+"placar": {
+"casa": 3,
+"fora": 2
+},
 "status": "confirmado"
 },
 "/jogo/fc-porto-x-sporting-cp-29-11-2026/": {
@@ -10109,6 +10701,52 @@
 "placar": {
 "casa": 3,
 "fora": 0
+},
+"status": "confirmado"
+},
+"/jogo/fenerbahce-x-trabzonspor-13-12-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "Fenerbahce",
+"comp": "turquia",
+"ed": "20261213",
+"eid": "401888223",
+"fora": "Trabzonspor",
+"inicio": "2026-12-13T13:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "10'",
+"n": "M. Salah"
+},
+{
+"k": "g",
+"l": "c",
+"m": "44'",
+"n": "M. Skriniar"
+},
+{
+"k": "g",
+"l": "c",
+"m": "46'",
+"n": "V. Muriqi"
+},
+{
+"k": "g",
+"l": "c",
+"m": "51'",
+"n": "M. Greenwood"
+}
+],
+"lg": "tur.1",
+"local": "Şükrü Saracoğlu Stadium, Istanbul",
+"nota": "clássico",
+"placar": {
+"casa": 3,
+"fora": 1
 },
 "status": "confirmado"
 },
@@ -11349,6 +11987,56 @@
 },
 "status": "a_confirmar"
 },
+"/jogo/goztepe-x-konyaspor-13-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Goztepe",
+"comp": "turquia",
+"ed": "20261213",
+"eid": "401888224",
+"fora": "Konyaspor",
+"inicio": "2026-12-13T10:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "24'",
+"n": "Juan"
+},
+{
+"k": "g",
+"l": "f",
+"m": "46'",
+"n": "M. Jevtovic"
+},
+{
+"k": "g",
+"l": "c",
+"m": "61'",
+"n": "André Henrique"
+},
+{
+"k": "v",
+"l": "f",
+"m": "67'",
+"n": "A. Bosluk"
+},
+{
+"k": "g",
+"l": "c",
+"m": "77'",
+"n": "Juan"
+}
+],
+"lg": "tur.1",
+"local": "Göztepe Gürsel Aksel Stadi, Izmir",
+"placar": {
+"casa": 3,
+"fora": 1
+},
+"status": "a_confirmar"
+},
 "/jogo/goztepe-x-trabzonspor-30-11-2026/": {
 "canais": [
 "espn",
@@ -11536,6 +12224,33 @@
 "fora": 2
 },
 "rodada": "2ª fase",
+"status": "a_confirmar"
+},
+"/jogo/guadalajara-x-cruz-azul-13-12-2026/": {
+"canais": [
+"sportynet"
+],
+"casa": "Guadalajara",
+"comp": "ligamx",
+"ed": "20261213",
+"eid": "401938872",
+"fora": "Cruz Azul",
+"inicio": "2026-12-13T23:07:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "50'",
+"n": "J. Castillo"
+}
+],
+"lg": "mex.1",
+"links": {
+"sportynet": "https://www.youtube.com/@SportyNetBrasil"
+},
+"local": "Estádio Akron, Guadalajara",
+"nota": "Final",
+"rodada": "Final - volta",
 "status": "a_confirmar"
 },
 "/jogo/guadalajara-x-cruz-azul-22-11-2026/": {
@@ -12535,6 +13250,74 @@
 "rodada": "13ª rodada",
 "status": "confirmado"
 },
+"/jogo/inter-de-milao-x-torino-13-12-2026/": {
+"canais": [
+"sportynet",
+"disney"
+],
+"casa": "Inter de Milão",
+"comp": "serie-a-ita",
+"ed": "20261213",
+"eid": "401874766",
+"fora": "Torino",
+"inicio": "2026-12-13T11:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "8'",
+"n": "C. Adams"
+},
+{
+"k": "g",
+"l": "c",
+"m": "14'",
+"n": "N. Barella"
+},
+{
+"k": "g",
+"l": "f",
+"m": "29'",
+"n": "R. Mandragora"
+},
+{
+"k": "g",
+"l": "c",
+"m": "50'",
+"n": "L. Martínez"
+},
+{
+"k": "g",
+"l": "f",
+"m": "60'",
+"n": "G. Simeone"
+},
+{
+"k": "v",
+"l": "f",
+"m": "84'",
+"n": "P. Comuzzo"
+},
+{
+"k": "g",
+"l": "c",
+"m": "89'",
+"n": "L. Martínez"
+}
+],
+"lg": "ita.1",
+"links": {
+"sportynet": "https://www.youtube.com/@SportyNetBrasil"
+},
+"local": "San Siro, Milano",
+"nota": "SportyNet na TV e no YouTube",
+"placar": {
+"casa": 3,
+"fora": 3
+},
+"rodada": "15ª rodada",
+"status": "confirmado"
+},
 "/jogo/inter-de-milao-x-vfb-stuttgart-25-11-2026/": {
 "canais": [
 "hbomax"
@@ -13496,6 +14279,44 @@
 },
 "status": "a_confirmar"
 },
+"/jogo/kocaelispor-x-genclerbirligi-13-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Kocaelispor",
+"comp": "turquia",
+"ed": "20261213",
+"eid": "401888222",
+"fora": "Genclerbirligi",
+"inicio": "2026-12-13T07:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "3'",
+"n": "M. Baku"
+},
+{
+"k": "p",
+"l": "f",
+"m": "31'",
+"n": "F. Tongya"
+},
+{
+"k": "g",
+"l": "c",
+"m": "37'",
+"n": "F. Ayé"
+}
+],
+"lg": "tur.1",
+"local": "Yildiz Entegre Kocaeli Stadyumu, Kocaeli",
+"placar": {
+"casa": 2,
+"fora": 1
+},
+"status": "a_confirmar"
+},
 "/jogo/konyaspor-x-besiktas-22-11-2026/": {
 "canais": [],
 "casa": "Konyaspor",
@@ -13783,6 +14604,52 @@
 "fora": 0
 },
 "status": "a_confirmar"
+},
+"/jogo/lazio-x-roma-13-12-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "Lazio",
+"comp": "serie-a-ita",
+"ed": "20261213",
+"eid": "401875007",
+"fora": "Roma",
+"inicio": "2026-12-13T08:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "4'",
+"n": "T. Noslin"
+},
+{
+"k": "g",
+"l": "f",
+"m": "31'",
+"n": "D. Malen"
+},
+{
+"k": "v",
+"l": "f",
+"m": "45+4'",
+"n": ""
+},
+{
+"k": "p",
+"l": "c",
+"m": "73'",
+"n": "M. Zaccagni"
+}
+],
+"lg": "ita.1",
+"local": "Olimpico, Roma",
+"nota": "clássico",
+"placar": {
+"casa": 2,
+"fora": 1
+},
+"status": "confirmado"
 },
 "/jogo/le-havre-ac-x-le-mans-12-12-2026/": {
 "canais": [
@@ -14560,6 +15427,50 @@
 },
 "status": "a_confirmar"
 },
+"/jogo/lincoln-city-x-norwich-city-13-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Lincoln City",
+"comp": "championship",
+"ed": "20261213",
+"eid": "401880096",
+"fora": "Norwich City",
+"inicio": "2026-12-13T11:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "5'",
+"n": "M. Kvistgaarden"
+},
+{
+"k": "g",
+"l": "c",
+"m": "10'",
+"n": "F. Draper"
+},
+{
+"k": "g",
+"l": "c",
+"m": "37'",
+"n": "R. Hackett-Fairchild"
+},
+{
+"k": "g",
+"l": "f",
+"m": "64'",
+"n": "A. Musaba"
+}
+],
+"lg": "eng.2",
+"local": "LNER Stadium, Lincoln",
+"placar": {
+"casa": 2,
+"fora": 2
+},
+"status": "a_confirmar"
+},
 "/jogo/lincoln-city-x-stoke-city-09-12-2026/": {
 "canais": [
 "disney"
@@ -14827,6 +15738,48 @@
 "rodada": "13ª rodada",
 "status": "confirmado"
 },
+"/jogo/lorient-x-lille-13-12-2026/": {
+"canais": [
+"cazetv",
+"xsports"
+],
+"casa": "Lorient",
+"comp": "ligue1",
+"ed": "20261213",
+"eid": "401876372",
+"fora": "Lille",
+"inicio": "2026-12-13T11:00:00-03:00",
+"lances": [
+{
+"k": "v",
+"l": "f",
+"m": "18'",
+"n": "N. Mukau"
+},
+{
+"k": "g",
+"l": "c",
+"m": "84'",
+"n": "N. Mbamba"
+},
+{
+"k": "p",
+"l": "c",
+"m": "90'",
+"n": "G. Bernardeau"
+}
+],
+"lg": "fra.1",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Stade du Moustoir - Yves Allainmat, Lorient",
+"placar": {
+"casa": 2,
+"fora": 0
+},
+"status": "confirmado"
+},
 "/jogo/lorient-x-stade-rennais-22-11-2026/": {
 "canais": [
 "cazetv"
@@ -14935,6 +15888,49 @@
 "rodada": "5ª rodada (fase de liga)",
 "status": "confirmado"
 },
+"/jogo/lyon-x-marseille-13-12-2026/": {
+"canais": [
+"cazetv",
+"xsports"
+],
+"casa": "Lyon",
+"comp": "ligue1",
+"ed": "20261213",
+"eid": "401876368",
+"fora": "Marseille",
+"inicio": "2026-12-13T16:45:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "18'",
+"n": "A. Gouiri"
+},
+{
+"k": "g",
+"l": "c",
+"m": "27'",
+"n": "Z. Athekame"
+},
+{
+"k": "p",
+"l": "f",
+"m": "35'",
+"n": "A. Gouiri"
+}
+],
+"lg": "fra.1",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Groupama Stadium, Lyon",
+"nota": "clássico",
+"placar": {
+"casa": 1,
+"fora": 2
+},
+"status": "confirmado"
+},
 "/jogo/lyon-x-union-st-gilloise-10-12-2026/": {
 "canais": [
 "cazetv"
@@ -15020,6 +16016,60 @@
 "fora": 1
 },
 "rodada": "11ª rodada",
+"status": "confirmado"
+},
+"/jogo/mainz-x-sc-freiburg-13-12-2026/": {
+"canais": [
+"goat",
+"onefootball"
+],
+"casa": "Mainz",
+"comp": "bundesliga",
+"ed": "20261213",
+"eid": "401884706",
+"fora": "SC Freiburg",
+"inicio": "2026-12-13T11:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "1'",
+"n": "R. Königsdörffer"
+},
+{
+"k": "g",
+"l": "f",
+"m": "8'",
+"n": "I. Matanovic"
+},
+{
+"k": "g",
+"l": "f",
+"m": "35'",
+"n": "I. Matanovic"
+},
+{
+"k": "g",
+"l": "f",
+"m": "79'",
+"n": "N. Beste"
+},
+{
+"k": "g",
+"l": "f",
+"m": "86'",
+"n": "Y. Suzuki"
+}
+],
+"lg": "ger.1",
+"links": {
+"goat": "https://www.youtube.com/@canalgoatbr"
+},
+"local": "MEWA ARENA, Mainz",
+"placar": {
+"casa": 1,
+"fora": 4
+},
 "status": "confirmado"
 },
 "/jogo/malaga-x-athletic-club-28-11-2026/": {
@@ -16270,6 +17320,50 @@
 },
 "status": "a_confirmar"
 },
+"/jogo/moreirense-x-fc-famalicao-13-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Moreirense",
+"comp": "portugal",
+"ed": "20261213",
+"eid": "401885370",
+"fora": "FC Famalicao",
+"inicio": "2026-12-13T12:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "9'",
+"n": "S. Chipyoka"
+},
+{
+"k": "g",
+"l": "f",
+"m": "11'",
+"n": "G. Koutsias"
+},
+{
+"k": "g",
+"l": "c",
+"m": "45+2'",
+"n": "L. Vonic"
+},
+{
+"k": "g",
+"l": "f",
+"m": "59'",
+"n": "V. Rofino"
+}
+],
+"lg": "por.1",
+"local": "Estádio Comendador Joaquim de Almeida Freitas, Moreira de Conegos",
+"placar": {
+"casa": 2,
+"fora": 2
+},
+"status": "a_confirmar"
+},
 "/jogo/moreirense-x-santa-clara-28-11-2026/": {
 "canais": [
 "disney"
@@ -16367,6 +17461,39 @@
 "fora": 1
 },
 "rodada": "14ª rodada",
+"status": "confirmado"
+},
+"/jogo/napoli-x-milan-13-12-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "Napoli",
+"comp": "serie-a-ita",
+"ed": "20261213",
+"eid": "401875028",
+"fora": "Milan",
+"inicio": "2026-12-13T16:45:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "46'",
+"n": "C. Pulisic"
+},
+{
+"k": "g",
+"l": "c",
+"m": "52'",
+"n": "S. McTominay"
+}
+],
+"lg": "ita.1",
+"local": "Stadio Diego Armando Maradona, Napoli",
+"placar": {
+"casa": 1,
+"fora": 1
+},
 "status": "confirmado"
 },
 "/jogo/napoli-x-torino-21-11-2026/": {
@@ -17939,6 +19066,37 @@
 "rodada": "5ª rodada",
 "status": "confirmado"
 },
+"/jogo/parma-x-fiorentina-13-12-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "Parma",
+"comp": "serie-a-ita",
+"ed": "20261213",
+"eid": "401874761",
+"fora": "Fiorentina",
+"inicio": "2026-12-13T14:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "38'",
+"n": "N. Elphege"
+}
+],
+"lg": "ita.1",
+"links": {
+"espn": "https://www.youtube.com/@espnbrasil"
+},
+"local": "Ennio Tardini, Parma",
+"nota": "ESPN grátis no YouTube",
+"placar": {
+"casa": 1,
+"fora": 0
+},
+"status": "confirmado"
+},
 "/jogo/parma-x-roma-21-11-2026/": {
 "canais": [
 "disney"
@@ -18701,6 +19859,56 @@
 },
 "rodada": "14ª rodada",
 "status": "confirmado"
+},
+"/jogo/psv-eindhoven-x-telstar-13-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "PSV Eindhoven",
+"comp": "eredivisie",
+"ed": "20261213",
+"eid": "401875514",
+"fora": "Telstar",
+"inicio": "2026-12-13T08:15:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "26'",
+"n": "G. Til"
+},
+{
+"k": "g",
+"l": "c",
+"m": "29'",
+"n": "R. Pepi"
+},
+{
+"k": "g",
+"l": "c",
+"m": "82'",
+"n": "R. Pepi"
+},
+{
+"k": "g",
+"l": "f",
+"m": "90'",
+"n": "Rui Mendes"
+},
+{
+"k": "p",
+"l": "c",
+"m": "90+3'",
+"n": "R. Pepi"
+}
+],
+"lg": "ned.1",
+"local": "Philips Stadion, Eindhoven",
+"placar": {
+"casa": 4,
+"fora": 1
+},
+"status": "a_confirmar"
 },
 "/jogo/puebla-x-atletico-de-san-luis-20-11-2026/": {
 "canais": [],
@@ -19585,6 +20793,59 @@
 },
 "status": "a_confirmar"
 },
+"/jogo/real-madrid-x-osasuna-13-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Real Madrid",
+"comp": "laliga",
+"ed": "20261213",
+"eid": "401882769",
+"fora": "Osasuna",
+"inicio": "2026-12-13T17:00:00-03:00",
+"lances": [
+{
+"k": "p",
+"l": "c",
+"m": "23'",
+"n": "K. Mbappé"
+},
+{
+"k": "g",
+"l": "c",
+"m": "51'",
+"n": "B. Silva"
+},
+{
+"k": "g",
+"l": "c",
+"m": "69'",
+"n": "A. Güler"
+},
+{
+"k": "g",
+"l": "c",
+"m": "77'",
+"n": "Vinícius Júnior"
+},
+{
+"k": "g",
+"l": "c",
+"m": "87'",
+"n": "C. Espí"
+}
+],
+"lg": "esp.1",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Santiago Bernabéu, Madrid",
+"placar": {
+"casa": 5,
+"fora": 0
+},
+"status": "confirmado"
+},
 "/jogo/real-madrid-x-psv-eindhoven-24-11-2026/": {
 "canais": [
 "sbt",
@@ -19672,6 +20933,47 @@
 "placar": {
 "casa": 0,
 "fora": 1
+},
+"status": "confirmado"
+},
+"/jogo/real-sociedad-x-getafe-13-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Real Sociedad",
+"comp": "laliga",
+"ed": "20261213",
+"eid": "401882768",
+"fora": "Getafe",
+"inicio": "2026-12-13T14:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "36'",
+"n": "C. Soler"
+},
+{
+"k": "p",
+"l": "c",
+"m": "63'",
+"n": "M. Oyarzabal"
+},
+{
+"k": "v",
+"l": "f",
+"m": "88'",
+"n": "Davinchi"
+}
+],
+"lg": "esp.1",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Reale Arena, San Sebastian",
+"placar": {
+"casa": 2,
+"fora": 0
 },
 "status": "confirmado"
 },
@@ -22708,6 +24010,65 @@
 },
 "status": "a_confirmar"
 },
+"/jogo/stade-rennais-x-as-monaco-13-12-2026/": {
+"canais": [
+"cazetv"
+],
+"casa": "Stade Rennais",
+"comp": "ligue1",
+"ed": "20261213",
+"eid": "401876369",
+"fora": "AS Monaco",
+"inicio": "2026-12-13T13:15:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "25'",
+"n": "E. Mayenda"
+},
+{
+"k": "g",
+"l": "f",
+"m": "29'",
+"n": "F. Balogun"
+},
+{
+"k": "g",
+"l": "c",
+"m": "45+3'",
+"n": "E. Lepaul"
+},
+{
+"k": "g",
+"l": "f",
+"m": "67'",
+"n": "F. Balogun"
+},
+{
+"k": "g",
+"l": "c",
+"m": "73'",
+"n": "A. Nordin"
+},
+{
+"k": "g",
+"l": "c",
+"m": "78'",
+"n": "B. Dia"
+}
+],
+"lg": "fra.1",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Roazhon Park, Rennes",
+"placar": {
+"casa": 4,
+"fora": 2
+},
+"status": "confirmado"
+},
 "/jogo/stade-rennais-x-brest-06-12-2026/": {
 "canais": [
 "cazetv"
@@ -23053,6 +24414,51 @@
 "fora": 1
 },
 "rodada": "5ª rodada (fase de liga)",
+"status": "confirmado"
+},
+"/jogo/sunderland-x-nottingham-forest-13-12-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "Sunderland",
+"comp": "premier",
+"ed": "20261213",
+"eid": "401878741",
+"fora": "Nottingham Forest",
+"inicio": "2026-12-13T11:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "4'",
+"n": "W. Isidor"
+},
+{
+"k": "g",
+"l": "f",
+"m": "45+2'",
+"n": "D. Ndoye"
+},
+{
+"k": "g",
+"l": "f",
+"m": "52'",
+"n": "L. Delap"
+},
+{
+"k": "g",
+"l": "c",
+"m": "61'",
+"n": "L. O'Nien"
+}
+],
+"lg": "eng.1",
+"local": "Stadium of Light, Sunderland",
+"placar": {
+"casa": 2,
+"fora": 2
+},
 "status": "confirmado"
 },
 "/jogo/sunderland-x-tottenham-29-11-2026/": {
@@ -23856,6 +25262,58 @@
 "casa": 1,
 "fora": 2
 },
+"status": "confirmado"
+},
+"/jogo/tsg-hoffenheim-x-bayern-de-munique-13-12-2026/": {
+"canais": [
+"cazetv",
+"xsports",
+"sportynet",
+"sportv",
+"onefootball"
+],
+"casa": "TSG Hoffenheim",
+"comp": "bundesliga",
+"ed": "20261213",
+"eid": "401884707",
+"fora": "Bayern de Munique",
+"inicio": "2026-12-13T13:30:00-03:00",
+"lances": [
+{
+"k": "p",
+"l": "c",
+"m": "19'",
+"n": "A. Hlozek"
+},
+{
+"k": "g",
+"l": "f",
+"m": "29'",
+"n": "N. Brown"
+},
+{
+"k": "g",
+"l": "c",
+"m": "65'",
+"n": "A. Hlozek"
+},
+{
+"k": "g",
+"l": "c",
+"m": "85'",
+"n": "F. Asllani"
+}
+],
+"lg": "ger.1",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "PreZero Arena, Sinsheim",
+"placar": {
+"casa": 3,
+"fora": 1
+},
+"rodada": "13ª rodada",
 "status": "confirmado"
 },
 "/jogo/tsg-hoffenheim-x-fc-augsburg-29-11-2026/": {
@@ -24984,6 +26442,50 @@
 "rodada": "Fase de liga - 6ª rodada",
 "status": "confirmado"
 },
+"/jogo/vitoria-de-guimaraes-x-alverca-13-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Vitória de Guimaraes",
+"comp": "portugal",
+"ed": "20261213",
+"eid": "401885367",
+"fora": "Alverca",
+"inicio": "2026-12-13T15:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "10'",
+"n": "G. Nogueira"
+},
+{
+"k": "g",
+"l": "c",
+"m": "37'",
+"n": "Samu"
+},
+{
+"k": "g",
+"l": "f",
+"m": "52'",
+"n": "D. Camara"
+},
+{
+"k": "v",
+"l": "c",
+"m": "90+7'",
+"n": "M. Mitrovic"
+}
+],
+"lg": "por.1",
+"local": "Estádio D. Afonso Henriques, Guimarães",
+"placar": {
+"casa": 2,
+"fora": 1
+},
+"status": "a_confirmar"
+},
 "/jogo/vitoria-de-guimaraes-x-estrela-28-11-2026/": {
 "canais": [
 "disney"
@@ -25178,6 +26680,54 @@
 "fora": 2
 },
 "status": "a_confirmar"
+},
+"/jogo/werder-bremen-x-bayer-leverkusen-13-12-2026/": {
+"canais": [
+"cazetv",
+"onefootball"
+],
+"casa": "Werder Bremen",
+"comp": "bundesliga",
+"ed": "20261213",
+"eid": "401884702",
+"fora": "Bayer Leverkusen",
+"inicio": "2026-12-13T15:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "26'",
+"n": "C. Kofane"
+},
+{
+"k": "g",
+"l": "f",
+"m": "51'",
+"n": "A. Moreira"
+},
+{
+"k": "v",
+"l": "c",
+"m": "74'",
+"n": "M. Friedl"
+},
+{
+"k": "g",
+"l": "f",
+"m": "88'",
+"n": "M. Tillman"
+}
+],
+"lg": "ger.1",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV"
+},
+"local": "Weserstadion, Bremen",
+"placar": {
+"casa": 0,
+"fora": 3
+},
+"status": "confirmado"
 },
 "/jogo/werder-bremen-x-borussia-monchengladbach-27-11-2026/": {
 "canais": [
@@ -25494,6 +27044,22 @@
 "fora": 1
 },
 "rodada": "2ª fase",
+"status": "a_confirmar"
+},
+"/jogo/willem-ii-x-ado-den-haag-13-12-2026/": {
+"canais": [],
+"casa": "Willem II",
+"comp": "eredivisie",
+"ed": "20261213",
+"eid": "401875512",
+"fora": "ADO Den Haag",
+"inicio": "2026-12-13T10:30:00-03:00",
+"lg": "ned.1",
+"local": "Koning Willem II Stadion, Tilburg",
+"placar": {
+"casa": 0,
+"fora": 0
+},
 "status": "a_confirmar"
 },
 "/jogo/willem-ii-x-feyenoord-rotterdam-05-12-2026/": {
