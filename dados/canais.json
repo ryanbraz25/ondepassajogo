@@ -1,6 +1,6 @@
 {
  "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
- "atualizado": "2026-12-14T12:20:00-03:00",
+ "atualizado": "2026-12-14T23:59:00-03:00",
  "jogos": [
   {
    "data": "2026-12-13",
@@ -452,7 +452,8 @@
    "casa": "Al Ahli",
    "fora": "Al Ettifaq",
    "canais": [
-    "goat"
+    "goat",
+    "sportv"
    ],
    "status": "confirmado",
    "links": {
@@ -478,7 +479,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado"
   },
   {
    "data": "2026-12-15",
@@ -491,7 +492,8 @@
    "links": {
     "sportynet": "https://www.youtube.com/@SportyNetBrasil"
    },
-   "rodada": "Oitavas de final"
+   "rodada": "Oitavas de final",
+   "nota": "SportyNet na TV e no YouTube"
   },
   {
    "data": "2026-12-15",
@@ -500,7 +502,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado"
   },
   {
    "data": "2026-12-15",
@@ -509,7 +511,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado"
   },
   {
    "data": "2026-12-15",
@@ -519,16 +521,17 @@
     "espn",
     "disney"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado"
   },
   {
    "data": "2026-12-15",
    "casa": "Zamora CF",
    "fora": "Real Betis",
    "canais": [
+    "espn",
     "disney"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado"
   },
   {
    "data": "2026-12-16",
@@ -542,7 +545,9 @@
    "casa": "Al Fayha",
    "fora": "Al Nassr",
    "canais": [
-    "goat"
+    "goat",
+    "xsports",
+    "sportv"
    ],
    "status": "confirmado",
    "links": {
@@ -566,9 +571,10 @@
    "casa": "Arosa",
    "fora": "Atlético de Madrid",
    "canais": [
+    "espn",
     "disney"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado"
   },
   {
    "data": "2026-12-16",
@@ -577,7 +583,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado"
   },
   {
    "data": "2026-12-16",
@@ -586,7 +592,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado"
   },
   {
    "data": "2026-12-16",
@@ -595,7 +601,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado"
   },
   {
    "data": "2026-12-16",
@@ -604,7 +610,12 @@
    "canais": [
     "sportynet"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado",
+   "links": {
+    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
+   },
+   "nota": "SportyNet na TV e no YouTube",
+   "rodada": "Oitavas de final"
   },
   {
    "data": "2026-12-16",
@@ -632,7 +643,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado"
   },
   {
    "data": "2026-12-16",
@@ -641,7 +652,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado"
   },
   {
    "data": "2026-12-16",
@@ -650,19 +661,46 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-17",
+   "casa": "AS Monaco",
+   "fora": "Lincoln Red Imps",
+   "canais": [
+    "cazetv"
+   ],
+   "status": "a_confirmar",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   }
+  },
+  {
+   "data": "2026-12-17",
+   "casa": "Ajax Amsterdam",
+   "fora": "Getafe",
+   "canais": [
+    "cazetv"
+   ],
+   "status": "a_confirmar",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   }
   },
   {
    "data": "2026-12-17",
    "casa": "Al Hilal",
    "fora": "Abha",
    "canais": [
-    "goat"
+    "goat",
+    "xsports",
+    "band"
    ],
    "status": "confirmado",
    "links": {
     "goat": "https://www.youtube.com/@canalgoatbr"
-   }
+   },
+   "nota": "Na TV fechada, BandSports"
   },
   {
    "data": "2026-12-17",
@@ -678,12 +716,40 @@
   },
   {
    "data": "2026-12-17",
+   "casa": "Atalanta",
+   "fora": "Mjällby AIF",
+   "canais": [],
+   "status": "a_confirmar"
+  },
+  {
+   "data": "2026-12-17",
+   "casa": "Borac Banja Luka",
+   "fora": "Riga FC",
+   "canais": [],
+   "status": "a_confirmar"
+  },
+  {
+   "data": "2026-12-17",
+   "casa": "Braga",
+   "fora": "Egnatia",
+   "canais": [],
+   "status": "a_confirmar"
+  },
+  {
+   "data": "2026-12-17",
+   "casa": "CSKA Sofia",
+   "fora": "FC Thun",
+   "canais": [],
+   "status": "a_confirmar"
+  },
+  {
+   "data": "2026-12-17",
    "casa": "Cádiz",
    "fora": "Sporting Gijón",
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado"
   },
   {
    "data": "2026-12-17",
@@ -692,6 +758,34 @@
    "canais": [
     "disney"
    ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-17",
+   "casa": "FC Lugano",
+   "fora": "Sint-Truidense",
+   "canais": [],
+   "status": "a_confirmar"
+  },
+  {
+   "data": "2026-12-17",
+   "casa": "FC Midtjylland",
+   "fora": "Hajduk Split",
+   "canais": [],
+   "status": "a_confirmar"
+  },
+  {
+   "data": "2026-12-17",
+   "casa": "FC Nordsjælland",
+   "fora": "KuPS Kuopio",
+   "canais": [],
+   "status": "a_confirmar"
+  },
+  {
+   "data": "2026-12-17",
+   "casa": "FC Twente",
+   "fora": "Kairat Almaty",
+   "canais": [],
    "status": "a_confirmar"
   },
   {
@@ -701,6 +795,48 @@
    "canais": [
     "disney"
    ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-17",
+   "casa": "Inter D'Escaldes",
+   "fora": "AGF",
+   "canais": [],
+   "status": "a_confirmar"
+  },
+  {
+   "data": "2026-12-17",
+   "casa": "Jablonec",
+   "fora": "Iberia 1999",
+   "canais": [],
+   "status": "a_confirmar"
+  },
+  {
+   "data": "2026-12-17",
+   "casa": "KAA Gent",
+   "fora": "SK Brann",
+   "canais": [],
+   "status": "a_confirmar"
+  },
+  {
+   "data": "2026-12-17",
+   "casa": "Kauno Zalgiris",
+   "fora": "SC Freiburg",
+   "canais": [],
+   "status": "a_confirmar"
+  },
+  {
+   "data": "2026-12-17",
+   "casa": "Pafos",
+   "fora": "Heart of Midlothian",
+   "canais": [],
+   "status": "a_confirmar"
+  },
+  {
+   "data": "2026-12-17",
+   "casa": "Panathinaikos",
+   "fora": "Brighton",
+   "canais": [],
    "status": "a_confirmar"
   },
   {
@@ -710,14 +846,47 @@
    "canais": [
     "disney"
    ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-17",
+   "casa": "Red Star Belgrade",
+   "fora": "Trabzonspor",
+   "canais": [],
    "status": "a_confirmar"
+  },
+  {
+   "data": "2026-12-17",
+   "casa": "Universitatea Craiova",
+   "fora": "F.C. København",
+   "canais": [],
+   "status": "a_confirmar"
+  },
+  {
+   "data": "2026-12-18",
+   "casa": "Al Khaleej",
+   "fora": "Al Diriyah",
+   "canais": [],
+   "status": "a_confirmar"
+  },
+  {
+   "data": "2026-12-18",
+   "casa": "Al Taawoun",
+   "fora": "Al Faisaly",
+   "canais": [
+    "band"
+   ],
+   "status": "a_confirmar",
+   "nota": "BandSports, a confirmar"
   },
   {
    "data": "2026-12-18",
    "casa": "Bayern de Munique",
    "fora": "Werder Bremen",
    "canais": [
-    "onefootball"
+    "onefootball",
+    "xsports",
+    "sportv"
    ],
    "status": "confirmado"
   },
@@ -725,6 +894,15 @@
    "data": "2026-12-18",
    "casa": "Frosinone",
    "fora": "Lazio",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-18",
+   "casa": "Kasimpasa",
+   "fora": "Fenerbahce",
    "canais": [
     "disney"
    ],
@@ -746,9 +924,31 @@
    "canais": [
     "appletv"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "rodada": "Final da MLS Cup",
    "nota": "Final"
+  },
+  {
+   "data": "2026-12-18",
+   "casa": "West Bromwich Albion",
+   "fora": "Sheffield United",
+   "canais": [
+    "espn",
+    "disney"
+   ],
+   "status": "a_confirmar"
+  },
+  {
+   "data": "2026-12-19",
+   "casa": "Barcelona",
+   "fora": "Real Sociedad",
+   "canais": [
+    "cazetv"
+   ],
+   "status": "confirmado",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   }
   },
   {
    "data": "2026-12-19",
@@ -758,6 +958,16 @@
     "onefootball"
    ],
    "status": "confirmado"
+  },
+  {
+   "data": "2026-12-19",
+   "casa": "Birmingham City",
+   "fora": "West Ham United",
+   "canais": [
+    "espn",
+    "disney"
+   ],
+   "status": "a_confirmar"
   },
   {
    "data": "2026-12-19",
@@ -779,10 +989,28 @@
   },
   {
    "data": "2026-12-19",
+   "casa": "Excelsior",
+   "fora": "AZ Alkmaar",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-19",
    "casa": "FC Augsburg",
    "fora": "SC Paderborn 07",
    "canais": [
     "onefootball"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-19",
+   "casa": "Galatasaray",
+   "fora": "Alanyaspor",
+   "canais": [
+    "disney"
    ],
    "status": "confirmado"
   },
@@ -833,6 +1061,18 @@
   },
   {
    "data": "2026-12-19",
+   "casa": "Osasuna",
+   "fora": "Villarreal",
+   "canais": [
+    "cazetv"
+   ],
+   "status": "confirmado",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   }
+  },
+  {
+   "data": "2026-12-19",
    "casa": "RB Leipzig",
    "fora": "Borussia Dortmund",
    "canais": [
@@ -869,6 +1109,30 @@
    "status": "confirmado"
   },
   {
+   "data": "2026-12-19",
+   "casa": "Sevilla",
+   "fora": "Racing Santander",
+   "canais": [
+    "cazetv"
+   ],
+   "status": "confirmado",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   }
+  },
+  {
+   "data": "2026-12-19",
+   "casa": "Valencia",
+   "fora": "Espanyol",
+   "canais": [
+    "cazetv"
+   ],
+   "status": "confirmado",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   }
+  },
+  {
    "data": "2026-12-20",
    "casa": "1. FC Union Berlin",
    "fora": "TSG Hoffenheim",
@@ -898,8 +1162,38 @@
   },
   {
    "data": "2026-12-20",
+   "casa": "Besiktas",
+   "fora": "Caykur Rizespor",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-20",
    "casa": "Brighton",
    "fora": "Ipswich Town",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-20",
+   "casa": "Deportivo",
+   "fora": "Real Madrid",
+   "canais": [
+    "cazetv"
+   ],
+   "status": "confirmado",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   }
+  },
+  {
+   "data": "2026-12-20",
+   "casa": "Feyenoord Rotterdam",
+   "fora": "FC Twente",
    "canais": [
     "disney"
    ],
@@ -926,8 +1220,26 @@
   },
   {
    "data": "2026-12-20",
+   "casa": "Go Ahead Eagles",
+   "fora": "Ajax Amsterdam",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-20",
    "casa": "Nottingham Forest",
    "fora": "Everton",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-20",
+   "casa": "PSV Eindhoven",
+   "fora": "PEC Zwolle",
    "canais": [
     "disney"
    ],
@@ -995,12 +1307,14 @@
    "casa": "Al Riyadh",
    "fora": "Al Hilal",
    "canais": [
-    "goat"
+    "goat",
+    "band"
    ],
    "status": "confirmado",
    "links": {
     "goat": "https://www.youtube.com/@canalgoatbr"
-   }
+   },
+   "nota": "Na TV fechada, BandSports"
   },
   {
    "data": "2026-12-21",
