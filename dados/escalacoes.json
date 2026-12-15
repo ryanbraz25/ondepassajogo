@@ -41478,7 +41478,7 @@
  },
  "401900851": {
   "achada": "2026-12-15T11:57-03:00",
-  "atualizada": "2026-12-15T14:27-03:00",
+  "atualizada": "2026-12-15T15:22-03:00",
   "casa": {
    "esquema": "5-4-1",
    "reservas": [
@@ -41497,11 +41497,15 @@
      "pos": "SUB"
     },
     {
+     "e": "78'",
      "fp": 0,
      "id": "3136132",
      "n": "95",
      "nome": "J. Ateeq",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fc": 2
+     }
     },
     {
      "fp": 0,
@@ -41516,7 +41520,10 @@
      "id": "3098237",
      "n": "77",
      "nome": "M. Al Hamdani",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "ch": 1
+     }
     },
     {
      "fp": 0,
@@ -41526,6 +41533,7 @@
      "pos": "SUB"
     },
     {
+     "e": "78'",
      "fp": 0,
      "id": "261209",
      "n": "8",
@@ -41533,11 +41541,15 @@
      "pos": "SUB"
     },
     {
+     "e": "82'",
      "fp": 0,
      "id": "3094905",
      "n": "88",
      "nome": "K. Abduljawad",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fc": 1
+     }
     },
     {
      "e": "70'",
@@ -41557,7 +41569,7 @@
      "pos": "G",
      "st": {
       "df": 4,
-      "gs": 4
+      "gs": 6
      }
     },
     {
@@ -41633,10 +41645,10 @@
      "n": "24",
      "nome": "A. Bah",
      "pos": "CM-R",
+     "s": "78'",
      "st": {
-      "ch": 1,
       "fc": 2,
-      "fs": 2
+      "fs": 3
      }
     },
     {
@@ -41645,6 +41657,7 @@
      "n": "10",
      "nome": "A. Sayoud",
      "pos": "F",
+     "s": "78'",
      "st": {
       "imp": 1
      }
@@ -41655,6 +41668,7 @@
      "n": "17",
      "nome": "B. Mugisha",
      "pos": "CM-L",
+     "s": "82'",
      "st": {
       "fc": 1
      }
@@ -41676,7 +41690,7 @@
    ]
   },
   "comp": "saudita",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "3-5-2",
    "reservas": [
@@ -41686,14 +41700,22 @@
      "id": "341471",
      "n": "18",
      "nome": "A. Al Jaber",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fs": 2
+     }
     },
     {
+     "e": "78'",
      "fp": 0,
      "id": "341460",
      "n": "46",
      "nome": "A. Al-Aliwa",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "ch": 1,
+      "fs": 1
+     }
     },
     {
      "fp": 0,
@@ -41703,6 +41725,7 @@
      "pos": "SUB"
     },
     {
+     "e": "75'",
      "fp": 0,
      "id": "409584",
      "n": "30",
@@ -41724,11 +41747,17 @@
      "pos": "SUB"
     },
     {
+     "e": "75'",
      "fp": 0,
      "id": "286249",
      "n": "9",
      "nome": "A. Al-Salem",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "cg": 1,
+      "ch": 1,
+      "g": 1
+     }
     },
     {
      "e": "70'",
@@ -41736,7 +41765,10 @@
      "id": "283330",
      "n": "7",
      "nome": "T. Al-Ammar",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "ch": 1
+     }
     },
     {
      "fp": 0,
@@ -41796,7 +41828,10 @@
      "nome": "Nacho",
      "pos": "CD",
      "st": {
-      "fs": 1
+      "cg": 1,
+      "ch": 1,
+      "fs": 1,
+      "g": 1
      }
     },
     {
@@ -41833,7 +41868,7 @@
       "a": 1,
       "am": 1,
       "ch": 1,
-      "fc": 2,
+      "fc": 3,
       "fs": 3
      }
     },
@@ -41843,6 +41878,7 @@
      "n": "33",
      "nome": "J. Quiñones",
      "pos": "CF-L",
+     "s": "75'",
      "st": {
       "cg": 4,
       "ch": 5,
@@ -41856,6 +41892,7 @@
      "n": "32",
      "nome": "M. Retegui",
      "pos": "CF-R",
+     "s": "75'",
      "st": {
       "cg": 3,
       "ch": 3,
@@ -41870,6 +41907,7 @@
      "n": "5",
      "nome": "J. Weigl",
      "pos": "AM",
+     "s": "78'",
      "st": {
       "fc": 1,
       "fs": 1
@@ -41903,6 +41941,42 @@
     "l": "f",
     "m": "70'",
     "sai": "S. Suleiman"
+   },
+   {
+    "ent": "M. Sangaré",
+    "l": "f",
+    "m": "75'",
+    "sai": "J. Quiñones"
+   },
+   {
+    "ent": "A. Al-Salem",
+    "l": "f",
+    "m": "75'",
+    "sai": "M. Retegui"
+   },
+   {
+    "ent": "M. Konaté",
+    "l": "c",
+    "m": "78'",
+    "sai": "A. Bah"
+   },
+   {
+    "ent": "A. Al-Aliwa",
+    "l": "f",
+    "m": "78'",
+    "sai": "J. Weigl"
+   },
+   {
+    "ent": "J. Ateeq",
+    "l": "c",
+    "m": "78'",
+    "sai": "A. Sayoud"
+   },
+   {
+    "ent": "K. Abduljawad",
+    "l": "c",
+    "m": "82'",
+    "sai": "B. Mugisha"
    }
   ],
   "time_casa": "Al Hazem",
@@ -41911,191 +41985,186 @@
  },
  "401900854": {
   "achada": "2026-12-15T13:25-03:00",
-  "atualizada": "2026-12-15T14:27-03:00",
+  "atualizada": "2026-12-15T15:22-03:00",
   "casa": {
    "esquema": "4-2-3-1",
    "reservas": [
     {
-     "e": "?",
      "fp": 0,
      "id": "307639",
      "n": "31",
      "nome": "S. Balobaid",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "341463",
      "n": "5",
      "nome": "M. Sulaiman",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "371797",
      "n": "47",
      "nome": "Waheb Saleh",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "367983",
      "n": "11",
      "nome": "M. Al Mutairi",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "283331",
      "n": "9",
      "nome": "F. Al-Brikan",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "3132732",
      "n": "37",
      "nome": "W. Al Johani",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "367660",
      "n": "29",
      "nome": "M. Yousef",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "325035",
      "n": "46",
      "nome": "R. Hamidou",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "307748",
      "n": "1",
      "nome": "A. Al-Sanbi",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     }
    ],
    "titulares": [
     {
-     "e": "?",
      "fp": 1,
      "id": "238362",
      "n": "16",
      "nome": "É. Mendy",
      "pos": "G",
-     "s": "?"
+     "st": {
+      "df": 1
+     }
     },
     {
-     "e": "?",
      "fp": 2,
      "id": "367948",
      "n": "15",
      "nome": "S. Baattia",
      "pos": "RB",
-     "s": "?"
+     "st": {
+      "ch": 1
+     }
     },
     {
-     "e": "?",
      "fp": 3,
      "id": "349151",
      "n": "2",
      "nome": "Z. Al Hawsawi",
      "pos": "LB",
-     "s": "?"
+     "st": {
+      "a": 1
+     }
     },
     {
-     "e": "?",
      "fp": 4,
      "id": "307806",
      "n": "8",
      "nome": "E. Spertsyan",
      "pos": "LM",
-     "s": "?"
+     "st": {
+      "ch": 2,
+      "fc": 2
+     }
     },
     {
-     "e": "?",
      "fp": 5,
      "id": "267178",
      "n": "28",
      "nome": "M. Demiral",
-     "pos": "CD-R",
-     "s": "?"
+     "pos": "CD-R"
     },
     {
-     "e": "?",
      "fp": 6,
      "id": "259835",
      "n": "3",
      "nome": "R. Ibañez",
      "pos": "CD-L",
-     "s": "?"
+     "st": {
+      "ch": 1
+     }
     },
     {
-     "e": "?",
      "fp": 7,
      "id": "334379",
      "n": "20",
      "nome": "M. Gonçalves",
      "pos": "AM-R",
-     "s": "?"
+     "st": {
+      "cg": 1,
+      "ch": 2,
+      "g": 1
+     }
     },
     {
-     "e": "?",
      "fp": 8,
      "id": "357059",
      "n": "66",
      "nome": "N. Masoud",
      "pos": "RM",
-     "s": "?"
+     "st": {
+      "fs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 9,
      "id": "180639",
      "n": "17",
      "nome": "I. Toney",
      "pos": "F",
-     "s": "?"
+     "st": {
+      "ch": 1,
+      "imp": 1
+     }
     },
     {
-     "e": "?",
      "fp": 10,
      "id": "274159",
      "n": "7",
      "nome": "F. Trincão",
      "pos": "AM",
-     "s": "?"
+     "st": {
+      "cg": 1,
+      "ch": 1
+     }
     },
     {
-     "e": "?",
      "fp": 11,
      "id": "259732",
      "n": "13",
      "nome": "Galeno",
      "pos": "AM-L",
-     "s": "?"
+     "st": {
+      "fc": 1
+     }
     }
    ]
   },
@@ -42105,186 +42174,165 @@
    "esquema": "4-2-3-1",
    "reservas": [
     {
-     "e": "?",
      "fp": 0,
      "id": "367728",
      "n": "77",
      "nome": "A. Hawsawi",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "5334902",
      "n": "36",
      "nome": "W. Sharif Mohamed",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "372196",
      "n": "78",
      "nome": "M. Tambakti",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "357536",
      "n": "92",
      "nome": "T. Baaljawsh",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "236088",
      "n": "3",
      "nome": "A. Madu",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "417994",
      "n": "99",
      "nome": "S. Harun",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "331917",
      "n": "87",
      "nome": "Meshal Sibyani",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "253196",
      "n": "26",
      "nome": "R. Sharahili",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     },
     {
-     "e": "?",
      "fp": 0,
      "id": "391775",
      "n": "39",
      "nome": "Turki Al Madani",
-     "pos": "SUB",
-     "s": "?"
+     "pos": "SUB"
     }
    ],
    "titulares": [
     {
-     "e": "?",
      "fp": 1,
      "id": "194970",
      "n": "1",
      "nome": "M. Rodák",
      "pos": "G",
-     "s": "?"
+     "st": {
+      "df": 1,
+      "gs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 2,
-     "id": "278536",
-     "n": "70",
-     "nome": "A. Khateeb",
-     "pos": "RB",
-     "s": "?"
-    },
-    {
-     "e": "?",
-     "fp": 3,
      "id": "367517",
      "n": "61",
      "nome": "R. Al-Otaibi",
-     "pos": "LB",
-     "s": "?"
+     "pos": "RB"
     },
     {
-     "e": "?",
+     "fp": 3,
+     "id": "278536",
+     "n": "70",
+     "nome": "A. Khateeb",
+     "pos": "LB"
+    },
+    {
      "fp": 4,
      "id": "232681",
      "n": "42",
      "nome": "A. Kanté",
      "pos": "LM",
-     "s": "?"
+     "st": {
+      "fc": 1,
+      "fs": 1
+     }
     },
     {
-     "e": "?",
      "fp": 5,
      "id": "202485",
      "n": "5",
      "nome": "Pedro Henrique",
-     "pos": "CD-R",
-     "s": "?"
+     "pos": "CD-R"
     },
     {
-     "e": "?",
      "fp": 6,
      "id": "207454",
      "n": "4",
      "nome": "J. Hendry",
-     "pos": "CD-L",
-     "s": "?"
+     "pos": "CD-L"
     },
     {
-     "e": "?",
      "fp": 7,
-     "id": "215152",
-     "n": "43",
-     "nome": "B. Celina",
-     "pos": "AM-R",
-     "s": "?"
-    },
-    {
-     "e": "?",
-     "fp": 8,
-     "id": "393554",
-     "n": "58",
-     "nome": "Yasir Shammari",
-     "pos": "RM",
-     "s": "?"
-    },
-    {
-     "e": "?",
-     "fp": 9,
-     "id": "200986",
-     "n": "10",
-     "nome": "Á. Medrán",
-     "pos": "F",
-     "s": "?"
-    },
-    {
-     "e": "?",
-     "fp": 10,
      "id": "206072",
      "n": "11",
      "nome": "O. Duda",
-     "pos": "AM",
-     "s": "?"
+     "pos": "AM-R",
+     "st": {
+      "cg": 1,
+      "ch": 1,
+      "fs": 1
+     }
     },
     {
-     "e": "?",
+     "fp": 8,
+     "id": "200986",
+     "n": "10",
+     "nome": "Á. Medrán",
+     "pos": "RM"
+    },
+    {
+     "fp": 9,
+     "id": "215152",
+     "n": "43",
+     "nome": "B. Celina",
+     "pos": "F",
+     "st": {
+      "imp": 2
+     }
+    },
+    {
+     "fp": 10,
+     "id": "393554",
+     "n": "58",
+     "nome": "Yasir Shammari",
+     "pos": "AM",
+     "st": {
+      "fs": 1
+     }
+    },
+    {
      "fp": 11,
      "id": "288570",
      "n": "7",
      "nome": "K. Al-Ghannam",
-     "pos": "AM-L",
-     "s": "?"
+     "pos": "AM-L"
     }
    ]
   },
@@ -43211,489 +43259,6 @@
   ],
   "time_casa": "Al Nassr",
   "time_fora": "Al Shabab",
-  "v": 3
- },
- "401900860": {
-  "achada": "2026-12-11T14:57-03:00",
-  "atualizada": "2026-12-11T17:48-03:00",
-  "casa": {
-   "esquema": "4-2-3-1",
-   "reservas": [
-    {
-     "fp": 0,
-     "id": "177897",
-     "n": "11",
-     "nome": "S. Al-Shehri",
-     "pos": "SUB"
-    },
-    {
-     "e": "81'",
-     "fp": 0,
-     "id": "357522",
-     "n": "27",
-     "nome": "A. Al Ghamdi",
-     "pos": "SUB"
-    },
-    {
-     "fp": 0,
-     "id": "336153",
-     "n": "50",
-     "nome": "M. Alabsi",
-     "pos": "SUB"
-    },
-    {
-     "e": "69'",
-     "fp": 0,
-     "id": "242736",
-     "n": "21",
-     "nome": "Y. En-Nesyri",
-     "pos": "SUB",
-     "st": {
-      "am": 1,
-      "fc": 1,
-      "imp": 1
-     }
-    },
-    {
-     "e": "81'",
-     "fp": 0,
-     "id": "355861",
-     "n": "4",
-     "nome": "J. Simic",
-     "pos": "SUB",
-     "st": {
-      "fc": 1
-     }
-    },
-    {
-     "fp": 0,
-     "id": "410395",
-     "n": "38",
-     "nome": "S. Al Hawsawi",
-     "pos": "SUB"
-    },
-    {
-     "fp": 0,
-     "id": "362868",
-     "n": "60",
-     "nome": "R. Kaabi",
-     "pos": "SUB"
-    },
-    {
-     "fp": 0,
-     "id": "361707",
-     "n": "32",
-     "nome": "A. Al-Julaydan",
-     "pos": "SUB"
-    },
-    {
-     "fp": 0,
-     "id": "356106",
-     "n": "42",
-     "nome": "M. Muath",
-     "pos": "SUB"
-    }
-   ],
-   "titulares": [
-    {
-     "fp": 1,
-     "id": "192126",
-     "n": "1",
-     "nome": "P. Rajkovic",
-     "pos": "G",
-     "st": {
-      "df": 3,
-      "gs": 1
-     }
-    },
-    {
-     "fp": 2,
-     "id": "286009",
-     "n": "13",
-     "nome": "M. Al-Shanqiti",
-     "pos": "RB",
-     "st": {
-      "am": 1,
-      "ch": 1,
-      "fc": 3,
-      "fs": 1
-     }
-    },
-    {
-     "fp": 3,
-     "id": "268468",
-     "n": "25",
-     "nome": "A. Faris",
-     "pos": "LB",
-     "st": {
-      "cg": 2,
-      "ch": 3,
-      "fc": 4
-     }
-    },
-    {
-     "fp": 4,
-     "id": "243630",
-     "n": "8",
-     "nome": "M. Ali",
-     "pos": "LM",
-     "s": "81'",
-     "st": {
-      "cg": 1,
-      "ch": 1,
-      "fc": 1,
-      "fs": 1
-     }
-    },
-    {
-     "fp": 5,
-     "id": "76717",
-     "n": "2",
-     "nome": "D. Pereira",
-     "pos": "CD-R",
-     "st": {
-      "ch": 2,
-      "fc": 1,
-      "fs": 2
-     }
-    },
-    {
-     "fp": 6,
-     "id": "202276",
-     "n": "20",
-     "nome": "A. Sharahili",
-     "pos": "CD-L",
-     "s": "81'",
-     "st": {
-      "am": 1,
-      "cg": 1,
-      "ch": 4,
-      "fc": 4
-     }
-    },
-    {
-     "fp": 7,
-     "id": "347037",
-     "n": "22",
-     "nome": "M. Al-Sahafi",
-     "pos": "AM-R",
-     "st": {
-      "fs": 3
-     }
-    },
-    {
-     "fp": 8,
-     "id": "287477",
-     "n": "30",
-     "nome": "D. Lopy",
-     "pos": "RM",
-     "st": {
-      "fc": 1,
-      "fs": 1
-     }
-    },
-    {
-     "fp": 9,
-     "id": "357108",
-     "n": "9",
-     "nome": "G. Ilenikhena",
-     "pos": "F",
-     "s": "69'",
-     "st": {
-      "ch": 1,
-      "fc": 1,
-      "fs": 3
-     }
-    },
-    {
-     "fp": 10,
-     "id": "241116",
-     "n": "10",
-     "nome": "H. Aouar",
-     "pos": "AM",
-     "st": {
-      "ch": 2,
-      "fs": 3
-     }
-    },
-    {
-     "fp": 11,
-     "id": "207542",
-     "n": "34",
-     "nome": "S. Bergwijn",
-     "pos": "AM-L",
-     "st": {
-      "am": 1,
-      "cg": 1,
-      "ch": 5,
-      "fs": 1,
-      "g": 1
-     }
-    }
-   ]
-  },
-  "comp": "saudita",
-  "completa": true,
-  "fora": {
-   "esquema": "4-3-3",
-   "reservas": [
-    {
-     "e": "60'",
-     "fp": 0,
-     "id": "334379",
-     "n": "20",
-     "nome": "M. Gonçalves",
-     "pos": "SUB",
-     "st": {
-      "am": 1,
-      "cg": 2,
-      "ch": 4,
-      "fc": 1,
-      "fs": 2
-     }
-    },
-    {
-     "fp": 0,
-     "id": "349151",
-     "n": "2",
-     "nome": "Z. Al Hawsawi",
-     "pos": "SUB"
-    },
-    {
-     "fp": 0,
-     "id": "367983",
-     "n": "11",
-     "nome": "M. Al Mutairi",
-     "pos": "SUB"
-    },
-    {
-     "fp": 0,
-     "id": "325035",
-     "n": "46",
-     "nome": "R. Hamidou",
-     "pos": "SUB"
-    },
-    {
-     "fp": 0,
-     "id": "307748",
-     "n": "1",
-     "nome": "A. Al-Sanbi",
-     "pos": "SUB"
-    },
-    {
-     "e": "60'",
-     "fp": 0,
-     "id": "283331",
-     "n": "9",
-     "nome": "F. Al-Brikan",
-     "pos": "SUB",
-     "st": {
-      "fc": 1,
-      "fs": 1
-     }
-    },
-    {
-     "e": "81'",
-     "fp": 0,
-     "id": "367948",
-     "n": "15",
-     "nome": "S. Baattia",
-     "pos": "SUB"
-    },
-    {
-     "fp": 0,
-     "id": "371797",
-     "n": "47",
-     "nome": "Waheb Saleh",
-     "pos": "SUB"
-    },
-    {
-     "fp": 0,
-     "id": "357059",
-     "n": "66",
-     "nome": "N. Masoud",
-     "pos": "SUB"
-    }
-   ],
-   "titulares": [
-    {
-     "fp": 1,
-     "id": "238362",
-     "n": "16",
-     "nome": "É. Mendy",
-     "pos": "G",
-     "st": {
-      "am": 1,
-      "df": 3,
-      "fs": 1,
-      "gs": 1
-     }
-    },
-    {
-     "fp": 2,
-     "id": "367660",
-     "n": "29",
-     "nome": "M. Yousef",
-     "pos": "RB",
-     "s": "81'",
-     "st": {
-      "fs": 1
-     }
-    },
-    {
-     "fp": 3,
-     "id": "307639",
-     "n": "31",
-     "nome": "S. Balobaid",
-     "pos": "LB",
-     "st": {
-      "fc": 2,
-      "fs": 2
-     }
-    },
-    {
-     "fp": 4,
-     "id": "359165",
-     "n": "6",
-     "nome": "V. Atangana",
-     "pos": "CM",
-     "st": {
-      "cg": 1,
-      "ch": 1,
-      "fc": 2
-     }
-    },
-    {
-     "fp": 5,
-     "id": "267178",
-     "n": "28",
-     "nome": "M. Demiral",
-     "pos": "CD-R",
-     "st": {
-      "ch": 1,
-      "fc": 3,
-      "imp": 1
-     }
-    },
-    {
-     "fp": 6,
-     "id": "341463",
-     "n": "5",
-     "nome": "M. Sulaiman",
-     "pos": "CD-L",
-     "st": {
-      "am": 1,
-      "ch": 1,
-      "fc": 1
-     }
-    },
-    {
-     "fp": 7,
-     "id": "306692",
-     "n": "30",
-     "nome": "Z. Al-Johani",
-     "pos": "RM",
-     "s": "60'",
-     "st": {
-      "am": 1,
-      "ch": 1,
-      "fc": 4
-     }
-    },
-    {
-     "fp": 8,
-     "id": "307806",
-     "n": "8",
-     "nome": "E. Spertsyan",
-     "pos": "LM",
-     "st": {
-      "ch": 1,
-      "fc": 1
-     }
-    },
-    {
-     "fp": 9,
-     "id": "180639",
-     "n": "17",
-     "nome": "I. Toney",
-     "pos": "F",
-     "st": {
-      "am": 1,
-      "cg": 1,
-      "ch": 2,
-      "fc": 1,
-      "fs": 6,
-      "g": 1,
-      "imp": 1
-     }
-    },
-    {
-     "fp": 10,
-     "id": "274159",
-     "n": "7",
-     "nome": "F. Trincão",
-     "pos": "RF",
-     "s": "60'",
-     "st": {
-      "ch": 1
-     }
-    },
-    {
-     "fp": 11,
-     "id": "259732",
-     "n": "13",
-     "nome": "Galeno",
-     "pos": "LF",
-     "st": {
-      "ch": 1,
-      "fc": 1,
-      "fs": 3
-     }
-    }
-   ]
-  },
-  "inicio": "2026-12-11T14:30:00-03:00",
-  "pg": "",
-  "subs": [
-   {
-    "ent": "F. Al-Brikan",
-    "l": "f",
-    "m": "60'",
-    "sai": "Z. Al-Johani"
-   },
-   {
-    "ent": "M. Gonçalves",
-    "l": "f",
-    "m": "60'",
-    "sai": "F. Trincão"
-   },
-   {
-    "ent": "Y. En-Nesyri",
-    "l": "c",
-    "m": "69'",
-    "sai": "G. Ilenikhena"
-   },
-   {
-    "ent": "J. Simic",
-    "l": "c",
-    "m": "81'",
-    "sai": "A. Sharahili"
-   },
-   {
-    "ent": "A. Al Ghamdi",
-    "l": "c",
-    "m": "81'",
-    "sai": "M. Ali"
-   },
-   {
-    "ent": "S. Baattia",
-    "l": "f",
-    "m": "81'",
-    "sai": "M. Yousef"
-   }
-  ],
-  "time_casa": "Al Ittihad",
-  "time_fora": "Al Ahli",
   "v": 3
  },
  "401900861": {
