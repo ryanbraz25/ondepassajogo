@@ -41985,7 +41985,7 @@
  },
  "401900854": {
   "achada": "2026-12-15T13:25-03:00",
-  "atualizada": "2026-12-15T15:22-03:00",
+  "atualizada": "2026-12-15T16:19-03:00",
   "casa": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -42061,7 +42061,8 @@
      "nome": "É. Mendy",
      "pos": "G",
      "st": {
-      "df": 1
+      "df": 2,
+      "gs": 1
      }
     },
     {
@@ -42081,7 +42082,8 @@
      "nome": "Z. Al Hawsawi",
      "pos": "LB",
      "st": {
-      "a": 1
+      "a": 1,
+      "ch": 1
      }
     },
     {
@@ -42091,7 +42093,8 @@
      "nome": "E. Spertsyan",
      "pos": "LM",
      "st": {
-      "ch": 2,
+      "am": 1,
+      "ch": 3,
       "fc": 2
      }
     },
@@ -42100,7 +42103,10 @@
      "id": "267178",
      "n": "28",
      "nome": "M. Demiral",
-     "pos": "CD-R"
+     "pos": "CD-R",
+     "st": {
+      "fc": 1
+     }
     },
     {
      "fp": 6,
@@ -42119,8 +42125,8 @@
      "nome": "M. Gonçalves",
      "pos": "AM-R",
      "st": {
-      "cg": 1,
-      "ch": 2,
+      "cg": 2,
+      "ch": 4,
       "g": 1
      }
     },
@@ -42131,6 +42137,8 @@
      "nome": "N. Masoud",
      "pos": "RM",
      "st": {
+      "am": 1,
+      "fc": 1,
       "fs": 1
      }
     },
@@ -42141,7 +42149,9 @@
      "nome": "I. Toney",
      "pos": "F",
      "st": {
-      "ch": 1,
+      "cg": 1,
+      "ch": 2,
+      "fc": 3,
       "imp": 1
      }
     },
@@ -42152,8 +42162,9 @@
      "nome": "F. Trincão",
      "pos": "AM",
      "st": {
-      "cg": 1,
-      "ch": 1
+      "cg": 3,
+      "ch": 3,
+      "fc": 1
      }
     },
     {
@@ -42163,7 +42174,10 @@
      "nome": "Galeno",
      "pos": "AM-L",
      "st": {
-      "fc": 1
+      "cg": 2,
+      "ch": 4,
+      "fc": 2,
+      "g": 1
      }
     }
    ]
@@ -42245,8 +42259,8 @@
      "nome": "M. Rodák",
      "pos": "G",
      "st": {
-      "df": 1,
-      "gs": 1
+      "df": 6,
+      "gs": 2
      }
     },
     {
@@ -42271,7 +42285,7 @@
      "pos": "LM",
      "st": {
       "fc": 1,
-      "fs": 1
+      "fs": 2
      }
     },
     {
@@ -42286,7 +42300,13 @@
      "id": "207454",
      "n": "4",
      "nome": "J. Hendry",
-     "pos": "CD-L"
+     "pos": "CD-L",
+     "st": {
+      "cg": 1,
+      "ch": 1,
+      "g": 1,
+      "imp": 1
+     }
     },
     {
      "fp": 7,
@@ -42297,7 +42317,7 @@
      "st": {
       "cg": 1,
       "ch": 1,
-      "fs": 1
+      "fs": 2
      }
     },
     {
@@ -42305,7 +42325,12 @@
      "id": "200986",
      "n": "10",
      "nome": "Á. Medrán",
-     "pos": "RM"
+     "pos": "RM",
+     "st": {
+      "cg": 1,
+      "ch": 1,
+      "fs": 2
+     }
     },
     {
      "fp": 9,
@@ -42324,7 +42349,7 @@
      "nome": "Yasir Shammari",
      "pos": "AM",
      "st": {
-      "fs": 1
+      "fs": 2
      }
     },
     {
@@ -42332,7 +42357,10 @@
      "id": "288570",
      "n": "7",
      "nome": "K. Al-Ghannam",
-     "pos": "AM-L"
+     "pos": "AM-L",
+     "st": {
+      "fs": 1
+     }
     }
    ]
   },
@@ -44975,6 +45003,732 @@
   ],
   "time_casa": "Palmeiras",
   "time_fora": "Mamelodi Sundowns",
+  "v": 3
+ },
+ "401938071": {
+  "achada": "2026-12-15T16:19-03:00",
+  "atualizada": "2026-12-15T16:19-03:00",
+  "casa": {
+   "esquema": "3-4-3",
+   "reservas": [
+    {
+     "fp": 0,
+     "id": "3133019",
+     "n": "28",
+     "nome": "Á. Alonso Hernando",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "356771",
+     "n": "14",
+     "nome": "D. Moreno",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "389346",
+     "n": "12",
+     "nome": "J. Albert",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "158259",
+     "n": "6",
+     "nome": "J. Campaña",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "76142",
+     "n": "21",
+     "nome": "Á. Hidalgo",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "336584",
+     "n": "16",
+     "nome": "I. Navarro",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "397864",
+     "n": "15",
+     "nome": "M. Costa",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "373774",
+     "n": "24",
+     "nome": "E. Gómez",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "354464",
+     "n": "7",
+     "nome": "J. Carbonell",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "319433",
+     "n": "1",
+     "nome": "I. Piedra",
+     "pos": "SUB"
+    }
+   ],
+   "titulares": [
+    {
+     "fp": 1,
+     "id": "371563",
+     "n": "13",
+     "nome": "F. Arbol",
+     "pos": "G",
+     "st": {
+      "df": 1
+     }
+    },
+    {
+     "fp": 2,
+     "id": "338152",
+     "n": "2",
+     "nome": "G. Rodríguez",
+     "pos": "RM",
+     "st": {
+      "cg": 1,
+      "ch": 1
+     }
+    },
+    {
+     "fp": 3,
+     "id": "300269",
+     "n": "23",
+     "nome": "E. Vergés",
+     "pos": "LM"
+    },
+    {
+     "fp": 4,
+     "id": "333325",
+     "n": "3",
+     "nome": "L. Luengo",
+     "pos": "CD-L",
+     "st": {
+      "fc": 1
+     }
+    },
+    {
+     "fp": 5,
+     "id": "304182",
+     "n": "4",
+     "nome": "U. Dufur",
+     "pos": "CD"
+    },
+    {
+     "fp": 6,
+     "id": "333119",
+     "n": "5",
+     "nome": "A. Gorjón",
+     "pos": "CD-R"
+    },
+    {
+     "fp": 7,
+     "id": "197274",
+     "n": "10",
+     "nome": "C. Ramos Blanco",
+     "pos": "CM-R"
+    },
+    {
+     "fp": 8,
+     "id": "375803",
+     "n": "8",
+     "nome": "Juanje",
+     "pos": "CM-L",
+     "st": {
+      "fc": 1
+     }
+    },
+    {
+     "fp": 9,
+     "id": "376162",
+     "n": "19",
+     "nome": "P. Mascaró",
+     "pos": "F",
+     "st": {
+      "ch": 1,
+      "fs": 1
+     }
+    },
+    {
+     "fp": 10,
+     "id": "375441",
+     "n": "17",
+     "nome": "F. Urzain",
+     "pos": "CF-R"
+    },
+    {
+     "fp": 11,
+     "id": "396481",
+     "n": "20",
+     "nome": "I. Yurrieta",
+     "pos": "CF-L",
+     "st": {
+      "fs": 1
+     }
+    }
+   ]
+  },
+  "comp": "copa-do-rei",
+  "completa": false,
+  "fora": {
+   "esquema": "4-2-3-1",
+   "reservas": [
+    {
+     "fp": 0,
+     "id": "395941",
+     "n": "12",
+     "nome": "Á. Ortiz",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "292222",
+     "n": "14",
+     "nome": "I. Losada",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "242008",
+     "n": "21",
+     "nome": "M. Roca",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "300912",
+     "n": "10",
+     "nome": "A. Ezzalzouli",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "70224",
+     "n": "17",
+     "nome": "R. Riquelme",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "283892",
+     "n": "1",
+     "nome": "Á. Valles",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "143564",
+     "n": "22",
+     "nome": "Isco",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "301526",
+     "n": "4",
+     "nome": "Natan",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "279660",
+     "n": "13",
+     "nome": "D. Conde",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "336809",
+     "n": "9",
+     "nome": "C. Hernández",
+     "pos": "SUB"
+    }
+   ],
+   "titulares": [
+    {
+     "fp": 1,
+     "id": "390091",
+     "n": "31",
+     "nome": "M. González",
+     "pos": "G",
+     "st": {
+      "df": 1
+     }
+    },
+    {
+     "fp": 2,
+     "id": "178978",
+     "n": "2",
+     "nome": "H. Bellerín",
+     "pos": "RB"
+    },
+    {
+     "fp": 3,
+     "id": "213050",
+     "n": "11",
+     "nome": "F. García",
+     "pos": "LB"
+    },
+    {
+     "fp": 4,
+     "id": "283827",
+     "n": "15",
+     "nome": "Á. Fidalgo",
+     "pos": "LM"
+    },
+    {
+     "fp": 5,
+     "id": "145078",
+     "n": "5",
+     "nome": "M. Bartra",
+     "pos": "CD-R"
+    },
+    {
+     "fp": 6,
+     "id": "181530",
+     "n": "3",
+     "nome": "D. Llorente",
+     "pos": "CD-L"
+    },
+    {
+     "fp": 7,
+     "id": "411284",
+     "n": "27",
+     "nome": "J. Morante",
+     "pos": "AM-R"
+    },
+    {
+     "fp": 8,
+     "id": "359912",
+     "n": "6",
+     "nome": "F. Bernal",
+     "pos": "RM",
+     "st": {
+      "fc": 1
+     }
+    },
+    {
+     "fp": 9,
+     "id": "279790",
+     "n": "19",
+     "nome": "T. Parrott",
+     "pos": "F",
+     "st": {
+      "cg": 1,
+      "ch": 1,
+      "fs": 1
+     }
+    },
+    {
+     "fp": 10,
+     "id": "322908",
+     "n": "18",
+     "nome": "N. Deossa",
+     "pos": "AM",
+     "st": {
+      "fc": 1,
+      "fs": 1
+     }
+    },
+    {
+     "fp": 11,
+     "id": "268601",
+     "n": "24",
+     "nome": "A. Ruibal",
+     "pos": "AM-L"
+    }
+   ]
+  },
+  "inicio": "2026-12-15T15:00:00-03:00",
+  "pg": "",
+  "subs": [],
+  "time_casa": "Zamora CF",
+  "time_fora": "Real Betis",
+  "v": 3
+ },
+ "401938086": {
+  "achada": "2026-12-15T16:19-03:00",
+  "atualizada": "2026-12-15T16:19-03:00",
+  "casa": {
+   "esquema": "4-3-3",
+   "reservas": [
+    {
+     "fp": 0,
+     "id": "3113855",
+     "n": "11",
+     "nome": "A. Expósito López",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "3103782",
+     "n": "30",
+     "nome": "J. Cadenas Fernández",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "412177",
+     "n": "15",
+     "nome": "V. Edo",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "330008",
+     "n": "2",
+     "nome": "E. Coto",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "5333315",
+     "n": "26",
+     "nome": "P. García Villalba",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "3133540",
+     "n": "21",
+     "nome": "S. Pallares Palau Ribes",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "3113762",
+     "n": "20",
+     "nome": "P. Cavaco Cancelo",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "412260",
+     "n": "23",
+     "nome": "A. Tolosa",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "395135",
+     "n": "10",
+     "nome": "M. Angles",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "3132917",
+     "n": "27",
+     "nome": "P. Caramés Pou",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "3100037",
+     "n": "13",
+     "nome": "N. Ruiz Pascual",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "3113856",
+     "n": "7",
+     "nome": "F. Ribeiro Guimaraes",
+     "pos": "SUB"
+    }
+   ],
+   "titulares": [
+    {
+     "fp": 1,
+     "id": "394460",
+     "n": "1",
+     "nome": "Lucas García",
+     "pos": "G"
+    },
+    {
+     "fp": 2,
+     "id": "3113854",
+     "n": "22",
+     "nome": "A. López Padillo",
+     "pos": "RB"
+    },
+    {
+     "fp": 3,
+     "id": "331371",
+     "n": "5",
+     "nome": "A. Campeny",
+     "pos": "LB"
+    },
+    {
+     "fp": 4,
+     "id": "376161",
+     "n": "14",
+     "nome": "V. Morales",
+     "pos": "CM"
+    },
+    {
+     "fp": 5,
+     "id": "331374",
+     "n": "4",
+     "nome": "Alex Cano",
+     "pos": "CD-R"
+    },
+    {
+     "fp": 6,
+     "id": "328254",
+     "n": "3",
+     "nome": "Marcel Sgró",
+     "pos": "CD-L"
+    },
+    {
+     "fp": 7,
+     "id": "375913",
+     "n": "16",
+     "nome": "G. Cardelus",
+     "pos": "RM",
+     "st": {
+      "ch": 1
+     }
+    },
+    {
+     "fp": 8,
+     "id": "3109216",
+     "n": "19",
+     "nome": "J. Mascaró Amer",
+     "pos": "LM",
+     "st": {
+      "ch": 2,
+      "fs": 1
+     }
+    },
+    {
+     "fp": 9,
+     "id": "353692",
+     "n": "9",
+     "nome": "K. Noureddine",
+     "pos": "F",
+     "st": {
+      "fs": 1
+     }
+    },
+    {
+     "fp": 10,
+     "id": "332257",
+     "n": "18",
+     "nome": "Teto",
+     "pos": "RF",
+     "st": {
+      "fs": 1,
+      "imp": 1
+     }
+    },
+    {
+     "fp": 11,
+     "id": "300309",
+     "n": "17",
+     "nome": "Y. Zayzoun",
+     "pos": "LF",
+     "st": {
+      "ch": 1
+     }
+    }
+   ]
+  },
+  "comp": "copa-do-rei",
+  "completa": false,
+  "fora": {
+   "esquema": "4-4-2",
+   "reservas": [
+    {
+     "fp": 0,
+     "id": "271151",
+     "n": "18",
+     "nome": "P. Martínez",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "292225",
+     "n": "6",
+     "nome": "R. Enríquez",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "145565",
+     "n": "19",
+     "nome": "J. Cruz",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "262061",
+     "n": "25",
+     "nome": "J. Berrocal",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "388602",
+     "n": "9",
+     "nome": "Chupete",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "375796",
+     "n": "26",
+     "nome": "Ó. González",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "180444",
+     "n": "11",
+     "nome": "J. Muñoz",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "373542",
+     "n": "21",
+     "nome": "A. Niño",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "319783",
+     "n": "15",
+     "nome": "Á. Recio",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "388600",
+     "n": "30",
+     "nome": "A. Cespedes",
+     "pos": "SUB"
+    },
+    {
+     "fp": 0,
+     "id": "357858",
+     "n": "14",
+     "nome": "R. Rodríguez",
+     "pos": "SUB"
+    }
+   ],
+   "titulares": [
+    {
+     "fp": 1,
+     "id": "355503",
+     "n": "13",
+     "nome": "C. López",
+     "pos": "G"
+    },
+    {
+     "fp": 2,
+     "id": "310869",
+     "n": "5",
+     "nome": "Á. Pastor",
+     "pos": "RB",
+     "st": {
+      "fc": 1
+     }
+    },
+    {
+     "fp": 3,
+     "id": "184488",
+     "n": "12",
+     "nome": "J. Salinas",
+     "pos": "LB",
+     "st": {
+      "ch": 1
+     }
+    },
+    {
+     "fp": 4,
+     "id": "274971",
+     "n": "2",
+     "nome": "J. Cajuste",
+     "pos": "CM-R"
+    },
+    {
+     "fp": 5,
+     "id": "261199",
+     "n": "20",
+     "nome": "F. Calero",
+     "pos": "CD-R"
+    },
+    {
+     "fp": 6,
+     "id": "192430",
+     "n": "4",
+     "nome": "E. Galilea",
+     "pos": "CD-L",
+     "st": {
+      "ch": 1,
+      "fc": 1
+     }
+    },
+    {
+     "fp": 7,
+     "id": "3110513",
+     "n": "32",
+     "nome": "Juani",
+     "pos": "RM"
+    },
+    {
+     "fp": 8,
+     "id": "371564",
+     "n": "23",
+     "nome": "I. Merino",
+     "pos": "CM-L"
+    },
+    {
+     "fp": 9,
+     "id": "270610",
+     "n": "17",
+     "nome": "E. Jauregui",
+     "pos": "CF-L"
+    },
+    {
+     "fp": 10,
+     "id": "312338",
+     "n": "7",
+     "nome": "H. Abaida",
+     "pos": "CF-R"
+    },
+    {
+     "fp": 11,
+     "id": "379032",
+     "n": "39",
+     "nome": "A. Aznou",
+     "pos": "LM",
+     "st": {
+      "fc": 1
+     }
+    }
+   ]
+  },
+  "inicio": "2026-12-15T15:00:00-03:00",
+  "pg": "",
+  "subs": [],
+  "time_casa": "CE Europa",
+  "time_fora": "Málaga",
   "v": 3
  },
  "401938766": {
