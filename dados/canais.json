@@ -1,6 +1,6 @@
 {
  "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
- "atualizado": "2026-12-15T11:54:15-03:00",
+ "atualizado": "2026-12-15T23:53:50-03:00",
  "jogos": [
   {
    "data": "2026-12-14",
@@ -459,8 +459,13 @@
    "data": "2026-12-17",
    "casa": "Panathinaikos",
    "fora": "Brighton",
-   "canais": [],
-   "status": "a_confirmar"
+   "canais": [
+    "cazetv"
+   ],
+   "status": "a_confirmar",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   }
   },
   {
    "data": "2026-12-17",
@@ -562,6 +567,22 @@
    "status": "a_confirmar"
   },
   {
+   "data": "2026-12-18",
+   "casa": "Amed SFK",
+   "fora": "Goztepe",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar"
+  },
+  {
+   "data": "2026-12-18",
+   "casa": "Telstar",
+   "fora": "Willem II",
+   "canais": [],
+   "status": "a_confirmar"
+  },
+  {
    "data": "2026-12-19",
    "casa": "Barcelona",
    "fora": "Real Sociedad",
@@ -578,9 +599,13 @@
    "casa": "Bayer Leverkusen",
    "fora": "Eintracht Frankfurt",
    "canais": [
-    "onefootball"
+    "onefootball",
+    "sportynet"
    ],
-   "status": "confirmado"
+   "status": "confirmado",
+   "links": {
+    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
+   }
   },
   {
    "data": "2026-12-19",
@@ -687,11 +712,11 @@
    "casa": "Osasuna",
    "fora": "Villarreal",
    "canais": [
-    "cazetv"
+    "sportynet"
    ],
    "status": "confirmado",
    "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
+    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
    }
   },
   {
@@ -791,9 +816,14 @@
    "casa": "Atalanta",
    "fora": "Napoli",
    "canais": [
+    "sportynet",
     "disney"
    ],
-   "status": "confirmado"
+   "status": "confirmado",
+   "links": {
+    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
+   },
+   "nota": "SportyNet na TV e no YouTube"
   },
   {
    "data": "2026-12-20",
@@ -851,10 +881,14 @@
    "casa": "Fiorentina",
    "fora": "Bologna",
    "canais": [
+    "sportynet",
     "disney"
    ],
    "status": "confirmado",
-   "nota": "clássico"
+   "nota": "clássico",
+   "links": {
+    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
+   }
   },
   {
    "data": "2026-12-20",
@@ -921,9 +955,14 @@
    "casa": "SC Freiburg",
    "fora": "VfB Stuttgart",
    "canais": [
-    "onefootball"
+    "onefootball",
+    "sportynet"
    ],
-   "status": "confirmado"
+   "status": "confirmado",
+   "links": {
+    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
+   },
+   "nota": "SportyNet na TV e no YouTube"
   },
   {
    "data": "2026-12-20",
