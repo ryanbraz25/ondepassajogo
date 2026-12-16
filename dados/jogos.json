@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-15T23:00:59-03:00",
+ "atualizado": "2026-12-15T23:57:59-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -1589,6 +1589,9 @@
    "lg": "uefa.europa.conf",
    "local": "Athens Olympic Stadium, Athens",
    "status": "a_confirmar",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
    "pg": "/jogo/panathinaikos-x-brighton-17-12-2026/"
   },
   {
@@ -1944,7 +1947,8 @@
   },
   {
    "canais": [
-    "onefootball"
+    "onefootball",
+    "sportynet"
    ],
    "casa": "Bayer Leverkusen",
    "comp": "bundesliga",
@@ -1955,6 +1959,9 @@
    "lg": "ger.1",
    "local": "BayArena, Leverkusen",
    "status": "confirmado",
+   "links": {
+    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
+   },
    "pg": "/jogo/bayer-leverkusen-x-eintracht-frankfurt-19-12-2026/"
   },
   {
@@ -2217,7 +2224,7 @@
   },
   {
    "canais": [
-    "cazetv"
+    "sportynet"
    ],
    "casa": "Osasuna",
    "comp": "laliga",
@@ -2229,7 +2236,7 @@
    "local": "El Sadar, Pamplona",
    "status": "confirmado",
    "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
+    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
    },
    "pg": "/jogo/osasuna-x-villarreal-19-12-2026/"
   },
@@ -2368,6 +2375,7 @@
   },
   {
    "canais": [
+    "sportynet",
     "disney"
    ],
    "casa": "Fiorentina",
@@ -2380,6 +2388,9 @@
    "local": "Stadio Artemio Franchi, Firenze",
    "status": "confirmado",
    "nota": "clássico",
+   "links": {
+    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
+   },
    "pg": "/jogo/fiorentina-x-bologna-20-12-2026/"
   },
   {
@@ -2520,7 +2531,8 @@
   },
   {
    "canais": [
-    "onefootball"
+    "onefootball",
+    "sportynet"
    ],
    "casa": "SC Freiburg",
    "comp": "bundesliga",
@@ -2531,6 +2543,10 @@
    "lg": "ger.1",
    "local": "Europa-Park Stadion, Freiburg im Breisgau",
    "status": "confirmado",
+   "nota": "SportyNet na TV e no YouTube",
+   "links": {
+    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
+   },
    "pg": "/jogo/sc-freiburg-x-vfb-stuttgart-20-12-2026/"
   },
   {
@@ -2725,6 +2741,7 @@
   },
   {
    "canais": [
+    "sportynet",
     "disney"
    ],
    "casa": "Atalanta",
@@ -2736,6 +2753,10 @@
    "lg": "ita.1",
    "local": "New Balance Arena, Bergamo",
    "status": "confirmado",
+   "nota": "SportyNet na TV e no YouTube",
+   "links": {
+    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
+   },
    "pg": "/jogo/atalanta-x-napoli-20-12-2026/"
   },
   {
