@@ -1,75 +1,7 @@
 {
  "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
- "atualizado": "2026-12-15T23:53:50-03:00",
+ "atualizado": "2026-12-16T11:57:24-03:00",
  "jogos": [
-  {
-   "data": "2026-12-14",
-   "casa": "Atalanta",
-   "fora": "Genoa",
-   "canais": [
-    "sportynet",
-    "disney"
-   ],
-   "status": "confirmado",
-   "links": {
-    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
-   },
-   "nota": "SportyNet na TV e no YouTube"
-  },
-  {
-   "data": "2026-12-14",
-   "casa": "Benfica",
-   "fora": "Braga",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-14",
-   "casa": "Espanyol",
-   "fora": "Celta Vigo",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   }
-  },
-  {
-   "data": "2026-12-14",
-   "casa": "Gaziantep FK",
-   "fora": "Besiktas",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-14",
-   "casa": "Hull City",
-   "fora": "Tottenham",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-14",
-   "casa": "Juventus",
-   "fora": "Monza",
-   "canais": [
-    "cazetv",
-    "disney"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   }
-  },
   {
    "data": "2026-12-15",
    "casa": "Al Ahli",
@@ -293,7 +225,7 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "links": {
     "cazetv": "https://www.youtube.com/@CazeTV"
    }
@@ -305,7 +237,7 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "links": {
     "cazetv": "https://www.youtube.com/@CazeTV"
    }
@@ -462,7 +394,7 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "links": {
     "cazetv": "https://www.youtube.com/@CazeTV"
    }
@@ -472,6 +404,7 @@
    "casa": "Real Ávila",
    "fora": "Real Madrid",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "confirmado"
@@ -504,25 +437,32 @@
    "canais": [
     "band"
    ],
-   "status": "a_confirmar",
-   "nota": "BandSports, a confirmar"
+   "status": "confirmado",
+   "nota": "Na TV fechada, BandSports"
   },
   {
    "data": "2026-12-18",
    "casa": "Bayern de Munique",
    "fora": "Werder Bremen",
    "canais": [
-    "onefootball",
+    "cazetv",
+    "goat",
     "xsports",
-    "sportv"
+    "sportv",
+    "onefootball"
    ],
-   "status": "confirmado"
+   "status": "confirmado",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV",
+    "goat": "https://www.youtube.com/@canalgoatbr"
+   }
   },
   {
    "data": "2026-12-18",
    "casa": "Frosinone",
    "fora": "Lazio",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "confirmado"
@@ -532,6 +472,7 @@
    "casa": "Kasimpasa",
    "fora": "Fenerbahce",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "confirmado"
@@ -541,6 +482,7 @@
    "casa": "Lecce",
    "fora": "Inter de Milão",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "confirmado"
@@ -550,11 +492,15 @@
    "casa": "Vancouver Whitecaps",
    "fora": "New England Revolution",
    "canais": [
+    "tnt",
     "appletv"
    ],
    "status": "confirmado",
    "rodada": "Final da MLS Cup",
-   "nota": "Final"
+   "nota": "Final",
+   "links": {
+    "tnt": "https://www.youtube.com/@TNTSportsBR"
+   }
   },
   {
    "data": "2026-12-18",
@@ -564,7 +510,7 @@
     "espn",
     "disney"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado"
   },
   {
    "data": "2026-12-18",
@@ -726,7 +672,8 @@
    "canais": [
     "onefootball"
    ],
-   "status": "confirmado"
+   "status": "confirmado",
+   "nota": "Também na SportyNet, só na TV paga"
   },
   {
    "data": "2026-12-19",
@@ -781,6 +728,19 @@
    }
   },
   {
+   "data": "2026-12-19",
+   "casa": "River Plate",
+   "fora": "Belgrano",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado",
+   "nota": "Final",
+   "inicio": "2026-12-19T19:30:00-03:00",
+   "comp": "argentina",
+   "rodada": "Trofeo de Campeones"
+  },
+  {
    "data": "2026-12-20",
    "casa": "1. FC Union Berlin",
    "fora": "TSG Hoffenheim",
@@ -796,7 +756,7 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "links": {
     "cazetv": "https://www.youtube.com/@CazeTV"
    }
@@ -850,7 +810,7 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "links": {
     "cazetv": "https://www.youtube.com/@CazeTV"
    }
@@ -906,7 +866,7 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "links": {
     "cazetv": "https://www.youtube.com/@CazeTV"
    }
@@ -945,7 +905,7 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "links": {
     "cazetv": "https://www.youtube.com/@CazeTV"
    }
@@ -1033,7 +993,7 @@
    "canais": [
     "cazetv"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "links": {
     "cazetv": "https://www.youtube.com/@CazeTV"
    }
@@ -1054,7 +1014,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado"
   },
   {
    "data": "2026-12-26",
@@ -1114,6 +1074,123 @@
    "data": "2026-12-26",
    "casa": "Tottenham",
    "fora": "Bournemouth",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-27",
+   "casa": "Coventry City",
+   "fora": "Chelsea",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-27",
+   "casa": "Manchester United",
+   "fora": "Nottingham Forest",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-27",
+   "casa": "Crystal Palace",
+   "fora": "Arsenal",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-29",
+   "casa": "Hull City",
+   "fora": "Leeds",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-29",
+   "casa": "Tottenham",
+   "fora": "Brighton",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-29",
+   "casa": "Everton",
+   "fora": "Manchester City",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-30",
+   "casa": "Coventry City",
+   "fora": "Brentford",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-30",
+   "casa": "Crystal Palace",
+   "fora": "Bournemouth",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-30",
+   "casa": "Fulham",
+   "fora": "Arsenal",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-30",
+   "casa": "Manchester United",
+   "fora": "Sunderland",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-30",
+   "casa": "Newcastle",
+   "fora": "Nottingham Forest",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-30",
+   "casa": "Aston Villa",
+   "fora": "Liverpool",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-30",
+   "casa": "Ipswich Town",
+   "fora": "Chelsea",
    "canais": [
     "disney"
    ],
