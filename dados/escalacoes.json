@@ -6866,7 +6866,7 @@
  },
  "401915613": {
   "achada": "2026-12-17T16:57-03:00",
-  "atualizada": "2026-12-17T19:52-03:00",
+  "atualizada": "2026-12-17T20:48-03:00",
   "casa": {
    "esquema": "3-4-3",
    "reservas": [
@@ -6906,7 +6906,10 @@
      "id": "306034",
      "n": "22",
      "nome": "S. Elisor",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "ch": 1
+     }
     },
     {
      "fp": 0,
@@ -6998,6 +7001,7 @@
      "pos": "CD-L",
      "st": {
       "am": 1,
+      "ch": 1,
       "fc": 1
      }
     },
@@ -7088,7 +7092,7 @@
    ]
   },
   "comp": "conference",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "3-4-2-1",
    "reservas": [
@@ -7379,7 +7383,7 @@
  },
  "401915614": {
   "achada": "2026-12-17T17:53-03:00",
-  "atualizada": "2026-12-17T19:52-03:00",
+  "atualizada": "2026-12-17T20:48-03:00",
   "casa": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -7442,7 +7446,7 @@
      "pos": "SUB",
      "st": {
       "am": 1,
-      "ch": 3,
+      "ch": 4,
       "fc": 1
      }
     },
@@ -7469,7 +7473,7 @@
      "nome": "M. Dorgeles",
      "pos": "SUB",
      "st": {
-      "ch": 3
+      "ch": 2
      }
     },
     {
@@ -7560,14 +7564,16 @@
     },
     {
      "fp": 7,
-     "id": "303808",
-     "n": "10",
-     "nome": "P. Víctor",
+     "id": "184423",
+     "n": "21",
+     "nome": "R. Horta",
      "pos": "AM-R",
+     "s": "72'",
      "st": {
-      "cg": 1,
-      "ch": 1,
-      "fc": 1,
+      "a": 1,
+      "cg": 2,
+      "ch": 4,
+      "fs": 1,
       "g": 1
      }
     },
@@ -7596,15 +7602,14 @@
     },
     {
      "fp": 10,
-     "id": "184423",
-     "n": "21",
-     "nome": "R. Horta",
+     "id": "303808",
+     "n": "10",
+     "nome": "P. Víctor",
      "pos": "AM",
-     "s": "72'",
      "st": {
-      "a": 1,
-      "cg": 2,
-      "ch": 4,
+      "cg": 1,
+      "ch": 1,
+      "fc": 1,
       "fs": 1,
       "g": 1
      }
@@ -7625,7 +7630,7 @@
    ]
   },
   "comp": "conference",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "4-4-2",
    "reservas": [
@@ -7765,7 +7770,10 @@
      "id": "275672",
      "n": "33",
      "nome": "E. Bitri",
-     "pos": "CD-R"
+     "pos": "CD-R",
+     "st": {
+      "fc": 1
+     }
     },
     {
      "fp": 6,
@@ -7913,7 +7921,7 @@
  },
  "401915615": {
   "achada": "2026-12-17T17:53-03:00",
-  "atualizada": "2026-12-17T19:52-03:00",
+  "atualizada": "2026-12-17T20:48-03:00",
   "casa": {
    "esquema": "4-3-3",
    "reservas": [
@@ -7987,6 +7995,7 @@
      }
     },
     {
+     "e": "90'+1'",
      "fp": 0,
      "id": "410382",
      "n": "30",
@@ -7994,6 +8003,7 @@
      "pos": "SUB"
     },
     {
+     "e": "90'+1'",
      "fp": 0,
      "id": "387642",
      "n": "14",
@@ -8071,6 +8081,7 @@
      "n": "4",
      "nome": "D. Almeida",
      "pos": "CD-R",
+     "s": "90'+1'",
      "st": {
       "cg": 2,
       "ch": 2,
@@ -8149,6 +8160,7 @@
      "n": "28",
      "nome": "I. Pittas",
      "pos": "LF",
+     "s": "90'+1'",
      "st": {
       "cg": 1,
       "ch": 3,
@@ -8160,7 +8172,7 @@
    ]
   },
   "comp": "conference",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "4-4-2",
    "reservas": [
@@ -8180,7 +8192,7 @@
      "nome": "B. Labeau",
      "pos": "SUB",
      "st": {
-      "ch": 1,
+      "ch": 2,
       "fc": 1,
       "imp": 1
      }
@@ -8378,7 +8390,7 @@
      "pos": "CF-R",
      "st": {
       "cg": 1,
-      "ch": 3,
+      "ch": 4,
       "fc": 1
      }
     },
@@ -8442,6 +8454,18 @@
     "l": "c",
     "m": "83'",
     "sai": "B. Jordão"
+   },
+   {
+    "ent": "P. Panayotov",
+    "l": "c",
+    "m": "90'+1'",
+    "sai": "I. Pittas"
+   },
+   {
+    "ent": "T. Ivanov",
+    "l": "c",
+    "m": "90'+1'",
+    "sai": "D. Almeida"
    }
   ],
   "time_casa": "CSKA Sofia",
@@ -8450,7 +8474,7 @@
  },
  "401915616": {
   "achada": "2026-12-17T17:53-03:00",
-  "atualizada": "2026-12-17T19:52-03:00",
+  "atualizada": "2026-12-17T20:48-03:00",
   "casa": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -8537,7 +8561,7 @@
      "pos": "SUB",
      "st": {
       "a": 1,
-      "ch": 1,
+      "ch": 2,
       "fs": 1
      }
     },
@@ -8566,7 +8590,7 @@
      "nome": "I. Peña",
      "pos": "G",
      "st": {
-      "df": 2,
+      "df": 3,
       "fs": 1,
       "gs": 1
      }
@@ -8679,7 +8703,7 @@
      "st": {
       "cg": 1,
       "ch": 4,
-      "fs": 2
+      "fs": 3
      }
     },
     {
@@ -8697,7 +8721,7 @@
    ]
   },
   "comp": "conference",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -8724,7 +8748,8 @@
      "pos": "SUB",
      "st": {
       "ch": 1,
-      "fc": 1
+      "fc": 1,
+      "imp": 1
      }
     },
     {
@@ -8825,7 +8850,7 @@
      "nome": "J. Hadjam",
      "pos": "LB",
      "st": {
-      "fc": 3
+      "fc": 4
      }
     },
     {
@@ -8848,8 +8873,8 @@
      "pos": "CD-R",
      "st": {
       "am": 1,
-      "cg": 1,
-      "ch": 2,
+      "cg": 2,
+      "ch": 3,
       "fc": 2,
       "fs": 3
      }
@@ -8996,7 +9021,7 @@
  },
  "401915617": {
   "achada": "2026-12-17T16:57-03:00",
-  "atualizada": "2026-12-17T19:52-03:00",
+  "atualizada": "2026-12-17T20:48-03:00",
   "casa": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -9034,7 +9059,7 @@
      "nome": "M. Mammadov",
      "pos": "SUB",
      "st": {
-      "fs": 1
+      "fs": 2
      }
     },
     {
@@ -9099,7 +9124,8 @@
      "st": {
       "ch": 1,
       "fc": 2,
-      "fs": 3
+      "fs": 3,
+      "imp": 1
      }
     },
     {
@@ -9142,7 +9168,7 @@
      "st": {
       "am": 1,
       "ch": 1,
-      "fc": 3,
+      "fc": 4,
       "fs": 1
      }
     },
@@ -9213,7 +9239,7 @@
    ]
   },
   "comp": "conference",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "4-4-1-1",
    "reservas": [
@@ -9274,6 +9300,7 @@
      "pos": "SUB"
     },
     {
+     "e": "90'+3'",
      "fp": 0,
      "id": "362560",
      "n": "21",
@@ -9290,7 +9317,7 @@
      "st": {
       "cg": 1,
       "ch": 1,
-      "fc": 2,
+      "fc": 3,
       "fs": 1,
       "g": 1
      }
@@ -9397,6 +9424,7 @@
      "n": "11",
      "nome": "P. Kabore",
      "pos": "F",
+     "s": "90'+3'",
      "st": {
       "cg": 2,
       "ch": 4,
@@ -9474,6 +9502,12 @@
     "l": "c",
     "m": "86'",
     "sai": "J. Correia"
+   },
+   {
+    "ent": "J. Wilson",
+    "l": "f",
+    "m": "90'+3'",
+    "sai": "P. Kabore"
    }
   ],
   "time_casa": "Pafos",
@@ -9482,7 +9516,7 @@
  },
  "401915618": {
   "achada": "2026-12-17T17:53-03:00",
-  "atualizada": "2026-12-17T19:52-03:00",
+  "atualizada": "2026-12-17T20:48-03:00",
   "casa": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -9512,7 +9546,10 @@
      "id": "215077",
      "n": "59",
      "nome": "E. Seck",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "ch": 1
+     }
     },
     {
      "fp": 0,
@@ -9714,7 +9751,7 @@
    ]
   },
   "comp": "conference",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "4-3-3",
    "reservas": [
@@ -9988,7 +10025,7 @@
  },
  "401915619": {
   "achada": "2026-12-17T17:53-03:00",
-  "atualizada": "2026-12-17T19:52-03:00",
+  "atualizada": "2026-12-17T20:48-03:00",
   "casa": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -10014,7 +10051,8 @@
      "nome": "B. Arellano Monedero",
      "pos": "SUB",
      "st": {
-      "ch": 1
+      "ch": 1,
+      "fs": 1
      }
     },
     {
@@ -10167,7 +10205,7 @@
    ]
   },
   "comp": "conference",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "3-4-3",
    "reservas": [
@@ -10265,7 +10303,10 @@
      "id": "290035",
      "n": "29",
      "nome": "R. Carstensen",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fc": 1
+     }
     }
    ],
    "titulares": [
@@ -10447,7 +10488,7 @@
  },
  "401915620": {
   "achada": "2026-12-17T17:53-03:00",
-  "atualizada": "2026-12-17T19:52-03:00",
+  "atualizada": "2026-12-17T20:48-03:00",
   "casa": {
    "esquema": "5-3-2",
    "reservas": [
@@ -10466,8 +10507,8 @@
      "nome": "R. Oliveira",
      "pos": "SUB",
      "st": {
-      "cg": 1,
-      "ch": 1,
+      "am": 1,
+      "fc": 1,
       "imp": 1
      }
     },
@@ -10533,7 +10574,10 @@
      "id": "386491",
      "n": "33",
      "nome": "M. Konatar",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fc": 1
+     }
     }
    ],
    "titulares": [
@@ -10652,7 +10696,7 @@
    ]
   },
   "comp": "conference",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -10820,7 +10864,7 @@
      "nome": "M. Rosenfelder",
      "pos": "CD-L",
      "st": {
-      "fs": 1
+      "fs": 2
      }
     },
     {
@@ -10831,7 +10875,8 @@
      "pos": "AM-R",
      "st": {
       "ch": 4,
-      "fc": 3
+      "fc": 3,
+      "fs": 1
      }
     },
     {
@@ -10955,7 +11000,7 @@
  },
  "401915621": {
   "achada": "2026-12-17T16:57-03:00",
-  "atualizada": "2026-12-17T19:52-03:00",
+  "atualizada": "2026-12-17T20:48-03:00",
   "casa": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -10968,7 +11013,7 @@
      "pos": "SUB",
      "st": {
       "fc": 1,
-      "fs": 1
+      "fs": 2
      }
     },
     {
@@ -11009,6 +11054,7 @@
      }
     },
     {
+     "e": "90'+2'",
      "fp": 0,
      "id": "257343",
      "n": "14",
@@ -11035,7 +11081,10 @@
      "id": "340709",
      "n": "24",
      "nome": "D. Holly",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fc": 1
+     }
     },
     {
      "fp": 0,
@@ -11089,6 +11138,7 @@
      "n": "13",
      "nome": "R. Sedlacek",
      "pos": "LM",
+     "s": "90'+2'",
      "st": {
       "cg": 2,
       "ch": 2,
@@ -11105,7 +11155,8 @@
      "pos": "CD-R",
      "st": {
       "ch": 1,
-      "fc": 1
+      "fc": 1,
+      "fs": 1
      }
     },
     {
@@ -11185,7 +11236,7 @@
    ]
   },
   "comp": "conference",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -11195,7 +11246,10 @@
      "id": "341501",
      "n": "23",
      "nome": "E. Kuliev",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fs": 1
+     }
     },
     {
      "e": "85'",
@@ -11203,7 +11257,10 @@
      "id": "385846",
      "n": "2",
      "nome": "G. Gogsadze",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fc": 1
+     }
     },
     {
      "e": "74'",
@@ -11239,6 +11296,7 @@
      "pos": "SUB"
     },
     {
+     "e": "89'",
      "fp": 0,
      "id": "385845",
      "n": "7",
@@ -11323,8 +11381,9 @@
      "nome": "N. Dadiani",
      "pos": "LM",
      "st": {
+      "am": 1,
       "ch": 1,
-      "fc": 2,
+      "fc": 3,
       "fs": 2
      }
     },
@@ -11364,6 +11423,7 @@
      "n": "8",
      "nome": "B. Kardava",
      "pos": "RM",
+     "s": "89'",
      "st": {
       "ch": 1
      }
@@ -11458,6 +11518,18 @@
     "l": "f",
     "m": "85'",
     "sai": "G. Kutsia"
+   },
+   {
+    "ent": "D. Kvartskhava",
+    "l": "f",
+    "m": "89'",
+    "sai": "B. Kardava"
+   },
+   {
+    "ent": "D. Soucek",
+    "l": "c",
+    "m": "90'+2'",
+    "sai": "R. Sedlacek"
    }
   ],
   "time_casa": "Jablonec",
@@ -11466,7 +11538,7 @@
  },
  "401915622": {
   "achada": "2026-12-17T16:57-03:00",
-  "atualizada": "2026-12-17T19:52-03:00",
+  "atualizada": "2026-12-17T20:48-03:00",
   "casa": {
    "esquema": "3-2-4-1",
    "reservas": [
@@ -11478,8 +11550,8 @@
      "nome": "M. Ivanic",
      "pos": "",
      "st": {
-      "cg": 1,
-      "ch": 1,
+      "cg": 2,
+      "ch": 2,
       "imp": 1
      }
     },
@@ -11582,7 +11654,7 @@
       "a": 1,
       "ch": 1,
       "fc": 1,
-      "fs": 2
+      "fs": 3
      }
     },
     {
@@ -11628,6 +11700,7 @@
      "pos": "RB",
      "st": {
       "ch": 1,
+      "fc": 1,
       "fs": 2
      }
     },
@@ -11702,7 +11775,7 @@
    ]
   },
   "comp": "conference",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "4-3-3",
    "reservas": [
@@ -11726,7 +11799,10 @@
      "id": "364585",
      "n": "9",
      "nome": "F. Djú",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fc": 1
+     }
     },
     {
      "e": "70'",
@@ -11797,7 +11873,7 @@
      "nome": "A. Onana",
      "pos": "G",
      "st": {
-      "df": 3,
+      "df": 4,
       "gs": 2
      }
     },
@@ -11810,7 +11886,7 @@
      "st": {
       "am": 1,
       "fc": 1,
-      "fs": 1
+      "fs": 2
      }
     },
     {
@@ -11983,7 +12059,7 @@
  },
  "401915623": {
   "achada": "2026-12-17T17:53-03:00",
-  "atualizada": "2026-12-17T19:52-03:00",
+  "atualizada": "2026-12-17T20:48-03:00",
   "casa": {
    "esquema": "4-3-3",
    "reservas": [
@@ -12125,9 +12201,9 @@
      "nome": "A. Hiros",
      "pos": "CM",
      "st": {
-      "cg": 2,
-      "ch": 3,
-      "fc": 4,
+      "cg": 3,
+      "ch": 4,
+      "fc": 5,
       "fs": 4
      }
     },
@@ -12208,7 +12284,7 @@
    ]
   },
   "comp": "conference",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "4-1-4-1",
    "reservas": [
@@ -12348,7 +12424,7 @@
       "cg": 1,
       "ch": 1,
       "fc": 1,
-      "fs": 1,
+      "fs": 2,
       "g": 1
      }
     },
@@ -12510,7 +12586,7 @@
  },
  "401915624": {
   "achada": "2026-12-17T17:53-03:00",
-  "atualizada": "2026-12-17T19:52-03:00",
+  "atualizada": "2026-12-17T20:48-03:00",
   "casa": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -12582,7 +12658,7 @@
      "nome": "F. Thorvaldsen",
      "pos": "SUB",
      "st": {
-      "ch": 1
+      "ch": 2
      }
     },
     {
@@ -12690,7 +12766,7 @@
      "pos": "RM",
      "st": {
       "ch": 1,
-      "fc": 2
+      "fc": 3
      }
     },
     {
@@ -12735,7 +12811,7 @@
    ]
   },
   "comp": "conference",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "5-3-2",
    "reservas": [
@@ -12784,7 +12860,8 @@
      "nome": "A. Sadybekov",
      "pos": "SUB",
      "st": {
-      "ch": 1
+      "ch": 1,
+      "fs": 1
      }
     },
     {
@@ -13007,7 +13084,7 @@
  },
  "401915625": {
   "achada": "2026-12-17T16:57-03:00",
-  "atualizada": "2026-12-17T19:52-03:00",
+  "atualizada": "2026-12-17T20:48-03:00",
   "casa": {
    "esquema": "3-5-2",
    "reservas": [
@@ -13085,7 +13162,7 @@
      "st": {
       "cg": 1,
       "ch": 1,
-      "fs": 1
+      "fs": 2
      }
     },
     {
@@ -13104,6 +13181,7 @@
      "nome": "D. Von Ballmoos",
      "pos": "G",
      "st": {
+      "am": 1,
       "df": 4,
       "fs": 1
      }
@@ -13164,7 +13242,7 @@
      "nome": "A. Papadopoulos",
      "pos": "CD-R",
      "st": {
-      "cg": 2,
+      "cg": 1,
       "ch": 3,
       "fs": 1,
       "g": 1
@@ -13242,7 +13320,7 @@
    ]
   },
   "comp": "conference",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -13331,7 +13409,8 @@
      "nome": "J. Pupe",
      "pos": "SUB",
      "st": {
-      "fc": 2
+      "am": 1,
+      "fc": 3
      }
     },
     {
@@ -13541,7 +13620,7 @@
  },
  "401915626": {
   "achada": "2026-12-17T16:57-03:00",
-  "atualizada": "2026-12-17T19:52-03:00",
+  "atualizada": "2026-12-17T20:48-03:00",
   "casa": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -13737,7 +13816,7 @@
      "pos": "F",
      "st": {
       "cg": 3,
-      "ch": 7,
+      "ch": 8,
       "fc": 3,
       "g": 2,
       "imp": 1
@@ -13775,7 +13854,7 @@
    ]
   },
   "comp": "conference",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "5-3-2",
    "reservas": [
@@ -13794,6 +13873,7 @@
      "pos": "SUB"
     },
     {
+     "e": "90'+1'",
      "fp": 0,
      "id": "282562",
      "n": "9",
@@ -13980,7 +14060,8 @@
      "id": "303651",
      "n": "7",
      "nome": "V. Gustafson",
-     "pos": "CM-L"
+     "pos": "CM-L",
+     "s": "90'+1'"
     }
    ]
   },
@@ -14022,6 +14103,12 @@
     "l": "f",
     "m": "88'",
     "sai": "M. Enggård"
+   },
+   {
+    "ent": "A. Youssef",
+    "l": "f",
+    "m": "90'+1'",
+    "sai": "V. Gustafson"
    }
   ],
   "time_casa": "Atalanta",
@@ -14030,7 +14117,7 @@
  },
  "401915627": {
   "achada": "2026-12-17T16:57-03:00",
-  "atualizada": "2026-12-17T19:52-03:00",
+  "atualizada": "2026-12-17T20:48-03:00",
   "casa": {
    "esquema": "4-4-2",
    "reservas": [
@@ -14080,7 +14167,8 @@
      "nome": "S. Benzahra",
      "pos": "SUB",
      "st": {
-      "a": 1
+      "a": 1,
+      "fc": 1
      }
     },
     {
@@ -14137,8 +14225,8 @@
      "nome": "M. Biereth",
      "pos": "SUB",
      "st": {
-      "cg": 2,
-      "ch": 2
+      "cg": 3,
+      "ch": 3
      }
     }
    ],
@@ -14286,7 +14374,7 @@
    ]
   },
   "comp": "conference",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "4-3-2-1",
    "reservas": [
@@ -14393,7 +14481,7 @@
      "nome": "N. Santana",
      "pos": "G",
      "st": {
-      "df": 8,
+      "df": 9,
       "gs": 6
      }
     },
@@ -14497,7 +14585,8 @@
      "pos": "CF-L",
      "st": {
       "cg": 1,
-      "ch": 1
+      "ch": 1,
+      "fs": 1
      }
     }
    ]
@@ -14572,7 +14661,7 @@
  },
  "401915729": {
   "achada": "2026-12-17T17:53-03:00",
-  "atualizada": "2026-12-17T19:52-03:00",
+  "atualizada": "2026-12-17T20:48-03:00",
   "casa": {
    "esquema": "3-4-3",
    "reservas": [
@@ -14666,7 +14755,8 @@
      "nome": "A. Hansen",
      "pos": "G",
      "st": {
-      "df": 2
+      "df": 2,
+      "gs": 1
      }
     },
     {
@@ -14795,7 +14885,7 @@
    ]
   },
   "comp": "conference",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -14874,7 +14964,7 @@
      "nome": "G. Engvall",
      "pos": "SUB",
      "st": {
-      "ch": 1
+      "ch": 2
      }
     },
     {
@@ -14957,9 +15047,10 @@
      "nome": "J. Luyeye-Lutumba",
      "pos": "AM-R",
      "st": {
-      "cg": 2,
-      "ch": 3,
-      "fs": 2
+      "cg": 3,
+      "ch": 4,
+      "fs": 2,
+      "g": 1
      }
     },
     {
@@ -14970,8 +15061,7 @@
      "pos": "RM",
      "st": {
       "ch": 2,
-      "fc": 1,
-      "fs": 2
+      "fs": 3
      }
     },
     {
@@ -15077,7 +15167,7 @@
  },
  "401915730": {
   "achada": "2026-12-17T17:53-03:00",
-  "atualizada": "2026-12-17T19:52-03:00",
+  "atualizada": "2026-12-17T20:48-03:00",
   "casa": {
    "esquema": "3-4-1-2",
    "reservas": [
@@ -15115,9 +15205,9 @@
      "nome": "S. Iheanacho",
      "pos": "SUB",
      "st": {
-      "ch": 3,
+      "ch": 4,
       "fc": 1,
-      "fs": 2
+      "fs": 3
      }
     },
     {
@@ -15128,6 +15218,7 @@
      "nome": "M. Rajovic",
      "pos": "SUB",
      "st": {
+      "ch": 1,
       "fc": 1
      }
     },
@@ -15160,7 +15251,7 @@
      "nome": "P. Bravo",
      "pos": "SUB",
      "st": {
-      "fc": 1
+      "fc": 2
      }
     },
     {
@@ -15226,7 +15317,7 @@
      "st": {
       "ch": 1,
       "fc": 3,
-      "fs": 1
+      "fs": 2
      }
     },
     {
@@ -15312,7 +15403,7 @@
    ]
   },
   "comp": "conference",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -15351,7 +15442,10 @@
      "id": "289363",
      "n": "5",
      "nome": "A. Van Hoorenbeeck",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fc": 1
+     }
     },
     {
      "e": "88'",
@@ -15440,7 +15534,7 @@
      "pos": "LM",
      "st": {
       "ch": 2,
-      "fc": 1,
+      "fc": 2,
       "fs": 1
      }
     },
@@ -15458,6 +15552,7 @@
      "nome": "R. Raqi",
      "pos": "CD-L",
      "st": {
+      "ch": 1,
       "fc": 2,
       "fs": 2
      }
@@ -15467,8 +15562,7 @@
      "id": "217374",
      "n": "17",
      "nome": "D. Melnjak",
-     "pos": "AM-R",
-     "s": "88'"
+     "pos": "AM-R"
     },
     {
      "fp": 8,
@@ -15480,7 +15574,7 @@
       "am": 1,
       "ch": 1,
       "fc": 1,
-      "fs": 2
+      "fs": 3
      }
     },
     {
@@ -15504,6 +15598,7 @@
      "n": "8",
      "nome": "K. Fayad",
      "pos": "AM",
+     "s": "88'",
      "st": {
       "ch": 2,
       "fs": 3
@@ -15516,7 +15611,7 @@
      "nome": "C. Martín",
      "pos": "AM-L",
      "st": {
-      "ch": 2,
+      "ch": 3,
       "fc": 1,
       "fs": 1
      }
@@ -15566,13 +15661,13 @@
     "ent": "M. Acapandié",
     "l": "f",
     "m": "88'",
-    "sai": "S. Hrgovic"
+    "sai": "K. Fayad"
    },
    {
     "ent": "P. Ugwuodo",
     "l": "f",
     "m": "88'",
-    "sai": "D. Melnjak"
+    "sai": "S. Hrgovic"
    },
    {
     "ent": "Dali",
@@ -15587,7 +15682,7 @@
  },
  "401915731": {
   "achada": "2026-12-17T17:53-03:00",
-  "atualizada": "2026-12-17T19:52-03:00",
+  "atualizada": "2026-12-17T20:48-03:00",
   "casa": {
    "esquema": "4-3-3",
    "reservas": [
@@ -15669,11 +15764,15 @@
      "pos": "SUB"
     },
     {
+     "e": "88'",
      "fp": 0,
      "id": "304571",
      "n": "38",
      "nome": "Marcos Leonardo",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "ch": 1
+     }
     },
     {
      "e": "71'",
@@ -15704,6 +15803,7 @@
      "nome": "L. Rosa",
      "pos": "RB",
      "st": {
+      "am": 1,
       "ch": 1
      }
     },
@@ -15738,6 +15838,7 @@
      "n": "6",
      "nome": "T. Kehrer",
      "pos": "CD-R",
+     "s": "88'",
      "st": {
       "fs": 2
      }
@@ -15818,7 +15919,7 @@
    ]
   },
   "comp": "conference",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "5-3-2",
    "reservas": [
@@ -15939,7 +16040,7 @@
      "pos": "RB",
      "st": {
       "a": 1,
-      "ch": 2,
+      "ch": 3,
       "fc": 2
      }
     },
@@ -16023,10 +16124,11 @@
      "nome": "E. Ünal",
      "pos": "CF-L",
      "st": {
+      "am": 1,
       "ch": 1,
       "fc": 1,
       "fs": 1,
-      "imp": 1
+      "imp": 2
      }
     },
     {
@@ -16107,6 +16209,12 @@
     "l": "f",
     "m": "81'",
     "sai": "I. Azón"
+   },
+   {
+    "ent": "Marcos Leonardo",
+    "l": "c",
+    "m": "88'",
+    "sai": "T. Kehrer"
    }
   ],
   "time_casa": "Ajax Amsterdam",
@@ -18368,7 +18476,7 @@
  },
  "401938070": {
   "achada": "2026-12-17T17:53-03:00",
-  "atualizada": "2026-12-17T19:52-03:00",
+  "atualizada": "2026-12-17T20:48-03:00",
   "casa": {
    "esquema": "4-3-3",
    "reservas": [
@@ -18475,7 +18583,7 @@
      "nome": "R. Lizoain",
      "pos": "G",
      "st": {
-      "df": 7,
+      "df": 9,
       "gs": 6
      }
     },
@@ -18590,7 +18698,7 @@
    ]
   },
   "comp": "copa-do-rei",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "4-4-2",
    "reservas": [
@@ -18602,8 +18710,8 @@
      "nome": "C. Imga",
      "pos": "SUB",
      "st": {
-      "cg": 1,
-      "ch": 2
+      "cg": 2,
+      "ch": 3
      }
     },
     {
@@ -18685,8 +18793,8 @@
      "nome": "M. Sannadi",
      "pos": "SUB",
      "st": {
-      "cg": 1,
-      "ch": 1,
+      "cg": 2,
+      "ch": 2,
       "g": 1
      }
     },
@@ -22114,7 +22222,7 @@
  },
  "401938083": {
   "achada": "2026-12-17T17:53-03:00",
-  "atualizada": "2026-12-17T19:52-03:00",
+  "atualizada": "2026-12-17T20:48-03:00",
   "casa": {
    "esquema": "3-4-3",
    "reservas": [
@@ -22140,8 +22248,8 @@
      "nome": "D. Fustos",
      "pos": "SUB",
      "st": {
-      "cg": 1,
-      "ch": 1,
+      "cg": 2,
+      "ch": 3,
       "fc": 1,
       "fs": 1
      }
@@ -22183,7 +22291,8 @@
      "nome": "G. Castrillejo Manso",
      "pos": "SUB",
      "st": {
-      "ch": 1,
+      "cg": 1,
+      "ch": 2,
       "fc": 1
      }
     },
@@ -22351,7 +22460,7 @@
    ]
   },
   "comp": "copa-do-rei",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -22449,7 +22558,7 @@
      "nome": "A. Lunin",
      "pos": "G",
      "st": {
-      "df": 4,
+      "df": 6,
       "gc": 1,
       "gs": 1
      }
