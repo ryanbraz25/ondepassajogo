@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T15:51:30-03:00",
+ "atualizado": "2026-12-18T16:48:38-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -1605,6 +1605,10 @@
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 3,
+    "fora": 0
+   },
    "pg": "/jogo/amed-sfk-x-goztepe-18-12-2026/"
   },
   {
@@ -1621,6 +1625,10 @@
    "eid": "401888219",
    "lg": "tur.1",
    "ed": "20261218",
+   "placar": {
+    "casa": 0,
+    "fora": 0
+   },
    "pg": "/jogo/kasimpasa-x-fenerbahce-18-12-2026/"
   },
   {
@@ -1661,8 +1669,36 @@
      "m": "55'",
      "n": "N. Rovella",
      "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "63'",
+     "n": "M. Zaccagni",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "64'",
+     "n": "D. Frattesi",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "82'",
+     "n": "A. Raimondo",
+     "k": "p"
+    },
+    {
+     "l": "c",
+     "m": "86'",
+     "n": "R. Schmid",
+     "k": "g"
     }
    ],
+   "placar": {
+    "casa": 2,
+    "fora": 6
+   },
    "pg": "/jogo/frosinone-x-lazio-18-12-2026/"
   },
   {
@@ -1676,6 +1712,20 @@
    "eid": "401875503",
    "lg": "ned.1",
    "ed": "20261218",
+   "lances": [
+    {
+     "l": "c",
+     "m": "20'",
+     "n": "Rui Mendes",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "23'",
+     "n": "M. Peersman",
+     "k": "g"
+    }
+   ],
    "pg": "/jogo/telstar-x-willem-ii-18-12-2026/"
   },
   {
@@ -1695,6 +1745,14 @@
    "eid": "401884700",
    "lg": "ger.1",
    "ed": "20261218",
+   "lances": [
+    {
+     "l": "c",
+     "m": "13'",
+     "n": "L. Díaz",
+     "k": "g"
+    }
+   ],
    "links": {
     "cazetv": "https://www.youtube.com/@CazeTV",
     "goat": "https://www.youtube.com/@canalgoatbr"
