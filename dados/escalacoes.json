@@ -1,7 +1,7 @@
 {
  "401874996": {
   "achada": "2026-12-18T15:49-03:00",
-  "atualizada": "2026-12-18T18:46-03:00",
+  "atualizada": "2026-12-18T19:42-03:00",
   "casa": {
    "esquema": "5-3-2",
    "reservas": [
@@ -1149,7 +1149,7 @@
  },
  "401875503": {
   "achada": "2026-12-18T15:49-03:00",
-  "atualizada": "2026-12-18T18:46-03:00",
+  "atualizada": "2026-12-18T19:42-03:00",
   "casa": {
    "esquema": "4-4-2",
    "reservas": [
@@ -1372,7 +1372,7 @@
    ]
   },
   "comp": "eredivisie",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "5-4-1",
    "reservas": [
@@ -1649,7 +1649,7 @@
  },
  "401880078": {
   "achada": "2026-12-18T17:43-03:00",
-  "atualizada": "2026-12-18T18:46-03:00",
+  "atualizada": "2026-12-18T19:42-03:00",
   "casa": {
    "esquema": "4-4-2",
    "reservas": [
@@ -1750,9 +1750,9 @@
      "pos": "LB",
      "st": {
       "cg": 1,
-      "ch": 2,
+      "ch": 3,
       "fc": 1,
-      "fs": 1
+      "fs": 2
      }
     },
     {
@@ -1945,7 +1945,11 @@
      "id": "234320",
      "n": "8",
      "nome": "H. Choudhury",
-     "pos": "RM"
+     "pos": "RM",
+     "st": {
+      "am": 1,
+      "fc": 1
+     }
     },
     {
      "fp": 3,
@@ -2092,7 +2096,7 @@
  },
  "401884700": {
   "achada": "2026-12-18T15:49-03:00",
-  "atualizada": "2026-12-18T18:46-03:00",
+  "atualizada": "2026-12-18T19:42-03:00",
   "casa": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -2294,7 +2298,7 @@
    ]
   },
   "comp": "bundesliga",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "3-5-1-1",
    "reservas": [
