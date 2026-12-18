@@ -1,7 +1,7 @@
 {
  "401874996": {
   "achada": "2026-12-18T15:49-03:00",
-  "atualizada": "2026-12-18T19:42-03:00",
+  "atualizada": "2026-12-18T20:37-03:00",
   "casa": {
    "esquema": "5-3-2",
    "reservas": [
@@ -239,7 +239,7 @@
    ]
   },
   "comp": "serie-a-ita",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "3-5-2",
    "reservas": [
@@ -1649,7 +1649,7 @@
  },
  "401880078": {
   "achada": "2026-12-18T17:43-03:00",
-  "atualizada": "2026-12-18T19:42-03:00",
+  "atualizada": "2026-12-18T20:37-03:00",
   "casa": {
    "esquema": "4-4-2",
    "reservas": [
@@ -1661,6 +1661,7 @@
      "pos": "SUB"
     },
     {
+     "e": "88'",
      "fp": 0,
      "id": "3128726",
      "n": "35",
@@ -1668,6 +1669,7 @@
      "pos": "SUB"
     },
     {
+     "e": "88'",
      "fp": 0,
      "id": "415819",
      "n": "26",
@@ -1738,7 +1740,7 @@
      "pos": "RB",
      "st": {
       "ch": 1,
-      "fc": 1,
+      "fc": 2,
       "fs": 2
      }
     },
@@ -1761,6 +1763,7 @@
      "n": "20",
      "nome": "R. Nzingoula",
      "pos": "CM-R",
+     "s": "88'",
      "st": {
       "am": 1,
       "cg": 2,
@@ -1775,7 +1778,11 @@
      "id": "251509",
      "n": "2",
      "nome": "C. Mepham",
-     "pos": "CD-R"
+     "pos": "CD-R",
+     "st": {
+      "am": 1,
+      "fs": 1
+     }
     },
     {
      "fp": 6,
@@ -1819,6 +1826,7 @@
      "n": "7",
      "nome": "F. Myhre",
      "pos": "CF-L",
+     "s": "88'",
      "st": {
       "a": 1,
       "cg": 2,
@@ -1853,7 +1861,7 @@
    ]
   },
   "comp": "championship",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "3-1-4-2",
    "reservas": [
@@ -1902,7 +1910,12 @@
      "id": "357477",
      "n": "11",
      "nome": "R. Donovan",
-     "pos": ""
+     "pos": "",
+     "st": {
+      "am": 1,
+      "fc": 1,
+      "fs": 1
+     }
     },
     {
      "fp": 0,
@@ -1935,7 +1948,7 @@
      "nome": "M. Cooper",
      "pos": "G",
      "st": {
-      "df": 3,
+      "df": 4,
       "fs": 1,
       "gs": 2
      }
@@ -2004,6 +2017,7 @@
      "nome": "S. Peck",
      "pos": "CM-R",
      "st": {
+      "am": 1,
       "ch": 1,
       "fc": 2,
       "fs": 2,
@@ -2088,6 +2102,18 @@
     "l": "c",
     "m": "78'",
     "sai": "J. Morgan"
+   },
+   {
+    "ent": "M. Crowther",
+    "l": "c",
+    "m": "88'",
+    "sai": "R. Nzingoula"
+   },
+   {
+    "ent": "K. Tunde",
+    "l": "c",
+    "m": "88'",
+    "sai": "F. Myhre"
    }
   ],
   "time_casa": "West Bromwich Albion",
