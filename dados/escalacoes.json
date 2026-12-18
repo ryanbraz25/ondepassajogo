@@ -2451,7 +2451,7 @@
  },
  "401900846": {
   "achada": "2026-12-18T11:02-03:00",
-  "atualizada": "2026-12-18T11:02-03:00",
+  "atualizada": "2026-12-18T11:58-03:00",
   "casa": {
    "esquema": "4-3-3",
    "reservas": [
@@ -3805,9 +3805,9 @@
  },
  "401900849": {
   "achada": "2026-12-18T09:05-03:00",
-  "atualizada": "2026-12-18T11:50-03:00",
+  "atualizada": "2026-12-18T11:58-03:00",
   "casa": {
-   "esquema": "4-4-2",
+   "esquema": "3-4-2-1",
    "reservas": [
     {
      "fp": 0,
@@ -3881,88 +3881,94 @@
      "nome": "A. Moris",
      "pos": "G",
      "st": {
-      "gs": 1
+      "gs": 3
      }
     },
     {
      "fp": 2,
-     "id": "172190",
-     "n": "13",
-     "nome": "A. Asiri",
-     "pos": "RB",
-     "st": {
-      "am": 1
-     }
-    },
-    {
-     "fp": 3,
-     "id": "219233",
-     "n": "5",
-     "nome": "Rebocho",
-     "pos": "LB"
-    },
-    {
-     "fp": 4,
-     "id": "287051",
-     "n": "15",
-     "nome": "M. Hamzi",
-     "pos": "CM-R"
-    },
-    {
-     "fp": 5,
-     "id": "263282",
-     "n": "4",
-     "nome": "B. Kiki Kouyate",
-     "pos": "CD-R"
-    },
-    {
-     "fp": 6,
-     "id": "267868",
-     "n": "3",
-     "nome": "M. Khubrani",
-     "pos": "CD-L"
-    },
-    {
-     "fp": 7,
      "id": "336159",
      "n": "27",
      "nome": "Fawaz Al Saqour",
      "pos": "RM"
     },
     {
+     "fp": 3,
+     "id": "219233",
+     "n": "5",
+     "nome": "Rebocho",
+     "pos": "LM"
+    },
+    {
+     "fp": 4,
+     "id": "267868",
+     "n": "3",
+     "nome": "M. Khubrani",
+     "pos": "CD-L"
+    },
+    {
+     "fp": 5,
+     "id": "263282",
+     "n": "4",
+     "nome": "B. Kiki Kouyate",
+     "pos": "CD"
+    },
+    {
+     "fp": 6,
+     "id": "172190",
+     "n": "13",
+     "nome": "A. Asiri",
+     "pos": "CD-R",
+     "st": {
+      "am": 1
+     }
+    },
+    {
+     "fp": 7,
+     "id": "287051",
+     "n": "15",
+     "nome": "M. Hamzi",
+     "pos": "CM-R"
+    },
+    {
      "fp": 8,
      "id": "357521",
      "n": "12",
      "nome": "Majed Kanabah",
-     "pos": "CM-L"
+     "pos": "CM-L",
+     "st": {
+      "vm": 1
+     }
     },
     {
      "fp": 9,
-     "id": "269072",
-     "n": "99",
-     "nome": "M. Barrow",
-     "pos": "CF-L"
-    },
-    {
-     "fp": 10,
      "id": "141188",
      "n": "7",
      "nome": "J. King",
+     "pos": "F",
+     "st": {
+      "am": 1
+     }
+    },
+    {
+     "fp": 10,
+     "id": "215452",
+     "n": "10",
+     "nome": "A. Fulgini",
      "pos": "CF-R"
     },
     {
      "fp": 11,
-     "id": "215452",
-     "n": "10",
-     "nome": "A. Fulgini",
-     "pos": "LM"
+     "id": "269072",
+     "n": "99",
+     "nome": "M. Barrow",
+     "pos": "CF-L"
     }
    ]
   },
   "comp": "saudita",
   "completa": false,
   "fora": {
-   "esquema": "3-4-3",
+   "esquema": "4-1-4-1",
    "reservas": [
     {
      "fp": 0,
@@ -4041,73 +4047,77 @@
      "id": "341470",
      "n": "2",
      "nome": "A. Al Faraj",
-     "pos": "RM"
+     "pos": "RB"
     },
     {
      "fp": 3,
-     "id": "297158",
-     "n": "20",
-     "nome": "E. Millot",
-     "pos": "LM",
-     "st": {
-      "g": 1
-     }
-    },
-    {
-     "fp": 4,
      "id": "367328",
      "n": "78",
      "nome": "K. Al Asiri",
-     "pos": "CD-L"
+     "pos": "LB"
+    },
+    {
+     "fp": 4,
+     "id": "357580",
+     "n": "6",
+     "nome": "S. Al Farhan",
+     "pos": "DM"
     },
     {
      "fp": 5,
-     "id": "357519",
-     "n": "87",
-     "nome": "Q. Lajami",
-     "pos": "CD"
-    },
-    {
-     "fp": 6,
      "id": "174322",
      "n": "99",
      "nome": "C. Mbemba",
      "pos": "CD-R"
     },
     {
+     "fp": 6,
+     "id": "357519",
+     "n": "87",
+     "nome": "Q. Lajami",
+     "pos": "CD-L"
+    },
+    {
      "fp": 7,
-     "id": "357580",
-     "n": "6",
-     "nome": "S. Al Farhan",
-     "pos": "CM-R"
+     "id": "297158",
+     "n": "20",
+     "nome": "E. Millot",
+     "pos": "RM",
+     "st": {
+      "am": 1,
+      "g": 1
+     }
     },
     {
      "fp": 8,
      "id": "144517",
      "n": "5",
      "nome": "I. Gueye",
-     "pos": "CM-L"
+     "pos": "CM-R"
     },
     {
      "fp": 9,
      "id": "271788",
      "n": "29",
      "nome": "D. Núñez",
-     "pos": "F"
+     "pos": "F",
+     "st": {
+      "g": 2
+     }
     },
     {
      "fp": 10,
-     "id": "341706",
-     "n": "10",
-     "nome": "A. Boulbina",
-     "pos": "CF-R"
-    },
-    {
-     "fp": 11,
      "id": "259842",
      "n": "14",
      "nome": "Ó. Rodríguez",
-     "pos": "CF-L"
+     "pos": "CM-L"
+    },
+    {
+     "fp": 11,
+     "id": "341706",
+     "n": "10",
+     "nome": "A. Boulbina",
+     "pos": "LM"
     }
    ]
   },
