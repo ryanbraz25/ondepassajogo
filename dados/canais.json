@@ -1,137 +1,7 @@
 {
  "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
- "atualizado": "2026-12-17T23:44:24-03:00",
+ "atualizado": "2026-12-18T12:20:00-03:00",
  "jogos": [
-  {
-   "data": "2026-12-16",
-   "casa": "Al Fateh",
-   "fora": "Al Kholood",
-   "canais": [],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-16",
-   "casa": "Al Fayha",
-   "fora": "Al Nassr",
-   "canais": [
-    "goat",
-    "xsports",
-    "sportv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "goat": "https://www.youtube.com/@canalgoatbr"
-   }
-  },
-  {
-   "data": "2026-12-16",
-   "casa": "Al Shabab",
-   "fora": "Neom SC",
-   "canais": [
-    "goat"
-   ],
-   "status": "confirmado",
-   "links": {
-    "goat": "https://www.youtube.com/@canalgoatbr"
-   }
-  },
-  {
-   "data": "2026-12-16",
-   "casa": "Arosa",
-   "fora": "Atlético de Madrid",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-16",
-   "casa": "Castellón",
-   "fora": "Albacete",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-16",
-   "casa": "Girona",
-   "fora": "Alavés",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-16",
-   "casa": "Mirandés",
-   "fora": "Deportivo",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-16",
-   "casa": "Napoli",
-   "fora": "Fiorentina",
-   "canais": [
-    "sportynet"
-   ],
-   "status": "confirmado",
-   "links": {
-    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
-   },
-   "nota": "SportyNet na TV e no YouTube",
-   "rodada": "Oitavas de final"
-  },
-  {
-   "data": "2026-12-16",
-   "casa": "Paris Saint-Germain",
-   "fora": "Mamelodi Sundowns",
-   "canais": [
-    "globo",
-    "sportv",
-    "getv",
-    "cazetv",
-    "globoplay"
-   ],
-   "status": "confirmado",
-   "links": {
-    "getv": "https://www.youtube.com/@getv",
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "rodada": "Final",
-   "nota": "Final"
-  },
-  {
-   "data": "2026-12-16",
-   "casa": "Rayo Majadahonda",
-   "fora": "Osasuna",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-16",
-   "casa": "Reus FC Reddis",
-   "fora": "Real Sociedad",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-16",
-   "casa": "Sant Andreu",
-   "fora": "Valencia",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado"
-  },
   {
    "data": "2026-12-17",
    "casa": "AS Monaco",
@@ -488,15 +358,11 @@
    "casa": "Vancouver Whitecaps",
    "fora": "New England Revolution",
    "canais": [
-    "tnt",
     "appletv"
    ],
    "status": "confirmado",
    "rodada": "Final da MLS Cup",
-   "nota": "Final",
-   "links": {
-    "tnt": "https://www.youtube.com/@TNTSportsBR"
-   }
+   "nota": "Final"
   },
   {
    "data": "2026-12-18",
@@ -690,9 +556,13 @@
    "casa": "Manchester City",
    "fora": "Hull City",
    "canais": [
+    "cazetv",
     "disney"
    ],
-   "status": "confirmado"
+   "status": "confirmado",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   }
   },
   {
    "data": "2026-12-19",
@@ -745,11 +615,15 @@
    "casa": "RB Leipzig",
    "fora": "Borussia Dortmund",
    "canais": [
+    "romariotv",
     "xsports",
+    "sportynet",
     "onefootball"
    ],
    "status": "confirmado",
-   "nota": "Também na SportyNet, só na TV paga"
+   "links": {
+    "romariotv": "https://www.youtube.com/@RomarioTVoficial"
+   }
   },
   {
    "data": "2026-12-19",
@@ -781,9 +655,13 @@
    "casa": "SV Elversberg",
    "fora": "Hamburg SV",
    "canais": [
+    "goat",
     "onefootball"
    ],
-   "status": "confirmado"
+   "status": "confirmado",
+   "links": {
+    "goat": "https://www.youtube.com/@canalgoatbr"
+   }
   },
   {
    "data": "2026-12-19",
