@@ -1,7 +1,7 @@
 {
  "401874813": {
   "achada": "2026-12-19T16:51-03:00",
-  "atualizada": "2026-12-19T16:51-03:00",
+  "atualizada": "2026-12-19T18:46-03:00",
   "casa": {
    "esquema": "3-4-2-1",
    "reservas": [
@@ -3532,7 +3532,7 @@
  },
  "401875510": {
   "achada": "2026-12-19T16:51-03:00",
-  "atualizada": "2026-12-19T16:51-03:00",
+  "atualizada": "2026-12-19T18:46-03:00",
   "casa": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -14176,7 +14176,7 @@
  },
  "401882762": {
   "achada": "2026-12-19T16:51-03:00",
-  "atualizada": "2026-12-19T16:51-03:00",
+  "atualizada": "2026-12-19T18:46-03:00",
   "casa": {
    "esquema": "4-3-3",
    "reservas": [
@@ -17203,7 +17203,7 @@
  },
  "401885364": {
   "achada": "2026-12-19T16:51-03:00",
-  "atualizada": "2026-12-19T16:51-03:00",
+  "atualizada": "2026-12-19T18:46-03:00",
   "casa": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -17634,16 +17634,21 @@
  },
  "401885366": {
   "achada": "2026-12-19T15:55-03:00",
-  "atualizada": "2026-12-19T17:47-03:00",
+  "atualizada": "2026-12-19T18:46-03:00",
   "casa": {
    "esquema": "3-4-3",
    "reservas": [
     {
+     "e": "59'",
      "fp": 0,
      "id": "359450",
      "n": "35",
      "nome": "Rayan Lucas",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fc": 1,
+      "fs": 1
+     }
     },
     {
      "fp": 0,
@@ -17653,11 +17658,16 @@
      "pos": "SUB"
     },
     {
+     "e": "60'",
      "fp": 0,
      "id": "314864",
      "n": "22",
      "nome": "L. Figueiredo",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "ch": 1,
+      "fc": 1
+     }
     },
     {
      "fp": 0,
@@ -17695,25 +17705,37 @@
      "pos": "SUB"
     },
     {
+     "e": "78'",
      "fp": 0,
      "id": "373196",
      "n": "4",
      "nome": "Y. Bojang",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fc": 1
+     }
     },
     {
+     "e": "77'",
      "fp": 0,
      "id": "318087",
      "n": "26",
      "nome": "Matheus França",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "ch": 2
+     }
     },
     {
+     "e": "69'",
      "fp": 0,
      "id": "379620",
      "n": "55",
      "nome": "Chissumba",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "ch": 1
+     }
     },
     {
      "fp": 0,
@@ -17731,7 +17753,7 @@
      "nome": "Matheus Mendes",
      "pos": "G",
      "st": {
-      "df": 1
+      "df": 2
      }
     },
     {
@@ -17752,6 +17774,7 @@
      "n": "12",
      "nome": "I. James",
      "pos": "LM",
+     "s": "69'",
      "st": {
       "cg": 1,
       "ch": 1,
@@ -17765,6 +17788,7 @@
      "nome": "J. Martinez",
      "pos": "CD-L",
      "st": {
+      "fc": 1,
       "fs": 1
      }
     },
@@ -17773,14 +17797,21 @@
      "id": "120708",
      "n": "21",
      "nome": "S. Gómez",
-     "pos": "CD"
+     "pos": "CD",
+     "st": {
+      "ch": 1
+     }
     },
     {
      "fp": 6,
      "id": "364697",
      "n": "14",
      "nome": "S. Baseya",
-     "pos": "CD-R"
+     "pos": "CD-R",
+     "s": "78'",
+     "st": {
+      "fc": 1
+     }
     },
     {
      "fp": 7,
@@ -17788,8 +17819,10 @@
      "n": "6",
      "nome": "D. Gui",
      "pos": "CM-R",
+     "s": "59'",
      "st": {
       "am": 1,
+      "ch": 1,
       "fc": 2
      }
     },
@@ -17800,7 +17833,10 @@
      "nome": "Ian Luccas",
      "pos": "CM-L",
      "st": {
-      "ch": 1
+      "cg": 1,
+      "ch": 3,
+      "fc": 2,
+      "fs": 1
      }
     },
     {
@@ -17812,8 +17848,8 @@
      "st": {
       "ch": 1,
       "fc": 1,
-      "fs": 1,
-      "imp": 1
+      "fs": 2,
+      "imp": 3
      }
     },
     {
@@ -17822,9 +17858,11 @@
      "n": "7",
      "nome": "A. Vidigal",
      "pos": "CF-R",
+     "s": "60'",
      "st": {
-      "ch": 2,
-      "fc": 1
+      "ch": 3,
+      "fc": 1,
+      "fs": 2
      }
     },
     {
@@ -17833,19 +17871,21 @@
      "n": "10",
      "nome": "Chiquinho",
      "pos": "CF-L",
+     "s": "77'",
      "st": {
       "fc": 2,
-      "fs": 2
+      "fs": 6
      }
     }
    ]
   },
   "comp": "portugal",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "4-3-3",
    "reservas": [
     {
+     "e": "76'",
      "fp": 0,
      "id": "364640",
      "n": "86",
@@ -17853,11 +17893,15 @@
      "pos": "SUB"
     },
     {
+     "e": "67'",
      "fp": 0,
      "id": "3100746",
      "n": "12",
      "nome": "A. Lausen",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "ch": 1
+     }
     },
     {
      "fp": 0,
@@ -17867,11 +17911,15 @@
      "pos": "SUB"
     },
     {
+     "e": "45'",
      "fp": 0,
      "id": "266675",
      "n": "26",
      "nome": "Weverson",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fc": 2
+     }
     },
     {
      "fp": 0,
@@ -17902,11 +17950,15 @@
      "pos": "SUB"
     },
     {
+     "e": "76'",
      "fp": 0,
      "id": "303866",
      "n": "11",
      "nome": "J. Mendes",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fs": 1
+     }
     },
     {
      "fp": 0,
@@ -17938,7 +17990,7 @@
      "nome": "Lucão",
      "pos": "G",
      "st": {
-      "df": 2
+      "df": 3
      }
     },
     {
@@ -17948,7 +18000,8 @@
      "nome": "J. Silva",
      "pos": "RB",
      "st": {
-      "ch": 1
+      "ch": 1,
+      "fs": 1
      }
     },
     {
@@ -17956,7 +18009,11 @@
      "id": "402224",
      "n": "45",
      "nome": "D. Moreira",
-     "pos": "LB"
+     "pos": "LB",
+     "st": {
+      "am": 1,
+      "fc": 2
+     }
     },
     {
      "fp": 4,
@@ -17964,10 +18021,11 @@
      "n": "6",
      "nome": "Zé Carlos",
      "pos": "CM",
+     "s": "76'",
      "st": {
       "ch": 1,
-      "fc": 1,
-      "fs": 1
+      "fc": 3,
+      "fs": 2
      }
     },
     {
@@ -17976,6 +18034,7 @@
      "n": "3",
      "nome": "A. Espigares",
      "pos": "CD-R",
+     "s": "45'",
      "st": {
       "fc": 1,
       "fs": 1
@@ -17988,7 +18047,7 @@
      "nome": "Buatu",
      "pos": "CD-L",
      "st": {
-      "fc": 1,
+      "fc": 2,
       "fs": 1
      }
     },
@@ -17999,7 +18058,7 @@
      "nome": "S. García",
      "pos": "RM",
      "st": {
-      "fs": 3
+      "fs": 4
      }
     },
     {
@@ -18008,8 +18067,11 @@
      "n": "20",
      "nome": "G. Martins",
      "pos": "LM",
+     "s": "76'",
      "st": {
-      "ch": 1
+      "ch": 2,
+      "fc": 2,
+      "fs": 1
      }
     },
     {
@@ -18019,6 +18081,8 @@
      "nome": "W. França",
      "pos": "F",
      "st": {
+      "cg": 1,
+      "ch": 1,
       "imp": 1
      }
     },
@@ -18031,7 +18095,8 @@
      "st": {
       "cg": 1,
       "ch": 1,
-      "fc": 1
+      "fc": 1,
+      "fs": 1
      }
     },
     {
@@ -18040,16 +18105,72 @@
      "n": "27",
      "nome": "A. Moreira",
      "pos": "LF",
+     "s": "67'",
      "st": {
-      "fs": 1,
-      "imp": 1
+      "fs": 2,
+      "imp": 3
      }
     }
    ]
   },
   "inicio": "2026-12-19T15:00:00-03:00",
   "pg": "",
-  "subs": [],
+  "subs": [
+   {
+    "ent": "Weverson",
+    "l": "f",
+    "m": "45'",
+    "sai": "A. Espigares"
+   },
+   {
+    "ent": "Rayan Lucas",
+    "l": "c",
+    "m": "59'",
+    "sai": "D. Gui"
+   },
+   {
+    "ent": "L. Figueiredo",
+    "l": "c",
+    "m": "60'",
+    "sai": "A. Vidigal"
+   },
+   {
+    "ent": "A. Lausen",
+    "l": "f",
+    "m": "67'",
+    "sai": "A. Moreira"
+   },
+   {
+    "ent": "Chissumba",
+    "l": "c",
+    "m": "69'",
+    "sai": "I. James"
+   },
+   {
+    "ent": "J. Mendes",
+    "l": "f",
+    "m": "76'",
+    "sai": "Zé Carlos"
+   },
+   {
+    "ent": "D. Prioste",
+    "l": "f",
+    "m": "76'",
+    "sai": "G. Martins"
+   },
+   {
+    "ent": "Matheus França",
+    "l": "c",
+    "m": "77'",
+    "sai": "Chiquinho"
+   },
+   {
+    "ent": "Y. Bojang",
+    "l": "c",
+    "m": "78'",
+    "sai": "S. Baseya"
+   }
+  ],
   "time_casa": "Alverca",
   "time_fora": "Gil Vicente",
   "v": 3
