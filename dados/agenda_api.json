@@ -358,6 +358,14 @@
   "fase": "2026-27-italian-serie-a",
   "fora": "Como",
   "inicio": "2026-12-19T14:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "40'",
+    "n": "C. Pulisic"
+   }
+  ],
   "lg": "ita.1",
   "local": "San Siro, Milano",
   "status": "a_confirmar"
@@ -649,10 +657,20 @@
     "l": "f",
     "m": "69'",
     "n": "M. De Wit"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "85'",
+    "n": "M. Meerdink"
    }
   ],
   "lg": "ned.1",
   "local": "Stadion Woudestein, Rotterdam",
+  "placar": {
+   "casa": 1,
+   "fora": 3
+  },
   "status": "a_confirmar"
  },
  "espn:401876360": {
@@ -1489,6 +1507,10 @@
   ],
   "lg": "eng.1",
   "local": "Etihad Stadium, Manchester",
+  "placar": {
+   "casa": 2,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401879200": {
@@ -1557,6 +1579,10 @@
   ],
   "lg": "eng.1",
   "local": "Elland Road, Leeds",
+  "placar": {
+   "casa": 3,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401879202": {
@@ -3125,6 +3151,10 @@
   ],
   "lg": "esp.1",
   "local": "Mestalla Stadium, Manises",
+  "placar": {
+   "casa": 0,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401882758": {
@@ -3216,6 +3246,20 @@
   "fase": "2026-27-laliga",
   "fora": "Villarreal",
   "inicio": "2026-12-19T14:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "5'",
+    "n": "A. Oroz"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "8'",
+    "n": "C. Romero"
+   }
+  ],
   "lg": "esp.1",
   "local": "El Sadar, Pamplona",
   "status": "a_confirmar"
@@ -3642,6 +3686,14 @@
   "fase": "2026-27-german-bundesliga",
   "fora": "Borussia Dortmund",
   "inicio": "2026-12-19T14:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "10'",
+    "n": "C. Nkunku"
+   }
+  ],
   "lg": "ger.1",
   "local": "Red Bull Arena, Leipzig",
   "status": "a_confirmar"
@@ -4107,10 +4159,20 @@
     "l": "c",
     "m": "10'",
     "n": "L. Torreira"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "89'",
+    "n": "I. Cédric"
    }
   ],
   "lg": "tur.1",
   "local": "RAMS Park, Istanbul",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401888217": {
