@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T23:32:02-03:00",
+ "atualizado": "2026-12-18T23:55:00-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -2339,6 +2339,7 @@
    "fora": "Villarreal",
    "local": "El Sadar, Pamplona",
    "canais": [
+    "cazetv",
     "sportynet"
    ],
    "status": "confirmado",
@@ -2346,7 +2347,8 @@
    "lg": "esp.1",
    "ed": "20261219",
    "links": {
-    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
+    "sportynet": "https://www.youtube.com/@SportyNetBrasil",
+    "cazetv": "https://www.youtube.com/@CazeTV"
    },
    "pg": "/jogo/osasuna-x-villarreal-19-12-2026/"
   },
@@ -2592,6 +2594,7 @@
    "fora": "Ipswich Town",
    "local": "American Express Stadium, Falmer",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "confirmado",
@@ -2607,6 +2610,7 @@
    "fora": "Everton",
    "local": "The City Ground, Nottingham",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "confirmado",
@@ -2622,12 +2626,16 @@
    "fora": "Crystal Palace",
    "local": "Stadium of Light, Sunderland",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "confirmado",
    "eid": "401878738",
    "lg": "eng.1",
    "ed": "20261220",
+   "links": {
+    "espn": "https://www.youtube.com/@espnbrasil"
+   },
    "pg": "/jogo/sunderland-x-crystal-palace-20-12-2026/"
   },
   {
@@ -2731,6 +2739,7 @@
    "fora": "Caykur Rizespor",
    "local": "Vodafone Park, Istanbul",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "confirmado",
@@ -2761,6 +2770,7 @@
    "fora": "Manchester United",
    "local": "Emirates Stadium, London",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "confirmado",
@@ -2843,12 +2853,16 @@
    "fora": "Borussia Mönchengladbach",
    "local": "Veltins Arena, Gelsenkirchen",
    "canais": [
+    "cazetv",
     "onefootball"
    ],
    "status": "confirmado",
    "eid": "401884693",
    "lg": "ger.1",
    "ed": "20261220",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
    "pg": "/jogo/schalke-04-x-borussia-monchengladbach-20-12-2026/"
   },
   {
@@ -2913,7 +2927,7 @@
    "canais": [
     "disney"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401885359",
    "lg": "por.1",
    "ed": "20261220",
@@ -2979,6 +2993,7 @@
    "fora": "Benfica",
    "local": "Estádio do Rio Ave, Vila do Conde",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "a_confirmar",
@@ -3012,6 +3027,7 @@
    "fora": "Aston Villa",
    "local": "Stamford Bridge, London",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "confirmado",
@@ -3027,6 +3043,7 @@
    "fora": "FC Porto",
    "local": "Estádio Municipal 22 de Junho, Vila Nova de Famalicão",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "a_confirmar",
@@ -3042,6 +3059,7 @@
    "fora": "Académico de Viseu",
    "local": "Estádio Municipal de Braga, Braga",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "a_confirmar",
@@ -3057,6 +3075,7 @@
    "fora": "Estoril",
    "local": "Estádio José Alvalade, Lisbon",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "a_confirmar",
