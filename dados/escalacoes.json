@@ -3719,7 +3719,7 @@
  },
  "401875510": {
   "achada": "2026-12-19T16:51-03:00",
-  "atualizada": "2026-12-19T19:47-03:00",
+  "atualizada": "2026-12-19T20:44-03:00",
   "casa": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -3771,7 +3771,8 @@
      "nome": "K. Paredes",
      "pos": "SUB",
      "st": {
-      "fc": 1
+      "am": 1,
+      "fc": 2
      }
     },
     {
@@ -3944,13 +3945,14 @@
      "nome": "Y. Cathline",
      "pos": "AM-L",
      "st": {
+      "fc": 1,
       "fs": 2
      }
     }
    ]
   },
   "comp": "eredivisie",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -3969,6 +3971,7 @@
      "pos": "SUB"
     },
     {
+     "e": "88'",
      "fp": 0,
      "id": "296510",
      "n": "6",
@@ -4010,7 +4013,10 @@
      "id": "257261",
      "n": "17",
      "nome": "R. Uldrikis",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fc": 1
+     }
     },
     {
      "e": "61'",
@@ -4028,6 +4034,7 @@
      "pos": "SUB"
     },
     {
+     "e": "88'",
      "fp": 0,
      "id": "303548",
      "n": "11",
@@ -4060,7 +4067,8 @@
      "nome": "O. Braude",
      "pos": "RB",
      "st": {
-      "ch": 1
+      "ch": 1,
+      "fs": 1
      }
     },
     {
@@ -4079,6 +4087,7 @@
      "n": "8",
      "nome": "N. Courtens",
      "pos": "LM",
+     "s": "88'",
      "st": {
       "cg": 1,
       "ch": 2,
@@ -4151,10 +4160,11 @@
      "n": "14",
      "nome": "L. Smans",
      "pos": "AM",
+     "s": "88'",
      "st": {
       "cg": 1,
       "ch": 3,
-      "fs": 5
+      "fs": 6
      }
     },
     {
@@ -4221,6 +4231,18 @@
     "l": "f",
     "m": "82'",
     "sai": "D. Vente"
+   },
+   {
+    "ent": "D. Proper",
+    "l": "f",
+    "m": "88'",
+    "sai": "N. Courtens"
+   },
+   {
+    "ent": "L. Oyen",
+    "l": "f",
+    "m": "88'",
+    "sai": "L. Smans"
    }
   ],
   "time_casa": "FC Utrecht",
@@ -14433,7 +14455,7 @@
  },
  "401882762": {
   "achada": "2026-12-19T16:51-03:00",
-  "atualizada": "2026-12-19T19:47-03:00",
+  "atualizada": "2026-12-19T20:44-03:00",
   "casa": {
    "esquema": "4-3-3",
    "reservas": [
@@ -14501,6 +14523,7 @@
      }
     },
     {
+     "e": "82'",
      "fp": 0,
      "id": "217289",
      "n": "9",
@@ -14572,7 +14595,7 @@
      "pos": "CM",
      "st": {
       "a": 1,
-      "fs": 1
+      "fs": 2
      }
     },
     {
@@ -14602,6 +14625,7 @@
      "n": "7",
      "nome": "F. López",
      "pos": "RM",
+     "s": "82'",
      "st": {
       "cg": 1,
       "ch": 3
@@ -14665,7 +14689,7 @@
    ]
   },
   "comp": "laliga",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "4-4-2",
    "reservas": [
@@ -14684,7 +14708,7 @@
      "nome": "O. Óskarsson",
      "pos": "SUB",
      "st": {
-      "imp": 1
+      "imp": 2
      }
     },
     {
@@ -14717,11 +14741,15 @@
      "pos": "SUB"
     },
     {
+     "e": "79'",
      "fp": 0,
      "id": "387496",
      "n": "30",
      "nome": "D. Díaz",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "imp": 1
+     }
     },
     {
      "fp": 0,
@@ -14752,7 +14780,7 @@
      "nome": "Y. Herrera",
      "pos": "SUB",
      "st": {
-      "fc": 2
+      "fc": 3
      }
     },
     {
@@ -14780,7 +14808,10 @@
      "id": "363039",
      "n": "22",
      "nome": "H. Fort",
-     "pos": "RB"
+     "pos": "RB",
+     "st": {
+      "ch": 1
+     }
     },
     {
      "fp": 3,
@@ -14874,6 +14905,7 @@
      "n": "11",
      "nome": "G. Guedes",
      "pos": "LM",
+     "s": "79'",
      "st": {
       "ch": 1,
       "fc": 1,
@@ -14927,6 +14959,18 @@
     "l": "f",
     "m": "72'",
     "sai": "B. Turrientes"
+   },
+   {
+    "ent": "D. Díaz",
+    "l": "f",
+    "m": "79'",
+    "sai": "G. Guedes"
+   },
+   {
+    "ent": "G. Jesus",
+    "l": "c",
+    "m": "82'",
+    "sai": "F. López"
    }
   ],
   "time_casa": "Barcelona",
@@ -17531,7 +17575,7 @@
  },
  "401885364": {
   "achada": "2026-12-19T16:51-03:00",
-  "atualizada": "2026-12-19T19:47-03:00",
+  "atualizada": "2026-12-19T20:44-03:00",
   "casa": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -17628,7 +17672,7 @@
      "nome": "I. De Arruabarrena",
      "pos": "G",
      "st": {
-      "df": 1,
+      "df": 3,
       "gs": 1
      }
     },
@@ -17649,7 +17693,7 @@
      "nome": "O. Lebedenko",
      "pos": "LB",
      "st": {
-      "ch": 1
+      "ch": 2
      }
     },
     {
@@ -17717,7 +17761,8 @@
       "ch": 5,
       "fc": 1,
       "fs": 1,
-      "g": 1
+      "g": 1,
+      "imp": 1
      }
     },
     {
@@ -17729,7 +17774,8 @@
      "st": {
       "cg": 1,
       "ch": 2,
-      "fc": 1
+      "fc": 1,
+      "fs": 1
      }
     },
     {
@@ -17746,7 +17792,7 @@
    ]
   },
   "comp": "portugal",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -17860,6 +17906,7 @@
      "nome": "P. Rosas",
      "pos": "LB",
      "st": {
+      "fc": 1,
       "fs": 1
      }
     },
@@ -17914,6 +17961,8 @@
      "nome": "S. Clua",
      "pos": "RM",
      "st": {
+      "cg": 1,
+      "ch": 1,
       "fs": 1
      }
     },
@@ -17924,8 +17973,8 @@
      "nome": "Cassiano",
      "pos": "F",
      "st": {
-      "cg": 1,
-      "ch": 1,
+      "cg": 2,
+      "ch": 2,
       "imp": 1
      }
     },
@@ -17936,7 +17985,7 @@
      "nome": "João Rêgo",
      "pos": "AM",
      "st": {
-      "ch": 2
+      "ch": 3
      }
     },
     {
