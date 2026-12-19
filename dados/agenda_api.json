@@ -100,6 +100,14 @@
   "fase": "2026-27-italian-serie-a",
   "fora": "Parma",
   "inicio": "2026-12-19T11:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "40'",
+    "n": "E. Valeri"
+   }
+  ],
   "lg": "ita.1",
   "local": "Mapei Stadium, Reggio Emilia",
   "status": "a_confirmar"
@@ -1517,6 +1525,10 @@
   ],
   "lg": "eng.1",
   "local": "Gtech Community Stadium, Brentford",
+  "placar": {
+   "casa": 1,
+   "fora": 4
+  },
   "status": "a_confirmar"
  },
  "espn:401879204": {
@@ -2350,6 +2362,10 @@
   ],
   "lg": "eng.2",
   "local": "Vicarage Road, Watford",
+  "placar": {
+   "casa": 3,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401880080": {
@@ -2385,6 +2401,10 @@
   ],
   "lg": "eng.2",
   "local": "Swansea.com Stadium, Swansea",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401880081": {
@@ -2468,6 +2488,10 @@
   ],
   "lg": "eng.2",
   "local": "The Den, London",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401880084": {
@@ -2574,10 +2598,20 @@
     "l": "f",
     "m": "60'",
     "n": "D. Turnbull"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "79'",
+    "n": "Y. Salech"
    }
   ],
   "lg": "eng.2",
   "local": "Ashton Gate, Bristol",
+  "placar": {
+   "casa": 1,
+   "fora": 4
+  },
   "status": "a_confirmar"
  },
  "espn:401880088": {
@@ -2613,6 +2647,10 @@
   ],
   "lg": "eng.2",
   "local": "St. Andrew's Stadium, Birmingham",
+  "placar": {
+   "casa": 0,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401880562": {
@@ -2812,6 +2850,12 @@
     "l": "c",
     "m": "34'",
     "n": "R. Vargas"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "83'",
+    "n": "G. Kochorashvili"
    }
   ],
   "lg": "esp.1",
@@ -3066,6 +3110,20 @@
   "fase": "2026-27-german-bundesliga",
   "fora": "FC Cologne",
   "inicio": "2026-12-19T11:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "4'",
+    "n": "P. Tietz"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "11'",
+    "n": "S. Posch"
+   }
+  ],
   "lg": "ger.1",
   "local": "MEWA ARENA, Mainz",
   "status": "a_confirmar"
@@ -3129,6 +3187,14 @@
   "fase": "2026-27-german-bundesliga",
   "fora": "Eintracht Frankfurt",
   "inicio": "2026-12-19T11:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "11'",
+    "n": "A. Moreira"
+   }
+  ],
   "lg": "ger.1",
   "local": "BayArena, Leverkusen",
   "status": "a_confirmar"
