@@ -58,6 +58,20 @@
   "fase": "2026-27-italian-serie-a",
   "fora": "Juventus",
   "inicio": "2026-12-19T16:45:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "18'",
+    "n": "R. Kolo Muani"
+   },
+   {
+    "k": "p",
+    "l": "f",
+    "m": "42'",
+    "n": "N. Woltemade"
+   }
+  ],
   "lg": "ita.1",
   "local": "Olimpico, Roma",
   "status": "a_confirmar"
@@ -3382,6 +3396,26 @@
   "fase": "2026-27-laliga",
   "fora": "Real Sociedad",
   "inicio": "2026-12-19T17:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "1'",
+    "n": "Raphinha"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "5'",
+    "n": "Raphinha"
+   },
+   {
+    "k": "v",
+    "l": "c",
+    "m": "38'",
+    "n": "G. Martín"
+   }
+  ],
   "lg": "esp.1",
   "local": "Spotify Camp Nou, Barcelona",
   "status": "a_confirmar"
@@ -4150,6 +4184,14 @@
   "fase": "2026-27-portuguese-primeira-liga",
   "fora": "Casa Pia",
   "inicio": "2026-12-19T17:30:00-03:00",
+  "lances": [
+   {
+    "k": "p",
+    "l": "f",
+    "m": "4'",
+    "n": "J. Livolant"
+   }
+  ],
   "lg": "por.1",
   "local": "Estádio Municipal de Arouca, Arouca",
   "status": "a_confirmar"
@@ -4192,8 +4234,20 @@
   "fase": "2026-27-portuguese-primeira-liga",
   "fora": "Gil Vicente",
   "inicio": "2026-12-19T15:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "90+2'",
+    "n": "A. Lausen"
+   }
+  ],
   "lg": "por.1",
   "local": "Complexo Desportivo FC Alverca, Alverca do Ribatejo",
+  "placar": {
+   "casa": 0,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401888214": {
