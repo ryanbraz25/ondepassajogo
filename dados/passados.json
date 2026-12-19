@@ -1533,6 +1533,66 @@
 },
 "status": "confirmado"
 },
+"/jogo/al-khaleej-x-al-diriyah-18-12-2026/": {
+"canais": [],
+"casa": "Al Khaleej",
+"comp": "saudita",
+"ed": "20261218",
+"eid": "401900849",
+"fora": "Al Diriyah",
+"inicio": "2026-12-18T10:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "2'",
+"n": "E. Millot"
+},
+{
+"k": "v",
+"l": "c",
+"m": "15'",
+"n": "Majed Kanabah"
+},
+{
+"k": "g",
+"l": "f",
+"m": "37'",
+"n": "D. Núñez"
+},
+{
+"k": "g",
+"l": "f",
+"m": "39'",
+"n": "D. Núñez"
+},
+{
+"k": "g",
+"l": "c",
+"m": "53'",
+"n": "J. King"
+},
+{
+"k": "g",
+"l": "f",
+"m": "59'",
+"n": "I. Gueye"
+},
+{
+"k": "g",
+"l": "f",
+"m": "64'",
+"n": "D. Núñez"
+}
+],
+"lg": "ksa.1",
+"local": "Prince Mohammed Bin Fahd Stadium, Dammam",
+"placar": {
+"casa": 1,
+"fora": 5
+},
+"status": "a_confirmar"
+},
 "/jogo/al-khaleej-x-al-ittihad-04-12-2026/": {
 "canais": [
 "band",
@@ -2044,6 +2104,45 @@
 "rodada": "14ª rodada",
 "status": "a_confirmar"
 },
+"/jogo/al-taawoun-x-al-faisaly-18-12-2026/": {
+"canais": [
+"band"
+],
+"casa": "Al Taawoun",
+"comp": "saudita",
+"ed": "20261218",
+"eid": "401900846",
+"fora": "Al Faisaly",
+"inicio": "2026-12-18T11:45:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "45'",
+"n": "Y. El Bahraoui"
+},
+{
+"k": "g",
+"l": "c",
+"m": "49'",
+"n": "Y. El Bahraoui"
+},
+{
+"k": "v",
+"l": "c",
+"m": "52'",
+"n": "M. Al Hurayji"
+}
+],
+"lg": "ksa.1",
+"local": "Al Taawon Club Stadium, Buraidah",
+"nota": "Na TV fechada, BandSports",
+"placar": {
+"casa": 2,
+"fora": 0
+},
+"status": "confirmado"
+},
 "/jogo/alanyaspor-x-konyaspor-27-11-2026/": {
 "canais": [
 "disney"
@@ -2413,6 +2512,44 @@
 "placar": {
 "casa": 0,
 "fora": 2
+},
+"status": "a_confirmar"
+},
+"/jogo/amed-sfk-x-goztepe-18-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Amed SFK",
+"comp": "turquia",
+"ed": "20261218",
+"eid": "401888363",
+"fora": "Goztepe",
+"inicio": "2026-12-18T14:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "4'",
+"n": "G. Orban"
+},
+{
+"k": "g",
+"l": "c",
+"m": "10'",
+"n": "D. Saba"
+},
+{
+"k": "g",
+"l": "c",
+"m": "14'",
+"n": "G. Orban"
+}
+],
+"lg": "tur.1",
+"local": "Diyarbakir Stadyumu, Diyarbakir",
+"placar": {
+"casa": 3,
+"fora": 0
 },
 "status": "a_confirmar"
 },
@@ -4944,6 +5081,46 @@
 "fora": 5
 },
 "rodada": "Fase de liga - 6ª rodada",
+"status": "confirmado"
+},
+"/jogo/bayern-de-munique-x-werder-bremen-18-12-2026/": {
+"canais": [
+"cazetv",
+"goat",
+"xsports",
+"sportv",
+"onefootball"
+],
+"casa": "Bayern de Munique",
+"comp": "bundesliga",
+"ed": "20261218",
+"eid": "401884700",
+"fora": "Werder Bremen",
+"inicio": "2026-12-18T16:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "13'",
+"n": "L. Díaz"
+},
+{
+"k": "g",
+"l": "c",
+"m": "66'",
+"n": "D. Upamecano"
+}
+],
+"lg": "ger.1",
+"links": {
+"cazetv": "https://www.youtube.com/@CazeTV",
+"goat": "https://www.youtube.com/@canalgoatbr"
+},
+"local": "Allianz Arena, München",
+"placar": {
+"casa": 2,
+"fora": 0
+},
 "status": "confirmado"
 },
 "/jogo/belgica-x-italia-15-11-2026/": {
@@ -12584,6 +12761,75 @@
 "rodada": "14ª rodada",
 "status": "confirmado"
 },
+"/jogo/frosinone-x-lazio-18-12-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "Frosinone",
+"comp": "serie-a-ita",
+"ed": "20261218",
+"eid": "401875016",
+"fora": "Lazio",
+"inicio": "2026-12-18T14:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "29'",
+"n": "F. Dele-Bashiru"
+},
+{
+"k": "g",
+"l": "f",
+"m": "44'",
+"n": "G. Isaksen"
+},
+{
+"k": "g",
+"l": "f",
+"m": "46'",
+"n": "N. Rovella"
+},
+{
+"k": "g",
+"l": "f",
+"m": "55'",
+"n": "N. Rovella"
+},
+{
+"k": "g",
+"l": "f",
+"m": "63'",
+"n": "M. Zaccagni"
+},
+{
+"k": "g",
+"l": "f",
+"m": "64'",
+"n": "D. Frattesi"
+},
+{
+"k": "p",
+"l": "c",
+"m": "82'",
+"n": "A. Raimondo"
+},
+{
+"k": "g",
+"l": "c",
+"m": "86'",
+"n": "R. Schmid"
+}
+],
+"lg": "ita.1",
+"local": "Stadio Benito Stirpe, Frosinone",
+"placar": {
+"casa": 2,
+"fora": 6
+},
+"status": "confirmado"
+},
 "/jogo/frosinone-x-parma-28-11-2026/": {
 "canais": [
 "disney",
@@ -15923,6 +16169,25 @@
 },
 "status": "a_confirmar"
 },
+"/jogo/kasimpasa-x-fenerbahce-18-12-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "Kasimpasa",
+"comp": "turquia",
+"ed": "20261218",
+"eid": "401888219",
+"fora": "Fenerbahce",
+"inicio": "2026-12-18T14:00:00-03:00",
+"lg": "tur.1",
+"local": "Recep Tayyip Erdogan Stadium, Istanbul",
+"placar": {
+"casa": 0,
+"fora": 0
+},
+"status": "confirmado"
+},
 "/jogo/kasimpasa-x-goztepe-07-12-2026/": {
 "canais": [
 "disney"
@@ -16601,6 +16866,63 @@
 "fora": 2
 },
 "rodada": "13ª rodada",
+"status": "confirmado"
+},
+"/jogo/lecce-x-inter-de-milao-18-12-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "Lecce",
+"comp": "serie-a-ita",
+"ed": "20261218",
+"eid": "401874996",
+"fora": "Inter de Milão",
+"inicio": "2026-12-18T16:45:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "15'",
+"n": "P. Esposito"
+},
+{
+"k": "g",
+"l": "f",
+"m": "17'",
+"n": "N. Barella"
+},
+{
+"k": "g",
+"l": "f",
+"m": "43'",
+"n": "N. Barella"
+},
+{
+"k": "g",
+"l": "c",
+"m": "55'",
+"n": "W. Geubbels"
+},
+{
+"k": "g",
+"l": "f",
+"m": "64'",
+"n": "M. Thuram"
+},
+{
+"k": "g",
+"l": "f",
+"m": "83'",
+"n": "A. Bonny"
+}
+],
+"lg": "ita.1",
+"local": "Via Del Mare, Lecce",
+"placar": {
+"casa": 1,
+"fora": 5
+},
 "status": "confirmado"
 },
 "/jogo/lecce-x-sassuolo-12-12-2026/": {
@@ -27010,6 +27332,36 @@
 },
 "status": "a_confirmar"
 },
+"/jogo/telstar-x-willem-ii-18-12-2026/": {
+"canais": [],
+"casa": "Telstar",
+"comp": "eredivisie",
+"ed": "20261218",
+"eid": "401875503",
+"fora": "Willem II",
+"inicio": "2026-12-18T16:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "20'",
+"n": "Rui Mendes"
+},
+{
+"k": "g",
+"l": "c",
+"m": "23'",
+"n": "M. Peersman"
+}
+],
+"lg": "ned.1",
+"local": "711 Stadion, Velsen-Zuid",
+"placar": {
+"casa": 2,
+"fora": 0
+},
+"status": "a_confirmar"
+},
 "/jogo/tigres-uanl-x-america-22-11-2026/": {
 "canais": [],
 "casa": "Tigres UANL",
@@ -27969,6 +28321,22 @@
 "fora": 1
 },
 "rodada": "14ª rodada",
+"status": "confirmado"
+},
+"/jogo/vancouver-whitecaps-x-new-england-revolution-18-12-2026/": {
+"canais": [
+"appletv"
+],
+"casa": "Vancouver Whitecaps",
+"comp": "mls",
+"ed": "20261218",
+"eid": "401938809",
+"fora": "New England Revolution",
+"inicio": "2026-12-18T23:00:00-03:00",
+"lg": "usa.1",
+"local": "BC Place, Vancouver",
+"nota": "Final",
+"rodada": "Final da MLS Cup",
 "status": "confirmado"
 },
 "/jogo/vancouver-whitecaps-x-real-salt-lake-22-11-2026/": {
@@ -29224,6 +29592,39 @@
 "fora": 1
 },
 "status": "a_confirmar"
+},
+"/jogo/west-bromwich-albion-x-sheffield-united-18-12-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "West Bromwich Albion",
+"comp": "championship",
+"ed": "20261218",
+"eid": "401880078",
+"fora": "Sheffield United",
+"inicio": "2026-12-18T17:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "6'",
+"n": "H. Whitwell"
+},
+{
+"k": "g",
+"l": "c",
+"m": "52'",
+"n": "R. Nzingoula"
+}
+],
+"lg": "eng.2",
+"local": "The Hawthorns, West Bromwich",
+"placar": {
+"casa": 2,
+"fora": 0
+},
+"status": "confirmado"
 },
 "/jogo/west-ham-united-x-bristol-city-12-12-2026/": {
 "canais": [
