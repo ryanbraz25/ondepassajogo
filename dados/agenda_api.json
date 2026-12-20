@@ -68,6 +68,10 @@
   ],
   "lg": "ita.1",
   "local": "Stadio Olimpico Grande Torino, Torino",
+  "placar": {
+   "casa": 1,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401874793": {
@@ -517,6 +521,10 @@
   ],
   "lg": "ita.1",
   "local": "Stadio Pier Luigi Penzo, Venezia",
+  "placar": {
+   "casa": 1,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401875504": {
@@ -1259,10 +1267,20 @@
     "l": "c",
     "m": "54'",
     "n": "N. Mukiele"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "90+5'",
+    "n": "K. Danso"
    }
   ],
   "lg": "eng.1",
   "local": "Stadium of Light, Sunderland",
+  "placar": {
+   "casa": 2,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401878739": {
@@ -1310,6 +1328,10 @@
   ],
   "lg": "eng.1",
   "local": "American Express Stadium, Falmer",
+  "placar": {
+   "casa": 4,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401878740": {
@@ -1810,6 +1832,10 @@
   ],
   "lg": "eng.1",
   "local": "The City Ground, Nottingham",
+  "placar": {
+   "casa": 2,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401879199": {
@@ -2054,6 +2080,14 @@
   "fase": "2026-27-english-premier-league",
   "fora": "Manchester United",
   "inicio": "2026-12-20T13:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "7'",
+    "n": "C. Tzolis"
+   }
+  ],
   "lg": "eng.1",
   "local": "Emirates Stadium, London",
   "status": "a_confirmar"
@@ -3866,6 +3900,14 @@
   "fase": "2026-27-laliga",
   "fora": "Atlético de Madrid",
   "inicio": "2026-12-20T12:15:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "45+2'",
+    "n": "M. Llorente"
+   }
+  ],
   "lg": "esp.1",
   "local": "Balaidos, Vigo",
   "status": "a_confirmar"
@@ -3989,6 +4031,20 @@
   "fase": "2026-27-german-bundesliga",
   "fora": "TSG Hoffenheim",
   "inicio": "2026-12-20T13:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "6'",
+    "n": "A. Daghim"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "14'",
+    "n": "A. Hlozek"
+   }
+  ],
   "lg": "ger.1",
   "local": "Stadion An der Alten Försterei, Berlin",
   "status": "a_confirmar"
@@ -4136,10 +4192,26 @@
     "l": "f",
     "m": "48'",
     "n": "M. Mittelstädt"
+   },
+   {
+    "k": "v",
+    "l": "f",
+    "m": "89'",
+    "n": "A. Stiller"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "90+4'",
+    "n": "K. Goto"
    }
   ],
   "lg": "ger.1",
   "local": "Europa-Park Stadion, Freiburg im Breisgau",
+  "placar": {
+   "casa": 2,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401884698": {
@@ -4749,6 +4821,14 @@
   "fase": "2026-27-turkish-super-lig",
   "fora": "Caykur Rizespor",
   "inicio": "2026-12-20T13:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "44'",
+    "n": "V. Cerný"
+   }
+  ],
   "lg": "tur.1",
   "local": "Vodafone Park, Istanbul",
   "status": "a_confirmar"
