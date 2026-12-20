@@ -436,6 +436,20 @@
   "fase": "2026-27-italian-serie-a",
   "fora": "Udinese",
   "inicio": "2026-12-20T14:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "68'",
+    "n": "O. Zarraga"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "77'",
+    "n": "I. Gueye"
+   }
+  ],
   "lg": "ita.1",
   "local": "Stadio Luigi Ferraris, Genova",
   "status": "a_confirmar"
@@ -2126,6 +2140,10 @@
   ],
   "lg": "eng.1",
   "local": "Emirates Stadium, London",
+  "placar": {
+   "casa": 3,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401879657": {
@@ -4095,10 +4113,32 @@
     "l": "f",
     "m": "43'",
     "n": "A. Daghim"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "64'",
+    "n": "V. Coufal"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "79'",
+    "n": "L. Querfeld"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "90'",
+    "n": "V. Lässig"
    }
   ],
   "lg": "ger.1",
   "local": "Stadion An der Alten Försterei, Berlin",
+  "placar": {
+   "casa": 1,
+   "fora": 5
+  },
   "status": "a_confirmar"
  },
  "espn:401884695": {
@@ -4790,6 +4830,14 @@
   "fase": "2026-27-portuguese-primeira-liga",
   "fora": "Maritimo",
   "inicio": "2026-12-20T15:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "29'",
+    "n": "Simo"
+   }
+  ],
   "lg": "por.1",
   "local": "Estádio José Gomes, Amadora",
   "status": "a_confirmar"
@@ -4905,6 +4953,10 @@
   ],
   "lg": "tur.1",
   "local": "Vodafone Park, Istanbul",
+  "placar": {
+   "casa": 3,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401888216": {
