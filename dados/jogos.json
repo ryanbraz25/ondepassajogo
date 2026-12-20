@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T16:39:39-03:00",
+ "atualizado": "2026-12-20T17:35:09-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -2938,6 +2938,10 @@
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 1,
+    "fora": 1
+   },
    "pg": "/jogo/estrela-x-maritimo-20-12-2026/"
   },
   {
@@ -2991,8 +2995,18 @@
      "m": "50'",
      "n": "T. Kleindienst",
      "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "90+4'",
+     "n": "M. Ayhan",
+     "k": "g"
     }
    ],
+   "placar": {
+    "casa": 2,
+    "fora": 1
+   },
    "links": {
     "cazetv": "https://www.youtube.com/@CazeTV"
    },
@@ -3012,6 +3026,14 @@
    "eid": "401875505",
    "lg": "ned.1",
    "ed": "20261220",
+   "lances": [
+    {
+     "l": "c",
+     "m": "52'",
+     "n": "R. Pepi",
+     "k": "g"
+    }
+   ],
    "pg": "/jogo/psv-eindhoven-x-pec-zwolle-20-12-2026/"
   },
   {
@@ -3028,6 +3050,20 @@
    "eid": "401874777",
    "lg": "ita.1",
    "ed": "20261220",
+   "lances": [
+    {
+     "l": "f",
+     "m": "15'",
+     "n": "R. Højlund",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "40'",
+     "n": "F. Kessié",
+     "k": "p"
+    }
+   ],
    "nota": "SportyNet na TV e no YouTube",
    "links": {
     "sportynet": "https://www.youtube.com/@SportyNetBrasil"
@@ -3047,6 +3083,14 @@
    "eid": "401882763",
    "lg": "esp.1",
    "ed": "20261220",
+   "lances": [
+    {
+     "l": "f",
+     "m": "20'",
+     "n": "K. Mbappé",
+     "k": "p"
+    }
+   ],
    "links": {
     "cazetv": "https://www.youtube.com/@CazeTV"
    },
