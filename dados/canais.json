@@ -1,108 +1,7 @@
 {
  "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
- "atualizado": "2026-12-19T23:45:30-03:00",
+ "atualizado": "2026-12-20T12:12:00-03:00",
  "jogos": [
-  {
-   "data": "2026-12-18",
-   "casa": "Al Khaleej",
-   "fora": "Al Diriyah",
-   "canais": [],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-18",
-   "casa": "Al Taawoun",
-   "fora": "Al Faisaly",
-   "canais": [
-    "band"
-   ],
-   "status": "confirmado",
-   "nota": "Na TV fechada, BandSports"
-  },
-  {
-   "data": "2026-12-18",
-   "casa": "Amed SFK",
-   "fora": "Goztepe",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-18",
-   "casa": "Bayern de Munique",
-   "fora": "Werder Bremen",
-   "canais": [
-    "cazetv",
-    "goat",
-    "xsports",
-    "sportv",
-    "onefootball"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV",
-    "goat": "https://www.youtube.com/@canalgoatbr"
-   }
-  },
-  {
-   "data": "2026-12-18",
-   "casa": "Frosinone",
-   "fora": "Lazio",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-18",
-   "casa": "Kasimpasa",
-   "fora": "Fenerbahce",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-18",
-   "casa": "Lecce",
-   "fora": "Inter de Milão",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-18",
-   "casa": "Telstar",
-   "fora": "Willem II",
-   "canais": [],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-18",
-   "casa": "Vancouver Whitecaps",
-   "fora": "New England Revolution",
-   "canais": [
-    "appletv"
-   ],
-   "status": "confirmado",
-   "rodada": "Final da MLS Cup",
-   "nota": "Final"
-  },
-  {
-   "data": "2026-12-18",
-   "casa": "West Bromwich Albion",
-   "fora": "Sheffield United",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado"
-  },
   {
    "data": "2026-12-19",
    "casa": "Al Qadsiah",
@@ -491,7 +390,9 @@
    "fora": "Al Kholood",
    "canais": [
     "goat",
-    "band"
+    "band",
+    "xsports",
+    "sportv"
    ],
    "status": "confirmado",
    "links": {
