@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Onde Passa Jogo//Agenda de jogos//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mineiro · Onde Passa Jogo
+X-WR-CALDESC:Jogos Mineiro com horário de Brasília e onde assistir. https
+ ://ondepassajogo.com.br/campeonato/mineiro/
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:espn-401935793@ondepassajogo.com.br
+DTSTAMP:20261220T033836Z
+LAST-MODIFIED:20261220T033836Z
+SUMMARY:North EC x URT
+DTSTART:20270103T200000Z
+DTEND:20270103T220000Z
+LOCATION:Arena Credinor\, Montes Claros
+DESCRIPTION:Mineiro\nOnde passa: canais ainda não anunciados\nDetalhes e o
+ nde assistir: https://ondepassajogo.com.br/jogo/north-ec-x-urt-03-01-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:Mineiro
+URL:https://ondepassajogo.com.br/jogo/north-ec-x-urt-03-01-2027/
+END:VEVENT
+END:VCALENDAR

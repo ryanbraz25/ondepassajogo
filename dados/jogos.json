@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-19T23:50:46-03:00",
+ "atualizado": "2026-12-20T00:37:28-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -404,429 +404,6 @@
   }
  },
  "jogos": [
-  {
-   "inicio": "2026-12-18T10:00:00-03:00",
-   "comp": "saudita",
-   "casa": "Al Khaleej",
-   "fora": "Al Diriyah",
-   "local": "Prince Mohammed Bin Fahd Stadium, Dammam",
-   "canais": [],
-   "status": "a_confirmar",
-   "eid": "401900849",
-   "lg": "ksa.1",
-   "ed": "20261218",
-   "lances": [
-    {
-     "l": "f",
-     "m": "2'",
-     "n": "E. Millot",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "15'",
-     "n": "Majed Kanabah",
-     "k": "v"
-    },
-    {
-     "l": "f",
-     "m": "37'",
-     "n": "D. Núñez",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "39'",
-     "n": "D. Núñez",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "53'",
-     "n": "J. King",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "59'",
-     "n": "I. Gueye",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "64'",
-     "n": "D. Núñez",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 1,
-    "fora": 5
-   },
-   "pg": "/jogo/al-khaleej-x-al-diriyah-18-12-2026/"
-  },
-  {
-   "inicio": "2026-12-18T11:45:00-03:00",
-   "comp": "saudita",
-   "casa": "Al Taawoun",
-   "fora": "Al Faisaly",
-   "local": "Al Taawon Club Stadium, Buraidah",
-   "canais": [
-    "band"
-   ],
-   "status": "confirmado",
-   "eid": "401900846",
-   "lg": "ksa.1",
-   "ed": "20261218",
-   "lances": [
-    {
-     "l": "c",
-     "m": "45'",
-     "n": "Y. El Bahraoui",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "49'",
-     "n": "Y. El Bahraoui",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "52'",
-     "n": "M. Al Hurayji",
-     "k": "v"
-    }
-   ],
-   "placar": {
-    "casa": 2,
-    "fora": 0
-   },
-   "nota": "Na TV fechada, BandSports",
-   "pg": "/jogo/al-taawoun-x-al-faisaly-18-12-2026/"
-  },
-  {
-   "inicio": "2026-12-18T14:00:00-03:00",
-   "comp": "turquia",
-   "casa": "Amed SFK",
-   "fora": "Goztepe",
-   "local": "Diyarbakir Stadyumu, Diyarbakir",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar",
-   "eid": "401888363",
-   "lg": "tur.1",
-   "ed": "20261218",
-   "lances": [
-    {
-     "l": "c",
-     "m": "4'",
-     "n": "G. Orban",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "10'",
-     "n": "D. Saba",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "14'",
-     "n": "G. Orban",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 3,
-    "fora": 0
-   },
-   "pg": "/jogo/amed-sfk-x-goztepe-18-12-2026/"
-  },
-  {
-   "inicio": "2026-12-18T14:00:00-03:00",
-   "comp": "turquia",
-   "casa": "Kasimpasa",
-   "fora": "Fenerbahce",
-   "local": "Recep Tayyip Erdogan Stadium, Istanbul",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado",
-   "eid": "401888219",
-   "lg": "tur.1",
-   "ed": "20261218",
-   "placar": {
-    "casa": 0,
-    "fora": 0
-   },
-   "pg": "/jogo/kasimpasa-x-fenerbahce-18-12-2026/"
-  },
-  {
-   "inicio": "2026-12-18T14:30:00-03:00",
-   "comp": "serie-a-ita",
-   "casa": "Frosinone",
-   "fora": "Lazio",
-   "local": "Stadio Benito Stirpe, Frosinone",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado",
-   "eid": "401875016",
-   "lg": "ita.1",
-   "ed": "20261218",
-   "lances": [
-    {
-     "l": "f",
-     "m": "29'",
-     "n": "F. Dele-Bashiru",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "44'",
-     "n": "G. Isaksen",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "46'",
-     "n": "N. Rovella",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "55'",
-     "n": "N. Rovella",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "63'",
-     "n": "M. Zaccagni",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "64'",
-     "n": "D. Frattesi",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "82'",
-     "n": "A. Raimondo",
-     "k": "p"
-    },
-    {
-     "l": "c",
-     "m": "86'",
-     "n": "R. Schmid",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 2,
-    "fora": 6
-   },
-   "pg": "/jogo/frosinone-x-lazio-18-12-2026/"
-  },
-  {
-   "inicio": "2026-12-18T16:00:00-03:00",
-   "comp": "eredivisie",
-   "casa": "Telstar",
-   "fora": "Willem II",
-   "local": "711 Stadion, Velsen-Zuid",
-   "canais": [],
-   "status": "a_confirmar",
-   "eid": "401875503",
-   "lg": "ned.1",
-   "ed": "20261218",
-   "lances": [
-    {
-     "l": "c",
-     "m": "20'",
-     "n": "Rui Mendes",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "23'",
-     "n": "M. Peersman",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 2,
-    "fora": 0
-   },
-   "pg": "/jogo/telstar-x-willem-ii-18-12-2026/"
-  },
-  {
-   "inicio": "2026-12-18T16:30:00-03:00",
-   "comp": "bundesliga",
-   "casa": "Bayern de Munique",
-   "fora": "Werder Bremen",
-   "local": "Allianz Arena, München",
-   "canais": [
-    "cazetv",
-    "goat",
-    "xsports",
-    "sportv",
-    "onefootball"
-   ],
-   "status": "confirmado",
-   "eid": "401884700",
-   "lg": "ger.1",
-   "ed": "20261218",
-   "lances": [
-    {
-     "l": "c",
-     "m": "13'",
-     "n": "L. Díaz",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "66'",
-     "n": "D. Upamecano",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 2,
-    "fora": 0
-   },
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV",
-    "goat": "https://www.youtube.com/@canalgoatbr"
-   },
-   "pg": "/jogo/bayern-de-munique-x-werder-bremen-18-12-2026/"
-  },
-  {
-   "inicio": "2026-12-18T16:45:00-03:00",
-   "comp": "serie-a-ita",
-   "casa": "Lecce",
-   "fora": "Inter de Milão",
-   "local": "Via Del Mare, Lecce",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado",
-   "eid": "401874996",
-   "lg": "ita.1",
-   "ed": "20261218",
-   "lances": [
-    {
-     "l": "f",
-     "m": "15'",
-     "n": "P. Esposito",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "17'",
-     "n": "N. Barella",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "43'",
-     "n": "N. Barella",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "55'",
-     "n": "W. Geubbels",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "64'",
-     "n": "M. Thuram",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "83'",
-     "n": "A. Bonny",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 1,
-    "fora": 5
-   },
-   "pg": "/jogo/lecce-x-inter-de-milao-18-12-2026/"
-  },
-  {
-   "inicio": "2026-12-18T17:00:00-03:00",
-   "comp": "championship",
-   "casa": "West Bromwich Albion",
-   "fora": "Sheffield United",
-   "local": "The Hawthorns, West Bromwich",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado",
-   "eid": "401880078",
-   "lg": "eng.2",
-   "ed": "20261218",
-   "lances": [
-    {
-     "l": "c",
-     "m": "6'",
-     "n": "H. Whitwell",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "52'",
-     "n": "R. Nzingoula",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 2,
-    "fora": 0
-   },
-   "pg": "/jogo/west-bromwich-albion-x-sheffield-united-18-12-2026/"
-  },
-  {
-   "inicio": "2026-12-18T23:00:00-03:00",
-   "comp": "mls",
-   "casa": "Vancouver Whitecaps",
-   "fora": "New England Revolution",
-   "local": "BC Place, Vancouver",
-   "canais": [
-    "appletv"
-   ],
-   "status": "confirmado",
-   "eid": "401938809",
-   "lg": "usa.1",
-   "ed": "20261218",
-   "lances": [
-    {
-     "l": "c",
-     "m": "62'",
-     "n": "M. Laborda",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 1,
-    "fora": 0
-   },
-   "rodada": "Final da MLS Cup",
-   "nota": "Final",
-   "pg": "/jogo/vancouver-whitecaps-x-new-england-revolution-18-12-2026/"
-  },
   {
    "inicio": "2026-12-19T07:30:00-03:00",
    "comp": "turquia",
@@ -4475,6 +4052,289 @@
    "lg": "por.1",
    "ed": "20270102",
    "pg": "/jogo/sporting-cp-x-santa-clara-02-01-2027/"
+  },
+  {
+   "inicio": "2027-01-03T08:30:00-03:00",
+   "comp": "serie-a-ita",
+   "casa": "Inter de Milão",
+   "fora": "Sassuolo",
+   "local": "San Siro, Milano",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401874793",
+   "lg": "ita.1",
+   "ed": "20270103",
+   "pg": "/jogo/inter-de-milao-x-sassuolo-03-01-2027/"
+  },
+  {
+   "inicio": "2027-01-03T10:00:00-03:00",
+   "comp": "laliga",
+   "casa": "Villarreal",
+   "fora": "Sevilla",
+   "local": "Estádio de la Cerámica, Villarreal",
+   "canais": [
+    "cazetv"
+   ],
+   "status": "a_confirmar",
+   "eid": "401882747",
+   "lg": "esp.1",
+   "ed": "20270103",
+   "pg": "/jogo/villarreal-x-sevilla-03-01-2027/"
+  },
+  {
+   "inicio": "2027-01-03T11:00:00-03:00",
+   "comp": "premier",
+   "casa": "Chelsea",
+   "fora": "Newcastle",
+   "local": "Stamford Bridge, London",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401879183",
+   "lg": "eng.1",
+   "ed": "20270103",
+   "pg": "/jogo/chelsea-x-newcastle-03-01-2027/"
+  },
+  {
+   "inicio": "2027-01-03T11:00:00-03:00",
+   "comp": "serie-a-ita",
+   "casa": "Como",
+   "fora": "Lecce",
+   "local": "Giuseppe Sinigaglia, Como",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401874830",
+   "lg": "ita.1",
+   "ed": "20270103",
+   "pg": "/jogo/como-x-lecce-03-01-2027/"
+  },
+  {
+   "inicio": "2027-01-03T11:00:00-03:00",
+   "comp": "ligue1",
+   "casa": "Le Mans",
+   "fora": "Lyon",
+   "local": "Stade Marie-Marvingt, Le Mans",
+   "canais": [
+    "cazetv"
+   ],
+   "status": "a_confirmar",
+   "eid": "401876366",
+   "lg": "fra.1",
+   "ed": "20270103",
+   "pg": "/jogo/le-mans-x-lyon-03-01-2027/"
+  },
+  {
+   "inicio": "2027-01-03T11:00:00-03:00",
+   "comp": "serie-a-ita",
+   "casa": "Udinese",
+   "fora": "Atalanta",
+   "local": "Stadio Friuli, Udine",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401874770",
+   "lg": "ita.1",
+   "ed": "20270103",
+   "pg": "/jogo/udinese-x-atalanta-03-01-2027/"
+  },
+  {
+   "inicio": "2027-01-03T12:15:00-03:00",
+   "comp": "laliga",
+   "casa": "Real Madrid",
+   "fora": "Getafe",
+   "local": "Santiago Bernabéu, Madrid",
+   "canais": [
+    "cazetv"
+   ],
+   "status": "a_confirmar",
+   "eid": "401882749",
+   "lg": "esp.1",
+   "ed": "20270103",
+   "pg": "/jogo/real-madrid-x-getafe-03-01-2027/"
+  },
+  {
+   "inicio": "2027-01-03T12:30:00-03:00",
+   "comp": "portugal",
+   "casa": "Moreirense",
+   "fora": "Académico de Viseu",
+   "local": "Estádio Comendador Joaquim de Almeida Freitas, Moreira de Conegos",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401885353",
+   "lg": "por.1",
+   "ed": "20270103",
+   "pg": "/jogo/moreirense-x-academico-de-viseu-03-01-2027/"
+  },
+  {
+   "inicio": "2027-01-03T13:15:00-03:00",
+   "comp": "ligue1",
+   "casa": "Lille",
+   "fora": "Strasbourg",
+   "local": "Decathlon Arena - Stade Pierre-Mauroy, Lille",
+   "canais": [
+    "cazetv"
+   ],
+   "status": "a_confirmar",
+   "eid": "401876365",
+   "lg": "fra.1",
+   "ed": "20270103",
+   "pg": "/jogo/lille-x-strasbourg-03-01-2027/"
+  },
+  {
+   "inicio": "2027-01-03T13:15:00-03:00",
+   "comp": "ligue1",
+   "casa": "Paris FC",
+   "fora": "Le Havre AC",
+   "local": "Stade Jean Bouin, Paris",
+   "canais": [
+    "cazetv"
+   ],
+   "status": "a_confirmar",
+   "eid": "401876362",
+   "lg": "fra.1",
+   "ed": "20270103",
+   "pg": "/jogo/paris-fc-x-le-havre-ac-03-01-2027/"
+  },
+  {
+   "inicio": "2027-01-03T13:30:00-03:00",
+   "comp": "premier",
+   "casa": "Manchester City",
+   "fora": "Tottenham",
+   "local": "Etihad Stadium, Manchester",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401879180",
+   "lg": "eng.1",
+   "ed": "20270103",
+   "pg": "/jogo/manchester-city-x-tottenham-03-01-2027/"
+  },
+  {
+   "inicio": "2027-01-03T14:00:00-03:00",
+   "comp": "serie-a-ita",
+   "casa": "Parma",
+   "fora": "Napoli",
+   "local": "Ennio Tardini, Parma",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401875020",
+   "lg": "ita.1",
+   "ed": "20270103",
+   "pg": "/jogo/parma-x-napoli-03-01-2027/"
+  },
+  {
+   "inicio": "2027-01-03T14:30:00-03:00",
+   "comp": "laliga",
+   "casa": "Málaga",
+   "fora": "Elche",
+   "local": "La Rosaleda, Malaga",
+   "canais": [
+    "cazetv"
+   ],
+   "status": "a_confirmar",
+   "eid": "401882752",
+   "lg": "esp.1",
+   "ed": "20270103",
+   "pg": "/jogo/malaga-x-elche-03-01-2027/"
+  },
+  {
+   "inicio": "2027-01-03T14:30:00-03:00",
+   "comp": "laliga",
+   "casa": "Racing Santander",
+   "fora": "Athletic Club",
+   "local": "El Sardineros, Santander",
+   "canais": [
+    "cazetv"
+   ],
+   "status": "a_confirmar",
+   "eid": "401882751",
+   "lg": "esp.1",
+   "ed": "20270103",
+   "pg": "/jogo/racing-santander-x-athletic-club-03-01-2027/"
+  },
+  {
+   "inicio": "2027-01-03T16:45:00-03:00",
+   "comp": "serie-a-ita",
+   "casa": "Bologna",
+   "fora": "Juventus",
+   "local": "Renato Dall'Ara, Bologna",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401875000",
+   "lg": "ita.1",
+   "ed": "20270103",
+   "pg": "/jogo/bologna-x-juventus-03-01-2027/"
+  },
+  {
+   "inicio": "2027-01-03T16:45:00-03:00",
+   "comp": "ligue1",
+   "casa": "Lens",
+   "fora": "Paris Saint-Germain",
+   "local": "Stade Bollaert-Delelis, Lens",
+   "canais": [
+    "cazetv"
+   ],
+   "status": "a_confirmar",
+   "eid": "401876359",
+   "lg": "fra.1",
+   "ed": "20270103",
+   "pg": "/jogo/lens-x-paris-saint-germain-03-01-2027/"
+  },
+  {
+   "inicio": "2027-01-03T17:00:00-03:00",
+   "comp": "laliga",
+   "casa": "Celta Vigo",
+   "fora": "Deportivo",
+   "local": "Balaidos, Vigo",
+   "canais": [
+    "cazetv"
+   ],
+   "status": "a_confirmar",
+   "eid": "401882755",
+   "lg": "esp.1",
+   "ed": "20270103",
+   "pg": "/jogo/celta-vigo-x-deportivo-03-01-2027/"
+  },
+  {
+   "inicio": "2027-01-03T17:00:00-03:00",
+   "comp": "mineiro",
+   "casa": "North EC",
+   "fora": "URT",
+   "local": "Arena Credinor, Montes Claros",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401935793",
+   "lg": "bra.camp.mineiro",
+   "ed": "20270103",
+   "pg": "/jogo/north-ec-x-urt-03-01-2027/"
+  },
+  {
+   "inicio": "2027-01-03T17:30:00-03:00",
+   "comp": "portugal",
+   "casa": "Vitória de Guimaraes",
+   "fora": "Rio Ave",
+   "local": "Estádio D. Afonso Henriques, Guimarães",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401885349",
+   "lg": "por.1",
+   "ed": "20270103",
+   "pg": "/jogo/vitoria-de-guimaraes-x-rio-ave-03-01-2027/"
   }
  ],
  "popularidade": {
@@ -4587,26 +4447,6 @@
   "decisivo": 5
  },
  "escudos": {
-  "Al Khaleej": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21829.png&h=80&w=80",
-  "Al Diriyah": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/131746.png&h=80&w=80",
-  "Al Taawoun": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/18459.png&h=80&w=80",
-  "Al Faisaly": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21446.png&h=80&w=80",
-  "Amed SFK": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/132335.png&h=80&w=80",
-  "Goztepe": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/789.png&h=80&w=80",
-  "Kasimpasa": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/6870.png&h=80&w=80",
-  "Fenerbahce": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/436.png&h=80&w=80",
-  "Frosinone": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/4057.png&h=80&w=80",
-  "Lazio": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/112.png&h=80&w=80",
-  "Telstar": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3735.png&h=80&w=80",
-  "Willem II": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/156.png&h=80&w=80",
-  "Bayern de Munique": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/132.png&h=80&w=80",
-  "Werder Bremen": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/137.png&h=80&w=80",
-  "Lecce": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/113.png&h=80&w=80",
-  "Inter de Milão": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/110.png&h=80&w=80",
-  "West Bromwich Albion": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/383.png&h=80&w=80",
-  "Sheffield United": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/398.png&h=80&w=80",
-  "Vancouver Whitecaps": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/9727.png&h=80&w=80",
-  "New England Revolution": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/189.png&h=80&w=80",
   "Konyaspor": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/7648.png&h=80&w=80",
   "Eyupspor": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/20729.png&h=80&w=80",
   "Birmingham City": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/392.png&h=80&w=80",
@@ -4756,16 +4596,25 @@
   "FC Porto": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/437.png&h=80&w=80",
   "Braga": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2994.png&h=80&w=80",
   "Académico de Viseu": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21607.png&h=80&w=80",
+  "Inter de Milão": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/110.png&h=80&w=80",
+  "Lazio": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/112.png&h=80&w=80",
   "Sporting CP": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2250.png&h=80&w=80",
   "Estoril": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/12216.png&h=80&w=80",
+  "Sheffield United": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/398.png&h=80&w=80",
+  "West Bromwich Albion": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/383.png&h=80&w=80",
   "Al Ettifaq": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/8363.png&h=80&w=80",
   "Al Fayha": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21827.png&h=80&w=80",
   "Al Hazem": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21964.png&h=80&w=80",
+  "Al Taawoun": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/18459.png&h=80&w=80",
   "Abha": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21833.png&h=80&w=80",
   "Al Fateh": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/13033.png&h=80&w=80",
   "Neom SC": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/130899.png&h=80&w=80",
+  "Al Faisaly": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21446.png&h=80&w=80",
+  "Al Diriyah": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/131746.png&h=80&w=80",
   "Brest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/6997.png&h=80&w=80",
   "Marseille": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/176.png&h=80&w=80",
+  "Al Khaleej": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21829.png&h=80&w=80",
+  "Frosinone": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/4057.png&h=80&w=80",
   "AS Monaco": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/174.png&h=80&w=80",
   "Nice": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2502.png&h=80&w=80",
   "Lorient": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/273.png&h=80&w=80",
@@ -4773,7 +4622,17 @@
   "Toulouse": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/179.png&h=80&w=80",
   "Angers": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/7868.png&h=80&w=80",
   "Troyes": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/170.png&h=80&w=80",
-  "Stade Rennais": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/169.png&h=80&w=80"
+  "Stade Rennais": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/169.png&h=80&w=80",
+  "Lecce": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/113.png&h=80&w=80",
+  "Le Mans": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2697.png&h=80&w=80",
+  "Lyon": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/167.png&h=80&w=80",
+  "Lille": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/166.png&h=80&w=80",
+  "Strasbourg": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/180.png&h=80&w=80",
+  "Paris FC": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/6851.png&h=80&w=80",
+  "Le Havre AC": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3236.png&h=80&w=80",
+  "Lens": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/175.png&h=80&w=80",
+  "Paris Saint-Germain": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/160.png&h=80&w=80",
+  "URT": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/18399.png&h=80&w=80"
  },
  "logos_ligas": {
   "amistoso": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/53.png&h=80&w=80",
@@ -4838,6 +4697,7 @@
   "libertadores": "trda",
   "ligamx": "trda",
   "ligue1": "trda",
+  "mineiro": "ta",
   "mls": "trda",
   "mundial": "trda",
   "nations": "tra",
@@ -4850,10 +4710,6 @@
   "turquia": "trda"
  },
  "passados": [
-  {
-   "d": "2026-12-05",
-   "n": 61
-  },
   {
    "d": "2026-12-06",
    "n": 40
@@ -4905,6 +4761,10 @@
   {
    "d": "2026-12-18",
    "n": 10
+  },
+  {
+   "d": "2026-12-19",
+   "n": 36
   }
  ],
  "push": {
