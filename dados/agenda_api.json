@@ -3345,6 +3345,26 @@
   "fase": "2026-27-portuguese-primeira-liga",
   "fora": "Benfica",
   "inicio": "2026-12-21T15:45:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "11'",
+    "n": "Tamble"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "19'",
+    "n": "A. Bah"
+   },
+   {
+    "k": "p",
+    "l": "f",
+    "m": "32'",
+    "n": "V. Pavlidis"
+   }
+  ],
   "lg": "por.1",
   "local": "Estádio do Rio Ave, Vila do Conde",
   "status": "a_confirmar"
@@ -3591,8 +3611,20 @@
   "fase": "2026-27-turkish-super-lig",
   "fora": "Kocaelispor",
   "inicio": "2026-12-21T14:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "90+5'",
+    "n": "T. Gulliksen"
+   }
+  ],
   "lg": "tur.1",
   "local": "Papara Park, Trabzon",
+  "placar": {
+   "casa": 0,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401888362": {
@@ -3905,10 +3937,32 @@
     "l": "f",
     "m": "44'",
     "n": "R. Martínez"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "88'",
+    "n": "S. Al-Shehri"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "90'",
+    "n": "Y. Carrasco"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "90+4'",
+    "n": "G. Ilenikhena"
    }
   ],
   "lg": "ksa.1",
   "local": "Prince Abdullah Al-Faisal Stadium, Jeddah",
+  "placar": {
+   "casa": 4,
+   "fora": 4
+  },
   "status": "a_confirmar"
  },
  "espn:401935793": {
