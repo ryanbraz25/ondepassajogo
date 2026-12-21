@@ -1,6 +1,6 @@
 {
  "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
- "atualizado": "2026-12-20T12:12:00-03:00",
+ "atualizado": "2026-12-20T23:47:21-03:00",
  "jogos": [
   {
    "data": "2026-12-19",
@@ -726,12 +726,15 @@
    "casa": "Al Ittihad",
    "fora": "Al Shabab",
    "canais": [
-    "goat"
+    "goat",
+    "xsports",
+    "sportv"
    ],
    "status": "confirmado",
    "links": {
     "goat": "https://www.youtube.com/@canalgoatbr"
-   }
+   },
+   "nota": "Na TV fechada, SporTV 2"
   },
   {
    "data": "2026-12-21",
@@ -754,10 +757,11 @@
    "canais": [
     "sportynet"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "links": {
     "sportynet": "https://www.youtube.com/@SportyNetBrasil"
-   }
+   },
+   "nota": "SportyNet na TV e no YouTube"
   },
   {
    "data": "2026-12-21",
@@ -816,7 +820,7 @@
    "canais": [
     "sportynet"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "links": {
     "sportynet": "https://www.youtube.com/@SportyNetBrasil"
    },
@@ -834,6 +838,24 @@
     "disney"
    ],
    "status": "confirmado"
+  },
+  {
+   "data": "2026-12-23",
+   "casa": "Al Nassr",
+   "fora": "Al Ahli",
+   "canais": [
+    "band",
+    "goat"
+   ],
+   "status": "confirmado",
+   "links": {
+    "band": "https://www.youtube.com/results?search_query=Esporte+na+Band+ao+vivo",
+    "goat": "https://www.youtube.com/@canalgoatbr"
+   },
+   "rodada": "Supercopa Saudita - final",
+   "nota": "Final",
+   "inicio": "2026-12-23T13:00:00-03:00",
+   "comp": "saudita"
   },
   {
    "data": "2026-12-26",
@@ -897,6 +919,26 @@
     "disney"
    ],
    "status": "confirmado"
+  },
+  {
+   "data": "2026-12-26",
+   "casa": "Sheffield United",
+   "fora": "Middlesbrough",
+   "canais": [
+    "espn",
+    "disney"
+   ],
+   "status": "a_confirmar"
+  },
+  {
+   "data": "2026-12-26",
+   "casa": "Blackburn Rovers",
+   "fora": "Birmingham City",
+   "canais": [
+    "espn",
+    "disney"
+   ],
+   "status": "a_confirmar"
   },
   {
    "data": "2026-12-27",
