@@ -1,376 +1,7 @@
 {
  "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
- "atualizado": "2026-12-20T23:47:21-03:00",
+ "atualizado": "2026-12-21T11:52:42-03:00",
  "jogos": [
-  {
-   "data": "2026-12-19",
-   "casa": "Al Qadsiah",
-   "fora": "Al Ahli",
-   "canais": [
-    "band",
-    "goat"
-   ],
-   "status": "confirmado",
-   "links": {
-    "goat": "https://www.youtube.com/@canalgoatbr"
-   },
-   "inicio": "2026-12-19T13:00:00-03:00",
-   "comp": "saudita",
-   "rodada": "Supercopa Saudita - semifinal",
-   "nota": "Band na TV aberta; também no Canal GOAT"
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Alverca",
-   "fora": "Gil Vicente",
-   "canais": [],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Arouca",
-   "fora": "Casa Pia",
-   "canais": [],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Barcelona",
-   "fora": "Real Sociedad",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   }
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Bayer Leverkusen",
-   "fora": "Eintracht Frankfurt",
-   "canais": [
-    "sportynet",
-    "sportv",
-    "onefootball"
-   ],
-   "status": "confirmado",
-   "links": {
-    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
-   },
-   "nota": "SportyNet na TV e no YouTube"
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Birmingham City",
-   "fora": "West Ham United",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Bournemouth",
-   "fora": "Coventry City",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Brentford",
-   "fora": "Newcastle",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Bristol City",
-   "fora": "Cardiff City",
-   "canais": [],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Burnley",
-   "fora": "Stoke City",
-   "canais": [],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Derby County",
-   "fora": "Lincoln City",
-   "canais": [],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Excelsior",
-   "fora": "AZ Alkmaar",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "FC Augsburg",
-   "fora": "SC Paderborn 07",
-   "canais": [
-    "onefootball"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "FC Utrecht",
-   "fora": "Heerenveen",
-   "canais": [],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Fortuna Sittard",
-   "fora": "Sparta Rotterdam",
-   "canais": [],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Galatasaray",
-   "fora": "Alanyaspor",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Istanbul Basaksehir",
-   "fora": "Erzurum BB",
-   "canais": [],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Konyaspor",
-   "fora": "Eyupspor",
-   "canais": [],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Leeds",
-   "fora": "Fulham",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Liverpool",
-   "fora": "Tottenham",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Mainz",
-   "fora": "FC Cologne",
-   "canais": [
-    "onefootball"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Manchester City",
-   "fora": "Hull City",
-   "canais": [
-    "cazetv",
-    "disney"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   }
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Middlesbrough",
-   "fora": "Portsmouth",
-   "canais": [],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Milan",
-   "fora": "Como",
-   "canais": [
-    "cazetv",
-    "disney"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   }
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Millwall",
-   "fora": "Charlton Athletic",
-   "canais": [],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Norwich City",
-   "fora": "Wolverhampton Wanderers",
-   "canais": [],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Osasuna",
-   "fora": "Villarreal",
-   "canais": [
-    "sportynet"
-   ],
-   "status": "confirmado",
-   "links": {
-    "sportynet": "https://www.youtube.com/@SportyNetBrasil"
-   }
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "RB Leipzig",
-   "fora": "Borussia Dortmund",
-   "canais": [
-    "romariotv",
-    "xsports",
-    "sportynet",
-    "onefootball"
-   ],
-   "status": "confirmado",
-   "links": {
-    "romariotv": "https://www.youtube.com/@RomarioTVoficial"
-   }
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "River Plate",
-   "fora": "Belgrano",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado",
-   "nota": "Final",
-   "inicio": "2026-12-19T20:00:00-03:00",
-   "comp": "argentina",
-   "rodada": "Trofeo de Campeones"
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Roma",
-   "fora": "Juventus",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado",
-   "nota": "clássico"
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "SV Elversberg",
-   "fora": "Hamburg SV",
-   "canais": [
-    "goat",
-    "onefootball"
-   ],
-   "status": "confirmado",
-   "links": {
-    "goat": "https://www.youtube.com/@canalgoatbr"
-   }
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Sassuolo",
-   "fora": "Parma",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Sevilla",
-   "fora": "Racing Santander",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   }
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Southampton",
-   "fora": "Blackburn Rovers",
-   "canais": [
-    "disney"
-   ],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Swansea City",
-   "fora": "Preston North End",
-   "canais": [],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Valencia",
-   "fora": "Espanyol",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   }
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Watford",
-   "fora": "Bolton Wanderers",
-   "canais": [],
-   "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-19",
-   "casa": "Wrexham",
-   "fora": "Queens Park Rangers",
-   "canais": [],
-   "status": "a_confirmar"
-  },
   {
    "data": "2026-12-20",
    "casa": "1. FC Union Berlin",
@@ -1141,6 +772,120 @@
    "fora": "Al Hazem",
    "canais": [],
    "status": "a_confirmar"
+  },
+  {
+   "data": "2027-01-01",
+   "casa": "Leeds",
+   "fora": "Everton",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2027-01-02",
+   "casa": "Brighton",
+   "fora": "Manchester United",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2027-01-02",
+   "casa": "Arsenal",
+   "fora": "Ipswich Town",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2027-01-02",
+   "casa": "Brentford",
+   "fora": "Crystal Palace",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2027-01-02",
+   "casa": "Liverpool",
+   "fora": "Coventry City",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2027-01-02",
+   "casa": "Nottingham Forest",
+   "fora": "Fulham",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2027-01-02",
+   "casa": "Sunderland",
+   "fora": "Hull City",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2027-01-02",
+   "casa": "Bournemouth",
+   "fora": "Aston Villa",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2027-01-02",
+   "casa": "Espanyol",
+   "fora": "Barcelona",
+   "canais": [
+    "cazetv"
+   ],
+   "status": "confirmado",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   }
+  },
+  {
+   "data": "2027-01-03",
+   "casa": "Chelsea",
+   "fora": "Newcastle",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2027-01-03",
+   "casa": "Real Madrid",
+   "fora": "Getafe",
+   "canais": [
+    "cazetv"
+   ],
+   "status": "confirmado",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   }
+  },
+  {
+   "data": "2027-01-03",
+   "casa": "Manchester City",
+   "fora": "Tottenham",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado"
   }
  ]
 }
