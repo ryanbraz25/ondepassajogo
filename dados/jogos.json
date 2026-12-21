@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-20T23:19:27-03:00",
+ "atualizado": "2026-12-20T23:51:07-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -3196,12 +3196,15 @@
    "fora": "Al Shabab",
    "local": "Prince Abdullah Al-Faisal Stadium, Jeddah",
    "canais": [
-    "goat"
+    "goat",
+    "xsports",
+    "sportv"
    ],
    "status": "confirmado",
    "eid": "401900903",
    "lg": "ksa.1",
    "ed": "20261221",
+   "nota": "Na TV fechada, SporTV 2",
    "links": {
     "goat": "https://www.youtube.com/@canalgoatbr"
    },
@@ -3248,10 +3251,11 @@
    "canais": [
     "sportynet"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "eid": "401882765",
    "lg": "esp.1",
    "ed": "20261221",
+   "nota": "SportyNet na TV e no YouTube",
    "links": {
     "sportynet": "https://www.youtube.com/@SportyNetBrasil"
    },
@@ -3311,7 +3315,7 @@
    "canais": [
     "sportynet"
    ],
-   "status": "a_confirmar",
+   "status": "confirmado",
    "links": {
     "sportynet": "https://www.youtube.com/@SportyNetBrasil"
    },
@@ -3336,6 +3340,24 @@
    "lg": "por.1",
    "ed": "20261222",
    "pg": "/jogo/sporting-cp-x-estoril-22-12-2026/"
+  },
+  {
+   "casa": "Al Nassr",
+   "fora": "Al Ahli",
+   "canais": [
+    "band",
+    "goat"
+   ],
+   "status": "confirmado",
+   "links": {
+    "band": "https://www.youtube.com/results?search_query=Esporte+na+Band+ao+vivo",
+    "goat": "https://www.youtube.com/@canalgoatbr"
+   },
+   "rodada": "Supercopa Saudita - final",
+   "nota": "Final",
+   "inicio": "2026-12-23T13:00:00-03:00",
+   "comp": "saudita",
+   "pg": "/jogo/al-nassr-x-al-ahli-23-12-2026/"
   },
   {
    "inicio": "2026-12-26T09:30:00-03:00",
@@ -3374,6 +3396,7 @@
    "fora": "Middlesbrough",
    "local": "Bramall Lane, Sheffield",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "a_confirmar",
@@ -3389,6 +3412,7 @@
    "fora": "Birmingham City",
    "local": "Ewood Park, Blackburn",
    "canais": [
+    "espn",
     "disney"
    ],
    "status": "a_confirmar",
