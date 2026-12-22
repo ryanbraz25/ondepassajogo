@@ -1,6 +1,6 @@
 {
  "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
- "atualizado": "2026-12-21T11:52:42-03:00",
+ "atualizado": "2026-12-21T23:44:00-03:00",
  "jogos": [
   {
    "data": "2026-12-20",
@@ -14,24 +14,6 @@
    "links": {
     "goat": "https://www.youtube.com/@canalgoatbr"
    }
-  },
-  {
-   "data": "2026-12-20",
-   "casa": "Al Nassr",
-   "fora": "Al Kholood",
-   "canais": [
-    "goat",
-    "band",
-    "xsports",
-    "sportv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "goat": "https://www.youtube.com/@canalgoatbr"
-   },
-   "inicio": "2026-12-20T13:00:00-03:00",
-   "comp": "saudita",
-   "rodada": "Supercopa Saudita - semifinal"
   },
   {
    "data": "2026-12-20",
@@ -131,31 +113,6 @@
     "disney"
    ],
    "status": "a_confirmar"
-  },
-  {
-   "data": "2026-12-20",
-   "casa": "Ferroviária",
-   "fora": "Palmeiras",
-   "canais": [
-    "globo",
-    "sportv",
-    "recordnews",
-    "cazetv",
-    "hbomax"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "inicio": "2026-12-20T15:30:00-03:00",
-   "comp": "paulista",
-   "rodada": "Paulistão Feminino - final (volta)",
-   "nota": "Final",
-   "regioes": {
-    "globo": [
-     "SP"
-    ]
-   }
   },
   {
    "data": "2026-12-20",
@@ -353,6 +310,49 @@
    "status": "confirmado"
   },
   {
+   "data": "2026-12-20",
+   "casa": "Al Nassr",
+   "fora": "Al Kholood",
+   "canais": [
+    "goat",
+    "band",
+    "xsports",
+    "sportv"
+   ],
+   "status": "confirmado",
+   "links": {
+    "goat": "https://www.youtube.com/@canalgoatbr"
+   },
+   "inicio": "2026-12-20T13:00:00-03:00",
+   "comp": "saudita",
+   "rodada": "Supercopa Saudita - semifinal"
+  },
+  {
+   "data": "2026-12-20",
+   "casa": "Ferroviária",
+   "fora": "Palmeiras",
+   "canais": [
+    "globo",
+    "sportv",
+    "recordnews",
+    "cazetv",
+    "hbomax"
+   ],
+   "status": "confirmado",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   },
+   "inicio": "2026-12-20T15:30:00-03:00",
+   "comp": "paulista",
+   "rodada": "Paulistão Feminino - final (volta)",
+   "nota": "Final",
+   "regioes": {
+    "globo": [
+     "SP"
+    ]
+   }
+  },
+  {
    "data": "2026-12-21",
    "casa": "Al Ittihad",
    "fora": "Al Shabab",
@@ -446,6 +446,16 @@
   },
   {
    "data": "2026-12-22",
+   "casa": "Sporting CP",
+   "fora": "Estoril",
+   "canais": [
+    "espn",
+    "disney"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2026-12-22",
    "casa": "Inter de Milão",
    "fora": "Lazio",
    "canais": [
@@ -459,16 +469,6 @@
    "comp": "serie-a-ita",
    "rodada": "Supercopa da Itália",
    "nota": "Final"
-  },
-  {
-   "data": "2026-12-22",
-   "casa": "Sporting CP",
-   "fora": "Estoril",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado"
   },
   {
    "data": "2026-12-23",
@@ -496,6 +496,16 @@
     "disney"
    ],
    "status": "confirmado"
+  },
+  {
+   "data": "2026-12-26",
+   "casa": "Blackburn Rovers",
+   "fora": "Birmingham City",
+   "canais": [
+    "espn",
+    "disney"
+   ],
+   "status": "a_confirmar"
   },
   {
    "data": "2026-12-26",
@@ -544,15 +554,6 @@
   },
   {
    "data": "2026-12-26",
-   "casa": "Tottenham",
-   "fora": "Bournemouth",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2026-12-26",
    "casa": "Sheffield United",
    "fora": "Middlesbrough",
    "canais": [
@@ -563,13 +564,12 @@
   },
   {
    "data": "2026-12-26",
-   "casa": "Blackburn Rovers",
-   "fora": "Birmingham City",
+   "casa": "Tottenham",
+   "fora": "Bournemouth",
    "canais": [
-    "espn",
     "disney"
    ],
-   "status": "a_confirmar"
+   "status": "confirmado"
   },
   {
    "data": "2026-12-27",
@@ -784,8 +784,8 @@
   },
   {
    "data": "2027-01-02",
-   "casa": "Brighton",
-   "fora": "Manchester United",
+   "casa": "Arsenal",
+   "fora": "Ipswich Town",
    "canais": [
     "disney"
    ],
@@ -793,8 +793,8 @@
   },
   {
    "data": "2027-01-02",
-   "casa": "Arsenal",
-   "fora": "Ipswich Town",
+   "casa": "Bournemouth",
+   "fora": "Aston Villa",
    "canais": [
     "disney"
    ],
@@ -808,6 +808,27 @@
     "disney"
    ],
    "status": "confirmado"
+  },
+  {
+   "data": "2027-01-02",
+   "casa": "Brighton",
+   "fora": "Manchester United",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2027-01-02",
+   "casa": "Espanyol",
+   "fora": "Barcelona",
+   "canais": [
+    "cazetv"
+   ],
+   "status": "confirmado",
+   "links": {
+    "cazetv": "https://www.youtube.com/@CazeTV"
+   }
   },
   {
    "data": "2027-01-02",
@@ -837,27 +858,6 @@
    "status": "confirmado"
   },
   {
-   "data": "2027-01-02",
-   "casa": "Bournemouth",
-   "fora": "Aston Villa",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado"
-  },
-  {
-   "data": "2027-01-02",
-   "casa": "Espanyol",
-   "fora": "Barcelona",
-   "canais": [
-    "cazetv"
-   ],
-   "status": "confirmado",
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   }
-  },
-  {
    "data": "2027-01-03",
    "casa": "Chelsea",
    "fora": "Newcastle",
@@ -865,6 +865,23 @@
     "disney"
    ],
    "status": "confirmado"
+  },
+  {
+   "data": "2027-01-03",
+   "casa": "Manchester City",
+   "fora": "Tottenham",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado"
+  },
+  {
+   "data": "2027-01-03",
+   "casa": "North EC",
+   "fora": "URT",
+   "canais": [],
+   "status": "a_confirmar",
+   "rodada": "Mineiro - 1ª rodada"
   },
   {
    "data": "2027-01-03",
@@ -877,15 +894,6 @@
    "links": {
     "cazetv": "https://www.youtube.com/@CazeTV"
    }
-  },
-  {
-   "data": "2027-01-03",
-   "casa": "Manchester City",
-   "fora": "Tottenham",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado"
   }
  ]
 }
