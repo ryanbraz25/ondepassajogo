@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Onde Passa Jogo//Agenda de jogos//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jogos do Naviraiense · Onde Passa Jogo
+X-WR-CALDESC:Jogos do Naviraiense com horário de Brasília e onde assistir
+ . Atualiza sozinho: https://ondepassajogo.com.br/time/naviraiense/
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:espn-401941892@ondepassajogo.com.br
+DTSTAMP:20261223T033410Z
+LAST-MODIFIED:20261223T033410Z
+SUMMARY:Naviraiense x SÃO JOSEENSE
+DTSTART:20270106T223000Z
+DTEND:20270107T003000Z
+LOCATION:Estádio José Candido dos Santos
+DESCRIPTION:Copa do Brasil\nOnde passa: canais ainda não anunciados\nDetal
+ hes e onde assistir: https://ondepassajogo.com.br/jogo/naviraiense-x-sao-j
+ oseense-06-01-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:Copa do Brasil
+URL:https://ondepassajogo.com.br/jogo/naviraiense-x-sao-joseense-06-01-2027
+ /
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Onde Passa Jogo//Agenda de jogos//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jogos do Betim FC · Onde Passa Jogo
+X-WR-CALDESC:Jogos do Betim FC com horário de Brasília e onde assistir. A
+ tualiza sozinho: https://ondepassajogo.com.br/time/betim-fc/
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:espn-401935845@ondepassajogo.com.br
+DTSTAMP:20261223T033410Z
+LAST-MODIFIED:20261223T033410Z
+SUMMARY:Betim FC x Uberlândia
+DTSTART:20270106T223000Z
+DTEND:20270107T003000Z
+LOCATION:Arena Vera Cruz\, Betim
+DESCRIPTION:Mineiro\nOnde passa: canais ainda não anunciados\nDetalhes e o
+ nde assistir: https://ondepassajogo.com.br/jogo/betim-fc-x-uberlandia-06-0
+ 1-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:Mineiro
+URL:https://ondepassajogo.com.br/jogo/betim-fc-x-uberlandia-06-01-2027/
+END:VEVENT
+END:VCALENDAR

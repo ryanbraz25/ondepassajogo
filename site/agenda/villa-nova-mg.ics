@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Onde Passa Jogo//Agenda de jogos//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jogos do Villa Nova-MG · Onde Passa Jogo
+X-WR-CALDESC:Jogos do Villa Nova-MG com horário de Brasília e onde assist
+ ir. Atualiza sozinho: https://ondepassajogo.com.br/time/villa-nova-mg/
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:espn-401935844@ondepassajogo.com.br
+DTSTAMP:20261223T033410Z
+LAST-MODIFIED:20261223T033410Z
+SUMMARY:Villa Nova-MG x Cruzeiro
+DTSTART:20270106T223000Z
+DTEND:20270107T003000Z
+LOCATION:Estádio Castor Cifuentes\, Nova Lima
+DESCRIPTION:Mineiro\nOnde passa: canais ainda não anunciados\nDetalhes e o
+ nde assistir: https://ondepassajogo.com.br/jogo/villa-nova-mg-x-cruzeiro-0
+ 6-01-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:Mineiro
+URL:https://ondepassajogo.com.br/jogo/villa-nova-mg-x-cruzeiro-06-01-2027/
+END:VEVENT
+END:VCALENDAR
