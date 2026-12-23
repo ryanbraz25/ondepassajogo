@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T23:35:07-03:00",
+ "atualizado": "2026-12-22T23:51:07-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -177,6 +177,11 @@
    "nome": "Record News",
    "tipo": "TV aberta",
    "url": "https://www.r7.com/"
+  },
+  "cbftv": {
+   "nome": "CBF TV",
+   "tipo": "Streaming",
+   "url": "https://www.cbf.com.br/"
   }
  },
  "competicoes": {
@@ -895,21 +900,22 @@
    "pg": "/jogo/sporting-cp-x-estoril-22-12-2026/"
   },
   {
+   "rodada": "Supercopa Saudita - final",
+   "inicio": "2026-12-23T13:00:00-03:00",
+   "comp": "saudita",
    "casa": "Al Nassr",
    "fora": "Al Ahli",
    "canais": [
     "band",
-    "goat"
+    "goat",
+    "xsports"
    ],
    "status": "confirmado",
    "links": {
     "band": "https://www.youtube.com/results?search_query=Esporte+na+Band+ao+vivo",
     "goat": "https://www.youtube.com/@canalgoatbr"
    },
-   "rodada": "Supercopa Saudita - final",
    "nota": "Final",
-   "inicio": "2026-12-23T13:00:00-03:00",
-   "comp": "saudita",
    "pg": "/jogo/al-nassr-x-al-ahli-23-12-2026/"
   },
   {
@@ -2781,11 +2787,14 @@
    "casa": "CAPITÃO POÇO",
    "fora": "ATLÉTICO PIAUIENSE",
    "local": "Estádio Maximino Porpino Filho, Castanhal",
-   "canais": [],
+   "canais": [
+    "cbftv"
+   ],
    "status": "a_confirmar",
    "eid": "401941713",
    "lg": "bra.copa_do_brazil",
    "ed": "20270105",
+   "rodada": "Copa do Brasil - 1ª fase",
    "pg": "/jogo/capitao-poco-x-atletico-piauiense-05-01-2027/"
   },
   {
@@ -2794,11 +2803,15 @@
    "casa": "Madureira",
    "fora": "Serra",
    "local": "Estádio Aniceto Moscoso, Rio de Janeiro",
-   "canais": [],
+   "canais": [
+    "sportv",
+    "premiere"
+   ],
    "status": "a_confirmar",
    "eid": "401941893",
    "lg": "bra.copa_do_brazil",
    "ed": "20270105",
+   "rodada": "Copa do Brasil - 1ª fase",
    "pg": "/jogo/madureira-x-serra-05-01-2027/"
   },
   {
@@ -2807,11 +2820,14 @@
    "casa": "Marcílio Dias",
    "fora": "Primavera SP",
    "local": "Estádio Doutor Hercilio Luz, Itajaí",
-   "canais": [],
+   "canais": [
+    "disney"
+   ],
    "status": "a_confirmar",
    "eid": "401941714",
    "lg": "bra.copa_do_brazil",
    "ed": "20270105",
+   "rodada": "Copa do Brasil - 1ª fase",
    "pg": "/jogo/marcilio-dias-x-primavera-sp-05-01-2027/"
   },
   {
@@ -2820,11 +2836,14 @@
    "casa": "Uniáo TO",
    "fora": "Sinop",
    "local": "Estádio Leôncio de Souza Miranda, Araguaína",
-   "canais": [],
+   "canais": [
+    "cbftv"
+   ],
    "status": "a_confirmar",
    "eid": "401941850",
    "lg": "bra.copa_do_brazil",
    "ed": "20270105",
+   "rodada": "Copa do Brasil - 1ª fase",
    "pg": "/jogo/uniao-to-x-sinop-05-01-2027/"
   },
   {
@@ -2833,11 +2852,15 @@
    "casa": "Capivariano",
    "fora": "BATAGUASSU",
    "local": "Arena Capivari, Capivari",
-   "canais": [],
+   "canais": [
+    "espn",
+    "disney"
+   ],
    "status": "a_confirmar",
    "eid": "401941895",
    "lg": "bra.copa_do_brazil",
    "ed": "20270105",
+   "rodada": "Copa do Brasil - 1ª fase",
    "pg": "/jogo/capivariano-x-bataguassu-05-01-2027/"
   }
  ],
