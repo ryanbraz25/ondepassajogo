@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T23:22:14-03:00",
+ "atualizado": "2026-12-23T23:50:05-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -647,12 +647,16 @@
    "fora": "Sunderland",
    "local": "Hill Dickinson Stadium, Liverpool",
    "canais": [
-    "disney"
+    "disney",
+    "espn"
    ],
    "status": "confirmado",
    "eid": "401879197",
    "lg": "eng.1",
    "ed": "20261226",
+   "links": {
+    "espn": "https://www.youtube.com/@espnbrasil"
+   },
    "pg": "/jogo/everton-x-sunderland-26-12-2026/"
   },
   {
@@ -2673,11 +2677,15 @@
    "casa": "Atlético-MG",
    "fora": "Itabirito",
    "local": "Arena MRV, Belo Horizonte",
-   "canais": [],
+   "canais": [
+    "sportv",
+    "premiere"
+   ],
    "status": "a_confirmar",
    "eid": "401935843",
    "lg": "bra.camp.mineiro",
    "ed": "20270106",
+   "rodada": "1ª rodada",
    "pg": "/jogo/atletico-mg-x-itabirito-06-01-2027/"
   },
   {
@@ -2686,11 +2694,15 @@
    "casa": "Pouso Alegre",
    "fora": "América-MG",
    "local": "Estádio Municipal Irmão Gino Maria Rossi, Pouso Alegre",
-   "canais": [],
+   "canais": [
+    "sportv",
+    "premiere"
+   ],
    "status": "a_confirmar",
    "eid": "401935847",
    "lg": "bra.camp.mineiro",
    "ed": "20270106",
+   "rodada": "1ª rodada",
    "pg": "/jogo/pouso-alegre-x-america-mg-06-01-2027/"
   },
   {
@@ -2712,11 +2724,14 @@
    "casa": "AGRO ESPORTE CLUB",
    "fora": "Bare",
    "local": "Estádio Luiz Benedito, Goiatubanm",
-   "canais": [],
+   "canais": [
+    "cbftv"
+   ],
    "status": "a_confirmar",
    "eid": "401941896",
    "lg": "bra.copa_do_brazil",
    "ed": "20270106",
+   "rodada": "Copa do Brasil - 1ª fase",
    "pg": "/jogo/agro-esporte-club-x-bare-06-01-2027/"
   },
   {
@@ -2738,11 +2753,14 @@
    "casa": "CSE",
    "fora": "Potiguar de Mossoro",
    "local": "Estádio Municipal Juca Sampaio, Palmeira dos Indios",
-   "canais": [],
+   "canais": [
+    "disney"
+   ],
    "status": "a_confirmar",
    "eid": "401941897",
    "lg": "bra.copa_do_brazil",
    "ed": "20270106",
+   "rodada": "Copa do Brasil - 1ª fase",
    "pg": "/jogo/cse-x-potiguar-de-mossoro-06-01-2027/"
   },
   {
@@ -2751,11 +2769,14 @@
    "casa": "Castanhal U20",
    "fora": "SÃO JOSÉ AP",
    "local": "Estádio Maximino Porpino Filho, Castanhal",
-   "canais": [],
+   "canais": [
+    "cbftv"
+   ],
    "status": "a_confirmar",
    "eid": "401941899",
    "lg": "bra.copa_do_brazil",
    "ed": "20270106",
+   "rodada": "Copa do Brasil - 1ª fase",
    "pg": "/jogo/castanhal-u20-x-sao-jose-ap-06-01-2027/"
   },
   {
@@ -2764,11 +2785,15 @@
    "casa": "Icasa",
    "fora": "DECISÃO GOIANA FUTEBOL CLUBE",
    "local": "Estádio Mauro Sampaio",
-   "canais": [],
+   "canais": [
+    "espn",
+    "disney"
+   ],
    "status": "a_confirmar",
    "eid": "401941900",
    "lg": "bra.copa_do_brazil",
    "ed": "20270106",
+   "rodada": "Copa do Brasil - 1ª fase",
    "pg": "/jogo/icasa-x-decisao-goiana-futebol-clube-06-01-2027/"
   },
   {
@@ -2777,11 +2802,15 @@
    "casa": "Jequié",
    "fora": "North EC",
    "local": "Estádio Municipal Waldomiro Borges, Jequié",
-   "canais": [],
+   "canais": [
+    "espn",
+    "disney"
+   ],
    "status": "a_confirmar",
    "eid": "401941851",
    "lg": "bra.copa_do_brazil",
    "ed": "20270106",
+   "rodada": "Copa do Brasil - 1ª fase",
    "pg": "/jogo/jequie-x-north-ec-06-01-2027/"
   },
   {
@@ -2790,11 +2819,14 @@
    "casa": "Naviraiense",
    "fora": "SÃO JOSEENSE",
    "local": "Estádio José Candido dos Santos",
-   "canais": [],
+   "canais": [
+    "cbftv"
+   ],
    "status": "a_confirmar",
    "eid": "401941892",
    "lg": "bra.copa_do_brazil",
    "ed": "20270106",
+   "rodada": "Copa do Brasil - 1ª fase",
    "pg": "/jogo/naviraiense-x-sao-joseense-06-01-2027/"
   },
   {
@@ -2803,11 +2835,20 @@
    "casa": "Paraná",
    "fora": "Novo Hamburgo",
    "local": "Estádio Durival de Britto e Silva, Curitiba",
-   "canais": [],
+   "canais": [
+    "sportv",
+    "premiere",
+    "getv"
+   ],
    "status": "a_confirmar",
    "eid": "401941849",
    "lg": "bra.copa_do_brazil",
    "ed": "20270106",
+   "rodada": "Copa do Brasil - 1ª fase",
+   "nota": "SporTV na TV e ge tv no YouTube",
+   "links": {
+    "getv": "https://www.youtube.com/results?search_query=ge+tv+ao+vivo"
+   },
    "pg": "/jogo/parana-x-novo-hamburgo-06-01-2027/"
   },
   {
@@ -2816,11 +2857,15 @@
    "casa": "Rondoniense",
    "fora": "Rio Branco FC",
    "local": "Estádio Municipal José Ângelo Cassol",
-   "canais": [],
+   "canais": [
+    "espn",
+    "disney"
+   ],
    "status": "a_confirmar",
    "eid": "401941901",
    "lg": "bra.copa_do_brazil",
    "ed": "20270106",
+   "rodada": "Copa do Brasil - 1ª fase",
    "pg": "/jogo/rondoniense-x-rio-branco-fc-06-01-2027/"
   },
   {
@@ -2829,11 +2874,14 @@
    "casa": "Vitória-ES",
    "fora": "Porta BA",
    "local": "Estádio Salvador Venâncio da Costa",
-   "canais": [],
+   "canais": [
+    "cbftv"
+   ],
    "status": "a_confirmar",
    "eid": "401941904",
    "lg": "bra.copa_do_brazil",
    "ed": "20270106",
+   "rodada": "Copa do Brasil - 1ª fase",
    "pg": "/jogo/vitoria-es-x-porta-ba-06-01-2027/"
   },
   {
@@ -2842,11 +2890,15 @@
    "casa": "Bangu",
    "fora": "UNIÃO SÃO JOÃO",
    "local": "Estádio Moça Bonita, Rio de Janeiro",
-   "canais": [],
+   "canais": [
+    "espn",
+    "disney"
+   ],
    "status": "a_confirmar",
    "eid": "401941891",
    "lg": "bra.copa_do_brazil",
    "ed": "20270106",
+   "rodada": "Copa do Brasil - 1ª fase",
    "pg": "/jogo/bangu-x-uniao-sao-joao-06-01-2027/"
   },
   {
@@ -2855,11 +2907,15 @@
    "casa": "Villa Nova-MG",
    "fora": "Cruzeiro",
    "local": "Estádio Castor Cifuentes, Nova Lima",
-   "canais": [],
+   "canais": [
+    "sportv",
+    "premiere"
+   ],
    "status": "a_confirmar",
    "eid": "401935844",
    "lg": "bra.camp.mineiro",
    "ed": "20270106",
+   "rodada": "1ª rodada",
    "pg": "/jogo/villa-nova-mg-x-cruzeiro-06-01-2027/"
   }
  ],
