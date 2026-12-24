@@ -1,6 +1,6 @@
 {
   "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
-  "atualizado": "2026-12-23T12:20:00-03:00",
+  "atualizado": "2026-12-23T23:46:00-03:00",
   "jogos": [
     {
       "data": "2026-12-22",
@@ -81,9 +81,13 @@
       "casa": "Everton",
       "fora": "Sunderland",
       "canais": [
-        "disney"
+        "disney",
+        "espn"
       ],
-      "status": "confirmado"
+      "status": "confirmado",
+      "links": {
+        "espn": "https://www.youtube.com/@espnbrasil"
+      }
     },
     {
       "data": "2026-12-26",
@@ -510,6 +514,149 @@
       "data": "2027-01-05",
       "casa": "Uniáo TO",
       "fora": "Sinop",
+      "canais": [
+        "cbftv"
+      ],
+      "status": "a_confirmar",
+      "rodada": "Copa do Brasil - 1ª fase"
+    },
+    {
+      "data": "2027-01-06",
+      "casa": "AGRO ESPORTE CLUB",
+      "fora": "Bare",
+      "canais": [
+        "cbftv"
+      ],
+      "status": "a_confirmar",
+      "rodada": "Copa do Brasil - 1ª fase"
+    },
+    {
+      "data": "2027-01-06",
+      "casa": "Atlético-MG",
+      "fora": "Itabirito",
+      "canais": [
+        "sportv",
+        "premiere"
+      ],
+      "status": "a_confirmar",
+      "rodada": "1ª rodada"
+    },
+    {
+      "data": "2027-01-06",
+      "casa": "Bangu",
+      "fora": "UNIÃO SÃO JOÃO",
+      "canais": [
+        "espn",
+        "disney"
+      ],
+      "status": "a_confirmar",
+      "rodada": "Copa do Brasil - 1ª fase"
+    },
+    {
+      "data": "2027-01-06",
+      "casa": "CSE",
+      "fora": "Potiguar de Mossoro",
+      "canais": [
+        "disney"
+      ],
+      "status": "a_confirmar",
+      "rodada": "Copa do Brasil - 1ª fase"
+    },
+    {
+      "data": "2027-01-06",
+      "casa": "Castanhal U20",
+      "fora": "SÃO JOSÉ AP",
+      "canais": [
+        "cbftv"
+      ],
+      "status": "a_confirmar",
+      "rodada": "Copa do Brasil - 1ª fase"
+    },
+    {
+      "data": "2027-01-06",
+      "casa": "Icasa",
+      "fora": "DECISÃO GOIANA FUTEBOL CLUBE",
+      "canais": [
+        "espn",
+        "disney"
+      ],
+      "status": "a_confirmar",
+      "rodada": "Copa do Brasil - 1ª fase"
+    },
+    {
+      "data": "2027-01-06",
+      "casa": "Jequié",
+      "fora": "North EC",
+      "canais": [
+        "espn",
+        "disney"
+      ],
+      "status": "a_confirmar",
+      "rodada": "Copa do Brasil - 1ª fase"
+    },
+    {
+      "data": "2027-01-06",
+      "casa": "Naviraiense",
+      "fora": "SÃO JOSEENSE",
+      "canais": [
+        "cbftv"
+      ],
+      "status": "a_confirmar",
+      "rodada": "Copa do Brasil - 1ª fase"
+    },
+    {
+      "data": "2027-01-06",
+      "casa": "Paraná",
+      "fora": "Novo Hamburgo",
+      "canais": [
+        "sportv",
+        "premiere",
+        "getv"
+      ],
+      "status": "a_confirmar",
+      "rodada": "Copa do Brasil - 1ª fase",
+      "links": {
+        "getv": "https://www.youtube.com/results?search_query=ge+tv+ao+vivo"
+      },
+      "nota": "SporTV na TV e ge tv no YouTube"
+    },
+    {
+      "data": "2027-01-06",
+      "casa": "Pouso Alegre",
+      "fora": "América-MG",
+      "canais": [
+        "sportv",
+        "premiere"
+      ],
+      "status": "a_confirmar",
+      "rodada": "1ª rodada"
+    },
+    {
+      "data": "2027-01-06",
+      "casa": "Rondoniense",
+      "fora": "Rio Branco FC",
+      "canais": [
+        "espn",
+        "disney"
+      ],
+      "status": "a_confirmar",
+      "rodada": "Copa do Brasil - 1ª fase"
+    },
+    {
+      "data": "2027-01-06",
+      "casa": "Villa Nova-MG",
+      "fora": "Cruzeiro",
+      "canais": [
+        "sportv",
+        "premiere"
+      ],
+      "status": "a_confirmar",
+      "rodada": "1ª rodada"
+    },
+    {
+      "data": "2027-01-06",
+      "casa": "Vitória-ES",
+      "fora": "Porta BA",
       "canais": [
         "cbftv"
       ],
