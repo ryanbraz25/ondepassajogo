@@ -1,21 +1,11 @@
 {
   "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
-  "atualizado": "2026-12-23T23:46:00-03:00",
+  "atualizado": "2026-12-24T12:20:00-03:00",
   "jogos": [
     {
       "data": "2026-12-22",
       "casa": "Braga",
       "fora": "Académico de Viseu",
-      "canais": [
-        "espn",
-        "disney"
-      ],
-      "status": "confirmado"
-    },
-    {
-      "data": "2026-12-22",
-      "casa": "Sporting CP",
-      "fora": "Estoril",
       "canais": [
         "espn",
         "disney"
@@ -37,6 +27,16 @@
       "comp": "serie-a-ita",
       "rodada": "Supercopa da Itália - final",
       "nota": "Final"
+    },
+    {
+      "data": "2026-12-22",
+      "casa": "Sporting CP",
+      "fora": "Estoril",
+      "canais": [
+        "espn",
+        "disney"
+      ],
+      "status": "confirmado"
     },
     {
       "rodada": "Supercopa Saudita - final",
@@ -62,6 +62,7 @@
       "casa": "Aston Villa",
       "fora": "Leeds",
       "canais": [
+        "espn",
         "disney"
       ],
       "status": "confirmado"
@@ -94,6 +95,7 @@
       "casa": "Fulham",
       "fora": "Brighton",
       "canais": [
+        "espn",
         "disney"
       ],
       "status": "confirmado"
@@ -103,6 +105,7 @@
       "casa": "Hull City",
       "fora": "Liverpool",
       "canais": [
+        "espn",
         "disney"
       ],
       "status": "confirmado"
@@ -112,6 +115,7 @@
       "casa": "Ipswich Town",
       "fora": "Brentford",
       "canais": [
+        "espn",
         "disney"
       ],
       "status": "confirmado"
@@ -121,6 +125,7 @@
       "casa": "Newcastle",
       "fora": "Manchester City",
       "canais": [
+        "espn",
         "disney"
       ],
       "status": "confirmado"
@@ -149,6 +154,7 @@
       "casa": "Coventry City",
       "fora": "Chelsea",
       "canais": [
+        "espn",
         "disney"
       ],
       "status": "confirmado"
@@ -158,15 +164,20 @@
       "casa": "Crystal Palace",
       "fora": "Arsenal",
       "canais": [
+        "cazetv",
         "disney"
       ],
-      "status": "confirmado"
+      "status": "confirmado",
+      "links": {
+        "cazetv": "https://www.youtube.com/@CazeTV"
+      }
     },
     {
       "data": "2026-12-27",
       "casa": "Manchester United",
       "fora": "Nottingham Forest",
       "canais": [
+        "espn",
         "disney"
       ],
       "status": "confirmado"
@@ -475,7 +486,7 @@
       "canais": [
         "cbftv"
       ],
-      "status": "a_confirmar",
+      "status": "confirmado",
       "rodada": "Copa do Brasil - 1ª fase"
     },
     {
@@ -486,7 +497,7 @@
         "espn",
         "disney"
       ],
-      "status": "a_confirmar",
+      "status": "confirmado",
       "rodada": "Copa do Brasil - 1ª fase"
     },
     {
@@ -497,7 +508,7 @@
         "sportv",
         "premiere"
       ],
-      "status": "a_confirmar",
+      "status": "confirmado",
       "rodada": "Copa do Brasil - 1ª fase"
     },
     {
@@ -507,7 +518,7 @@
       "canais": [
         "disney"
       ],
-      "status": "a_confirmar",
+      "status": "confirmado",
       "rodada": "Copa do Brasil - 1ª fase"
     },
     {
@@ -517,7 +528,7 @@
       "canais": [
         "cbftv"
       ],
-      "status": "a_confirmar",
+      "status": "confirmado",
       "rodada": "Copa do Brasil - 1ª fase"
     },
     {
@@ -527,7 +538,7 @@
       "canais": [
         "cbftv"
       ],
-      "status": "a_confirmar",
+      "status": "confirmado",
       "rodada": "Copa do Brasil - 1ª fase"
     },
     {
@@ -549,7 +560,7 @@
         "espn",
         "disney"
       ],
-      "status": "a_confirmar",
+      "status": "confirmado",
       "rodada": "Copa do Brasil - 1ª fase"
     },
     {
@@ -559,7 +570,7 @@
       "canais": [
         "disney"
       ],
-      "status": "a_confirmar",
+      "status": "confirmado",
       "rodada": "Copa do Brasil - 1ª fase"
     },
     {
@@ -569,7 +580,7 @@
       "canais": [
         "cbftv"
       ],
-      "status": "a_confirmar",
+      "status": "confirmado",
       "rodada": "Copa do Brasil - 1ª fase"
     },
     {
@@ -580,7 +591,7 @@
         "espn",
         "disney"
       ],
-      "status": "a_confirmar",
+      "status": "confirmado",
       "rodada": "Copa do Brasil - 1ª fase"
     },
     {
@@ -591,7 +602,7 @@
         "espn",
         "disney"
       ],
-      "status": "a_confirmar",
+      "status": "confirmado",
       "rodada": "Copa do Brasil - 1ª fase"
     },
     {
@@ -601,7 +612,7 @@
       "canais": [
         "cbftv"
       ],
-      "status": "a_confirmar",
+      "status": "confirmado",
       "rodada": "Copa do Brasil - 1ª fase"
     },
     {
@@ -613,7 +624,7 @@
         "premiere",
         "getv"
       ],
-      "status": "a_confirmar",
+      "status": "confirmado",
       "rodada": "Copa do Brasil - 1ª fase",
       "links": {
         "getv": "https://www.youtube.com/results?search_query=ge+tv+ao+vivo"
@@ -639,7 +650,7 @@
         "espn",
         "disney"
       ],
-      "status": "a_confirmar",
+      "status": "confirmado",
       "rodada": "Copa do Brasil - 1ª fase"
     },
     {
@@ -660,7 +671,60 @@
       "canais": [
         "cbftv"
       ],
-      "status": "a_confirmar",
+      "status": "confirmado",
+      "rodada": "Copa do Brasil - 1ª fase"
+    },
+    {
+      "data": "2027-01-07",
+      "casa": "CAMETÁ",
+      "fora": "Oratorio",
+      "canais": [
+        "cbftv"
+      ],
+      "status": "confirmado",
+      "rodada": "Copa do Brasil - 1ª fase"
+    },
+    {
+      "data": "2027-01-07",
+      "casa": "Ji-Paraná FC",
+      "fora": "Galvez",
+      "canais": [
+        "cbftv"
+      ],
+      "status": "confirmado",
+      "rodada": "Copa do Brasil - 1ª fase"
+    },
+    {
+      "data": "2027-01-07",
+      "casa": "Luverdense",
+      "fora": "Gurupi",
+      "canais": [
+        "espn",
+        "disney"
+      ],
+      "status": "confirmado",
+      "rodada": "Copa do Brasil - 1ª fase"
+    },
+    {
+      "data": "2027-01-07",
+      "casa": "Sobradinho",
+      "fora": "Anapolina",
+      "canais": [
+        "espn",
+        "disney"
+      ],
+      "status": "confirmado",
+      "rodada": "Copa do Brasil - 1ª fase"
+    },
+    {
+      "data": "2027-01-07",
+      "casa": "URT",
+      "fora": "Boavista",
+      "canais": [
+        "sportv",
+        "premiere"
+      ],
+      "status": "confirmado",
       "rodada": "Copa do Brasil - 1ª fase"
     }
   ]
