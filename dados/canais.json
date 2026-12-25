@@ -1,26 +1,7 @@
 {
   "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
-  "atualizado": "2026-12-25T00:05:00-03:00",
+  "atualizado": "2026-12-25T12:10:00-03:00",
   "jogos": [
-    {
-      "rodada": "Supercopa Saudita - final",
-      "inicio": "2026-12-23T13:00:00-03:00",
-      "comp": "saudita",
-      "data": "2026-12-23",
-      "casa": "Al Nassr",
-      "fora": "Al Ahli",
-      "canais": [
-        "band",
-        "goat",
-        "xsports"
-      ],
-      "status": "confirmado",
-      "links": {
-        "band": "https://www.youtube.com/results?search_query=Esporte+na+Band+ao+vivo",
-        "goat": "https://www.youtube.com/@canalgoatbr"
-      },
-      "nota": "Final"
-    },
     {
       "data": "2026-12-26",
       "casa": "Aston Villa",
@@ -35,6 +16,34 @@
       "data": "2026-12-26",
       "casa": "Blackburn Rovers",
       "fora": "Birmingham City",
+      "canais": [
+        "espn",
+        "disney"
+      ],
+      "status": "confirmado"
+    },
+    {
+      "data": "2026-12-26",
+      "casa": "Bolton Wanderers",
+      "fora": "Burnley",
+      "canais": [
+        "disney"
+      ],
+      "status": "a_confirmar"
+    },
+    {
+      "data": "2026-12-26",
+      "casa": "Cardiff City",
+      "fora": "Millwall",
+      "canais": [
+        "disney"
+      ],
+      "status": "a_confirmar"
+    },
+    {
+      "data": "2026-12-26",
+      "casa": "Charlton Athletic",
+      "fora": "Southampton",
       "canais": [
         "disney"
       ],
@@ -85,6 +94,15 @@
     },
     {
       "data": "2026-12-26",
+      "casa": "Lincoln City",
+      "fora": "West Bromwich Albion",
+      "canais": [
+        "disney"
+      ],
+      "status": "a_confirmar"
+    },
+    {
+      "data": "2026-12-26",
       "casa": "Newcastle",
       "fora": "Manchester City",
       "canais": [
@@ -95,8 +113,45 @@
     },
     {
       "data": "2026-12-26",
+      "casa": "Portsmouth",
+      "fora": "Watford",
+      "canais": [
+        "disney"
+      ],
+      "status": "a_confirmar"
+    },
+    {
+      "data": "2026-12-26",
+      "casa": "Preston North End",
+      "fora": "Derby County",
+      "canais": [
+        "disney"
+      ],
+      "status": "a_confirmar"
+    },
+    {
+      "data": "2026-12-26",
+      "casa": "Queens Park Rangers",
+      "fora": "Bristol City",
+      "canais": [
+        "disney"
+      ],
+      "status": "a_confirmar"
+    },
+    {
+      "data": "2026-12-26",
       "casa": "Sheffield United",
       "fora": "Middlesbrough",
+      "canais": [
+        "espn",
+        "disney"
+      ],
+      "status": "confirmado"
+    },
+    {
+      "data": "2026-12-26",
+      "casa": "Stoke City",
+      "fora": "Wrexham",
       "canais": [
         "disney"
       ],
@@ -110,6 +165,24 @@
         "disney"
       ],
       "status": "confirmado"
+    },
+    {
+      "data": "2026-12-26",
+      "casa": "West Ham United",
+      "fora": "Norwich City",
+      "canais": [
+        "disney"
+      ],
+      "status": "a_confirmar"
+    },
+    {
+      "data": "2026-12-26",
+      "casa": "Wolverhampton Wanderers",
+      "fora": "Swansea City",
+      "canais": [
+        "disney"
+      ],
+      "status": "a_confirmar"
     },
     {
       "data": "2026-12-27",
@@ -149,15 +222,20 @@
       "casa": "Santa Clara",
       "fora": "Estrela",
       "canais": [
+        "espn",
         "disney"
       ],
-      "status": "a_confirmar"
+      "status": "a_confirmar",
+      "links": {
+        "espn": "https://www.youtube.com/@espnbrasil"
+      }
     },
     {
       "data": "2026-12-28",
       "casa": "FC Porto",
       "fora": "C.D. Nacional",
       "canais": [
+        "espn",
         "disney"
       ],
       "status": "a_confirmar"
@@ -176,6 +254,7 @@
       "casa": "Maritimo",
       "fora": "Braga",
       "canais": [
+        "espn",
         "disney"
       ],
       "status": "a_confirmar"
@@ -185,6 +264,7 @@
       "casa": "Benfica",
       "fora": "Sporting CP",
       "canais": [
+        "espn",
         "disney"
       ],
       "status": "a_confirmar",
@@ -225,6 +305,16 @@
         "disney"
       ],
       "status": "confirmado"
+    },
+    {
+      "data": "2026-12-29",
+      "casa": "Wrexham",
+      "fora": "Blackburn Rovers",
+      "canais": [
+        "espn",
+        "disney"
+      ],
+      "status": "a_confirmar"
     },
     {
       "data": "2026-12-30",
