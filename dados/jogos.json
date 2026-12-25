@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T23:49:11-03:00",
+ "atualizado": "2026-12-25T00:04:51-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -409,25 +409,6 @@
   }
  },
  "jogos": [
-  {
-   "rodada": "Supercopa Saudita - final",
-   "inicio": "2026-12-23T13:00:00-03:00",
-   "comp": "saudita",
-   "casa": "Al Nassr",
-   "fora": "Al Ahli",
-   "canais": [
-    "band",
-    "goat",
-    "xsports"
-   ],
-   "status": "confirmado",
-   "links": {
-    "band": "https://www.youtube.com/results?search_query=Esporte+na+Band+ao+vivo",
-    "goat": "https://www.youtube.com/@canalgoatbr"
-   },
-   "nota": "Final",
-   "pg": "/jogo/al-nassr-x-al-ahli-23-12-2026/"
-  },
   {
    "inicio": "2026-12-26T09:30:00-03:00",
    "comp": "premier",
@@ -3049,6 +3030,179 @@
    "ed": "20270107",
    "rodada": "Copa do Brasil - 1ª fase",
    "pg": "/jogo/luverdense-x-gurupi-07-01-2027/"
+  },
+  {
+   "inicio": "2027-01-08T10:35:00-03:00",
+   "comp": "saudita",
+   "casa": "Al Faisaly",
+   "fora": "Al Hilal",
+   "local": "Al Majma'a Sport City Stadium, Al Majma'ah",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401900832",
+   "lg": "ksa.1",
+   "ed": "20270108",
+   "pg": "/jogo/al-faisaly-x-al-hilal-08-01-2027/"
+  },
+  {
+   "inicio": "2027-01-08T11:45:00-03:00",
+   "comp": "saudita",
+   "casa": "Al Khaleej",
+   "fora": "Al Taawoun",
+   "local": "Prince Mohammed Bin Fahd Stadium, Dammam",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401900834",
+   "lg": "ksa.1",
+   "ed": "20270108",
+   "pg": "/jogo/al-khaleej-x-al-taawoun-08-01-2027/"
+  },
+  {
+   "inicio": "2027-01-08T14:00:00-03:00",
+   "comp": "saudita",
+   "casa": "Al Ahli",
+   "fora": "Al Diriyah",
+   "local": "Prince Abdullah Al-Faisal Stadium, Jeddah",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401900837",
+   "lg": "ksa.1",
+   "ed": "20270108",
+   "pg": "/jogo/al-ahli-x-al-diriyah-08-01-2027/"
+  },
+  {
+   "inicio": "2027-01-08T16:00:00-03:00",
+   "comp": "eredivisie",
+   "casa": "FC Twente",
+   "fora": "Fortuna Sittard",
+   "local": "De Grolsch Veste, Enschede",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401875502",
+   "lg": "ned.1",
+   "ed": "20270108",
+   "pg": "/jogo/fc-twente-x-fortuna-sittard-08-01-2027/"
+  },
+  {
+   "inicio": "2027-01-08T16:30:00-03:00",
+   "comp": "bundesliga",
+   "casa": "Borussia Dortmund",
+   "fora": "Mainz",
+   "local": "Signal Iduna Park, Aue",
+   "canais": [
+    "onefootball"
+   ],
+   "status": "a_confirmar",
+   "eid": "401884691",
+   "lg": "ger.1",
+   "ed": "20270108",
+   "pg": "/jogo/borussia-dortmund-x-mainz-08-01-2027/"
+  },
+  {
+   "inicio": "2027-01-08T16:30:00-03:00",
+   "comp": "fa-cup",
+   "casa": "Leicester City",
+   "fora": "Wigan Athletic",
+   "local": "King Power Stadium, Leicester",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401939119",
+   "lg": "eng.fa",
+   "ed": "20270108",
+   "pg": "/jogo/leicester-city-x-wigan-athletic-08-01-2027/"
+  },
+  {
+   "inicio": "2027-01-08T16:30:00-03:00",
+   "comp": "fa-cup",
+   "casa": "Southampton",
+   "fora": "Millwall",
+   "local": "St. Mary's Stadium, Southampton",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401939121",
+   "lg": "eng.fa",
+   "ed": "20270108",
+   "pg": "/jogo/southampton-x-millwall-08-01-2027/"
+  },
+  {
+   "inicio": "2027-01-08T16:30:00-03:00",
+   "comp": "fa-cup",
+   "casa": "Wolverhampton Wanderers",
+   "fora": "Everton",
+   "local": "Molineux Stadium, Wolverhampton",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401939110",
+   "lg": "eng.fa",
+   "ed": "20270108",
+   "pg": "/jogo/wolverhampton-wanderers-x-everton-08-01-2027/"
+  },
+  {
+   "inicio": "2027-01-08T16:45:00-03:00",
+   "comp": "fa-cup",
+   "casa": "Bradford City",
+   "fora": "Arsenal",
+   "local": "Valley Parade, Bradford",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401939126",
+   "lg": "eng.fa",
+   "ed": "20270108",
+   "pg": "/jogo/bradford-city-x-arsenal-08-01-2027/"
+  },
+  {
+   "inicio": "2027-01-08T17:00:00-03:00",
+   "comp": "laliga",
+   "casa": "Elche",
+   "fora": "Getafe",
+   "local": "Estádio Martínez Valero, Elche",
+   "canais": [
+    "cazetv"
+   ],
+   "status": "a_confirmar",
+   "eid": "401882742",
+   "lg": "esp.1",
+   "ed": "20270108",
+   "pg": "/jogo/elche-x-getafe-08-01-2027/"
+  },
+  {
+   "inicio": "2027-01-08T22:00:00-03:00",
+   "comp": "ligamx",
+   "casa": "Atlante",
+   "fora": "Querétaro",
+   "local": "Estádio Banorte, Mexico City",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401944096",
+   "lg": "mex.1",
+   "ed": "20270108",
+   "pg": "/jogo/atlante-x-queretaro-08-01-2027/"
+  },
+  {
+   "inicio": "2027-01-09T00:00:00-03:00",
+   "comp": "ligamx",
+   "casa": "Atlas",
+   "fora": "León",
+   "local": "Estádio Jalisco, Guadalajara",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401943976",
+   "lg": "mex.1",
+   "ed": "20270108",
+   "pg": "/jogo/atlas-x-leon-09-01-2027/"
+  },
+  {
+   "inicio": "2027-01-09T00:00:00-03:00",
+   "comp": "ligamx",
+   "casa": "FC Juárez",
+   "fora": "Cruz Azul",
+   "local": "Estádio Olímpico Benito Juárez, Ciudad Juárez",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401944065",
+   "lg": "mex.1",
+   "ed": "20270108",
+   "pg": "/jogo/fc-juarez-x-cruz-azul-09-01-2027/"
   }
  ],
  "popularidade": {
@@ -3161,8 +3315,6 @@
   "decisivo": 5
  },
  "escudos": {
-  "Al Nassr": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/817.png&h=80&w=80",
-  "Al Ahli": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/8346.png&h=80&w=80",
   "Aston Villa": "https://r2.thesportsdb.com/images/media/team/badge/uwzw561787679026.png",
   "Leeds": "https://r2.thesportsdb.com/images/media/team/badge/jcgrml1756649030.png",
   "Bolton Wanderers": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/358.png&h=80&w=80",
@@ -3230,6 +3382,8 @@
   "Abha": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21833.png&h=80&w=80",
   "Al Fateh": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/13033.png&h=80&w=80",
   "Neom SC": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/130899.png&h=80&w=80",
+  "Al Ahli": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/8346.png&h=80&w=80",
+  "Al Nassr": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/817.png&h=80&w=80",
   "Al Hilal": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/929.png&h=80&w=80",
   "Cagliari": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2925.png&h=80&w=80",
   "Genoa": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3263.png&h=80&w=80",
@@ -3319,7 +3473,20 @@
   "Sporting Gijón": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3788.png&h=80&w=80",
   "Boavista": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/900.png&h=80&w=80",
   "Luverdense": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/15576.png&h=80&w=80",
-  "Gurupi": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/15556.png&h=80&w=80"
+  "Gurupi": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/15556.png&h=80&w=80",
+  "FC Twente": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/152.png&h=80&w=80",
+  "Fortuna Sittard": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/143.png&h=80&w=80",
+  "Borussia Dortmund": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/124.png&h=80&w=80",
+  "Mainz": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2950.png&h=80&w=80",
+  "Leicester City": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/375.png&h=80&w=80",
+  "Wigan Athletic": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/350.png&h=80&w=80",
+  "Bradford City": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/387.png&h=80&w=80",
+  "Atlante": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/226.png&h=80&w=80",
+  "Querétaro": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/222.png&h=80&w=80",
+  "Atlas": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/216.png&h=80&w=80",
+  "León": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/228.png&h=80&w=80",
+  "FC Juárez": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/17851.png&h=80&w=80",
+  "Cruz Azul": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/218.png&h=80&w=80"
  },
  "logos_ligas": {
   "amistoso": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/53.png&h=80&w=80",
@@ -3396,10 +3563,6 @@
   "turquia": "trda"
  },
  "passados": [
-  {
-   "d": "2026-12-10",
-   "n": 40
-  },
   {
    "d": "2026-12-11",
    "n": 10
