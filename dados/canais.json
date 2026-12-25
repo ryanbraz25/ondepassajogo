@@ -1,43 +1,7 @@
 {
   "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
-  "atualizado": "2026-12-24T12:20:00-03:00",
+  "atualizado": "2026-12-25T00:05:00-03:00",
   "jogos": [
-    {
-      "data": "2026-12-22",
-      "casa": "Braga",
-      "fora": "Académico de Viseu",
-      "canais": [
-        "espn",
-        "disney"
-      ],
-      "status": "confirmado"
-    },
-    {
-      "data": "2026-12-22",
-      "casa": "Inter de Milão",
-      "fora": "Lazio",
-      "canais": [
-        "sportynet"
-      ],
-      "status": "confirmado",
-      "links": {
-        "sportynet": "https://www.youtube.com/@SportyNetBrasil"
-      },
-      "inicio": "2026-12-22T17:00:00-03:00",
-      "comp": "serie-a-ita",
-      "rodada": "Supercopa da Itália - final",
-      "nota": "Final"
-    },
-    {
-      "data": "2026-12-22",
-      "casa": "Sporting CP",
-      "fora": "Estoril",
-      "canais": [
-        "espn",
-        "disney"
-      ],
-      "status": "confirmado"
-    },
     {
       "rodada": "Supercopa Saudita - final",
       "inicio": "2026-12-23T13:00:00-03:00",
@@ -72,7 +36,6 @@
       "casa": "Blackburn Rovers",
       "fora": "Birmingham City",
       "canais": [
-        "espn",
         "disney"
       ],
       "status": "a_confirmar"
@@ -135,7 +98,6 @@
       "casa": "Sheffield United",
       "fora": "Middlesbrough",
       "canais": [
-        "espn",
         "disney"
       ],
       "status": "a_confirmar"
@@ -523,6 +485,16 @@
     },
     {
       "data": "2027-01-05",
+      "casa": "Rayo Majadahonda",
+      "fora": "Atlético de Madrid",
+      "canais": [
+        "disney"
+      ],
+      "status": "a_confirmar",
+      "rodada": "Copa do Rei"
+    },
+    {
+      "data": "2027-01-05",
       "casa": "Uniáo TO",
       "fora": "Sinop",
       "canais": [
@@ -543,14 +515,34 @@
     },
     {
       "data": "2027-01-06",
+      "casa": "Antequera CF",
+      "fora": "Real Sociedad",
+      "canais": [
+        "disney"
+      ],
+      "status": "a_confirmar",
+      "rodada": "Copa do Rei"
+    },
+    {
+      "data": "2027-01-06",
+      "casa": "Athletic Club",
+      "fora": "Deportivo",
+      "canais": [
+        "disney"
+      ],
+      "status": "a_confirmar",
+      "rodada": "Copa do Rei"
+    },
+    {
+      "data": "2027-01-06",
       "casa": "Atlético-MG",
       "fora": "Itabirito",
       "canais": [
         "sportv",
         "premiere"
       ],
-      "status": "a_confirmar",
-      "rodada": "1ª rodada"
+      "status": "confirmado",
+      "rodada": "Mineiro - 1ª rodada"
     },
     {
       "data": "2027-01-06",
@@ -562,6 +554,16 @@
       ],
       "status": "confirmado",
       "rodada": "Copa do Brasil - 1ª fase"
+    },
+    {
+      "data": "2027-01-06",
+      "casa": "CE Europa",
+      "fora": "Real Madrid",
+      "canais": [
+        "disney"
+      ],
+      "status": "a_confirmar",
+      "rodada": "Copa do Rei"
     },
     {
       "data": "2027-01-06",
@@ -639,8 +641,8 @@
         "sportv",
         "premiere"
       ],
-      "status": "a_confirmar",
-      "rodada": "1ª rodada"
+      "status": "confirmado",
+      "rodada": "Mineiro - 1ª rodada"
     },
     {
       "data": "2027-01-06",
@@ -661,8 +663,8 @@
         "sportv",
         "premiere"
       ],
-      "status": "a_confirmar",
-      "rodada": "1ª rodada"
+      "status": "confirmado",
+      "rodada": "Mineiro - 1ª rodada"
     },
     {
       "data": "2027-01-06",
@@ -683,6 +685,16 @@
       ],
       "status": "confirmado",
       "rodada": "Copa do Brasil - 1ª fase"
+    },
+    {
+      "data": "2027-01-07",
+      "casa": "Castellón",
+      "fora": "Real Betis",
+      "canais": [
+        "disney"
+      ],
+      "status": "a_confirmar",
+      "rodada": "Copa do Rei"
     },
     {
       "data": "2027-01-07",
@@ -718,6 +730,26 @@
     },
     {
       "data": "2027-01-07",
+      "casa": "Sporting Gijón",
+      "fora": "Barcelona",
+      "canais": [
+        "disney"
+      ],
+      "status": "a_confirmar",
+      "rodada": "Copa do Rei"
+    },
+    {
+      "data": "2027-01-07",
+      "casa": "Tenerife",
+      "fora": "Sevilla",
+      "canais": [
+        "disney"
+      ],
+      "status": "a_confirmar",
+      "rodada": "Copa do Rei"
+    },
+    {
+      "data": "2027-01-07",
       "casa": "URT",
       "fora": "Boavista",
       "canais": [
@@ -726,6 +758,16 @@
       ],
       "status": "confirmado",
       "rodada": "Copa do Brasil - 1ª fase"
+    },
+    {
+      "data": "2027-01-07",
+      "casa": "Valencia",
+      "fora": "Alavés",
+      "canais": [
+        "disney"
+      ],
+      "status": "a_confirmar",
+      "rodada": "Copa do Rei"
     }
   ]
 }
