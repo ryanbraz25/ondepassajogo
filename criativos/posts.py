@@ -106,7 +106,7 @@ def slides():
     out.append(("carrossel_1_capa", 1080, 1350, TOP + f"""
 <div style='margin-top:150px' class='big'>Onde passa<br>cada jogo do<br><em>fim de semana</em></div>
 <div style='font:700 52px Barlow;margin-top:40px'>Sábado {sab:%d/%m} e domingo {dom:%d/%m} · horário de Brasília</div>
-<div style='margin-top:60px'><span class='tag'>Arrasta para o lado →</span></div>
+<div style='margin-top:60px'><span class='tag'>Os jogos estão aqui do lado →</span></div>
 <div class='foot'><span>Salva para consultar na hora do jogo</span></div>"""))
     for i, d in enumerate((sab, dom)):
         js = jogos_do_dia(d.isoformat(), 7)
