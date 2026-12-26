@@ -520,7 +520,7 @@
  },
  "401878733": {
   "achada": "2026-12-26T14:31-03:00",
-  "atualizada": "2026-12-26T15:26-03:00",
+  "atualizada": "2026-12-26T16:21-03:00",
   "casa": {
    "esquema": "4-3-3",
    "reservas": [
@@ -596,7 +596,8 @@
      "nome": "K. Tzolakis",
      "pos": "G",
      "st": {
-      "df": 3
+      "df": 5,
+      "gs": 1
      }
     },
     {
@@ -604,14 +605,21 @@
      "id": "311173",
      "n": "18",
      "nome": "B. Norton-Cuffy",
-     "pos": "RB"
+     "pos": "RB",
+     "st": {
+      "am": 1,
+      "fc": 1
+     }
     },
     {
      "fp": 3,
      "id": "356212",
      "n": "32",
      "nome": "N. Mendy",
-     "pos": "LB"
+     "pos": "LB",
+     "st": {
+      "fs": 1
+     }
     },
     {
      "fp": 4,
@@ -620,6 +628,7 @@
      "nome": "L. Gourna-Douath",
      "pos": "CM",
      "st": {
+      "ch": 2,
       "fs": 2
      }
     },
@@ -628,7 +637,10 @@
      "id": "178051",
      "n": "6",
      "nome": "S. Ajayi",
-     "pos": "CD-R"
+     "pos": "CD-R",
+     "st": {
+      "fc": 1
+     }
     },
     {
      "fp": 6,
@@ -642,7 +654,10 @@
      "id": "153613",
      "n": "25",
      "nome": "M. Crooks",
-     "pos": "RM"
+     "pos": "RM",
+     "st": {
+      "imp": 1
+     }
     },
     {
      "fp": 8,
@@ -656,7 +671,11 @@
      "id": "366363",
      "n": "28",
      "nome": "I. Ansah",
-     "pos": "F"
+     "pos": "F",
+     "st": {
+      "ch": 1,
+      "fs": 1
+     }
     },
     {
      "fp": 10,
@@ -665,6 +684,8 @@
      "nome": "M. Belloumi",
      "pos": "RF",
      "st": {
+      "cg": 1,
+      "ch": 1,
       "fc": 1,
       "imp": 1
      }
@@ -756,7 +777,10 @@
      "id": "196876",
      "n": "1",
      "nome": "A. Becker",
-     "pos": "G"
+     "pos": "G",
+     "st": {
+      "df": 1
+     }
     },
     {
      "fp": 2,
@@ -793,7 +817,8 @@
      "pos": "CD-R",
      "st": {
       "cg": 1,
-      "ch": 1
+      "ch": 1,
+      "fc": 1
      }
     },
     {
@@ -810,9 +835,10 @@
      "nome": "D. Szoboszlai",
      "pos": "RM",
      "st": {
+      "a": 1,
       "cg": 1,
-      "ch": 1,
-      "fc": 1
+      "ch": 2,
+      "fc": 2
      }
     },
     {
@@ -820,7 +846,12 @@
      "id": "249299",
      "n": "10",
      "nome": "A. Mac Allister",
-     "pos": "LM"
+     "pos": "LM",
+     "st": {
+      "cg": 1,
+      "ch": 1,
+      "g": 1
+     }
     },
     {
      "fp": 9,
@@ -829,8 +860,8 @@
      "nome": "A. Isak",
      "pos": "F",
      "st": {
-      "cg": 1,
-      "ch": 1
+      "cg": 3,
+      "ch": 6
      }
     },
     {
@@ -840,7 +871,7 @@
      "nome": "R. Ngumoha",
      "pos": "RF",
      "st": {
-      "ch": 1,
+      "ch": 2,
       "fc": 1
      }
     },
@@ -849,7 +880,10 @@
      "id": "397545",
      "n": "23",
      "nome": "V. Muñoz",
-     "pos": "LF"
+     "pos": "LF",
+     "st": {
+      "fs": 2
+     }
     }
    ]
   },
@@ -8987,551 +9021,6 @@
   ],
   "time_casa": "Sporting CP",
   "time_fora": "Estoril",
-  "v": 3
- },
- "401885363": {
-  "achada": "2026-12-22T17:37-03:00",
-  "atualizada": "2026-12-22T19:41-03:00",
-  "casa": {
-   "esquema": "4-2-3-1",
-   "reservas": [
-    {
-     "e": "88'",
-     "fp": 0,
-     "id": "328795",
-     "n": "34",
-     "nome": "D. Tiknaz",
-     "pos": "SUB"
-    },
-    {
-     "fp": 0,
-     "id": "250906",
-     "n": "6",
-     "nome": "V. Carvalho",
-     "pos": "SUB"
-    },
-    {
-     "e": "78'",
-     "fp": 0,
-     "id": "398386",
-     "n": "50",
-     "nome": "Diego Rodrigues",
-     "pos": "SUB",
-     "st": {
-      "ch": 1
-     }
-    },
-    {
-     "fp": 0,
-     "id": "301417",
-     "n": "26",
-     "nome": "B. Arrey-Mbi",
-     "pos": "SUB"
-    },
-    {
-     "fp": 0,
-     "id": "343969",
-     "n": "23",
-     "nome": "D. Huseinbasic",
-     "pos": "SUB"
-    },
-    {
-     "fp": 0,
-     "id": "3113464",
-     "n": "98",
-     "nome": "F. Da Costa",
-     "pos": "SUB"
-    },
-    {
-     "fp": 0,
-     "id": "370134",
-     "n": "78",
-     "nome": "J. Carvalho",
-     "pos": "SUB"
-    },
-    {
-     "e": "78'",
-     "fp": 0,
-     "id": "347459",
-     "n": "20",
-     "nome": "M. Dorgeles",
-     "pos": "SUB",
-     "st": {
-      "ch": 1
-     }
-    },
-    {
-     "fp": 0,
-     "id": "422037",
-     "n": "96",
-     "nome": "Afonso Sousa",
-     "pos": "SUB"
-    },
-    {
-     "e": "78'",
-     "fp": 0,
-     "id": "364204",
-     "n": "17",
-     "nome": "J. Milosevic",
-     "pos": "SUB",
-     "st": {
-      "fc": 1
-     }
-    },
-    {
-     "e": "71'",
-     "fp": 0,
-     "id": "98573",
-     "n": "77",
-     "nome": "G. Martínez",
-     "pos": "SUB",
-     "st": {
-      "ch": 1,
-      "fs": 1
-     }
-    },
-    {
-     "fp": 0,
-     "id": "151272",
-     "n": "12",
-     "nome": "T. Sá",
-     "pos": "SUB"
-    }
-   ],
-   "titulares": [
-    {
-     "fp": 1,
-     "id": "340560",
-     "n": "31",
-     "nome": "Bernardo",
-     "pos": "G",
-     "st": {
-      "df": 1,
-      "gs": 2
-     }
-    },
-    {
-     "fp": 2,
-     "id": "265984",
-     "n": "2",
-     "nome": "V. Gómez",
-     "pos": "RB",
-     "st": {
-      "fc": 2,
-      "imp": 1
-     }
-    },
-    {
-     "fp": 3,
-     "id": "352651",
-     "n": "7",
-     "nome": "D. Travassos",
-     "pos": "LB",
-     "st": {
-      "cg": 2,
-      "ch": 3,
-      "fs": 1
-     }
-    },
-    {
-     "fp": 4,
-     "id": "326029",
-     "n": "29",
-     "nome": "Gorby",
-     "pos": "LM",
-     "s": "78'",
-     "st": {
-      "fc": 1
-     }
-    },
-    {
-     "fp": 5,
-     "id": "310231",
-     "n": "22",
-     "nome": "S. Barcia",
-     "pos": "CD-R",
-     "st": {
-      "ch": 2,
-      "fc": 1
-     }
-    },
-    {
-     "fp": 6,
-     "id": "338057",
-     "n": "44",
-     "nome": "A. Bajrami",
-     "pos": "CD-L",
-     "st": {
-      "ch": 1,
-      "fs": 1
-     }
-    },
-    {
-     "fp": 7,
-     "id": "297080",
-     "n": "11",
-     "nome": "G. Silva",
-     "pos": "AM-R",
-     "s": "71'",
-     "st": {
-      "cg": 2,
-      "ch": 4,
-      "fs": 1,
-      "g": 1
-     }
-    },
-    {
-     "fp": 8,
-     "id": "50959",
-     "n": "8",
-     "nome": "J. Moutinho",
-     "pos": "RM",
-     "s": "88'",
-     "st": {
-      "a": 1,
-      "fc": 1,
-      "fs": 1
-     }
-    },
-    {
-     "fp": 9,
-     "id": "285434",
-     "n": "9",
-     "nome": "F. Navarro",
-     "pos": "F",
-     "s": "78'",
-     "st": {
-      "ch": 3,
-      "fc": 2,
-      "fs": 2
-     }
-    },
-    {
-     "fp": 10,
-     "id": "184423",
-     "n": "21",
-     "nome": "R. Horta",
-     "pos": "AM",
-     "st": {
-      "cg": 2,
-      "ch": 2,
-      "g": 1
-     }
-    },
-    {
-     "fp": 11,
-     "id": "303808",
-     "n": "10",
-     "nome": "P. Víctor",
-     "pos": "AM-L",
-     "s": "78'",
-     "st": {
-      "am": 1,
-      "cg": 2,
-      "ch": 5,
-      "fc": 2,
-      "g": 1
-     }
-    }
-   ]
-  },
-  "comp": "portugal",
-  "completa": true,
-  "fora": {
-   "esquema": "4-2-3-1",
-   "reservas": [
-    {
-     "fp": 0,
-     "id": "351547",
-     "n": "5",
-     "nome": "P. Barcelos",
-     "pos": "SUB"
-    },
-    {
-     "fp": 0,
-     "id": "5338680",
-     "n": "70",
-     "nome": "A. Ribeiro Nunes",
-     "pos": "SUB"
-    },
-    {
-     "e": "72'",
-     "fp": 0,
-     "id": "416642",
-     "n": "45",
-     "nome": "A. Mestanza",
-     "pos": "SUB",
-     "st": {
-      "fs": 2
-     }
-    },
-    {
-     "e": "56'",
-     "fp": 0,
-     "id": "297367",
-     "n": "22",
-     "nome": "N. Mortimer",
-     "pos": "SUB",
-     "st": {
-      "cg": 1,
-      "ch": 1,
-      "g": 1
-     }
-    },
-    {
-     "fp": 0,
-     "id": "262096",
-     "n": "1",
-     "nome": "M. Lavín",
-     "pos": "SUB"
-    },
-    {
-     "fp": 0,
-     "id": "5338681",
-     "n": "97",
-     "nome": "G. Neves Cardoso",
-     "pos": "SUB"
-    },
-    {
-     "e": "88'",
-     "fp": 0,
-     "id": "358463",
-     "n": "77",
-     "nome": "Paulinho",
-     "pos": "SUB"
-    },
-    {
-     "fp": 0,
-     "id": "356065",
-     "n": "29",
-     "nome": "A. Babic",
-     "pos": "SUB"
-    },
-    {
-     "e": "88'",
-     "fp": 0,
-     "id": "286966",
-     "n": "75",
-     "nome": "Robinho",
-     "pos": "SUB"
-    },
-    {
-     "e": "72'",
-     "fp": 0,
-     "id": "282669",
-     "n": "17",
-     "nome": "V. Fernández",
-     "pos": "SUB",
-     "st": {
-      "a": 1
-     }
-    },
-    {
-     "fp": 0,
-     "id": "212327",
-     "n": "12",
-     "nome": "J. Soriano",
-     "pos": "SUB"
-    },
-    {
-     "fp": 0,
-     "id": "411406",
-     "n": "47",
-     "nome": "L. Gohi",
-     "pos": "SUB"
-    }
-   ],
-   "titulares": [
-    {
-     "fp": 1,
-     "id": "286700",
-     "n": "98",
-     "nome": "Ewerton",
-     "pos": "G",
-     "st": {
-      "am": 1,
-      "df": 5,
-      "fc": 1,
-      "gs": 3
-     }
-    },
-    {
-     "fp": 2,
-     "id": "344846",
-     "n": "21",
-     "nome": "T. Domingos",
-     "pos": "RB",
-     "s": "88'",
-     "st": {
-      "ch": 1
-     }
-    },
-    {
-     "fp": 3,
-     "id": "411414",
-     "n": "57",
-     "nome": "G. Costa",
-     "pos": "LB",
-     "st": {
-      "ch": 1,
-      "fs": 1
-     }
-    },
-    {
-     "fp": 4,
-     "id": "351479",
-     "n": "6",
-     "nome": "A. Ceitil",
-     "pos": "LM",
-     "st": {
-      "fc": 4
-     }
-    },
-    {
-     "fp": 5,
-     "id": "303126",
-     "n": "41",
-     "nome": "A. Correia",
-     "pos": "CD-R",
-     "s": "88'"
-    },
-    {
-     "fp": 6,
-     "id": "278901",
-     "n": "2",
-     "nome": "N. Michelis",
-     "pos": "CD-L"
-    },
-    {
-     "fp": 7,
-     "id": "384207",
-     "n": "31",
-     "nome": "João Guilherme",
-     "pos": "AM-R",
-     "s": "72'",
-     "st": {
-      "fc": 1,
-      "fs": 1
-     }
-    },
-    {
-     "fp": 8,
-     "id": "233987",
-     "n": "8",
-     "nome": "C. Kahraman",
-     "pos": "RM",
-     "s": "72'",
-     "st": {
-      "a": 1,
-      "cg": 1,
-      "ch": 3,
-      "fs": 1
-     }
-    },
-    {
-     "fp": 9,
-     "id": "270648",
-     "n": "33",
-     "nome": "A. Clóvis",
-     "pos": "F",
-     "st": {
-      "cg": 1,
-      "ch": 1,
-      "fs": 1,
-      "g": 1,
-      "imp": 1
-     }
-    },
-    {
-     "fp": 10,
-     "id": "321256",
-     "n": "14",
-     "nome": "S. Messeguem",
-     "pos": "AM",
-     "st": {
-      "fc": 1
-     }
-    },
-    {
-     "fp": 11,
-     "id": "350718",
-     "n": "10",
-     "nome": "Á. Zamora",
-     "pos": "AM-L",
-     "s": "56'",
-     "st": {
-      "fc": 1,
-      "fs": 3
-     }
-    }
-   ]
-  },
-  "inicio": "2026-12-22T15:45:00-03:00",
-  "pg": "",
-  "subs": [
-   {
-    "ent": "N. Mortimer",
-    "l": "f",
-    "m": "56'",
-    "sai": "Á. Zamora"
-   },
-   {
-    "ent": "G. Martínez",
-    "l": "c",
-    "m": "71'",
-    "sai": "G. Silva"
-   },
-   {
-    "ent": "A. Mestanza",
-    "l": "f",
-    "m": "72'",
-    "sai": "C. Kahraman"
-   },
-   {
-    "ent": "V. Fernández",
-    "l": "f",
-    "m": "72'",
-    "sai": "João Guilherme"
-   },
-   {
-    "ent": "J. Milosevic",
-    "l": "c",
-    "m": "78'",
-    "sai": "F. Navarro"
-   },
-   {
-    "ent": "Diego Rodrigues",
-    "l": "c",
-    "m": "78'",
-    "sai": "Gorby"
-   },
-   {
-    "ent": "M. Dorgeles",
-    "l": "c",
-    "m": "78'",
-    "sai": "P. Víctor"
-   },
-   {
-    "ent": "Paulinho",
-    "l": "f",
-    "m": "88'",
-    "sai": "T. Domingos"
-   },
-   {
-    "ent": "Robinho",
-    "l": "f",
-    "m": "88'",
-    "sai": "A. Correia"
-   },
-   {
-    "ent": "D. Tiknaz",
-    "l": "c",
-    "m": "88'",
-    "sai": "J. Moutinho"
-   }
-  ],
-  "time_casa": "Braga",
-  "time_fora": "Académico de Viseu",
   "v": 3
  }
 }
