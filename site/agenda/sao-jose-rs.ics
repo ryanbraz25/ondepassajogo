@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Onde Passa Jogo//Agenda de jogos//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jogos do São José-RS · Onde Passa Jogo
+X-WR-CALDESC:Jogos do São José-RS com horário de Brasília e onde assist
+ ir. Atualiza sozinho: https://ondepassajogo.com.br/time/sao-jose-rs/
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:espn-401940782@ondepassajogo.com.br
+DTSTAMP:20261226T032042Z
+LAST-MODIFIED:20261226T032042Z
+SUMMARY:São José-RS x Internacional
+DTSTART:20270109T200000Z
+DTEND:20270109T220000Z
+LOCATION:Francisco Novelletto Neto (Passo d'Areia)\, Porto Alegre
+DESCRIPTION:Gauchão\nOnde passa: canais ainda não anunciados\nDetalhes e 
+ onde assistir: https://ondepassajogo.com.br/jogo/sao-jose-rs-x-internacion
+ al-09-01-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:Gauchão
+URL:https://ondepassajogo.com.br/jogo/sao-jose-rs-x-internacional-09-01-202
+ 7/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Onde Passa Jogo//Agenda de jogos//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jogos do São Luiz-RS · Onde Passa Jogo
+X-WR-CALDESC:Jogos do São Luiz-RS com horário de Brasília e onde assisti
+ r. Atualiza sozinho: https://ondepassajogo.com.br/time/sao-luiz-rs/
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:espn-401940777@ondepassajogo.com.br
+DTSTAMP:20261226T032042Z
+LAST-MODIFIED:20261226T032042Z
+SUMMARY:Caxias do Sul x São Luiz-RS
+DTSTART:20270109T200000Z
+DTEND:20270109T220000Z
+LOCATION:Estádio Francisco Stédile (Centenário)\, Caxias do Sul
+DESCRIPTION:Gauchão\nOnde passa: canais ainda não anunciados\nDetalhes e 
+ onde assistir: https://ondepassajogo.com.br/jogo/caxias-do-sul-x-sao-luiz-
+ rs-09-01-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:Gauchão
+URL:https://ondepassajogo.com.br/jogo/caxias-do-sul-x-sao-luiz-rs-09-01-202
+ 7/
+END:VEVENT
+END:VCALENDAR
