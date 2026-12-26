@@ -1,6 +1,6 @@
 {
   "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
-  "atualizado": "2026-12-25T23:55:00-03:00",
+  "atualizado": "2026-12-26T12:30:00-03:00",
   "jogos": [
     {
       "data": "2026-12-26",
@@ -858,6 +858,74 @@
       ],
       "status": "a_confirmar",
       "rodada": "Copa do Rei"
+    },
+    {
+      "data": "2027-01-09",
+      "casa": "América-MG",
+      "fora": "North EC",
+      "canais": [
+        "sportv",
+        "premiere"
+      ],
+      "status": "a_confirmar"
+    },
+    {
+      "data": "2027-01-09",
+      "casa": "Capivariano",
+      "fora": "Palmeiras",
+      "canais": [
+        "record",
+        "cazetv",
+        "hbomax"
+      ],
+      "status": "confirmado",
+      "rodada": "Paulista - 1ª rodada",
+      "links": {
+        "cazetv": "https://www.youtube.com/@CazeTV"
+      },
+      "nota": "Record na TV aberta e CazéTV no YouTube"
+    },
+    {
+      "data": "2027-01-09",
+      "casa": "Corinthians",
+      "fora": "Novorizontino",
+      "canais": [
+        "tnt",
+        "hbomax"
+      ],
+      "status": "confirmado",
+      "rodada": "Paulista - 1ª rodada"
+    },
+    {
+      "data": "2027-01-09",
+      "casa": "Ferroviária",
+      "fora": "Portuguesa",
+      "canais": [
+        "hbomax"
+      ],
+      "status": "confirmado",
+      "rodada": "Paulista - 1ª rodada"
+    },
+    {
+      "data": "2027-01-09",
+      "casa": "Red Bull Bragantino",
+      "fora": "EC Noroeste",
+      "canais": [
+        "tnt",
+        "hbomax"
+      ],
+      "status": "confirmado",
+      "rodada": "Paulista - 1ª rodada"
+    },
+    {
+      "data": "2027-01-09",
+      "casa": "Uberlândia",
+      "fora": "Atlético-MG",
+      "canais": [
+        "sportv",
+        "premiere"
+      ],
+      "status": "a_confirmar"
     }
   ]
 }
