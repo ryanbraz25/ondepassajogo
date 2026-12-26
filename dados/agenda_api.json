@@ -877,6 +877,10 @@
   ],
   "lg": "eng.1",
   "local": "Tottenham Hotspur Stadium, London",
+  "placar": {
+   "casa": 1,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401878732": {
@@ -956,10 +960,20 @@
     "l": "f",
     "m": "57'",
     "n": "C. Kostoulas"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "90'",
+    "n": "Y. Ayari"
    }
   ],
   "lg": "eng.1",
   "local": "Craven Cottage, London",
+  "placar": {
+   "casa": 0,
+   "fora": 4
+  },
   "status": "a_confirmar"
  },
  "espn:401878735": {
@@ -1629,6 +1643,10 @@
   "inicio": "2026-12-26T12:00:00-03:00",
   "lg": "eng.1",
   "local": "Portman Road, Ipswich",
+  "placar": {
+   "casa": 0,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401879197": {
@@ -1664,6 +1682,10 @@
   ],
   "lg": "eng.1",
   "local": "Hill Dickinson Stadium, Liverpool",
+  "placar": {
+   "casa": 0,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401879657": {
@@ -2136,10 +2158,26 @@
     "l": "f",
     "m": "72'",
     "n": "R. Stewart"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "78'",
+    "n": "M. Mané"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "90+1'",
+    "n": "J. Opoku"
    }
   ],
   "lg": "eng.2",
   "local": "Molineux Stadium, Wolverhampton",
+  "placar": {
+   "casa": 2,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401879679": {
@@ -2175,6 +2213,10 @@
   ],
   "lg": "eng.2",
   "local": "London Stadium, London",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401879680": {
@@ -2216,6 +2258,10 @@
   ],
   "lg": "eng.2",
   "local": "bet365 Stadium, Stoke-on-Trent",
+  "placar": {
+   "casa": 1,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401879681": {
@@ -2268,8 +2314,26 @@
   "fase": "regular-season",
   "fora": "Bristol City",
   "inicio": "2026-12-26T12:00:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "c",
+    "m": "86'",
+    "n": "I. Alemayehu"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "90+2'",
+    "n": "S. Greenwood"
+   }
+  ],
   "lg": "eng.2",
   "local": "MATRADE Loftus Road, London",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401880070": {
@@ -2295,10 +2359,20 @@
     "l": "f",
     "m": "73'",
     "n": "O. Fraulo"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "90+3'",
+    "n": "A. Devine"
    }
   ],
   "lg": "eng.2",
   "local": "Deepdale, Preston",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401880071": {
@@ -2348,10 +2422,32 @@
     "l": "f",
     "m": "48'",
     "n": "M. Boadu"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "78'",
+    "n": "A. Kamara"
+   },
+   {
+    "k": "c",
+    "l": "f",
+    "m": "87'",
+    "n": "M. Dia"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "89'",
+    "n": "I. Bravo"
    }
   ],
   "lg": "eng.2",
   "local": "Fratton Park, Portsmouth",
+  "placar": {
+   "casa": 4,
+   "fora": 4
+  },
   "status": "a_confirmar"
  },
  "espn:401880072": {
@@ -2371,8 +2467,20 @@
   "fase": "regular-season",
   "fora": "West Bromwich Albion",
   "inicio": "2026-12-26T12:00:00-03:00",
+  "lances": [
+   {
+    "k": "v",
+    "l": "f",
+    "m": "88'",
+    "n": "R. Nzingoula"
+   }
+  ],
   "lg": "eng.2",
   "local": "LNER Stadium, Lincoln",
+  "placar": {
+   "casa": 0,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401880073": {
@@ -2414,6 +2522,10 @@
   ],
   "lg": "eng.2",
   "local": "The Valley, London",
+  "placar": {
+   "casa": 2,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401880074": {
@@ -2443,6 +2555,10 @@
   ],
   "lg": "eng.2",
   "local": "Cardiff City Stadium, Cardiff",
+  "placar": {
+   "casa": 0,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401880075": {
@@ -2513,10 +2629,26 @@
     "l": "f",
     "m": "39'",
     "n": "C. Vicente"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "84'",
+    "n": "D. Gray"
+   },
+   {
+    "k": "v",
+    "l": "c",
+    "m": "90+1'",
+    "n": "T. Cantwell"
    }
   ],
   "lg": "eng.2",
   "local": "Ewood Park, Blackburn",
+  "placar": {
+   "casa": 0,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401880562": {
