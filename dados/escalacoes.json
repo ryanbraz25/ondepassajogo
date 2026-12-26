@@ -520,12 +520,11 @@
  },
  "401878732": {
   "achada": "2026-12-26T17:17-03:00",
-  "atualizada": "2026-12-26T19:15-03:00",
+  "atualizada": "2026-12-26T20:10-03:00",
   "casa": {
    "esquema": "4-1-4-1",
    "reservas": [
     {
-     "e": "73'",
      "fp": 0,
      "id": "296622",
      "n": "19",
@@ -540,7 +539,6 @@
      "pos": "SUB"
     },
     {
-     "e": "73'",
      "fp": 0,
      "id": "259517",
      "n": "28",
@@ -569,7 +567,6 @@
      "pos": "SUB"
     },
     {
-     "e": "72'",
      "fp": 0,
      "id": "179233",
      "n": "5",
@@ -584,7 +581,6 @@
      "pos": "SUB"
     },
     {
-     "e": "73'",
      "fp": 0,
      "id": "308979",
      "n": "37",
@@ -631,10 +627,9 @@
      "n": "6",
      "nome": "N. González",
      "pos": "DM",
-     "s": "73'",
      "st": {
       "fc": 2,
-      "fs": 3
+      "fs": 2
      }
     },
     {
@@ -643,7 +638,6 @@
      "n": "12",
      "nome": "M. Thiaw",
      "pos": "CD-R",
-     "s": "72'",
      "st": {
       "imp": 1
      }
@@ -666,7 +660,6 @@
      "n": "23",
      "nome": "J. Murphy",
      "pos": "RM",
-     "s": "73'",
      "st": {
       "cg": 2,
       "ch": 2,
@@ -681,10 +674,8 @@
      "n": "7",
      "nome": "Joelinton",
      "pos": "CM-R",
-     "s": "73'",
      "st": {
-      "cg": 1,
-      "ch": 3,
+      "ch": 1,
       "fc": 2,
       "fs": 1
      }
@@ -696,7 +687,7 @@
      "nome": "M. Fernandez-Pardo",
      "pos": "F",
      "st": {
-      "ch": 3,
+      "ch": 2,
       "fs": 1,
       "imp": 2
      }
@@ -726,7 +717,7 @@
    ]
   },
   "comp": "premier",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -752,15 +743,11 @@
      "pos": "SUB"
     },
     {
-     "e": "64'",
      "fp": 0,
      "id": "328464",
      "n": "33",
      "nome": "N. O'Reilly",
-     "pos": "SUB",
-     "st": {
-      "ch": 1
-     }
+     "pos": "SUB"
     },
     {
      "fp": 0,
@@ -777,15 +764,11 @@
      "pos": "SUB"
     },
     {
-     "e": "63'",
      "fp": 0,
      "id": "268641",
      "n": "7",
      "nome": "I. Ndiaye",
-     "pos": "SUB",
-     "st": {
-      "fc": 1
-     }
+     "pos": "SUB"
     },
     {
      "fp": 0,
@@ -810,7 +793,7 @@
      "nome": "G. Donnarumma",
      "pos": "G",
      "st": {
-      "df": 3,
+      "df": 2,
       "gs": 1
      }
     },
@@ -869,7 +852,6 @@
      "n": "42",
      "nome": "A. Semenyo",
      "pos": "AM-R",
-     "s": "63'",
      "st": {
       "cg": 2,
       "ch": 3,
@@ -907,7 +889,6 @@
      "n": "17",
      "nome": "E. Fernández",
      "pos": "AM",
-     "s": "64'",
      "st": {
       "fc": 1,
       "fs": 3
@@ -930,44 +911,7 @@
   },
   "inicio": "2026-12-26T17:00:00-03:00",
   "pg": "",
-  "subs": [
-   {
-    "ent": "I. Ndiaye",
-    "l": "f",
-    "m": "63'",
-    "sai": "A. Semenyo"
-   },
-   {
-    "ent": "N. O'Reilly",
-    "l": "f",
-    "m": "64'",
-    "sai": "E. Fernández"
-   },
-   {
-    "ent": "F. Schär",
-    "l": "c",
-    "m": "72'",
-    "sai": "M. Thiaw"
-   },
-   {
-    "ent": "A. Elanga",
-    "l": "c",
-    "m": "73'",
-    "sai": "J. Murphy"
-   },
-   {
-    "ent": "A. Dedic",
-    "l": "c",
-    "m": "73'",
-    "sai": "N. González"
-   },
-   {
-    "ent": "J. Willock",
-    "l": "c",
-    "m": "73'",
-    "sai": "Joelinton"
-   }
-  ],
+  "subs": [],
   "time_casa": "Newcastle",
   "time_fora": "Manchester City",
   "v": 3
