@@ -3887,6 +3887,39 @@
 "rodada": "13ª rodada",
 "status": "confirmado"
 },
+"/jogo/aston-villa-x-leeds-26-12-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "Aston Villa",
+"comp": "premier",
+"ed": "20261226",
+"eid": "401878737",
+"fora": "Leeds",
+"inicio": "2026-12-26T09:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "16'",
+"n": "N. Jackson"
+},
+{
+"k": "c",
+"l": "c",
+"m": "28'",
+"n": "I. Gruev"
+}
+],
+"lg": "eng.1",
+"local": "Villa Park, Birmingham",
+"placar": {
+"casa": 2,
+"fora": 0
+},
+"status": "confirmado"
+},
 "/jogo/aston-villa-x-paris-saint-germain-08-12-2026/": {
 "canais": [
 "tnt",
@@ -6230,6 +6263,45 @@
 },
 "status": "confirmado"
 },
+"/jogo/blackburn-rovers-x-birmingham-city-26-12-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "Blackburn Rovers",
+"comp": "championship",
+"ed": "20261226",
+"eid": "401880076",
+"fora": "Birmingham City",
+"inicio": "2026-12-26T12:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "39'",
+"n": "C. Vicente"
+},
+{
+"k": "g",
+"l": "f",
+"m": "84'",
+"n": "D. Gray"
+},
+{
+"k": "v",
+"l": "c",
+"m": "90+1'",
+"n": "T. Cantwell"
+}
+],
+"lg": "eng.2",
+"local": "Ewood Park, Blackburn",
+"placar": {
+"casa": 0,
+"fora": 2
+},
+"status": "confirmado"
+},
 "/jogo/blackburn-rovers-x-charlton-athletic-28-11-2026/": {
 "canais": [
 "disney"
@@ -6576,6 +6648,44 @@
 "local": "Toughsheet Community Stadium, Bolton",
 "placar": {
 "casa": 3,
+"fora": 1
+},
+"status": "a_confirmar"
+},
+"/jogo/bolton-wanderers-x-burnley-26-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Bolton Wanderers",
+"comp": "championship",
+"ed": "20261226",
+"eid": "401880075",
+"fora": "Burnley",
+"inicio": "2026-12-26T09:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "47'",
+"n": "S. Iling-Junior"
+},
+{
+"k": "g",
+"l": "f",
+"m": "67'",
+"n": "J. Banel"
+},
+{
+"k": "g",
+"l": "c",
+"m": "79'",
+"n": "R. Hardie"
+}
+],
+"lg": "eng.2",
+"local": "Toughsheet Community Stadium, Bolton",
+"placar": {
+"casa": 2,
 "fora": 1
 },
 "status": "a_confirmar"
@@ -8512,6 +8622,32 @@
 },
 "status": "a_confirmar"
 },
+"/jogo/cardiff-city-x-millwall-26-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Cardiff City",
+"comp": "championship",
+"ed": "20261226",
+"eid": "401880074",
+"fora": "Millwall",
+"inicio": "2026-12-26T12:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "18'",
+"n": "M. Servais"
+}
+],
+"lg": "eng.2",
+"local": "Cardiff City Stadium, Cardiff",
+"placar": {
+"casa": 0,
+"fora": 1
+},
+"status": "a_confirmar"
+},
 "/jogo/cardiff-city-x-preston-north-end-24-11-2026/": {
 "canais": [
 "disney"
@@ -9479,6 +9615,44 @@
 "placar": {
 "casa": 4,
 "fora": 0
+},
+"status": "a_confirmar"
+},
+"/jogo/charlton-athletic-x-southampton-26-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Charlton Athletic",
+"comp": "championship",
+"ed": "20261226",
+"eid": "401880073",
+"fora": "Southampton",
+"inicio": "2026-12-26T12:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "24'",
+"n": "M. Godden"
+},
+{
+"k": "g",
+"l": "f",
+"m": "45+2'",
+"n": "F. Azaz"
+},
+{
+"k": "g",
+"l": "c",
+"m": "64'",
+"n": "M. Godden"
+}
+],
+"lg": "eng.2",
+"local": "The Valley, London",
+"placar": {
+"casa": 2,
+"fora": 1
 },
 "status": "a_confirmar"
 },
@@ -12093,6 +12267,42 @@
 "rodada": "12ª rodada",
 "status": "confirmado"
 },
+"/jogo/everton-x-sunderland-26-12-2026/": {
+"canais": [
+"disney",
+"espn"
+],
+"casa": "Everton",
+"comp": "premier",
+"ed": "20261226",
+"eid": "401879197",
+"fora": "Sunderland",
+"inicio": "2026-12-26T12:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "41'",
+"n": "N. Angulo"
+},
+{
+"k": "g",
+"l": "f",
+"m": "70'",
+"n": "N. Sadiki"
+}
+],
+"lg": "eng.1",
+"links": {
+"espn": "https://www.youtube.com/watch?v=KAyFeu9yaAs"
+},
+"local": "Hill Dickinson Stadium, Liverpool",
+"placar": {
+"casa": 0,
+"fora": 2
+},
+"status": "confirmado"
+},
 "/jogo/excelsior-x-az-alkmaar-19-12-2026/": {
 "canais": [
 "disney"
@@ -14464,6 +14674,51 @@
 },
 "status": "confirmado"
 },
+"/jogo/fulham-x-brighton-26-12-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "Fulham",
+"comp": "premier",
+"ed": "20261226",
+"eid": "401878734",
+"fora": "Brighton",
+"inicio": "2026-12-26T12:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "6'",
+"n": "J. Hinshelwood"
+},
+{
+"k": "g",
+"l": "f",
+"m": "50'",
+"n": "J. Hinshelwood"
+},
+{
+"k": "g",
+"l": "f",
+"m": "57'",
+"n": "C. Kostoulas"
+},
+{
+"k": "g",
+"l": "f",
+"m": "90'",
+"n": "Y. Ayari"
+}
+],
+"lg": "eng.1",
+"local": "Craven Cottage, London",
+"placar": {
+"casa": 0,
+"fora": 4
+},
+"status": "confirmado"
+},
 "/jogo/galatasaray-x-alanyaspor-19-12-2026/": {
 "canais": [
 "espn",
@@ -16455,6 +16710,39 @@
 },
 "status": "a_confirmar"
 },
+"/jogo/hull-city-x-liverpool-26-12-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "Hull City",
+"comp": "premier",
+"ed": "20261226",
+"eid": "401878733",
+"fora": "Liverpool",
+"inicio": "2026-12-26T14:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "45+1'",
+"n": "A. Mac Allister"
+},
+{
+"k": "g",
+"l": "c",
+"m": "60'",
+"n": "J. Egan"
+}
+],
+"lg": "eng.1",
+"local": "The MKM Stadium, Hull",
+"placar": {
+"casa": 1,
+"fora": 1
+},
+"status": "confirmado"
+},
 "/jogo/hull-city-x-nottingham-forest-02-12-2026/": {
 "canais": [
 "disney"
@@ -17078,6 +17366,25 @@
 "fora": 2
 },
 "rodada": "12ª rodada",
+"status": "confirmado"
+},
+"/jogo/ipswich-town-x-brentford-26-12-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "Ipswich Town",
+"comp": "premier",
+"ed": "20261226",
+"eid": "401879196",
+"fora": "Brentford",
+"inicio": "2026-12-26T12:00:00-03:00",
+"lg": "eng.1",
+"local": "Portman Road, Ipswich",
+"placar": {
+"casa": 0,
+"fora": 0
+},
 "status": "confirmado"
 },
 "/jogo/ipswich-town-x-newcastle-12-12-2026/": {
@@ -19402,6 +19709,32 @@
 "local": "LNER Stadium, Lincoln",
 "placar": {
 "casa": 2,
+"fora": 0
+},
+"status": "a_confirmar"
+},
+"/jogo/lincoln-city-x-west-bromwich-albion-26-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Lincoln City",
+"comp": "championship",
+"ed": "20261226",
+"eid": "401880072",
+"fora": "West Bromwich Albion",
+"inicio": "2026-12-26T12:00:00-03:00",
+"lances": [
+{
+"k": "v",
+"l": "f",
+"m": "88'",
+"n": "R. Nzingoula"
+}
+],
+"lg": "eng.2",
+"local": "LNER Stadium, Lincoln",
+"placar": {
+"casa": 0,
 "fora": 0
 },
 "status": "a_confirmar"
@@ -22191,6 +22524,45 @@
 "rodada": "12ª rodada",
 "status": "a_confirmar"
 },
+"/jogo/newcastle-x-manchester-city-26-12-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "Newcastle",
+"comp": "premier",
+"ed": "20261226",
+"eid": "401878732",
+"fora": "Manchester City",
+"inicio": "2026-12-26T17:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "17'",
+"n": "E. Haaland"
+},
+{
+"k": "g",
+"l": "c",
+"m": "41'",
+"n": "J. Murphy"
+},
+{
+"k": "g",
+"l": "f",
+"m": "44'",
+"n": "J. Doku"
+}
+],
+"lg": "eng.1",
+"local": "St. James' Park, Newcastle-upon-Tyne",
+"placar": {
+"casa": 1,
+"fora": 2
+},
+"status": "confirmado"
+},
 "/jogo/newcastle-x-manchester-united-02-12-2026/": {
 "canais": [
 "espn",
@@ -24085,6 +24457,74 @@
 },
 "status": "a_confirmar"
 },
+"/jogo/portsmouth-x-watford-26-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Portsmouth",
+"comp": "championship",
+"ed": "20261226",
+"eid": "401880071",
+"fora": "Watford",
+"inicio": "2026-12-26T12:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "8'",
+"n": "O. Bailey"
+},
+{
+"k": "g",
+"l": "c",
+"m": "11'",
+"n": "Z. Swanson"
+},
+{
+"k": "g",
+"l": "c",
+"m": "44'",
+"n": "T. Shade"
+},
+{
+"k": "g",
+"l": "f",
+"m": "45+1'",
+"n": "I. Bravo"
+},
+{
+"k": "g",
+"l": "f",
+"m": "48'",
+"n": "M. Boadu"
+},
+{
+"k": "g",
+"l": "c",
+"m": "78'",
+"n": "A. Kamara"
+},
+{
+"k": "c",
+"l": "f",
+"m": "87'",
+"n": "M. Dia"
+},
+{
+"k": "g",
+"l": "f",
+"m": "89'",
+"n": "I. Bravo"
+}
+],
+"lg": "eng.2",
+"local": "Fratton Park, Portsmouth",
+"placar": {
+"casa": 4,
+"fora": 4
+},
+"status": "a_confirmar"
+},
 "/jogo/portsmouth-x-west-bromwich-albion-05-12-2026/": {
 "canais": [
 "disney"
@@ -24233,6 +24673,38 @@
 "placar": {
 "casa": 0,
 "fora": 0
+},
+"status": "a_confirmar"
+},
+"/jogo/preston-north-end-x-derby-county-26-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Preston North End",
+"comp": "championship",
+"ed": "20261226",
+"eid": "401880070",
+"fora": "Derby County",
+"inicio": "2026-12-26T12:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "73'",
+"n": "O. Fraulo"
+},
+{
+"k": "g",
+"l": "c",
+"m": "90+3'",
+"n": "A. Devine"
+}
+],
+"lg": "eng.2",
+"local": "Deepdale, Preston",
+"placar": {
+"casa": 1,
+"fora": 1
 },
 "status": "a_confirmar"
 },
@@ -24537,6 +25009,38 @@
 "placar": {
 "casa": 0,
 "fora": 2
+},
+"status": "a_confirmar"
+},
+"/jogo/queens-park-rangers-x-bristol-city-26-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Queens Park Rangers",
+"comp": "championship",
+"ed": "20261226",
+"eid": "401880069",
+"fora": "Bristol City",
+"inicio": "2026-12-26T12:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "86'",
+"n": "I. Alemayehu"
+},
+{
+"k": "g",
+"l": "f",
+"m": "90+2'",
+"n": "S. Greenwood"
+}
+],
+"lg": "eng.2",
+"local": "MATRADE Loftus Road, London",
+"placar": {
+"casa": 1,
+"fora": 1
 },
 "status": "a_confirmar"
 },
@@ -28545,6 +29049,33 @@
 },
 "status": "a_confirmar"
 },
+"/jogo/sheffield-united-x-middlesbrough-26-12-2026/": {
+"canais": [
+"espn",
+"disney"
+],
+"casa": "Sheffield United",
+"comp": "championship",
+"ed": "20261226",
+"eid": "401879681",
+"fora": "Middlesbrough",
+"inicio": "2026-12-26T09:30:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "18'",
+"n": "B. Brereton Díaz"
+}
+],
+"lg": "eng.2",
+"local": "Bramall Lane, Sheffield",
+"placar": {
+"casa": 1,
+"fora": 0
+},
+"status": "confirmado"
+},
 "/jogo/sheffield-united-x-southampton-24-11-2026/": {
 "canais": [
 "disney"
@@ -29747,6 +30278,44 @@
 },
 "status": "confirmado"
 },
+"/jogo/stoke-city-x-wrexham-26-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Stoke City",
+"comp": "championship",
+"ed": "20261226",
+"eid": "401879680",
+"fora": "Wrexham",
+"inicio": "2026-12-26T12:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "f",
+"m": "36'",
+"n": "N. Broadhead"
+},
+{
+"k": "g",
+"l": "f",
+"m": "42'",
+"n": "J. Ekomie"
+},
+{
+"k": "g",
+"l": "c",
+"m": "59'",
+"n": "M. Manhoef"
+}
+],
+"lg": "eng.2",
+"local": "bet365 Stadium, Stoke-on-Trent",
+"placar": {
+"casa": 1,
+"fora": 2
+},
+"status": "a_confirmar"
+},
 "/jogo/strasbourg-x-brest-21-11-2026/": {
 "canais": [
 "cazetv"
@@ -30590,6 +31159,32 @@
 "fora": 1
 },
 "rodada": "14ª rodada",
+"status": "confirmado"
+},
+"/jogo/tottenham-x-bournemouth-26-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Tottenham",
+"comp": "premier",
+"ed": "20261226",
+"eid": "401878731",
+"fora": "Bournemouth",
+"inicio": "2026-12-26T12:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "12'",
+"n": "J. Maddison"
+}
+],
+"lg": "eng.1",
+"local": "Tottenham Hotspur Stadium, London",
+"placar": {
+"casa": 1,
+"fora": 0
+},
 "status": "confirmado"
 },
 "/jogo/tottenham-x-fulham-03-12-2026/": {
@@ -32860,6 +33455,38 @@
 },
 "status": "confirmado"
 },
+"/jogo/west-ham-united-x-norwich-city-26-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "West Ham United",
+"comp": "championship",
+"ed": "20261226",
+"eid": "401879679",
+"fora": "Norwich City",
+"inicio": "2026-12-26T12:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "22'",
+"n": "V. Castellanos"
+},
+{
+"k": "g",
+"l": "f",
+"m": "36'",
+"n": "A. Musaba"
+}
+],
+"lg": "eng.2",
+"local": "London Stadium, London",
+"placar": {
+"casa": 1,
+"fora": 1
+},
+"status": "a_confirmar"
+},
 "/jogo/west-ham-united-x-preston-north-end-21-11-2026/": {
 "canais": [],
 "casa": "West Ham United",
@@ -33148,6 +33775,50 @@
 "placar": {
 "casa": 4,
 "fora": 1
+},
+"status": "a_confirmar"
+},
+"/jogo/wolverhampton-wanderers-x-swansea-city-26-12-2026/": {
+"canais": [
+"disney"
+],
+"casa": "Wolverhampton Wanderers",
+"comp": "championship",
+"ed": "20261226",
+"eid": "401879678",
+"fora": "Swansea City",
+"inicio": "2026-12-26T12:00:00-03:00",
+"lances": [
+{
+"k": "g",
+"l": "c",
+"m": "23'",
+"n": "A. Armstrong"
+},
+{
+"k": "g",
+"l": "f",
+"m": "72'",
+"n": "R. Stewart"
+},
+{
+"k": "g",
+"l": "c",
+"m": "78'",
+"n": "M. Mané"
+},
+{
+"k": "g",
+"l": "f",
+"m": "90+1'",
+"n": "J. Opoku"
+}
+],
+"lg": "eng.2",
+"local": "Molineux Stadium, Wolverhampton",
+"placar": {
+"casa": 2,
+"fora": 2
 },
 "status": "a_confirmar"
 },
