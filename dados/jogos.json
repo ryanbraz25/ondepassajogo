@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T23:58:09-03:00",
+ "atualizado": "2026-12-26T23:58:26-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -1174,8 +1174,9 @@
     "espn",
     "disney"
    ],
-   "casa": "Maritimo",
-   "comp": "portugal",
+   "status": "confirmado",
+   "eid": "401885354",
+   "lg": "por.1",
    "ed": "20261228",
    "eid": "401885354",
    "fora": "Braga",
@@ -1189,8 +1190,9 @@
    "canais": [
     "disney"
    ],
-   "casa": "Gil Vicente",
-   "comp": "portugal",
+   "status": "confirmado",
+   "eid": "401885355",
+   "lg": "por.1",
    "ed": "20261228",
    "eid": "401885355",
    "fora": "Arouca",
@@ -1205,8 +1207,9 @@
     "espn",
     "disney"
    ],
-   "casa": "FC Porto",
-   "comp": "portugal",
+   "status": "confirmado",
+   "eid": "401885352",
+   "lg": "por.1",
    "ed": "20261228",
    "eid": "401885352",
    "fora": "C.D. Nacional",
@@ -1221,8 +1224,9 @@
     "espn",
     "disney"
    ],
-   "casa": "Wrexham",
-   "comp": "championship",
+   "status": "confirmado",
+   "eid": "401879666",
+   "lg": "eng.2",
    "ed": "20261229",
    "eid": "401879666",
    "fora": "Blackburn Rovers",
@@ -1263,12 +1267,215 @@
    "pg": "/jogo/hull-city-x-leeds-29-12-2026/"
   },
   {
+   "inicio": "2026-12-29T16:30:00-03:00",
+   "comp": "premier",
+   "casa": "Tottenham",
+   "fora": "Brighton",
+   "local": "Tottenham Hotspur Stadium, London",
    "canais": [
     "espn",
     "disney"
    ],
-   "casa": "Tottenham",
+   "status": "confirmado",
+   "eid": "401879186",
+   "lg": "eng.1",
+   "ed": "20261229",
+   "pg": "/jogo/tottenham-x-brighton-29-12-2026/"
+  },
+  {
+   "inicio": "2026-12-29T16:45:00-03:00",
+   "comp": "championship",
+   "casa": "Bristol City",
+   "fora": "Stoke City",
+   "local": "Ashton Gate, Bristol",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401879676",
+   "lg": "eng.2",
+   "ed": "20261229",
+   "pg": "/jogo/bristol-city-x-stoke-city-29-12-2026/"
+  },
+  {
+   "inicio": "2026-12-29T16:45:00-03:00",
+   "comp": "championship",
+   "casa": "Burnley",
+   "fora": "Lincoln City",
+   "local": "Turf Moor, Burnley",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401879675",
+   "lg": "eng.2",
+   "ed": "20261229",
+   "pg": "/jogo/burnley-x-lincoln-city-29-12-2026/"
+  },
+  {
+   "inicio": "2026-12-29T16:45:00-03:00",
+   "comp": "championship",
+   "casa": "Derby County",
+   "fora": "Sheffield United",
+   "local": "Pride Park, Derby",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401879674",
+   "lg": "eng.2",
+   "ed": "20261229",
+   "pg": "/jogo/derby-county-x-sheffield-united-29-12-2026/"
+  },
+  {
+   "inicio": "2026-12-29T16:45:00-03:00",
+   "comp": "championship",
+   "casa": "Middlesbrough",
+   "fora": "Bolton Wanderers",
+   "local": "Riverside Stadium, Middlesbrough",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401879673",
+   "lg": "eng.2",
+   "ed": "20261229",
+   "pg": "/jogo/middlesbrough-x-bolton-wanderers-29-12-2026/"
+  },
+  {
+   "inicio": "2026-12-29T16:45:00-03:00",
+   "comp": "championship",
+   "casa": "Millwall",
+   "fora": "Portsmouth",
+   "local": "The Den, London",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401879672",
+   "lg": "eng.2",
+   "ed": "20261229",
+   "pg": "/jogo/millwall-x-portsmouth-29-12-2026/"
+  },
+  {
+   "inicio": "2026-12-29T16:45:00-03:00",
+   "comp": "championship",
+   "casa": "Norwich City",
+   "fora": "Charlton Athletic",
+   "local": "Carrow Road, Norwich",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401879671",
+   "lg": "eng.2",
+   "ed": "20261229",
+   "pg": "/jogo/norwich-city-x-charlton-athletic-29-12-2026/"
+  },
+  {
+   "inicio": "2026-12-29T16:45:00-03:00",
+   "comp": "championship",
+   "casa": "Swansea City",
+   "fora": "Queens Park Rangers",
+   "local": "Swansea.com Stadium, Swansea",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401879669",
+   "lg": "eng.2",
+   "ed": "20261229",
+   "pg": "/jogo/swansea-city-x-queens-park-rangers-29-12-2026/"
+  },
+  {
+   "inicio": "2026-12-29T16:45:00-03:00",
+   "comp": "championship",
+   "casa": "Watford",
+   "fora": "Wolverhampton Wanderers",
+   "local": "Vicarage Road, Watford",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401879668",
+   "lg": "eng.2",
+   "ed": "20261229",
+   "pg": "/jogo/watford-x-wolverhampton-wanderers-29-12-2026/"
+  },
+  {
+   "inicio": "2026-12-29T16:45:00-03:00",
+   "comp": "championship",
+   "casa": "West Bromwich Albion",
+   "fora": "Preston North End",
+   "local": "The Hawthorns, West Bromwich",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401879667",
+   "lg": "eng.2",
+   "ed": "20261229",
+   "pg": "/jogo/west-bromwich-albion-x-preston-north-end-29-12-2026/"
+  },
+  {
+   "inicio": "2026-12-29T17:00:00-03:00",
+   "comp": "championship",
+   "casa": "Birmingham City",
+   "fora": "Cardiff City",
+   "local": "St. Andrew's Stadium, Birmingham",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401879677",
+   "lg": "eng.2",
+   "ed": "20261229",
+   "pg": "/jogo/birmingham-city-x-cardiff-city-29-12-2026/"
+  },
+  {
+   "inicio": "2026-12-29T17:15:00-03:00",
    "comp": "premier",
+   "casa": "Everton",
+   "fora": "Manchester City",
+   "local": "Hill Dickinson Stadium, Liverpool",
+   "canais": [
+    "espn",
+    "disney"
+   ],
+   "status": "confirmado",
+   "eid": "401879192",
+   "lg": "eng.1",
+   "ed": "20261229",
+   "pg": "/jogo/everton-x-manchester-city-29-12-2026/"
+  },
+  {
+   "inicio": "2026-12-29T17:15:00-03:00",
+   "comp": "championship",
+   "casa": "Southampton",
+   "fora": "West Ham United",
+   "local": "St. Mary's Stadium, Southampton",
+   "canais": [
+    "disney"
+   ],
+   "status": "confirmado",
+   "eid": "401879670",
+   "lg": "eng.2",
+   "ed": "20261229",
+   "pg": "/jogo/southampton-x-west-ham-united-29-12-2026/"
+  },
+  {
+   "inicio": "2026-12-29T17:45:00-03:00",
+   "comp": "portugal",
+   "casa": "Benfica",
+   "fora": "Sporting CP",
+   "local": "Estádio da Luz, Lisbon",
+   "canais": [
+    "espn",
+    "disney"
+   ],
+   "status": "confirmado",
+   "eid": "401885350",
+   "lg": "por.1",
    "ed": "20261229",
    "eid": "401879186",
    "fora": "Brighton",
@@ -1573,8 +1780,9 @@
    "canais": [
     "disney"
    ],
-   "casa": "Estoril",
-   "comp": "portugal",
+   "status": "confirmado",
+   "eid": "401885356",
+   "lg": "por.1",
    "ed": "20261230",
    "eid": "401885356",
    "fora": "Alverca",
@@ -4097,15 +4305,10 @@
     "sportv",
     "premiere"
    ],
-   "casa": "Uberlândia",
-   "comp": "mineiro",
-   "ed": "20270109",
-   "eid": "401935839",
-   "fora": "Atlético-MG",
-   "inicio": "2027-01-09T16:30:00-03:00",
-   "lg": "bra.camp.mineiro",
-   "local": "Estádio Parque do Sabiá, Uberlândia",
    "status": "confirmado",
+   "eid": "401935839",
+   "lg": "bra.camp.mineiro",
+   "ed": "20270109",
    "rodada": "Mineiro",
    "pg": "/jogo/uberlandia-x-atletico-mg-09-01-2027/"
   },
@@ -4184,14 +4387,15 @@
     "premiere"
    ],
    "casa": "Grêmio",
-   "comp": "gaucho",
-   "ed": "20270109",
-   "eid": "401940781",
    "fora": "Ypiranga",
-   "inicio": "2027-01-09T17:00:00-03:00",
-   "lg": "bra.camp.gaucho",
    "local": "Arena do Grêmio, Porto Alegre",
+   "canais": [
+    "premiere"
+   ],
    "status": "a_confirmar",
+   "eid": "401940781",
+   "lg": "bra.camp.gaucho",
+   "ed": "20270109",
    "rodada": "Gauchão - 1ª rodada",
    "pg": "/jogo/gremio-x-ypiranga-09-01-2027/"
   },
@@ -4200,14 +4404,15 @@
     "premiere"
    ],
    "casa": "Guarany de Bagé",
-   "comp": "gaucho",
-   "ed": "20270109",
-   "eid": "401940778",
    "fora": "Juventude",
-   "inicio": "2027-01-09T17:00:00-03:00",
-   "lg": "bra.camp.gaucho",
    "local": "Estádio Antônio Magalhães Rossel, Bage",
+   "canais": [
+    "premiere"
+   ],
    "status": "a_confirmar",
+   "eid": "401940778",
+   "lg": "bra.camp.gaucho",
+   "ed": "20270109",
    "rodada": "Gauchão - 1ª rodada",
    "pg": "/jogo/guarany-de-bage-x-juventude-09-01-2027/"
   },
@@ -4257,14 +4462,15 @@
     "premiere"
    ],
    "casa": "São José-RS",
-   "comp": "gaucho",
-   "ed": "20270109",
-   "eid": "401940782",
    "fora": "Internacional",
-   "inicio": "2027-01-09T17:00:00-03:00",
-   "lg": "bra.camp.gaucho",
    "local": "Francisco Novelletto Neto (Passo d'Areia), Porto Alegre",
+   "canais": [
+    "premiere"
+   ],
    "status": "a_confirmar",
+   "eid": "401940782",
+   "lg": "bra.camp.gaucho",
+   "ed": "20270109",
    "rodada": "Gauchão - 1ª rodada",
    "pg": "/jogo/sao-jose-rs-x-internacional-09-01-2027/"
   },
@@ -4290,15 +4496,10 @@
     "sportv",
     "premiere"
    ],
-   "casa": "América-MG",
-   "comp": "mineiro",
-   "ed": "20270109",
-   "eid": "401935842",
-   "fora": "North EC",
-   "inicio": "2027-01-09T19:00:00-03:00",
-   "lg": "bra.camp.mineiro",
-   "local": "Estádio Raimundo Sampaio (Independência), Belo Horizonte",
    "status": "confirmado",
+   "eid": "401935842",
+   "lg": "bra.camp.mineiro",
+   "ed": "20270109",
    "rodada": "Mineiro",
    "pg": "/jogo/america-mg-x-north-ec-09-01-2027/"
   },
