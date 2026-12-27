@@ -1,6 +1,6 @@
 {
   "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
-  "atualizado": "2026-12-26T12:30:00-03:00",
+  "atualizado": "2026-12-26T23:55:00-03:00",
   "jogos": [
     {
       "data": "2026-12-26",
@@ -225,7 +225,7 @@
         "espn",
         "disney"
       ],
-      "status": "a_confirmar",
+      "status": "confirmado",
       "links": {
         "espn": "https://www.youtube.com/@espnbrasil"
       }
@@ -238,7 +238,7 @@
         "espn",
         "disney"
       ],
-      "status": "a_confirmar"
+      "status": "confirmado"
     },
     {
       "data": "2026-12-28",
@@ -247,7 +247,7 @@
       "canais": [
         "disney"
       ],
-      "status": "a_confirmar"
+      "status": "confirmado"
     },
     {
       "data": "2026-12-28",
@@ -257,7 +257,7 @@
         "espn",
         "disney"
       ],
-      "status": "a_confirmar"
+      "status": "confirmado"
     },
     {
       "data": "2026-12-29",
@@ -267,7 +267,7 @@
         "espn",
         "disney"
       ],
-      "status": "a_confirmar",
+      "status": "confirmado",
       "nota": "clássico"
     },
     {
@@ -284,6 +284,7 @@
       "casa": "Everton",
       "fora": "Manchester City",
       "canais": [
+        "espn",
         "disney"
       ],
       "status": "confirmado"
@@ -299,9 +300,19 @@
     },
     {
       "data": "2026-12-29",
+      "casa": "Southampton",
+      "fora": "West Ham United",
+      "canais": [
+        "disney"
+      ],
+      "status": "confirmado"
+    },
+    {
+      "data": "2026-12-29",
       "casa": "Tottenham",
       "fora": "Brighton",
       "canais": [
+        "espn",
         "disney"
       ],
       "status": "confirmado"
@@ -314,13 +325,14 @@
         "espn",
         "disney"
       ],
-      "status": "a_confirmar"
+      "status": "confirmado"
     },
     {
       "data": "2026-12-30",
       "casa": "Aston Villa",
       "fora": "Liverpool",
       "canais": [
+        "espn",
         "disney"
       ],
       "status": "confirmado"
@@ -350,13 +362,14 @@
       "canais": [
         "disney"
       ],
-      "status": "a_confirmar"
+      "status": "confirmado"
     },
     {
       "data": "2026-12-30",
       "casa": "Fulham",
       "fora": "Arsenal",
       "canais": [
+        "espn",
         "disney"
       ],
       "status": "confirmado"
@@ -375,6 +388,7 @@
       "casa": "Manchester United",
       "fora": "Sunderland",
       "canais": [
+        "espn",
         "disney"
       ],
       "status": "confirmado"
@@ -867,7 +881,8 @@
         "sportv",
         "premiere"
       ],
-      "status": "a_confirmar"
+      "status": "confirmado",
+      "rodada": "Mineiro"
     },
     {
       "data": "2027-01-09",
@@ -908,6 +923,26 @@
     },
     {
       "data": "2027-01-09",
+      "casa": "Grêmio",
+      "fora": "Ypiranga",
+      "canais": [
+        "premiere"
+      ],
+      "status": "a_confirmar",
+      "rodada": "Gauchão - 1ª rodada"
+    },
+    {
+      "data": "2027-01-09",
+      "casa": "Guarany de Bagé",
+      "fora": "Juventude",
+      "canais": [
+        "premiere"
+      ],
+      "status": "a_confirmar",
+      "rodada": "Gauchão - 1ª rodada"
+    },
+    {
+      "data": "2027-01-09",
       "casa": "Red Bull Bragantino",
       "fora": "EC Noroeste",
       "canais": [
@@ -919,13 +954,24 @@
     },
     {
       "data": "2027-01-09",
+      "casa": "São José-RS",
+      "fora": "Internacional",
+      "canais": [
+        "premiere"
+      ],
+      "status": "a_confirmar",
+      "rodada": "Gauchão - 1ª rodada"
+    },
+    {
+      "data": "2027-01-09",
       "casa": "Uberlândia",
       "fora": "Atlético-MG",
       "canais": [
         "sportv",
         "premiere"
       ],
-      "status": "a_confirmar"
+      "status": "confirmado",
+      "rodada": "Mineiro"
     }
   ]
 }
