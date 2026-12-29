@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T16:54:04-03:00",
+ "atualizado": "2026-12-29T17:49:27-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -550,6 +550,10 @@
      "k": "v"
     }
    ],
+   "placar": {
+    "casa": 0,
+    "fora": 1
+   },
    "pg": "/jogo/wrexham-x-blackburn-rovers-29-12-2026/"
   },
   {
@@ -577,8 +581,24 @@
      "m": "27'",
      "n": "M. El Boukammiri",
      "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "53'",
+     "n": "G. Koutsias",
+     "k": "p"
+    },
+    {
+     "l": "c",
+     "m": "90+5'",
+     "n": "B. Pauwels",
+     "k": "g"
     }
    ],
+   "placar": {
+    "casa": 2,
+    "fora": 2
+   },
    "pg": "/jogo/casa-pia-x-fc-famalicao-29-12-2026/"
   },
   {
@@ -600,6 +620,18 @@
      "m": "5'",
      "n": "D. Calvert-Lewin",
      "k": "p"
+    },
+    {
+     "l": "f",
+     "m": "37'",
+     "n": "J. Justin",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "40'",
+     "n": "N. Elvedi",
+     "k": "g"
     }
    ],
    "pg": "/jogo/hull-city-x-leeds-29-12-2026/"
@@ -623,6 +655,12 @@
      "l": "c",
      "m": "4'",
      "n": "O. Marmoush",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "33'",
+     "n": "C. Kostoulas",
      "k": "g"
     }
    ],
@@ -671,6 +709,20 @@
    "eid": "401879674",
    "lg": "eng.2",
    "ed": "20261229",
+   "lances": [
+    {
+     "l": "c",
+     "m": "44'",
+     "n": "C. Morris",
+     "k": "p"
+    },
+    {
+     "l": "c",
+     "m": "45'",
+     "n": "L. Salvesen",
+     "k": "g"
+    }
+   ],
    "pg": "/jogo/derby-county-x-sheffield-united-29-12-2026/"
   },
   {
@@ -686,6 +738,20 @@
    "eid": "401879673",
    "lg": "eng.2",
    "ed": "20261229",
+   "lances": [
+    {
+     "l": "c",
+     "m": "32'",
+     "n": "T. Conway",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "39'",
+     "n": "C. Forino Joseph",
+     "k": "g"
+    }
+   ],
    "pg": "/jogo/middlesbrough-x-bolton-wanderers-29-12-2026/"
   },
   {
@@ -701,6 +767,20 @@
    "eid": "401879672",
    "lg": "eng.2",
    "ed": "20261229",
+   "lances": [
+    {
+     "l": "f",
+     "m": "32'",
+     "n": "T. Shade",
+     "k": "p"
+    },
+    {
+     "l": "c",
+     "m": "40'",
+     "n": "J. Cooper",
+     "k": "g"
+    }
+   ],
    "pg": "/jogo/millwall-x-portsmouth-29-12-2026/"
   },
   {
@@ -716,6 +796,14 @@
    "eid": "401879671",
    "lg": "eng.2",
    "ed": "20261229",
+   "lances": [
+    {
+     "l": "c",
+     "m": "36'",
+     "n": "A. Musaba",
+     "k": "g"
+    }
+   ],
    "pg": "/jogo/norwich-city-x-charlton-athletic-29-12-2026/"
   },
   {
@@ -731,6 +819,20 @@
    "eid": "401879669",
    "lg": "eng.2",
    "ed": "20261229",
+   "lances": [
+    {
+     "l": "f",
+     "m": "25'",
+     "n": "M. Widell",
+     "k": "c"
+    },
+    {
+     "l": "c",
+     "m": "38'",
+     "n": "J. Opoku",
+     "k": "g"
+    }
+   ],
    "pg": "/jogo/swansea-city-x-queens-park-rangers-29-12-2026/"
   },
   {
@@ -761,6 +863,32 @@
    "eid": "401879667",
    "lg": "eng.2",
    "ed": "20261229",
+   "lances": [
+    {
+     "l": "f",
+     "m": "22'",
+     "n": "G. Docherty",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "32'",
+     "n": "L. Gibson",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "36'",
+     "n": "A. Devine",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "42'",
+     "n": "T. Small",
+     "k": "g"
+    }
+   ],
    "pg": "/jogo/west-bromwich-albion-x-preston-north-end-29-12-2026/"
   },
   {
@@ -776,6 +904,26 @@
    "eid": "401879677",
    "lg": "eng.2",
    "ed": "20261229",
+   "lances": [
+    {
+     "l": "f",
+     "m": "26'",
+     "n": "J. Moylan",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "32'",
+     "n": "T. Iwata",
+     "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "45'",
+     "n": "J. Moylan",
+     "k": "g"
+    }
+   ],
    "pg": "/jogo/birmingham-city-x-cardiff-city-29-12-2026/"
   },
   {
