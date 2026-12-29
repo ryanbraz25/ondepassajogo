@@ -1,53 +1,7 @@
 {
   "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
-  "atualizado": "2026-12-28T23:49:00-03:00",
+  "atualizado": "2026-12-29T12:20:00-03:00",
   "jogos": [
-    {
-      "data": "2026-12-27",
-      "casa": "Coventry City",
-      "fora": "Chelsea",
-      "canais": [
-        "espn",
-        "disney"
-      ],
-      "status": "confirmado"
-    },
-    {
-      "data": "2026-12-27",
-      "casa": "Crystal Palace",
-      "fora": "Arsenal",
-      "canais": [
-        "cazetv",
-        "disney"
-      ],
-      "status": "confirmado",
-      "links": {
-        "cazetv": "https://www.youtube.com/@CazeTV"
-      }
-    },
-    {
-      "data": "2026-12-27",
-      "casa": "Manchester United",
-      "fora": "Nottingham Forest",
-      "canais": [
-        "espn",
-        "disney"
-      ],
-      "status": "confirmado"
-    },
-    {
-      "data": "2026-12-27",
-      "casa": "Santa Clara",
-      "fora": "Estrela",
-      "canais": [
-        "espn",
-        "disney"
-      ],
-      "status": "confirmado",
-      "links": {
-        "espn": "https://www.youtube.com/@espnbrasil"
-      }
-    },
     {
       "data": "2026-12-28",
       "casa": "FC Porto",
@@ -122,7 +76,7 @@
       "canais": [
         "disney"
       ],
-      "status": "a_confirmar"
+      "status": "confirmado"
     },
     {
       "data": "2026-12-29",
@@ -410,6 +364,18 @@
     },
     {
       "data": "2027-01-02",
+      "casa": "Levante",
+      "fora": "Valencia",
+      "canais": [
+        "cazetv"
+      ],
+      "status": "confirmado",
+      "links": {
+        "cazetv": "https://www.youtube.com/@CazeTV"
+      }
+    },
+    {
+      "data": "2027-01-02",
       "casa": "Liverpool",
       "fora": "Coventry City",
       "canais": [
@@ -435,6 +401,30 @@
         "disney"
       ],
       "status": "confirmado"
+    },
+    {
+      "data": "2027-01-02",
+      "casa": "Rayo Vallecano",
+      "fora": "Atlético de Madrid",
+      "canais": [
+        "cazetv"
+      ],
+      "status": "confirmado",
+      "links": {
+        "cazetv": "https://www.youtube.com/@CazeTV"
+      }
+    },
+    {
+      "data": "2027-01-02",
+      "casa": "Real Sociedad",
+      "fora": "Osasuna",
+      "canais": [
+        "cazetv"
+      ],
+      "status": "confirmado",
+      "links": {
+        "cazetv": "https://www.youtube.com/@CazeTV"
+      }
     },
     {
       "data": "2027-01-02",
@@ -477,6 +467,18 @@
     },
     {
       "data": "2027-01-03",
+      "casa": "Celta Vigo",
+      "fora": "Deportivo",
+      "canais": [
+        "cazetv"
+      ],
+      "status": "confirmado",
+      "links": {
+        "cazetv": "https://www.youtube.com/@CazeTV"
+      }
+    },
+    {
+      "data": "2027-01-03",
       "casa": "Chelsea",
       "fora": "Newcastle",
       "canais": [
@@ -515,6 +517,18 @@
     },
     {
       "data": "2027-01-03",
+      "casa": "Málaga",
+      "fora": "Elche",
+      "canais": [
+        "cazetv"
+      ],
+      "status": "confirmado",
+      "links": {
+        "cazetv": "https://www.youtube.com/@CazeTV"
+      }
+    },
+    {
+      "data": "2027-01-03",
       "casa": "North EC",
       "fora": "URT",
       "canais": [],
@@ -530,6 +544,18 @@
       ],
       "status": "confirmado",
       "rodada": "Serie A"
+    },
+    {
+      "data": "2027-01-03",
+      "casa": "Racing Santander",
+      "fora": "Athletic Club",
+      "canais": [
+        "cazetv"
+      ],
+      "status": "confirmado",
+      "links": {
+        "cazetv": "https://www.youtube.com/@CazeTV"
+      }
     },
     {
       "data": "2027-01-03",
@@ -552,6 +578,30 @@
       ],
       "status": "confirmado",
       "rodada": "Serie A"
+    },
+    {
+      "data": "2027-01-03",
+      "casa": "Villarreal",
+      "fora": "Sevilla",
+      "canais": [
+        "cazetv"
+      ],
+      "status": "confirmado",
+      "links": {
+        "cazetv": "https://www.youtube.com/@CazeTV"
+      }
+    },
+    {
+      "data": "2027-01-04",
+      "casa": "Real Betis",
+      "fora": "Alavés",
+      "canais": [
+        "cazetv"
+      ],
+      "status": "confirmado",
+      "links": {
+        "cazetv": "https://www.youtube.com/@CazeTV"
+      }
     },
     {
       "data": "2027-01-05",
@@ -1072,6 +1122,18 @@
       "rodada": "Copa do Rei"
     },
     {
+      "data": "2027-01-08",
+      "casa": "Elche",
+      "fora": "Getafe",
+      "canais": [
+        "cazetv"
+      ],
+      "status": "confirmado",
+      "links": {
+        "cazetv": "https://www.youtube.com/@CazeTV"
+      }
+    },
+    {
       "data": "2027-01-09",
       "casa": "América-MG",
       "fora": "North EC",
@@ -1081,6 +1143,18 @@
       ],
       "status": "confirmado",
       "rodada": "Mineiro"
+    },
+    {
+      "data": "2027-01-09",
+      "casa": "Atlético de Madrid",
+      "fora": "Racing Santander",
+      "canais": [
+        "cazetv"
+      ],
+      "status": "confirmado",
+      "links": {
+        "cazetv": "https://www.youtube.com/@CazeTV"
+      }
     },
     {
       "data": "2027-01-09",
@@ -1121,6 +1195,18 @@
     },
     {
       "data": "2027-01-09",
+      "casa": "Deportivo",
+      "fora": "Rayo Vallecano",
+      "canais": [
+        "cazetv"
+      ],
+      "status": "confirmado",
+      "links": {
+        "cazetv": "https://www.youtube.com/@CazeTV"
+      }
+    },
+    {
+      "data": "2027-01-09",
       "casa": "Ferroviária",
       "fora": "Portuguesa",
       "canais": [
@@ -1158,6 +1244,18 @@
       ],
       "status": "confirmado",
       "rodada": "Serie A"
+    },
+    {
+      "data": "2027-01-09",
+      "casa": "Real Madrid",
+      "fora": "Levante",
+      "canais": [
+        "cazetv"
+      ],
+      "status": "confirmado",
+      "links": {
+        "cazetv": "https://www.youtube.com/@CazeTV"
+      }
     },
     {
       "data": "2027-01-09",
@@ -1203,6 +1301,30 @@
     },
     {
       "data": "2027-01-10",
+      "casa": "Alavés",
+      "fora": "Real Sociedad",
+      "canais": [
+        "cazetv"
+      ],
+      "status": "confirmado",
+      "links": {
+        "cazetv": "https://www.youtube.com/@CazeTV"
+      }
+    },
+    {
+      "data": "2027-01-10",
+      "casa": "Athletic Club",
+      "fora": "Villarreal",
+      "canais": [
+        "cazetv"
+      ],
+      "status": "confirmado",
+      "links": {
+        "cazetv": "https://www.youtube.com/@CazeTV"
+      }
+    },
+    {
+      "data": "2027-01-10",
       "casa": "CA Juventus",
       "fora": "São Bernardo",
       "canais": [
@@ -1223,6 +1345,18 @@
     },
     {
       "data": "2027-01-10",
+      "casa": "Espanyol",
+      "fora": "Real Betis",
+      "canais": [
+        "cazetv"
+      ],
+      "status": "confirmado",
+      "links": {
+        "cazetv": "https://www.youtube.com/@CazeTV"
+      }
+    },
+    {
+      "data": "2027-01-10",
       "casa": "Fiorentina",
       "fora": "Lecce",
       "canais": [
@@ -1240,6 +1374,18 @@
       ],
       "status": "confirmado",
       "rodada": "Serie A"
+    },
+    {
+      "data": "2027-01-10",
+      "casa": "Osasuna",
+      "fora": "Barcelona",
+      "canais": [
+        "cazetv"
+      ],
+      "status": "confirmado",
+      "links": {
+        "cazetv": "https://www.youtube.com/@CazeTV"
+      }
     },
     {
       "data": "2027-01-10",
@@ -1299,6 +1445,18 @@
       "rodada": "Serie A"
     },
     {
+      "data": "2027-01-10",
+      "casa": "Valencia",
+      "fora": "Málaga",
+      "canais": [
+        "cazetv"
+      ],
+      "status": "confirmado",
+      "links": {
+        "cazetv": "https://www.youtube.com/@CazeTV"
+      }
+    },
+    {
       "data": "2027-01-11",
       "casa": "Cagliari",
       "fora": "Sassuolo",
@@ -1307,6 +1465,18 @@
       ],
       "status": "confirmado",
       "rodada": "Serie A"
+    },
+    {
+      "data": "2027-01-11",
+      "casa": "Sevilla",
+      "fora": "Celta Vigo",
+      "canais": [
+        "cazetv"
+      ],
+      "status": "confirmado",
+      "links": {
+        "cazetv": "https://www.youtube.com/@CazeTV"
+      }
     },
     {
       "data": "2027-01-11",
