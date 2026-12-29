@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-28T23:55:33-03:00",
+ "atualizado": "2026-12-29T00:43:39-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -409,172 +409,6 @@
   }
  },
  "jogos": [
-  {
-   "inicio": "2026-12-27T11:00:00-03:00",
-   "comp": "premier",
-   "casa": "Coventry City",
-   "fora": "Chelsea",
-   "local": "Coventry Building Society Arena, Coventry",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado",
-   "eid": "401878736",
-   "lg": "eng.1",
-   "ed": "20261227",
-   "lances": [
-    {
-     "l": "f",
-     "m": "7'",
-     "n": "João Pedro",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "56'",
-     "n": "João Pedro",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "62'",
-     "n": "João Pedro",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "76'",
-     "n": "E. Mason-Clark",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 1,
-    "fora": 3
-   },
-   "pg": "/jogo/coventry-city-x-chelsea-27-12-2026/"
-  },
-  {
-   "inicio": "2026-12-27T12:30:00-03:00",
-   "comp": "portugal",
-   "casa": "Santa Clara",
-   "fora": "Estrela",
-   "local": "Estádio de São Miguel, Ponta Delgada",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado",
-   "eid": "401885351",
-   "lg": "por.1",
-   "ed": "20261227",
-   "lances": [
-    {
-     "l": "c",
-     "m": "43'",
-     "n": "P. Ferreira",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "58'",
-     "n": "Fernando",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "68'",
-     "n": "P. Pacheco",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "85'",
-     "n": "L. Patrick",
-     "k": "c"
-    }
-   ],
-   "placar": {
-    "casa": 4,
-    "fora": 0
-   },
-   "links": {
-    "espn": "https://www.youtube.com/@espnbrasil"
-   },
-   "pg": "/jogo/santa-clara-x-estrela-27-12-2026/"
-  },
-  {
-   "inicio": "2026-12-27T13:30:00-03:00",
-   "comp": "premier",
-   "casa": "Manchester United",
-   "fora": "Nottingham Forest",
-   "local": "Old Trafford, Manchester",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado",
-   "eid": "401879195",
-   "lg": "eng.1",
-   "ed": "20261227",
-   "lances": [
-    {
-     "l": "c",
-     "m": "47'",
-     "n": "Y. Tielemans",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "51'",
-     "n": "M. Rashford",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 2,
-    "fora": 0
-   },
-   "pg": "/jogo/manchester-united-x-nottingham-forest-27-12-2026/"
-  },
-  {
-   "inicio": "2026-12-27T16:00:00-03:00",
-   "comp": "premier",
-   "casa": "Crystal Palace",
-   "fora": "Arsenal",
-   "local": "Selhurst Park, London",
-   "canais": [
-    "cazetv",
-    "disney"
-   ],
-   "status": "confirmado",
-   "eid": "401878735",
-   "lg": "eng.1",
-   "ed": "20261227",
-   "lances": [
-    {
-     "l": "f",
-     "m": "71'",
-     "n": "K. Havertz",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "80'",
-     "n": "A. Disasi",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 1,
-    "fora": 1
-   },
-   "links": {
-    "cazetv": "https://www.youtube.com/@CazeTV"
-   },
-   "pg": "/jogo/crystal-palace-x-arsenal-27-12-2026/"
-  },
   {
    "inicio": "2026-12-28T15:00:00-03:00",
    "comp": "portugal",
@@ -4540,6 +4374,92 @@
    "lg": "por.1",
    "ed": "20270111",
    "pg": "/jogo/estrela-x-estoril-11-01-2027/"
+  },
+  {
+   "inicio": "2027-01-12T14:30:00-03:00",
+   "comp": "bundesliga",
+   "casa": "RB Leipzig",
+   "fora": "VfB Stuttgart",
+   "local": "Red Bull Arena, Leipzig",
+   "canais": [
+    "onefootball"
+   ],
+   "status": "a_confirmar",
+   "eid": "401884681",
+   "lg": "ger.1",
+   "ed": "20270112",
+   "pg": "/jogo/rb-leipzig-x-vfb-stuttgart-12-01-2027/"
+  },
+  {
+   "inicio": "2027-01-12T16:30:00-03:00",
+   "comp": "bundesliga",
+   "casa": "FC Augsburg",
+   "fora": "Borussia Mönchengladbach",
+   "local": "WWK Arena, Augsburg",
+   "canais": [
+    "onefootball"
+   ],
+   "status": "a_confirmar",
+   "eid": "401884679",
+   "lg": "ger.1",
+   "ed": "20270112",
+   "pg": "/jogo/fc-augsburg-x-borussia-monchengladbach-12-01-2027/"
+  },
+  {
+   "inicio": "2027-01-12T16:30:00-03:00",
+   "comp": "bundesliga",
+   "casa": "FC Cologne",
+   "fora": "Borussia Dortmund",
+   "local": "RheinEnergieStadion, Cologne",
+   "canais": [
+    "onefootball"
+   ],
+   "status": "a_confirmar",
+   "eid": "401884676",
+   "lg": "ger.1",
+   "ed": "20270112",
+   "pg": "/jogo/fc-cologne-x-borussia-dortmund-12-01-2027/"
+  },
+  {
+   "inicio": "2027-01-12T16:30:00-03:00",
+   "comp": "bundesliga",
+   "casa": "Mainz",
+   "fora": "TSG Hoffenheim",
+   "local": "MEWA ARENA, Mainz",
+   "canais": [
+    "onefootball"
+   ],
+   "status": "a_confirmar",
+   "eid": "401884678",
+   "lg": "ger.1",
+   "ed": "20270112",
+   "pg": "/jogo/mainz-x-tsg-hoffenheim-12-01-2027/"
+  },
+  {
+   "inicio": "2027-01-12T17:00:00-03:00",
+   "comp": "coppa-italia",
+   "casa": "Roma",
+   "fora": "Hellas Verona",
+   "local": "Olimpico, Roma",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401912496",
+   "lg": "ita.coppa_italia",
+   "ed": "20270112",
+   "pg": "/jogo/roma-x-hellas-verona-12-01-2027/"
+  },
+  {
+   "inicio": "2027-01-12T19:00:00-03:00",
+   "comp": "paulista",
+   "casa": "Novorizontino",
+   "fora": "Capivariano",
+   "local": "Estádio Dr. Jorge Ismael de Biasi, Novo Horizonte",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401936696",
+   "lg": "bra.camp.paulista",
+   "ed": "20270112",
+   "pg": "/jogo/novorizontino-x-capivariano-12-01-2027/"
   }
  ],
  "popularidade": {
@@ -4652,14 +4572,6 @@
   "decisivo": 5
  },
  "escudos": {
-  "Coventry City": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/388.png&h=80&w=80",
-  "Chelsea": "https://r2.thesportsdb.com/images/media/team/badge/pbf4ul1782638263.png",
-  "Santa Clara": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/12215.png&h=80&w=80",
-  "Estrela": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21610.png&h=80&w=80",
-  "Manchester United": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/360.png&h=80&w=80",
-  "Nottingham Forest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/393.png&h=80&w=80",
-  "Crystal Palace": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/384.png&h=80&w=80",
-  "Arsenal": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png",
   "Maritimo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/552.png&h=80&w=80",
   "Braga": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2994.png&h=80&w=80",
   "Gil Vicente": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3699.png&h=80&w=80",
@@ -4700,16 +4612,22 @@
   "West Ham United": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/371.png&h=80&w=80",
   "Benfica": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/1929.png&h=80&w=80",
   "Sporting CP": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2250.png&h=80&w=80",
+  "Coventry City": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/388.png&h=80&w=80",
   "Brentford": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/337.png&h=80&w=80",
+  "Crystal Palace": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/384.png&h=80&w=80",
   "Bournemouth": "https://r2.thesportsdb.com/images/media/team/badge/y08nak1534071116.png",
   "Fulham": "https://r2.thesportsdb.com/images/media/team/badge/xwwvyt1448811086.png",
+  "Arsenal": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png",
+  "Manchester United": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/360.png&h=80&w=80",
   "Sunderland": "https://r2.thesportsdb.com/images/media/team/badge/tprtus1448813498.png",
   "Newcastle": "https://r2.thesportsdb.com/images/media/team/badge/kwaz8w1793219401.png",
+  "Nottingham Forest": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/393.png&h=80&w=80",
   "Aston Villa": "https://r2.thesportsdb.com/images/media/team/badge/uwzw561787679026.png",
   "Liverpool": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/364.png&h=80&w=80",
   "Estoril": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/12216.png&h=80&w=80",
   "Alverca": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21613.png&h=80&w=80",
   "Ipswich Town": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/373.png&h=80&w=80",
+  "Chelsea": "https://r2.thesportsdb.com/images/media/team/badge/pbf4ul1782638263.png",
   "Al Ettifaq": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/8363.png&h=80&w=80",
   "Al Fayha": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21827.png&h=80&w=80",
   "Al Kholood": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/22028.png&h=80&w=80",
@@ -4756,6 +4674,7 @@
   "Angers": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/7868.png&h=80&w=80",
   "Troyes": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/170.png&h=80&w=80",
   "Stade Rennais": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/169.png&h=80&w=80",
+  "Santa Clara": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/12215.png&h=80&w=80",
   "Inter de Milão": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/110.png&h=80&w=80",
   "Sassuolo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3997.png&h=80&w=80",
   "Villarreal": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/102.png&h=80&w=80",
@@ -4905,7 +4824,9 @@
   "Toluca": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/223.png&h=80&w=80",
   "Puebla": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/231.png&h=80&w=80",
   "Pachuca": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/234.png&h=80&w=80",
-  "Monterrey": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/220.png&h=80&w=80"
+  "Monterrey": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/220.png&h=80&w=80",
+  "Estrela": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21610.png&h=80&w=80",
+  "Hellas Verona": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/119.png&h=80&w=80"
  },
  "logos_ligas": {
   "amistoso": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/53.png&h=80&w=80",
@@ -4985,10 +4906,6 @@
  },
  "passados": [
   {
-   "d": "2026-12-14",
-   "n": 6
-  },
-  {
    "d": "2026-12-15",
    "n": 8
   },
@@ -5027,6 +4944,10 @@
   {
    "d": "2026-12-27",
    "n": 4
+  },
+  {
+   "d": "2026-12-28",
+   "n": 3
   }
  ],
  "push": {
