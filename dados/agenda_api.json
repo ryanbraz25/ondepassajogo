@@ -1463,6 +1463,10 @@
   ],
   "lg": "eng.1",
   "local": "Tottenham Hotspur Stadium, London",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401879187": {
@@ -1563,10 +1567,26 @@
     "l": "f",
     "m": "40'",
     "n": "N. Elvedi"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "80'",
+    "n": "A. Stach"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "87'",
+    "n": "A. Stach"
    }
   ],
   "lg": "eng.1",
   "local": "The MKM Stadium, Hull",
+  "placar": {
+   "casa": 0,
+   "fora": 5
+  },
   "status": "a_confirmar"
  },
  "espn:401879191": {
@@ -1922,10 +1942,26 @@
     "l": "f",
     "m": "42'",
     "n": "T. Small"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "57'",
+    "n": "D. Burgzorg"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "75'",
+    "n": "J. Erabi"
    }
   ],
   "lg": "eng.2",
   "local": "The Hawthorns, West Bromwich",
+  "placar": {
+   "casa": 0,
+   "fora": 6
+  },
   "status": "a_confirmar"
  },
  "espn:401879668": {
@@ -1945,8 +1981,20 @@
   "fase": "regular-season",
   "fora": "Wolverhampton Wanderers",
   "inicio": "2026-12-29T16:45:00-03:00",
+  "lances": [
+   {
+    "k": "v",
+    "l": "f",
+    "m": "81'",
+    "n": "A. Armstrong"
+   }
+  ],
   "lg": "eng.2",
   "local": "Vicarage Road, Watford",
+  "placar": {
+   "casa": 0,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401879669": {
@@ -1978,10 +2026,26 @@
     "l": "c",
     "m": "38'",
     "n": "J. Opoku"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "83'",
+    "n": "E. Ji-Sung"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "90+1'",
+    "n": "H. Vale"
    }
   ],
   "lg": "eng.2",
   "local": "Swansea.com Stadium, Swansea",
+  "placar": {
+   "casa": 2,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401879670": {
@@ -2001,6 +2065,14 @@
   "fase": "regular-season",
   "fora": "West Ham United",
   "inicio": "2026-12-29T17:15:00-03:00",
+  "lances": [
+   {
+    "k": "p",
+    "l": "f",
+    "m": "59'",
+    "n": "T. Soucek"
+   }
+  ],
   "lg": "eng.2",
   "local": "St. Mary's Stadium, Southampton",
   "status": "a_confirmar"
@@ -2032,6 +2104,10 @@
   ],
   "lg": "eng.2",
   "local": "Carrow Road, Norwich",
+  "placar": {
+   "casa": 1,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401879672": {
@@ -2063,10 +2139,38 @@
     "l": "c",
     "m": "40'",
     "n": "J. Cooper"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "51'",
+    "n": "E. Kenny"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "80'",
+    "n": "J. Cooper"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "85'",
+    "n": "T. Arconte"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "90'",
+    "n": "T. Arconte"
    }
   ],
   "lg": "eng.2",
   "local": "The Den, London",
+  "placar": {
+   "casa": 4,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401879673": {
@@ -2098,10 +2202,32 @@
     "l": "f",
     "m": "39'",
     "n": "C. Forino Joseph"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "65'",
+    "n": "A. Cozier-Duberry"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "68'",
+    "n": "S. Berhalter"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "81'",
+    "n": "C. Forino Joseph"
    }
   ],
   "lg": "eng.2",
   "local": "Riverside Stadium, Middlesbrough",
+  "placar": {
+   "casa": 3,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401879674": {
@@ -2133,10 +2259,26 @@
     "l": "c",
     "m": "45'",
     "n": "L. Salvesen"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "62'",
+    "n": "J. Ayew"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "80'",
+    "n": "B. Brereton Díaz"
    }
   ],
   "lg": "eng.2",
   "local": "Pride Park, Derby",
+  "placar": {
+   "casa": 2,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401879675": {
@@ -2156,8 +2298,26 @@
   "fase": "regular-season",
   "fora": "Lincoln City",
   "inicio": "2026-12-29T16:45:00-03:00",
+  "lances": [
+   {
+    "k": "v",
+    "l": "c",
+    "m": "50'",
+    "n": "J. Cullen"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "66'",
+    "n": "M. Alleyne"
+   }
+  ],
   "lg": "eng.2",
   "local": "Turf Moor, Burnley",
+  "placar": {
+   "casa": 1,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401879676": {
@@ -2177,8 +2337,32 @@
   "fase": "regular-season",
   "fora": "Stoke City",
   "inicio": "2026-12-29T16:45:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "51'",
+    "n": "B. Jun-Ho"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "69'",
+    "n": "B. Lawal"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "78'",
+    "n": "J. Devenny"
+   }
+  ],
   "lg": "eng.2",
   "local": "Ashton Gate, Bristol",
+  "placar": {
+   "casa": 0,
+   "fora": 3
+  },
   "status": "a_confirmar"
  },
  "espn:401879677": {
@@ -2215,6 +2399,30 @@
     "k": "g",
     "l": "f",
     "m": "45'",
+    "n": "J. Moylan"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "46'",
+    "n": "L. Millar"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "62'",
+    "n": "O. Tanner"
+   },
+   {
+    "k": "v",
+    "l": "f",
+    "m": "64'",
+    "n": "Y. Salech"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "69'",
     "n": "J. Moylan"
    }
   ],
@@ -3205,6 +3413,26 @@
   "fase": "2026-27-portuguese-primeira-liga",
   "fora": "Sporting CP",
   "inicio": "2026-12-29T17:45:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "5'",
+    "n": "R. Zalazar"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "25'",
+    "n": "V. Pavlidis"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "34'",
+    "n": "G. Prestianni"
+   }
+  ],
   "lg": "por.1",
   "local": "Estádio da Luz, Lisbon",
   "status": "a_confirmar"
