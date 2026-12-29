@@ -10,21 +10,6 @@ X-WR-TIMEZONE:America/Sao_Paulo
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:espn-401882760@ondepassajogo.com.br
-DTSTAMP:20261219T195154Z
-LAST-MODIFIED:20261219T195154Z
-SUMMARY:Osasuna 1 x 3 Villarreal
-DTSTART:20261219T173000Z
-DTEND:20261219T193000Z
-LOCATION:El Sadar\, Pamplona
-DESCRIPTION:La Liga\nDetalhes do jogo: https://ondepassajogo.com.br/jogo/os
- asuna-x-villarreal-19-12-2026/
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-CATEGORIES:La Liga
-URL:https://ondepassajogo.com.br/jogo/osasuna-x-villarreal-19-12-2026/
-END:VEVENT
-BEGIN:VEVENT
 UID:espn-401882762@ondepassajogo.com.br
 DTSTAMP:20261219T224933Z
 LAST-MODIFIED:20261219T224933Z
@@ -133,16 +118,16 @@ URL:https://ondepassajogo.com.br/jogo/athletic-club-x-real-betis-21-12-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401882750@ondepassajogo.com.br
-DTSTAMP:20261219T033242Z
-LAST-MODIFIED:20261219T033242Z
+DTSTAMP:20261229T145540Z
+LAST-MODIFIED:20261229T145540Z
 SUMMARY:Rayo Vallecano x Atlético de Madrid
 DTSTART:20270102T130000Z
 DTEND:20270102T150000Z
 LOCATION:Estádio de Vallecas\, Madrid
-DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis) (a confirmar)\nDetalhes 
- e onde assistir: https://ondepassajogo.com.br/jogo/rayo-vallecano-x-atleti
- co-de-madrid-02-01-2027/
-STATUS:TENTATIVE
+DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis)\nDetalhes e onde assisti
+ r: https://ondepassajogo.com.br/jogo/rayo-vallecano-x-atletico-de-madrid-0
+ 2-01-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:La Liga
 URL:https://ondepassajogo.com.br/jogo/rayo-vallecano-x-atletico-de-madrid-0
@@ -150,32 +135,30 @@ URL:https://ondepassajogo.com.br/jogo/rayo-vallecano-x-atletico-de-madrid-0
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401882753@ondepassajogo.com.br
-DTSTAMP:20261219T033242Z
-LAST-MODIFIED:20261219T033242Z
+DTSTAMP:20261229T145540Z
+LAST-MODIFIED:20261229T145540Z
 SUMMARY:Levante x Valencia
 DTSTART:20270102T151500Z
 DTEND:20270102T171500Z
 LOCATION:Estadi Ciutat de València\, Manises
-DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis) (a confirmar)\nDetalhes 
- e onde assistir: https://ondepassajogo.com.br/jogo/levante-x-valencia-02-0
- 1-2027/
-STATUS:TENTATIVE
+DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis)\nDetalhes e onde assisti
+ r: https://ondepassajogo.com.br/jogo/levante-x-valencia-02-01-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:La Liga
 URL:https://ondepassajogo.com.br/jogo/levante-x-valencia-02-01-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401882748@ondepassajogo.com.br
-DTSTAMP:20261219T033242Z
-LAST-MODIFIED:20261219T033242Z
+DTSTAMP:20261229T145540Z
+LAST-MODIFIED:20261229T145540Z
 SUMMARY:Real Sociedad x Osasuna
 DTSTART:20270102T173000Z
 DTEND:20270102T193000Z
 LOCATION:Reale Arena\, San Sebastian
-DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis) (a confirmar)\nDetalhes 
- e onde assistir: https://ondepassajogo.com.br/jogo/real-sociedad-x-osasuna
- -02-01-2027/
-STATUS:TENTATIVE
+DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis)\nDetalhes e onde assisti
+ r: https://ondepassajogo.com.br/jogo/real-sociedad-x-osasuna-02-01-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:La Liga
 URL:https://ondepassajogo.com.br/jogo/real-sociedad-x-osasuna-02-01-2027/
@@ -197,16 +180,15 @@ URL:https://ondepassajogo.com.br/jogo/espanyol-x-barcelona-02-01-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401882747@ondepassajogo.com.br
-DTSTAMP:20261220T033836Z
-LAST-MODIFIED:20261220T033836Z
+DTSTAMP:20261229T145540Z
+LAST-MODIFIED:20261229T145540Z
 SUMMARY:Villarreal x Sevilla
 DTSTART:20270103T130000Z
 DTEND:20270103T150000Z
 LOCATION:Estádio de la Cerámica\, Villarreal
-DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis) (a confirmar)\nDetalhes 
- e onde assistir: https://ondepassajogo.com.br/jogo/villarreal-x-sevilla-03
- -01-2027/
-STATUS:TENTATIVE
+DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis)\nDetalhes e onde assisti
+ r: https://ondepassajogo.com.br/jogo/villarreal-x-sevilla-03-01-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:La Liga
 URL:https://ondepassajogo.com.br/jogo/villarreal-x-sevilla-03-01-2027/
@@ -228,32 +210,31 @@ URL:https://ondepassajogo.com.br/jogo/real-madrid-x-getafe-03-01-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401882752@ondepassajogo.com.br
-DTSTAMP:20261220T033836Z
-LAST-MODIFIED:20261220T033836Z
+DTSTAMP:20261229T145540Z
+LAST-MODIFIED:20261229T145540Z
 SUMMARY:Málaga x Elche
 DTSTART:20270103T173000Z
 DTEND:20270103T193000Z
 LOCATION:La Rosaleda\, Malaga
-DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis) (a confirmar)\nDetalhes 
- e onde assistir: https://ondepassajogo.com.br/jogo/malaga-x-elche-03-01-20
- 27/
-STATUS:TENTATIVE
+DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis)\nDetalhes e onde assisti
+ r: https://ondepassajogo.com.br/jogo/malaga-x-elche-03-01-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:La Liga
 URL:https://ondepassajogo.com.br/jogo/malaga-x-elche-03-01-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401882751@ondepassajogo.com.br
-DTSTAMP:20261220T033836Z
-LAST-MODIFIED:20261220T033836Z
+DTSTAMP:20261229T145540Z
+LAST-MODIFIED:20261229T145540Z
 SUMMARY:Racing Santander x Athletic Club
 DTSTART:20270103T173000Z
 DTEND:20270103T193000Z
 LOCATION:El Sardineros\, Santander
-DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis) (a confirmar)\nDetalhes 
- e onde assistir: https://ondepassajogo.com.br/jogo/racing-santander-x-athl
- etic-club-03-01-2027/
-STATUS:TENTATIVE
+DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis)\nDetalhes e onde assisti
+ r: https://ondepassajogo.com.br/jogo/racing-santander-x-athletic-club-03-0
+ 1-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:La Liga
 URL:https://ondepassajogo.com.br/jogo/racing-santander-x-athletic-club-03-0
@@ -261,64 +242,61 @@ URL:https://ondepassajogo.com.br/jogo/racing-santander-x-athletic-club-03-0
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401882755@ondepassajogo.com.br
-DTSTAMP:20261220T033836Z
-LAST-MODIFIED:20261220T033836Z
+DTSTAMP:20261229T145540Z
+LAST-MODIFIED:20261229T145540Z
 SUMMARY:Celta Vigo x Deportivo
 DTSTART:20270103T200000Z
 DTEND:20270103T220000Z
 LOCATION:Balaidos\, Vigo
-DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis) (a confirmar)\nDetalhes 
- e onde assistir: https://ondepassajogo.com.br/jogo/celta-vigo-x-deportivo-
- 03-01-2027/
-STATUS:TENTATIVE
+DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis)\nDetalhes e onde assisti
+ r: https://ondepassajogo.com.br/jogo/celta-vigo-x-deportivo-03-01-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:La Liga
 URL:https://ondepassajogo.com.br/jogo/celta-vigo-x-deportivo-03-01-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401882756@ondepassajogo.com.br
-DTSTAMP:20261221T031813Z
-LAST-MODIFIED:20261221T031813Z
+DTSTAMP:20261229T145540Z
+LAST-MODIFIED:20261229T145540Z
 SUMMARY:Real Betis x Alavés
 DTSTART:20270104T200000Z
 DTEND:20270104T220000Z
 LOCATION:Estádio La Cartuja\, Sevilla
-DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis) (a confirmar)\nDetalhes 
- e onde assistir: https://ondepassajogo.com.br/jogo/real-betis-x-alaves-04-
- 01-2027/
-STATUS:TENTATIVE
+DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis)\nDetalhes e onde assisti
+ r: https://ondepassajogo.com.br/jogo/real-betis-x-alaves-04-01-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:La Liga
 URL:https://ondepassajogo.com.br/jogo/real-betis-x-alaves-04-01-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401882742@ondepassajogo.com.br
-DTSTAMP:20261225T030456Z
-LAST-MODIFIED:20261225T030456Z
+DTSTAMP:20261229T145540Z
+LAST-MODIFIED:20261229T145540Z
 SUMMARY:Elche x Getafe
 DTSTART:20270108T200000Z
 DTEND:20270108T220000Z
 LOCATION:Estádio Martínez Valero\, Elche
-DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis) (a confirmar)\nDetalhes 
- e onde assistir: https://ondepassajogo.com.br/jogo/elche-x-getafe-08-01-20
- 27/
-STATUS:TENTATIVE
+DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis)\nDetalhes e onde assisti
+ r: https://ondepassajogo.com.br/jogo/elche-x-getafe-08-01-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:La Liga
 URL:https://ondepassajogo.com.br/jogo/elche-x-getafe-08-01-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401882744@ondepassajogo.com.br
-DTSTAMP:20261226T032042Z
-LAST-MODIFIED:20261226T032042Z
+DTSTAMP:20261229T145540Z
+LAST-MODIFIED:20261229T145540Z
 SUMMARY:Atlético de Madrid x Racing Santander
 DTSTART:20270109T130000Z
 DTEND:20270109T150000Z
 LOCATION:Riyadh Air Metropolitano\, Madrid
-DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis) (a confirmar)\nDetalhes 
- e onde assistir: https://ondepassajogo.com.br/jogo/atletico-de-madrid-x-ra
- cing-santander-09-01-2027/
-STATUS:TENTATIVE
+DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis)\nDetalhes e onde assisti
+ r: https://ondepassajogo.com.br/jogo/atletico-de-madrid-x-racing-santander
+ -09-01-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:La Liga
 URL:https://ondepassajogo.com.br/jogo/atletico-de-madrid-x-racing-santander
@@ -326,16 +304,16 @@ URL:https://ondepassajogo.com.br/jogo/atletico-de-madrid-x-racing-santander
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401882743@ondepassajogo.com.br
-DTSTAMP:20261226T032042Z
-LAST-MODIFIED:20261226T032042Z
+DTSTAMP:20261229T145540Z
+LAST-MODIFIED:20261229T145540Z
 SUMMARY:Deportivo x Rayo Vallecano
 DTSTART:20270109T151500Z
 DTEND:20270109T171500Z
 LOCATION:Riazor\, La Coruña
-DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis) (a confirmar)\nDetalhes 
- e onde assistir: https://ondepassajogo.com.br/jogo/deportivo-x-rayo-vallec
- ano-09-01-2027/
-STATUS:TENTATIVE
+DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis)\nDetalhes e onde assisti
+ r: https://ondepassajogo.com.br/jogo/deportivo-x-rayo-vallecano-09-01-2027
+ /
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:La Liga
 URL:https://ondepassajogo.com.br/jogo/deportivo-x-rayo-vallecano-09-01-2027
@@ -343,80 +321,76 @@ URL:https://ondepassajogo.com.br/jogo/deportivo-x-rayo-vallecano-09-01-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401882739@ondepassajogo.com.br
-DTSTAMP:20261226T032042Z
-LAST-MODIFIED:20261226T032042Z
+DTSTAMP:20261229T145540Z
+LAST-MODIFIED:20261229T145540Z
 SUMMARY:Real Madrid x Levante
 DTSTART:20270109T200000Z
 DTEND:20270109T220000Z
 LOCATION:Santiago Bernabéu\, Madrid
-DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis) (a confirmar)\nDetalhes 
- e onde assistir: https://ondepassajogo.com.br/jogo/real-madrid-x-levante-0
- 9-01-2027/
-STATUS:TENTATIVE
+DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis)\nDetalhes e onde assisti
+ r: https://ondepassajogo.com.br/jogo/real-madrid-x-levante-09-01-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:La Liga
 URL:https://ondepassajogo.com.br/jogo/real-madrid-x-levante-09-01-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401882746@ondepassajogo.com.br
-DTSTAMP:20261227T035702Z
-LAST-MODIFIED:20261227T035702Z
+DTSTAMP:20261229T145540Z
+LAST-MODIFIED:20261229T145540Z
 SUMMARY:Alavés x Real Sociedad
 DTSTART:20270110T130000Z
 DTEND:20270110T150000Z
 LOCATION:Mendizorrotza\, Vitória-Gasteiz
-DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis) (a confirmar)\nDetalhes 
- e onde assistir: https://ondepassajogo.com.br/jogo/alaves-x-real-sociedad-
- 10-01-2027/
-STATUS:TENTATIVE
+DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis)\nDetalhes e onde assisti
+ r: https://ondepassajogo.com.br/jogo/alaves-x-real-sociedad-10-01-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:La Liga
 URL:https://ondepassajogo.com.br/jogo/alaves-x-real-sociedad-10-01-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401882741@ondepassajogo.com.br
-DTSTAMP:20261227T035702Z
-LAST-MODIFIED:20261227T035702Z
+DTSTAMP:20261229T145540Z
+LAST-MODIFIED:20261229T145540Z
 SUMMARY:Espanyol x Real Betis
 DTSTART:20270110T151500Z
 DTEND:20270110T171500Z
 LOCATION:RCDE Stadium\, Barcelona
-DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis) (a confirmar)\nDetalhes 
- e onde assistir: https://ondepassajogo.com.br/jogo/espanyol-x-real-betis-1
- 0-01-2027/
-STATUS:TENTATIVE
+DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis)\nDetalhes e onde assisti
+ r: https://ondepassajogo.com.br/jogo/espanyol-x-real-betis-10-01-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:La Liga
 URL:https://ondepassajogo.com.br/jogo/espanyol-x-real-betis-10-01-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401882737@ondepassajogo.com.br
-DTSTAMP:20261227T035702Z
-LAST-MODIFIED:20261227T035702Z
+DTSTAMP:20261229T145540Z
+LAST-MODIFIED:20261229T145540Z
 SUMMARY:Valencia x Málaga
 DTSTART:20270110T151500Z
 DTEND:20270110T171500Z
 LOCATION:Mestalla Stadium\, Manises
-DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis) (a confirmar)\nDetalhes 
- e onde assistir: https://ondepassajogo.com.br/jogo/valencia-x-malaga-10-01
- -2027/
-STATUS:TENTATIVE
+DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis)\nDetalhes e onde assisti
+ r: https://ondepassajogo.com.br/jogo/valencia-x-malaga-10-01-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:La Liga
 URL:https://ondepassajogo.com.br/jogo/valencia-x-malaga-10-01-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401882745@ondepassajogo.com.br
-DTSTAMP:20261227T035702Z
-LAST-MODIFIED:20261227T035702Z
+DTSTAMP:20261229T145540Z
+LAST-MODIFIED:20261229T145540Z
 SUMMARY:Athletic Club x Villarreal
 DTSTART:20270110T173000Z
 DTEND:20270110T193000Z
 LOCATION:San Mamés\, Bilbao
-DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis) (a confirmar)\nDetalhes 
- e onde assistir: https://ondepassajogo.com.br/jogo/athletic-club-x-villarr
- eal-10-01-2027/
-STATUS:TENTATIVE
+DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis)\nDetalhes e onde assisti
+ r: https://ondepassajogo.com.br/jogo/athletic-club-x-villarreal-10-01-2027
+ /
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:La Liga
 URL:https://ondepassajogo.com.br/jogo/athletic-club-x-villarreal-10-01-2027
@@ -424,32 +398,30 @@ URL:https://ondepassajogo.com.br/jogo/athletic-club-x-villarreal-10-01-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401882740@ondepassajogo.com.br
-DTSTAMP:20261227T035702Z
-LAST-MODIFIED:20261227T035702Z
+DTSTAMP:20261229T145540Z
+LAST-MODIFIED:20261229T145540Z
 SUMMARY:Osasuna x Barcelona
 DTSTART:20270110T200000Z
 DTEND:20270110T220000Z
 LOCATION:El Sadar\, Pamplona
-DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis) (a confirmar)\nDetalhes 
- e onde assistir: https://ondepassajogo.com.br/jogo/osasuna-x-barcelona-10-
- 01-2027/
-STATUS:TENTATIVE
+DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis)\nDetalhes e onde assisti
+ r: https://ondepassajogo.com.br/jogo/osasuna-x-barcelona-10-01-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:La Liga
 URL:https://ondepassajogo.com.br/jogo/osasuna-x-barcelona-10-01-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401882738@ondepassajogo.com.br
-DTSTAMP:20261228T034437Z
-LAST-MODIFIED:20261228T034437Z
+DTSTAMP:20261229T145540Z
+LAST-MODIFIED:20261229T145540Z
 SUMMARY:Sevilla x Celta Vigo
 DTSTART:20270111T200000Z
 DTEND:20270111T220000Z
 LOCATION:Ramón Sánchez Pizjuán Stadium\, Sevilla
-DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis) (a confirmar)\nDetalhes 
- e onde assistir: https://ondepassajogo.com.br/jogo/sevilla-x-celta-vigo-11
- -01-2027/
-STATUS:TENTATIVE
+DESCRIPTION:La Liga\nOnde passa: CazéTV (grátis)\nDetalhes e onde assisti
+ r: https://ondepassajogo.com.br/jogo/sevilla-x-celta-vigo-11-01-2027/
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:La Liga
 URL:https://ondepassajogo.com.br/jogo/sevilla-x-celta-vigo-11-01-2027/
