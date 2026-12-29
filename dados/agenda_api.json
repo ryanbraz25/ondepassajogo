@@ -1629,6 +1629,10 @@
   "inicio": "2026-12-29T17:15:00-03:00",
   "lg": "eng.1",
   "local": "Hill Dickinson Stadium, Liverpool",
+  "placar": {
+   "casa": 0,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401879193": {
@@ -2071,10 +2075,26 @@
     "l": "f",
     "m": "59'",
     "n": "T. Soucek"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "81'",
+    "n": "V. Castellanos"
+   },
+   {
+    "k": "g",
+    "l": "f",
+    "m": "88'",
+    "n": "T. Soucek"
    }
   ],
   "lg": "eng.2",
   "local": "St. Mary's Stadium, Southampton",
+  "placar": {
+   "casa": 0,
+   "fora": 3
+  },
   "status": "a_confirmar"
  },
  "espn:401879671": {
@@ -2424,10 +2444,20 @@
     "l": "f",
     "m": "69'",
     "n": "J. Moylan"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "90+2'",
+    "n": "J. Beadle"
    }
   ],
   "lg": "eng.2",
   "local": "St. Andrew's Stadium, Birmingham",
+  "placar": {
+   "casa": 3,
+   "fora": 4
+  },
   "status": "a_confirmar"
  },
  "espn:401880562": {
@@ -3431,10 +3461,20 @@
     "l": "c",
     "m": "34'",
     "n": "G. Prestianni"
+   },
+   {
+    "k": "g",
+    "l": "c",
+    "m": "90+1'",
+    "n": "D. Lukébakio"
    }
   ],
   "lg": "por.1",
   "local": "Estádio da Luz, Lisbon",
+  "placar": {
+   "casa": 3,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401885352": {
