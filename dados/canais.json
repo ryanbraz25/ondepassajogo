@@ -1,36 +1,7 @@
 {
   "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
-  "atualizado": "2026-12-29T23:47:00-03:00",
+  "atualizado": "2026-12-30T12:20:00-03:00",
   "jogos": [
-    {
-      "data": "2026-12-28",
-      "casa": "Maritimo",
-      "fora": "Braga",
-      "canais": [
-        "espn",
-        "disney"
-      ],
-      "status": "confirmado"
-    },
-    {
-      "data": "2026-12-28",
-      "casa": "Gil Vicente",
-      "fora": "Arouca",
-      "canais": [
-        "disney"
-      ],
-      "status": "confirmado"
-    },
-    {
-      "data": "2026-12-28",
-      "casa": "FC Porto",
-      "fora": "C.D. Nacional",
-      "canais": [
-        "espn",
-        "disney"
-      ],
-      "status": "confirmado"
-    },
     {
       "data": "2026-12-29",
       "casa": "Wrexham",
@@ -203,9 +174,13 @@
       "casa": "Crystal Palace",
       "fora": "Bournemouth",
       "canais": [
+        "espn",
         "disney"
       ],
-      "status": "confirmado"
+      "status": "confirmado",
+      "links": {
+        "espn": "https://www.youtube.com/@espnbrasil"
+      }
     },
     {
       "data": "2026-12-30",
@@ -260,9 +235,13 @@
       "casa": "Ipswich Town",
       "fora": "Chelsea",
       "canais": [
+        "cazetv",
         "disney"
       ],
-      "status": "confirmado"
+      "status": "confirmado",
+      "links": {
+        "cazetv": "https://www.youtube.com/@CazeTV"
+      }
     },
     {
       "data": "2026-12-31",
