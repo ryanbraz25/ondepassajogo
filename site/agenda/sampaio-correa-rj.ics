@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Onde Passa Jogo//Agenda de jogos//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jogos do Sampaio Correa RJ · Onde Passa Jogo
+X-WR-CALDESC:Jogos do Sampaio Correa RJ com horário de Brasília e onde as
+ sistir. Atualiza sozinho: https://ondepassajogo.com.br/time/sampaio-correa
+ -rj/
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:espn-401937548@ondepassajogo.com.br
+DTSTAMP:20261230T033400Z
+LAST-MODIFIED:20261230T033400Z
+SUMMARY:Botafogo x Sampaio Correa RJ
+DTSTART:20270113T220000Z
+DTEND:20270114T000000Z
+LOCATION:João Havelange Stadium\, Rio de Janeiro
+DESCRIPTION:Carioca\nOnde passa: canais ainda não anunciados\nDetalhes e o
+ nde assistir: https://ondepassajogo.com.br/jogo/botafogo-x-sampaio-correa-
+ rj-13-01-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:Carioca
+URL:https://ondepassajogo.com.br/jogo/botafogo-x-sampaio-correa-rj-13-01-20
+ 27/
+END:VEVENT
+END:VCALENDAR

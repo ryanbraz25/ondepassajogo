@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Onde Passa Jogo//Agenda de jogos//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jogos do Americano Campos · Onde Passa Jogo
+X-WR-CALDESC:Jogos do Americano Campos com horário de Brasília e onde ass
+ istir. Atualiza sozinho: https://ondepassajogo.com.br/time/americano-campo
+ s/
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:espn-401937531@ondepassajogo.com.br
+DTSTAMP:20261230T033400Z
+LAST-MODIFIED:20261230T033400Z
+SUMMARY:Nova Iguaçu x Americano Campos
+DTSTART:20270113T200000Z
+DTEND:20270113T220000Z
+LOCATION:Estádio Jânio Moraes\, Nova Iguaçu
+DESCRIPTION:Carioca\nOnde passa: canais ainda não anunciados\nDetalhes e o
+ nde assistir: https://ondepassajogo.com.br/jogo/nova-iguacu-x-americano-ca
+ mpos-13-01-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:Carioca
+URL:https://ondepassajogo.com.br/jogo/nova-iguacu-x-americano-campos-13-01-
+ 2027/
+END:VEVENT
+END:VCALENDAR

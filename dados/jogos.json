@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T23:51:16-03:00",
+ "atualizado": "2026-12-30T00:33:38-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -409,119 +409,6 @@
   }
  },
  "jogos": [
-  {
-   "inicio": "2026-12-28T15:00:00-03:00",
-   "comp": "portugal",
-   "casa": "Maritimo",
-   "fora": "Braga",
-   "local": "Estádio do Marítimo, Funchal",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado",
-   "eid": "401885354",
-   "lg": "por.1",
-   "ed": "20261228",
-   "lances": [
-    {
-     "l": "f",
-     "m": "53'",
-     "n": "G. Silva",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "58'",
-     "n": "G. Silva",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 0,
-    "fora": 2
-   },
-   "pg": "/jogo/maritimo-x-braga-28-12-2026/"
-  },
-  {
-   "inicio": "2026-12-28T15:45:00-03:00",
-   "comp": "portugal",
-   "casa": "Gil Vicente",
-   "fora": "Arouca",
-   "local": "Estádio Cidade de Barcelos, Barcelos",
-   "canais": [
-    "disney"
-   ],
-   "status": "confirmado",
-   "eid": "401885355",
-   "lg": "por.1",
-   "ed": "20261228",
-   "lances": [
-    {
-     "l": "f",
-     "m": "13'",
-     "n": "A. Trezza",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "29'",
-     "n": "A. Lausen",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 1,
-    "fora": 1
-   },
-   "pg": "/jogo/gil-vicente-x-arouca-28-12-2026/"
-  },
-  {
-   "inicio": "2026-12-28T17:45:00-03:00",
-   "comp": "portugal",
-   "casa": "FC Porto",
-   "fora": "C.D. Nacional",
-   "local": "Estádio do Dragão, Porto",
-   "canais": [
-    "espn",
-    "disney"
-   ],
-   "status": "confirmado",
-   "eid": "401885352",
-   "lg": "por.1",
-   "ed": "20261228",
-   "lances": [
-    {
-     "l": "c",
-     "m": "12'",
-     "n": "S. Aghehowa",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "20'",
-     "n": "N. Kader",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "33'",
-     "n": "B. Sainz",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "49'",
-     "n": "J. Bednarek",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 3,
-    "fora": 1
-   },
-   "pg": "/jogo/fc-porto-x-c-d-nacional-28-12-2026/"
-  },
   {
    "inicio": "2026-12-29T15:00:00-03:00",
    "comp": "championship",
@@ -5038,6 +4925,339 @@
    "lg": "bra.camp.paulista",
    "ed": "20270112",
    "pg": "/jogo/novorizontino-x-capivariano-12-01-2027/"
+  },
+  {
+   "inicio": "2027-01-13T14:30:00-03:00",
+   "comp": "bundesliga",
+   "casa": "SV Elversberg",
+   "fora": "Eintracht Frankfurt",
+   "local": "URSAPHARM-Arena an der Kaiserlinde, Spiesen-Elversberg",
+   "canais": [
+    "onefootball"
+   ],
+   "status": "a_confirmar",
+   "eid": "401884674",
+   "lg": "ger.1",
+   "ed": "20270113",
+   "pg": "/jogo/sv-elversberg-x-eintracht-frankfurt-13-01-2027/"
+  },
+  {
+   "inicio": "2027-01-13T16:30:00-03:00",
+   "comp": "bundesliga",
+   "casa": "1. FC Union Berlin",
+   "fora": "SC Paderborn 07",
+   "local": "Stadion An der Alten Försterei, Berlin",
+   "canais": [
+    "onefootball"
+   ],
+   "status": "a_confirmar",
+   "eid": "401884677",
+   "lg": "ger.1",
+   "ed": "20270113",
+   "pg": "/jogo/1-fc-union-berlin-x-sc-paderborn-07-13-01-2027/"
+  },
+  {
+   "inicio": "2027-01-13T16:30:00-03:00",
+   "comp": "bundesliga",
+   "casa": "Bayern de Munique",
+   "fora": "Bayer Leverkusen",
+   "local": "Allianz Arena, München",
+   "canais": [
+    "onefootball"
+   ],
+   "status": "a_confirmar",
+   "eid": "401884682",
+   "lg": "ger.1",
+   "ed": "20270113",
+   "pg": "/jogo/bayern-de-munique-x-bayer-leverkusen-13-01-2027/"
+  },
+  {
+   "inicio": "2027-01-13T16:30:00-03:00",
+   "comp": "bundesliga",
+   "casa": "SC Freiburg",
+   "fora": "Hamburg SV",
+   "local": "Europa-Park Stadion, Freiburg im Breisgau",
+   "canais": [
+    "onefootball"
+   ],
+   "status": "a_confirmar",
+   "eid": "401884680",
+   "lg": "ger.1",
+   "ed": "20270113",
+   "pg": "/jogo/sc-freiburg-x-hamburg-sv-13-01-2027/"
+  },
+  {
+   "inicio": "2027-01-13T17:00:00-03:00",
+   "comp": "gaucho",
+   "casa": "Brasil de Pelotas",
+   "fora": "Caxias do Sul",
+   "local": "Estádio Bento Freitas, Pelotas",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401940506",
+   "lg": "bra.camp.gaucho",
+   "ed": "20270113",
+   "pg": "/jogo/brasil-de-pelotas-x-caxias-do-sul-13-01-2027/"
+  },
+  {
+   "inicio": "2027-01-13T17:00:00-03:00",
+   "comp": "gaucho",
+   "casa": "Internacional",
+   "fora": "Monsoon",
+   "local": "Estádio Beira-Rio, Porto Alegre",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401940742",
+   "lg": "bra.camp.gaucho",
+   "ed": "20270113",
+   "pg": "/jogo/internacional-x-monsoon-13-01-2027/"
+  },
+  {
+   "inicio": "2027-01-13T17:00:00-03:00",
+   "comp": "gaucho",
+   "casa": "Juventude",
+   "fora": "São José-RS",
+   "local": "Alfredo Jaconi, Caxias do Sul",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401940503",
+   "lg": "bra.camp.gaucho",
+   "ed": "20270113",
+   "pg": "/jogo/juventude-x-sao-jose-rs-13-01-2027/"
+  },
+  {
+   "inicio": "2027-01-13T17:00:00-03:00",
+   "comp": "coppa-italia",
+   "casa": "Milan",
+   "fora": "Monza",
+   "local": "San Siro, Milano",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401912252",
+   "lg": "ita.coppa_italia",
+   "ed": "20270113",
+   "pg": "/jogo/milan-x-monza-13-01-2027/"
+  },
+  {
+   "inicio": "2027-01-13T17:00:00-03:00",
+   "comp": "carioca",
+   "casa": "Nova Iguaçu",
+   "fora": "Americano Campos",
+   "local": "Estádio Jânio Moraes, Nova Iguaçu",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401937531",
+   "lg": "bra.camp.carioca",
+   "ed": "20270113",
+   "pg": "/jogo/nova-iguacu-x-americano-campos-13-01-2027/"
+  },
+  {
+   "inicio": "2027-01-13T17:00:00-03:00",
+   "comp": "gaucho",
+   "casa": "Novo Hamburgo",
+   "fora": "Grêmio",
+   "local": "Estádio do Vale, Novo Hamburgo",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401940745",
+   "lg": "bra.camp.gaucho",
+   "ed": "20270113",
+   "pg": "/jogo/novo-hamburgo-x-gremio-13-01-2027/"
+  },
+  {
+   "inicio": "2027-01-13T17:00:00-03:00",
+   "comp": "gaucho",
+   "casa": "São Luiz-RS",
+   "fora": "Passo Fundo",
+   "local": "Estádio 19 de Outubro, Ljuí",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401940512",
+   "lg": "bra.camp.gaucho",
+   "ed": "20270113",
+   "pg": "/jogo/sao-luiz-rs-x-passo-fundo-13-01-2027/"
+  },
+  {
+   "inicio": "2027-01-13T17:00:00-03:00",
+   "comp": "gaucho",
+   "casa": "Ypiranga",
+   "fora": "Guarany de Bagé",
+   "local": "Estádio Olímpico Colosso da Lagoa, Rio Grande do Sul",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401940505",
+   "lg": "bra.camp.gaucho",
+   "ed": "20270113",
+   "pg": "/jogo/ypiranga-x-guarany-de-bage-13-01-2027/"
+  },
+  {
+   "inicio": "2027-01-13T19:00:00-03:00",
+   "comp": "carioca",
+   "casa": "Botafogo",
+   "fora": "Sampaio Correa RJ",
+   "local": "João Havelange Stadium, Rio de Janeiro",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401937548",
+   "lg": "bra.camp.carioca",
+   "ed": "20270113",
+   "pg": "/jogo/botafogo-x-sampaio-correa-rj-13-01-2027/"
+  },
+  {
+   "inicio": "2027-01-13T19:00:00-03:00",
+   "comp": "carioca",
+   "casa": "Fluminense",
+   "fora": "Volta Redonda",
+   "local": "",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401937532",
+   "lg": "bra.camp.carioca",
+   "ed": "20270113",
+   "pg": "/jogo/fluminense-x-volta-redonda-13-01-2027/"
+  },
+  {
+   "inicio": "2027-01-13T19:00:00-03:00",
+   "comp": "paulista",
+   "casa": "Guarani",
+   "fora": "Red Bull Bragantino",
+   "local": "Estádio Brinco de Ouro da Princesa, São Paulo",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401936679",
+   "lg": "bra.camp.paulista",
+   "ed": "20270113",
+   "pg": "/jogo/guarani-x-red-bull-bragantino-13-01-2027/"
+  },
+  {
+   "inicio": "2027-01-13T19:00:00-03:00",
+   "comp": "mineiro",
+   "casa": "North EC",
+   "fora": "Cruzeiro",
+   "local": "Arena Credinor, Montes Claros",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401935831",
+   "lg": "bra.camp.mineiro",
+   "ed": "20270113",
+   "pg": "/jogo/north-ec-x-cruzeiro-13-01-2027/"
+  },
+  {
+   "inicio": "2027-01-13T19:00:00-03:00",
+   "comp": "mineiro",
+   "casa": "Tombense",
+   "fora": "Uberlândia",
+   "local": "Estádio Antônio Guimarães Almeida, Tombos",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401935835",
+   "lg": "bra.camp.mineiro",
+   "ed": "20270113",
+   "pg": "/jogo/tombense-x-uberlandia-13-01-2027/"
+  },
+  {
+   "inicio": "2027-01-13T19:30:00-03:00",
+   "comp": "mineiro",
+   "casa": "Betim FC",
+   "fora": "América-MG",
+   "local": "Arena Vera Cruz, Betim",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401935834",
+   "lg": "bra.camp.mineiro",
+   "ed": "20270113",
+   "pg": "/jogo/betim-fc-x-america-mg-13-01-2027/"
+  },
+  {
+   "inicio": "2027-01-13T19:30:00-03:00",
+   "comp": "paulista",
+   "casa": "Palmeiras",
+   "fora": "Santos",
+   "local": "Allianz Parque, São Paulo",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401936693",
+   "lg": "bra.camp.paulista",
+   "ed": "20270113",
+   "pg": "/jogo/palmeiras-x-santos-13-01-2027/"
+  },
+  {
+   "inicio": "2027-01-13T19:30:00-03:00",
+   "comp": "mineiro",
+   "casa": "Pouso Alegre",
+   "fora": "Democrata SL",
+   "local": "Estádio Municipal Irmão Gino Maria Rossi, Pouso Alegre",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401935836",
+   "lg": "bra.camp.mineiro",
+   "ed": "20270113",
+   "pg": "/jogo/pouso-alegre-x-democrata-sl-13-01-2027/"
+  },
+  {
+   "inicio": "2027-01-13T19:30:00-03:00",
+   "comp": "mineiro",
+   "casa": "Villa Nova-MG",
+   "fora": "Itabirito",
+   "local": "Estádio Castor Cifuentes, Nova Lima",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401935833",
+   "lg": "bra.camp.mineiro",
+   "ed": "20270113",
+   "pg": "/jogo/villa-nova-mg-x-itabirito-13-01-2027/"
+  },
+  {
+   "inicio": "2027-01-13T20:00:00-03:00",
+   "comp": "paulista",
+   "casa": "Botafogo-SP",
+   "fora": "CA Juventus",
+   "local": "Estádio Santa Cruz, Ribeirão Preto",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401936662",
+   "lg": "bra.camp.paulista",
+   "ed": "20270113",
+   "pg": "/jogo/botafogo-sp-x-ca-juventus-13-01-2027/"
+  },
+  {
+   "inicio": "2027-01-13T21:00:00-03:00",
+   "comp": "paulista",
+   "casa": "São Bernardo",
+   "fora": "Primavera SP",
+   "local": "Estádio Primeiro de Maio, São Bernardo do Campo ",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401936681",
+   "lg": "bra.camp.paulista",
+   "ed": "20270113",
+   "pg": "/jogo/sao-bernardo-x-primavera-sp-13-01-2027/"
+  },
+  {
+   "inicio": "2027-01-13T21:30:00-03:00",
+   "comp": "mineiro",
+   "casa": "Atlético-MG",
+   "fora": "URT",
+   "local": "Arena MRV, Belo Horizonte",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401935832",
+   "lg": "bra.camp.mineiro",
+   "ed": "20270113",
+   "pg": "/jogo/atletico-mg-x-urt-13-01-2027/"
+  },
+  {
+   "inicio": "2027-01-13T21:30:00-03:00",
+   "comp": "carioca",
+   "casa": "Vasco",
+   "fora": "Madureira",
+   "local": "Arena Amazonia, Manaus",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401937549",
+   "lg": "bra.camp.carioca",
+   "ed": "20270113",
+   "pg": "/jogo/vasco-x-madureira-13-01-2027/"
   }
  ],
  "popularidade": {
@@ -5150,12 +5370,6 @@
   "decisivo": 5
  },
  "escudos": {
-  "Maritimo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/552.png&h=80&w=80",
-  "Braga": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2994.png&h=80&w=80",
-  "Gil Vicente": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3699.png&h=80&w=80",
-  "Arouca": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/15784.png&h=80&w=80",
-  "FC Porto": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/437.png&h=80&w=80",
-  "C.D. Nacional": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3472.png&h=80&w=80",
   "Wrexham": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/352.png&h=80&w=80",
   "Blackburn Rovers": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/365.png&h=80&w=80",
   "Casa Pia": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21581.png&h=80&w=80",
@@ -5288,6 +5502,7 @@
   "Rio Ave": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3822.png&h=80&w=80",
   "Real Betis": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/244.png&h=80&w=80",
   "Alavés": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/96.png&h=80&w=80",
+  "Maritimo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/552.png&h=80&w=80",
   "Rayo Majadahonda": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/9028.png&h=80&w=80",
   "Madureira": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/4786.png&h=80&w=80",
   "Sinop": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/18430.png&h=80&w=80",
@@ -5389,14 +5604,19 @@
   "Reading": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/338.png&h=80&w=80",
   "Werder Bremen": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/137.png&h=80&w=80",
   "1. FC Union Berlin": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/598.png&h=80&w=80",
+  "C.D. Nacional": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3472.png&h=80&w=80",
+  "Gil Vicente": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3699.png&h=80&w=80",
   "FC Groningen": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/145.png&h=80&w=80",
   "Go Ahead Eagles": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3706.png&h=80&w=80",
   "Hamburg SV": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/127.png&h=80&w=80",
   "Bayer Leverkusen": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/131.png&h=80&w=80",
+  "Arouca": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/15784.png&h=80&w=80",
   "São Bernardo": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/11268.png&h=80&w=80",
   "Santos": "https://r2.thesportsdb.com/images/media/team/badge/j8xk9g1679447486.png",
   "Guarani": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3448.png&h=80&w=80",
   "Botafogo-SP": "https://r2.thesportsdb.com/images/media/team/badge/kg3xsd1701366652.png",
+  "Braga": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2994.png&h=80&w=80",
+  "FC Porto": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/437.png&h=80&w=80",
   "São Paulo": "https://r2.thesportsdb.com/images/media/team/badge/sxpupx1473538135.png",
   "Mirassol": "https://r2.thesportsdb.com/images/media/team/badge/pw8uo11765900737.png",
   "Toluca": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/223.png&h=80&w=80",
@@ -5404,7 +5624,12 @@
   "Pachuca": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/234.png&h=80&w=80",
   "Monterrey": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/220.png&h=80&w=80",
   "Estrela": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21610.png&h=80&w=80",
-  "Hellas Verona": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/119.png&h=80&w=80"
+  "Hellas Verona": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/119.png&h=80&w=80",
+  "Nova Iguaçu": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/6087.png&h=80&w=80",
+  "Botafogo": "https://r2.thesportsdb.com/images/media/team/badge/bs5mbw1733004596.png",
+  "Fluminense": "https://r2.thesportsdb.com/images/media/team/badge/stvvwp1473538082.png",
+  "Volta Redonda": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/4806.png&h=80&w=80",
+  "Vasco": "https://r2.thesportsdb.com/images/media/team/badge/ynqlxo1630521109.png"
  },
  "logos_ligas": {
   "amistoso": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/53.png&h=80&w=80",
@@ -5456,6 +5681,7 @@
   "brasileirao-a": "trda",
   "brasileirao-b": "trda",
   "bundesliga": "trda",
+  "carioca": "ta",
   "champions": "trda",
   "championship": "trda",
   "conference": "trda",
@@ -5483,10 +5709,6 @@
   "gaucho": "da"
  },
  "passados": [
-  {
-   "d": "2026-12-15",
-   "n": 8
-  },
   {
    "d": "2026-12-16",
    "n": 12
@@ -5526,6 +5748,10 @@
   {
    "d": "2026-12-28",
    "n": 3
+  },
+  {
+   "d": "2026-12-29",
+   "n": 17
   }
  ],
  "push": {
