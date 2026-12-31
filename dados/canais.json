@@ -1,6 +1,6 @@
 {
   "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
-  "atualizado": "2026-12-30T12:20:00-03:00",
+  "atualizado": "2026-12-31T00:25:00-03:00",
   "jogos": [
     {
       "data": "2026-12-29",
@@ -1761,6 +1761,109 @@
       "links": {
         "cazetv": "https://www.youtube.com/@CazeTV"
       }
+    },
+    {
+      "data": "2027-01-12",
+      "casa": "Novorizontino",
+      "fora": "Capivariano",
+      "canais": [
+        "hbomax"
+      ],
+      "status": "confirmado",
+      "rodada": "Paulista - 2ª rodada"
+    },
+    {
+      "data": "2027-01-13",
+      "casa": "Guarani",
+      "fora": "Red Bull Bragantino",
+      "canais": [
+        "hbomax"
+      ],
+      "status": "confirmado",
+      "rodada": "Paulista - 2ª rodada"
+    },
+    {
+      "data": "2027-01-13",
+      "casa": "Palmeiras",
+      "fora": "Santos",
+      "canais": [
+        "record",
+        "cazetv",
+        "hbomax"
+      ],
+      "status": "confirmado",
+      "rodada": "Paulista - 2ª rodada",
+      "links": {
+        "cazetv": "https://www.youtube.com/@CazeTV"
+      },
+      "nota": "clássico"
+    },
+    {
+      "data": "2027-01-13",
+      "casa": "Botafogo-SP",
+      "fora": "CA Juventus",
+      "canais": [
+        "hbomax"
+      ],
+      "status": "confirmado",
+      "rodada": "Paulista - 2ª rodada"
+    },
+    {
+      "data": "2027-01-13",
+      "casa": "São Bernardo",
+      "fora": "Primavera SP",
+      "canais": [
+        "hbomax"
+      ],
+      "status": "confirmado",
+      "rodada": "Paulista - 2ª rodada"
+    },
+    {
+      "data": "2027-01-13",
+      "casa": "Botafogo",
+      "fora": "Sampaio Correa RJ",
+      "canais": [
+        "premiere"
+      ],
+      "status": "confirmado",
+      "rodada": "Carioca - 1ª rodada"
+    },
+    {
+      "data": "2027-01-13",
+      "casa": "Fluminense",
+      "fora": "Volta Redonda",
+      "canais": [
+        "premiere"
+      ],
+      "status": "confirmado",
+      "rodada": "Carioca - 1ª rodada"
+    },
+    {
+      "data": "2027-01-13",
+      "casa": "Vasco",
+      "fora": "Madureira",
+      "canais": [
+        "globo",
+        "getv",
+        "sportv",
+        "premiere"
+      ],
+      "status": "confirmado",
+      "rodada": "Carioca - 1ª rodada",
+      "links": {
+        "getv": "https://www.youtube.com/results?search_query=ge+tv+ao+vivo"
+      },
+      "nota": "Globo na TV aberta e ge tv no YouTube"
+    },
+    {
+      "data": "2027-01-13",
+      "casa": "Nova Iguaçu",
+      "fora": "Americano Campos",
+      "canais": [
+        "premiere"
+      ],
+      "status": "a_confirmar",
+      "rodada": "Carioca - 1ª rodada"
     }
   ]
 }
