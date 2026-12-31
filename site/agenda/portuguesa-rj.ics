@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Onde Passa Jogo//Agenda de jogos//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Jogos do Portuguesa-RJ · Onde Passa Jogo
+X-WR-CALDESC:Jogos do Portuguesa-RJ com horário de Brasília e onde assist
+ ir. Atualiza sozinho: https://ondepassajogo.com.br/time/portuguesa-rj/
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:espn-401937553@ondepassajogo.com.br
+DTSTAMP:20261231T032029Z
+LAST-MODIFIED:20261231T032029Z
+SUMMARY:Bangu x Portuguesa-RJ
+DTSTART:20270114T220000Z
+DTEND:20270115T000000Z
+LOCATION:Estádio Moça Bonita\, Rio de Janeiro
+DESCRIPTION:Carioca\nOnde passa: canais ainda não anunciados\nDetalhes e o
+ nde assistir: https://ondepassajogo.com.br/jogo/bangu-x-portuguesa-rj-14-0
+ 1-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:Carioca
+URL:https://ondepassajogo.com.br/jogo/bangu-x-portuguesa-rj-14-01-2027/
+END:VEVENT
+END:VCALENDAR
