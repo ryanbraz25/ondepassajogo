@@ -1,90 +1,7 @@
 {
   "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
-  "atualizado": "2026-12-31T23:59:00-03:00",
+  "atualizado": "2027-01-01T11:58:00-03:00",
   "jogos": [
-    {
-      "data": "2026-12-30",
-      "casa": "Coventry City",
-      "fora": "Brentford",
-      "canais": [
-        "disney"
-      ],
-      "status": "confirmado"
-    },
-    {
-      "data": "2026-12-30",
-      "casa": "Crystal Palace",
-      "fora": "Bournemouth",
-      "canais": [
-        "espn",
-        "disney"
-      ],
-      "status": "confirmado",
-      "links": {
-        "espn": "https://www.youtube.com/@espnbrasil"
-      }
-    },
-    {
-      "data": "2026-12-30",
-      "casa": "Fulham",
-      "fora": "Arsenal",
-      "canais": [
-        "espn",
-        "disney"
-      ],
-      "status": "confirmado"
-    },
-    {
-      "data": "2026-12-30",
-      "casa": "Manchester United",
-      "fora": "Sunderland",
-      "canais": [
-        "espn",
-        "disney"
-      ],
-      "status": "confirmado"
-    },
-    {
-      "data": "2026-12-30",
-      "casa": "Newcastle",
-      "fora": "Nottingham Forest",
-      "canais": [
-        "disney"
-      ],
-      "status": "confirmado"
-    },
-    {
-      "data": "2026-12-30",
-      "casa": "Aston Villa",
-      "fora": "Liverpool",
-      "canais": [
-        "espn",
-        "disney"
-      ],
-      "status": "confirmado"
-    },
-    {
-      "data": "2026-12-30",
-      "casa": "Estoril",
-      "fora": "Alverca",
-      "canais": [
-        "disney"
-      ],
-      "status": "confirmado"
-    },
-    {
-      "data": "2026-12-30",
-      "casa": "Ipswich Town",
-      "fora": "Chelsea",
-      "canais": [
-        "cazetv",
-        "disney"
-      ],
-      "status": "confirmado",
-      "links": {
-        "cazetv": "https://www.youtube.com/@CazeTV"
-      }
-    },
     {
       "data": "2026-12-31",
       "casa": "Al Ettifaq",
@@ -126,7 +43,7 @@
       "canais": [
         "disney"
       ],
-      "status": "a_confirmar"
+      "status": "confirmado"
     },
     {
       "data": "2027-01-01",
@@ -140,7 +57,8 @@
       "casa": "Neom SC",
       "fora": "Al Ahli",
       "canais": [
-        "goat"
+        "goat",
+        "xsports"
       ],
       "status": "confirmado",
       "links": {
@@ -152,90 +70,70 @@
       "data": "2027-01-01",
       "casa": "Birmingham City",
       "fora": "Portsmouth",
-      "canais": [
-        "disney"
-      ],
+      "canais": [],
       "status": "a_confirmar"
     },
     {
       "data": "2027-01-01",
       "casa": "Bristol City",
       "fora": "West Ham United",
-      "canais": [
-        "disney"
-      ],
+      "canais": [],
       "status": "a_confirmar"
     },
     {
       "data": "2027-01-01",
       "casa": "Derby County",
       "fora": "Blackburn Rovers",
-      "canais": [
-        "disney"
-      ],
+      "canais": [],
       "status": "a_confirmar"
     },
     {
       "data": "2027-01-01",
       "casa": "Middlesbrough",
       "fora": "Preston North End",
-      "canais": [
-        "disney"
-      ],
+      "canais": [],
       "status": "a_confirmar"
     },
     {
       "data": "2027-01-01",
       "casa": "Norwich City",
       "fora": "Lincoln City",
-      "canais": [
-        "disney"
-      ],
+      "canais": [],
       "status": "a_confirmar"
     },
     {
       "data": "2027-01-01",
       "casa": "Southampton",
       "fora": "Cardiff City",
-      "canais": [
-        "disney"
-      ],
+      "canais": [],
       "status": "a_confirmar"
     },
     {
       "data": "2027-01-01",
       "casa": "Swansea City",
       "fora": "Charlton Athletic",
-      "canais": [
-        "disney"
-      ],
+      "canais": [],
       "status": "a_confirmar"
     },
     {
       "data": "2027-01-01",
       "casa": "Watford",
       "fora": "Queens Park Rangers",
-      "canais": [
-        "disney"
-      ],
+      "canais": [],
       "status": "a_confirmar"
     },
     {
       "data": "2027-01-01",
       "casa": "West Bromwich Albion",
       "fora": "Stoke City",
-      "canais": [
-        "disney"
-      ],
+      "canais": [],
       "status": "a_confirmar"
     },
     {
       "data": "2027-01-01",
       "casa": "Wrexham",
       "fora": "Bolton Wanderers",
-      "canais": [
-        "disney"
-      ],
+      "canais": [],
       "status": "a_confirmar"
     },
     {
@@ -289,6 +187,7 @@
       "casa": "Brighton",
       "fora": "Manchester United",
       "canais": [
+        "espn",
         "disney"
       ],
       "status": "confirmado"
@@ -317,16 +216,22 @@
       "casa": "Fiorentina",
       "fora": "Lazio",
       "canais": [
+        "sportynet",
         "disney"
       ],
       "status": "confirmado",
-      "rodada": "Serie A"
+      "rodada": "Serie A",
+      "links": {
+        "sportynet": "https://www.youtube.com/@SportyNetBrasil"
+      },
+      "nota": "SportyNet na TV e no YouTube"
     },
     {
       "data": "2027-01-02",
       "casa": "Torino",
       "fora": "Venezia",
       "canais": [
+        "espn",
         "disney"
       ],
       "status": "confirmado",
@@ -350,15 +255,20 @@
       "casa": "Arsenal",
       "fora": "Ipswich Town",
       "canais": [
+        "cazetv",
         "disney"
       ],
-      "status": "confirmado"
+      "status": "confirmado",
+      "links": {
+        "cazetv": "https://www.youtube.com/@CazeTV"
+      }
     },
     {
       "data": "2027-01-02",
       "casa": "Brentford",
       "fora": "Crystal Palace",
       "canais": [
+        "espn",
         "disney"
       ],
       "status": "confirmado"
@@ -368,6 +278,7 @@
       "casa": "Liverpool",
       "fora": "Coventry City",
       "canais": [
+        "espn",
         "disney"
       ],
       "status": "confirmado"
@@ -407,7 +318,8 @@
       "casa": "Brest",
       "fora": "Marseille",
       "canais": [
-        "cazetv"
+        "cazetv",
+        "xsports"
       ],
       "status": "confirmado",
       "links": {
@@ -419,7 +331,8 @@
       "casa": "Al Qadsiah",
       "fora": "Al Khaleej",
       "canais": [
-        "goat"
+        "goat",
+        "band"
       ],
       "status": "confirmado",
       "links": {
@@ -442,6 +355,7 @@
       "casa": "Bournemouth",
       "fora": "Aston Villa",
       "canais": [
+        "espn",
         "disney"
       ],
       "status": "confirmado"
@@ -463,17 +377,23 @@
       "casa": "Monza",
       "fora": "Milan",
       "canais": [
+        "sportynet",
         "disney"
       ],
       "status": "confirmado",
-      "rodada": "Serie A"
+      "rodada": "Serie A",
+      "links": {
+        "sportynet": "https://www.youtube.com/@SportyNetBrasil"
+      },
+      "nota": "SportyNet na TV e no YouTube"
     },
     {
       "data": "2027-01-02",
       "casa": "AS Monaco",
       "fora": "Nice",
       "canais": [
-        "cazetv"
+        "cazetv",
+        "xsports"
       ],
       "status": "confirmado",
       "links": {
@@ -521,11 +441,13 @@
       "casa": "Troyes",
       "fora": "Stade Rennais",
       "canais": [
-        "cazetv"
+        "cazetv",
+        "cnn"
       ],
       "status": "confirmado",
       "links": {
-        "cazetv": "https://www.youtube.com/@CazeTV"
+        "cazetv": "https://www.youtube.com/@CazeTV",
+        "cnn": "https://www.youtube.com/results?search_query=CNN+Esportes+ao+vivo"
       }
     },
     {
@@ -533,6 +455,7 @@
       "casa": "Sporting CP",
       "fora": "Santa Clara",
       "canais": [
+        "espn",
         "disney"
       ],
       "status": "a_confirmar",
@@ -543,6 +466,7 @@
       "casa": "Inter de Milão",
       "fora": "Sassuolo",
       "canais": [
+        "espn",
         "disney"
       ],
       "status": "confirmado",
@@ -565,6 +489,7 @@
       "casa": "Chelsea",
       "fora": "Newcastle",
       "canais": [
+        "espn",
         "disney"
       ],
       "status": "confirmado"
@@ -574,6 +499,7 @@
       "casa": "Como",
       "fora": "Lecce",
       "canais": [
+        "espn",
         "disney"
       ],
       "status": "confirmado",
@@ -642,6 +568,7 @@
       "casa": "Manchester City",
       "fora": "Tottenham",
       "canais": [
+        "espn",
         "disney"
       ],
       "status": "confirmado"
@@ -651,6 +578,7 @@
       "casa": "Parma",
       "fora": "Napoli",
       "canais": [
+        "espn",
         "disney"
       ],
       "status": "confirmado",
@@ -673,11 +601,11 @@
       "casa": "Racing Santander",
       "fora": "Athletic Club",
       "canais": [
-        "cazetv"
+        "sportynet"
       ],
-      "status": "confirmado",
+      "status": "a_confirmar",
       "links": {
-        "cazetv": "https://www.youtube.com/@CazeTV"
+        "sportynet": "https://www.youtube.com/@SportyNetBrasil"
       }
     },
     {
@@ -685,6 +613,7 @@
       "casa": "Bologna",
       "fora": "Juventus",
       "canais": [
+        "espn",
         "disney"
       ],
       "status": "confirmado",
@@ -695,7 +624,8 @@
       "casa": "Lens",
       "fora": "Paris Saint-Germain",
       "canais": [
-        "cazetv"
+        "cazetv",
+        "xsports"
       ],
       "status": "confirmado",
       "links": {
@@ -725,15 +655,35 @@
       "rodada": "Mineiro - 1ª rodada"
     },
     {
+      "data": "2027-01-03",
+      "casa": "Moreirense",
+      "fora": "Académico de Viseu",
+      "canais": [
+        "disney"
+      ],
+      "status": "a_confirmar",
+      "rodada": "Liga Portugal"
+    },
+    {
+      "data": "2027-01-03",
+      "casa": "Vitória de Guimaraes",
+      "fora": "Rio Ave",
+      "canais": [
+        "disney"
+      ],
+      "status": "a_confirmar",
+      "rodada": "Liga Portugal"
+    },
+    {
       "data": "2027-01-04",
       "casa": "Real Betis",
       "fora": "Alavés",
       "canais": [
-        "cazetv"
+        "sportynet"
       ],
-      "status": "confirmado",
+      "status": "a_confirmar",
       "links": {
-        "cazetv": "https://www.youtube.com/@CazeTV"
+        "sportynet": "https://www.youtube.com/@SportyNetBrasil"
       }
     },
     {
@@ -1374,16 +1324,6 @@
     },
     {
       "data": "2027-01-09",
-      "casa": "Grêmio",
-      "fora": "Ypiranga",
-      "canais": [
-        "premiere"
-      ],
-      "status": "a_confirmar",
-      "rodada": "Gauchão - 1ª rodada"
-    },
-    {
-      "data": "2027-01-09",
       "casa": "Guarany de Bagé",
       "fora": "Juventude",
       "canais": [
@@ -1403,16 +1343,6 @@
       "links": {
         "cazetv": "https://www.youtube.com/@CazeTV"
       }
-    },
-    {
-      "data": "2027-01-09",
-      "casa": "São José-RS",
-      "fora": "Internacional",
-      "canais": [
-        "premiere"
-      ],
-      "status": "a_confirmar",
-      "rodada": "Gauchão - 1ª rodada"
     },
     {
       "data": "2027-01-09",
@@ -1451,6 +1381,16 @@
         "cazetv": "https://www.youtube.com/@CazeTV"
       },
       "nota": "Record na TV aberta e CazéTV no YouTube"
+    },
+    {
+      "data": "2027-01-10",
+      "casa": "Grêmio",
+      "fora": "Ypiranga",
+      "canais": [
+        "premiere"
+      ],
+      "status": "a_confirmar",
+      "rodada": "Gauchão - 1ª rodada"
     },
     {
       "data": "2027-01-10",
@@ -1608,6 +1548,16 @@
         "cazetv": "https://www.youtube.com/@CazeTV"
       },
       "nota": "Record na TV aberta e CazéTV no YouTube"
+    },
+    {
+      "data": "2027-01-11",
+      "casa": "São José-RS",
+      "fora": "Internacional",
+      "canais": [
+        "premiere"
+      ],
+      "status": "a_confirmar",
+      "rodada": "Gauchão - 1ª rodada"
     },
     {
       "data": "2027-01-11",
