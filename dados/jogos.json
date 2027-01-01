@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T10:52:49-03:00",
+ "atualizado": "2027-01-01T11:48:37-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -578,6 +578,10 @@
      "k": "p"
     }
    ],
+   "placar": {
+    "casa": 2,
+    "fora": 0
+   },
    "pg": "/jogo/millwall-x-wolverhampton-wanderers-01-01-2027/"
   },
   {
@@ -605,6 +609,10 @@
      "k": "p"
     }
    ],
+   "placar": {
+    "casa": 2,
+    "fora": 0
+   },
    "pg": "/jogo/abha-x-al-fateh-01-01-2027/"
   },
   {
@@ -620,6 +628,20 @@
    "eid": "401900838",
    "lg": "ksa.1",
    "ed": "20270101",
+   "lances": [
+    {
+     "l": "f",
+     "m": "9'",
+     "n": "Galeno",
+     "k": "g"
+    },
+    {
+     "l": "c",
+     "m": "45+1'",
+     "n": "A. Kinteh",
+     "k": "c"
+    }
+   ],
    "rodada": "Saudita",
    "links": {
     "goat": "https://www.youtube.com/@canalgoatbr"
