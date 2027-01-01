@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Onde Passa Jogo//Agenda de jogos//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Liga da Turquia · Onde Passa Jogo
+X-WR-CALDESC:Jogos Liga da Turquia com horário de Brasília e onde assisti
+ r. https://ondepassajogo.com.br/campeonato/turquia/
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:espn-401888213@ondepassajogo.com.br
+DTSTAMP:20270101T032619Z
+LAST-MODIFIED:20270101T032619Z
+SUMMARY:Gaziantep FK x Galatasaray
+DTSTART:20270115T170000Z
+DTEND:20270115T190000Z
+LOCATION:Gaziantep Stadium\, Gaziantep
+DESCRIPTION:Liga da Turquia\nOnde passa: Disney+ (a confirmar)\nDetalhes e 
+ onde assistir: https://ondepassajogo.com.br/jogo/gaziantep-fk-x-galatasara
+ y-15-01-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:Liga da Turquia
+URL:https://ondepassajogo.com.br/jogo/gaziantep-fk-x-galatasaray-15-01-2027
+ /
+END:VEVENT
+END:VCALENDAR
