@@ -488,7 +488,7 @@
  },
  "401879182": {
   "achada": "2027-01-01T16:32-03:00",
-  "atualizada": "2027-01-01T19:25-03:00",
+  "atualizada": "2027-01-01T20:20-03:00",
   "casa": {
    "esquema": "3-4-2-1",
    "reservas": [
@@ -507,6 +507,7 @@
      "pos": "SUB"
     },
     {
+     "e": "90'+1'",
      "fp": 0,
      "id": "258956",
      "n": "14",
@@ -514,25 +515,38 @@
      "pos": "SUB"
     },
     {
+     "e": "83'",
      "fp": 0,
      "id": "203072",
      "n": "7",
      "nome": "D. James",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fs": 1
+     }
     },
     {
+     "e": "70'",
      "fp": 0,
      "id": "194801",
      "n": "10",
      "nome": "H. Wilson",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "ch": 2,
+      "fc": 1
+     }
     },
     {
+     "e": "70'",
      "fp": 0,
      "id": "304802",
      "n": "18",
      "nome": "A. Stach",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "ch": 1
+     }
     },
     {
      "fp": 0,
@@ -542,11 +556,16 @@
      "pos": "SUB"
     },
     {
+     "e": "83'",
      "fp": 0,
      "id": "232325",
      "n": "6",
      "nome": "J. Rodon",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fc": 1,
+      "fs": 1
+     }
     },
     {
      "fp": 0,
@@ -562,7 +581,11 @@
      "id": "307118",
      "n": "1",
      "nome": "J. Trafford",
-     "pos": "G"
+     "pos": "G",
+     "st": {
+      "df": 1,
+      "gs": 1
+     }
     },
     {
      "fp": 2,
@@ -570,9 +593,12 @@
      "n": "2",
      "nome": "J. Bogle",
      "pos": "RM",
+     "s": "90'+1'",
      "st": {
+      "am": 1,
       "cg": 1,
-      "ch": 1
+      "ch": 2,
+      "fc": 1
      }
     },
     {
@@ -580,7 +606,8 @@
      "id": "250166",
      "n": "3",
      "nome": "G. Gudmundsson",
-     "pos": "LM"
+     "pos": "LM",
+     "s": "83'"
     },
     {
      "fp": 4,
@@ -597,7 +624,10 @@
      "id": "212237",
      "n": "30",
      "nome": "N. Elvedi",
-     "pos": "CD"
+     "pos": "CD",
+     "st": {
+      "fs": 1
+     }
     },
     {
      "fp": 6,
@@ -622,6 +652,7 @@
      "n": "22",
      "nome": "A. Tanaka",
      "pos": "CM-L",
+     "s": "83'",
      "st": {
       "a": 1,
       "ch": 1,
@@ -637,9 +668,9 @@
      "pos": "F",
      "st": {
       "a": 1,
-      "cg": 2,
-      "ch": 4,
-      "fc": 2,
+      "cg": 3,
+      "ch": 5,
+      "fc": 3,
       "g": 1
      }
     },
@@ -649,6 +680,7 @@
      "n": "8",
      "nome": "S. Longstaff",
      "pos": "CF-R",
+     "s": "70'",
      "st": {
       "cg": 1,
       "ch": 1,
@@ -662,6 +694,7 @@
      "n": "19",
      "nome": "N. Okafor",
      "pos": "CF-L",
+     "s": "70'",
      "st": {
       "cg": 1,
       "ch": 2,
@@ -672,7 +705,7 @@
    ]
   },
   "comp": "premier",
-  "completa": false,
+  "completa": true,
   "fora": {
    "esquema": "4-2-3-1",
    "reservas": [
@@ -709,6 +742,7 @@
      "pos": "SUB"
     },
     {
+     "e": "78'",
      "fp": 0,
      "id": "368864",
      "n": "19",
@@ -724,7 +758,7 @@
      "pos": "SUB",
      "st": {
       "ch": 1,
-      "fc": 1,
+      "fc": 2,
       "imp": 1
      }
     },
@@ -741,7 +775,10 @@
      "id": "172850",
      "n": "10",
      "nome": "J. Grealish",
-     "pos": "SUB"
+     "pos": "SUB",
+     "st": {
+      "fs": 2
+     }
     },
     {
      "fp": 0,
@@ -759,7 +796,7 @@
      "nome": "J. Pickford",
      "pos": "G",
      "st": {
-      "df": 2,
+      "df": 3,
       "gs": 3
      }
     },
@@ -768,7 +805,10 @@
      "id": "283586",
      "n": "15",
      "nome": "J. O'Brien",
-     "pos": "RB"
+     "pos": "RB",
+     "st": {
+      "fs": 2
+     }
     },
     {
      "fp": 3,
@@ -778,7 +818,7 @@
      "pos": "LB",
      "st": {
       "am": 1,
-      "fc": 1
+      "fc": 2
      }
     },
     {
@@ -788,7 +828,8 @@
      "nome": "J. Garner",
      "pos": "LM",
      "st": {
-      "ch": 1
+      "am": 1,
+      "ch": 2
      }
     },
     {
@@ -824,6 +865,10 @@
      "nome": "H. Armstrong",
      "pos": "RM",
      "st": {
+      "am": 1,
+      "cg": 1,
+      "ch": 1,
+      "fc": 1,
       "fs": 2
      }
     },
@@ -845,8 +890,10 @@
      "n": "8",
      "nome": "K. Dewsbury-Hall",
      "pos": "AM",
+     "s": "78'",
      "st": {
-      "ch": 1
+      "ch": 1,
+      "imp": 1
      }
     },
     {
@@ -856,8 +903,10 @@
      "nome": "C. Alcaraz",
      "pos": "AM-L",
      "st": {
-      "ch": 2,
-      "fc": 2
+      "cg": 1,
+      "ch": 3,
+      "fc": 2,
+      "g": 1
      }
     }
    ]
@@ -882,6 +931,42 @@
     "l": "f",
     "m": "57'",
     "sai": "J. Branthwaite"
+   },
+   {
+    "ent": "H. Wilson",
+    "l": "c",
+    "m": "70'",
+    "sai": "N. Okafor"
+   },
+   {
+    "ent": "A. Stach",
+    "l": "c",
+    "m": "70'",
+    "sai": "S. Longstaff"
+   },
+   {
+    "ent": "T. George",
+    "l": "f",
+    "m": "78'",
+    "sai": "K. Dewsbury-Hall"
+   },
+   {
+    "ent": "D. James",
+    "l": "c",
+    "m": "83'",
+    "sai": "A. Tanaka"
+   },
+   {
+    "ent": "J. Rodon",
+    "l": "c",
+    "m": "83'",
+    "sai": "G. Gudmundsson"
+   },
+   {
+    "ent": "L. Nmecha",
+    "l": "c",
+    "m": "90'+1'",
+    "sai": "J. Bogle"
    }
   ],
   "time_casa": "Leeds",
