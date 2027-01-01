@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T13:46:11-03:00",
+ "atualizado": "2027-01-01T14:41:29-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -698,6 +698,10 @@
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 2,
+    "fora": 1
+   },
    "pg": "/jogo/birmingham-city-x-portsmouth-01-01-2027/"
   },
   {
@@ -733,6 +737,10 @@
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 1,
+    "fora": 2
+   },
    "pg": "/jogo/bristol-city-x-west-ham-united-01-01-2027/"
   },
   {
@@ -762,6 +770,10 @@
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 1,
+    "fora": 1
+   },
    "pg": "/jogo/derby-county-x-blackburn-rovers-01-01-2027/"
   },
   {
@@ -819,8 +831,18 @@
      "m": "77'",
      "n": "K. Joseph",
      "k": "g"
+    },
+    {
+     "l": "f",
+     "m": "90'",
+     "n": "A. Jones",
+     "k": "c"
     }
    ],
+   "placar": {
+    "casa": 7,
+    "fora": 1
+   },
    "pg": "/jogo/middlesbrough-x-preston-north-end-01-01-2027/"
   },
   {
@@ -856,6 +878,10 @@
      "k": "c"
     }
    ],
+   "placar": {
+    "casa": 3,
+    "fora": 0
+   },
    "pg": "/jogo/norwich-city-x-lincoln-city-01-01-2027/"
   },
   {
@@ -891,6 +917,10 @@
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 2,
+    "fora": 1
+   },
    "pg": "/jogo/southampton-x-cardiff-city-01-01-2027/"
   },
   {
@@ -932,6 +962,10 @@
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 3,
+    "fora": 1
+   },
    "pg": "/jogo/swansea-city-x-charlton-athletic-01-01-2027/"
   },
   {
@@ -955,6 +989,10 @@
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 0,
+    "fora": 1
+   },
    "pg": "/jogo/watford-x-queens-park-rangers-01-01-2027/"
   },
   {
@@ -978,6 +1016,10 @@
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 1,
+    "fora": 0
+   },
    "pg": "/jogo/west-bromwich-albion-x-stoke-city-01-01-2027/"
   },
   {
@@ -1013,6 +1055,10 @@
      "k": "g"
     }
    ],
+   "placar": {
+    "casa": 1,
+    "fora": 2
+   },
    "pg": "/jogo/wrexham-x-bolton-wanderers-01-01-2027/"
   },
   {
@@ -1030,6 +1076,14 @@
    "eid": "401900840",
    "lg": "ksa.1",
    "ed": "20270101",
+   "lances": [
+    {
+     "l": "f",
+     "m": "29'",
+     "n": "S. Mandash",
+     "k": "g"
+    }
+   ],
    "rodada": "Saudita",
    "nota": "clássico",
    "links": {
@@ -1051,6 +1105,14 @@
    "eid": "401879663",
    "lg": "eng.2",
    "ed": "20270101",
+   "lances": [
+    {
+     "l": "f",
+     "m": "1'",
+     "n": "J. Ayew",
+     "k": "g"
+    }
+   ],
    "pg": "/jogo/burnley-x-sheffield-united-01-01-2027/"
   },
   {

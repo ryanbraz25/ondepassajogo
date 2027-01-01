@@ -1,7 +1,7 @@
 {
  "argentina": {
-  "_rodada": "2027010113",
-  "atualizado": "2027-01-01T13:45-03:00",
+  "_rodada": "2027010114",
+  "atualizado": "2027-01-01T14:41-03:00",
   "grupos": [
    {
     "lg": "arg.1",
@@ -450,8 +450,8 @@
   "temporada": "2027 Argentine Liga Profesional de Fútbol"
  },
  "brasileirao-a": {
-  "_rodada": "2027010113",
-  "atualizado": "2027-01-01T13:45-03:00",
+  "_rodada": "2027010114",
+  "atualizado": "2027-01-01T14:41-03:00",
   "grupos": [
    {
     "lg": "bra.1",
@@ -775,8 +775,8 @@
   "temporada": "2027 Futebol Brasileiro"
  },
  "brasileirao-b": {
-  "_rodada": "2027010113",
-  "atualizado": "2027-01-01T13:45-03:00",
+  "_rodada": "2027010114",
+  "atualizado": "2027-01-01T14:41-03:00",
   "grupos": [
    {
     "lg": "bra.2",
@@ -1089,8 +1089,8 @@
   "temporada": "2026 Brasileiro Serie B"
  },
  "bundesliga": {
-  "_rodada": "2027010113",
-  "atualizado": "2027-01-01T13:45-03:00",
+  "_rodada": "2027010114",
+  "atualizado": "2027-01-01T14:41-03:00",
   "grupos": [
    {
     "lg": "ger.1",
@@ -1375,8 +1375,8 @@
   "temporada": "2026-27 German Bundesliga"
  },
  "carioca": {
-  "_rodada": "2027010113",
-  "atualizado": "2027-01-01T13:45-03:00",
+  "_rodada": "2027010114",
+  "atualizado": "2027-01-01T14:41-03:00",
   "grupos": [
    {
     "lg": "bra.camp.carioca",
@@ -1561,8 +1561,8 @@
   "temporada": "2027 Campeonato Carioca"
  },
  "champions": {
-  "_rodada": "2027010113",
-  "atualizado": "2027-01-01T13:45-03:00",
+  "_rodada": "2027010114",
+  "atualizado": "2027-01-01T14:41-03:00",
   "grupos": [
    {
     "lg": "uefa.champions",
@@ -2151,8 +2151,8 @@
   "temporada": "2026-27 UEFA Champions League"
  },
  "championship": {
-  "_rodada": "2027010113",
-  "atualizado": "2027-01-01T13:45-03:00",
+  "_rodada": "2027010114",
+  "atualizado": "2027-01-01T14:41-03:00",
   "grupos": [
    {
     "lg": "eng.2",
@@ -2162,32 +2162,48 @@
       "d": 4,
       "e": 6,
       "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/369.png&h=80&w=80",
-      "gc": 27,
-      "gp": 44,
-      "pj": 24,
+      "gc": 28,
+      "gp": 51,
+      "pj": 25,
       "pos": 1,
-      "pts": 48,
-      "sg": 17,
+      "pts": 51,
+      "sg": 23,
       "tid": "369",
       "time": "Middlesbrough",
-      "v": 14,
+      "v": 15,
       "zona": "Acesso"
      },
      {
       "cor": "#12924f",
-      "d": 7,
+      "d": 5,
+      "e": 7,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/383.png&h=80&w=80",
+      "gc": 26,
+      "gp": 35,
+      "pj": 25,
+      "pos": 2,
+      "pts": 46,
+      "sg": 9,
+      "tid": "383",
+      "time": "West Bromwich Albion",
+      "v": 13,
+      "zona": "Acesso"
+     },
+     {
+      "cor": "#6cc795",
+      "d": 8,
       "e": 3,
       "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/336.png&h=80&w=80",
-      "gc": 27,
+      "gc": 28,
       "gp": 36,
-      "pj": 24,
-      "pos": 2,
+      "pj": 25,
+      "pos": 3,
       "pts": 45,
-      "sg": 9,
+      "sg": 8,
       "tid": "336",
       "time": "Stoke City",
       "v": 14,
-      "zona": "Acesso"
+      "zona": "Playoff de acesso"
      },
      {
       "cor": "#6cc795",
@@ -2197,7 +2213,7 @@
       "gc": 28,
       "gp": 40,
       "pj": 25,
-      "pos": 3,
+      "pos": 4,
       "pts": 44,
       "sg": 12,
       "tid": "380",
@@ -2207,34 +2223,18 @@
      },
      {
       "cor": "#6cc795",
-      "d": 5,
-      "e": 7,
-      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/383.png&h=80&w=80",
-      "gc": 26,
-      "gp": 34,
-      "pj": 24,
-      "pos": 4,
-      "pts": 43,
-      "sg": 8,
-      "tid": "383",
-      "time": "West Bromwich Albion",
-      "v": 12,
-      "zona": "Playoff de acesso"
-     },
-     {
-      "cor": "#6cc795",
       "d": 7,
       "e": 6,
       "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/392.png&h=80&w=80",
-      "gc": 30,
-      "gp": 42,
-      "pj": 24,
+      "gc": 31,
+      "gp": 44,
+      "pj": 25,
       "pos": 5,
-      "pts": 39,
-      "sg": 12,
+      "pts": 42,
+      "sg": 13,
       "tid": "392",
       "time": "Birmingham City",
-      "v": 11,
+      "v": 12,
       "zona": "Playoff de acesso"
      },
      {
@@ -2242,15 +2242,15 @@
       "d": 6,
       "e": 8,
       "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/371.png&h=80&w=80",
-      "gc": 29,
-      "gp": 48,
-      "pj": 24,
+      "gc": 30,
+      "gp": 50,
+      "pj": 25,
       "pos": 6,
-      "pts": 38,
-      "sg": 19,
+      "pts": 41,
+      "sg": 20,
       "tid": "371",
       "time": "West Ham United",
-      "v": 10,
+      "v": 11,
       "zona": "Playoff de acesso"
      },
      {
@@ -2258,15 +2258,15 @@
       "d": 7,
       "e": 7,
       "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/318.png&h=80&w=80",
-      "gc": 32,
-      "gp": 39,
-      "pj": 24,
+      "gc": 33,
+      "gp": 42,
+      "pj": 25,
       "pos": 7,
-      "pts": 37,
-      "sg": 7,
+      "pts": 40,
+      "sg": 9,
       "tid": "318",
       "time": "Swansea City",
-      "v": 10,
+      "v": 11,
       "zona": "Playoff de acesso"
      },
      {
@@ -2275,15 +2275,43 @@
       "e": 6,
       "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/381.png&h=80&w=80",
       "gc": 34,
-      "gp": 46,
-      "pj": 24,
+      "gp": 49,
+      "pj": 25,
       "pos": 8,
-      "pts": 36,
-      "sg": 12,
+      "pts": 39,
+      "sg": 15,
       "tid": "381",
       "time": "Norwich City",
-      "v": 10,
+      "v": 11,
       "zona": "Playoff de acesso"
+     },
+     {
+      "d": 7,
+      "e": 6,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/376.png&h=80&w=80",
+      "gc": 33,
+      "gp": 43,
+      "pj": 25,
+      "pos": 9,
+      "pts": 38,
+      "sg": 10,
+      "tid": "376",
+      "time": "Southampton",
+      "v": 12
+     },
+     {
+      "d": 6,
+      "e": 10,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/334.png&h=80&w=80",
+      "gc": 29,
+      "gp": 35,
+      "pj": 25,
+      "pos": 10,
+      "pts": 37,
+      "sg": 6,
+      "tid": "334",
+      "time": "Queens Park Rangers",
+      "v": 9
      },
      {
       "d": 6,
@@ -2292,7 +2320,7 @@
       "gc": 28,
       "gp": 36,
       "pj": 24,
-      "pos": 9,
+      "pos": 11,
       "pts": 36,
       "sg": 8,
       "tid": "398",
@@ -2300,46 +2328,32 @@
       "v": 9
      },
      {
-      "d": 7,
-      "e": 6,
-      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/376.png&h=80&w=80",
-      "gc": 32,
-      "gp": 41,
-      "pj": 24,
-      "pos": 10,
-      "pts": 35,
-      "sg": 9,
-      "tid": "376",
-      "time": "Southampton",
+      "d": 11,
+      "e": 3,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/358.png&h=80&w=80",
+      "gc": 45,
+      "gp": 40,
+      "pj": 25,
+      "pos": 12,
+      "pts": 36,
+      "sg": -5,
+      "tid": "358",
+      "time": "Bolton Wanderers",
       "v": 11
      },
      {
-      "d": 7,
+      "d": 8,
       "e": 8,
       "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/352.png&h=80&w=80",
-      "gc": 26,
-      "gp": 28,
-      "pj": 24,
-      "pos": 11,
+      "gc": 28,
+      "gp": 29,
+      "pj": 25,
+      "pos": 13,
       "pts": 35,
-      "sg": 2,
+      "sg": 1,
       "tid": "352",
       "time": "Wrexham",
       "v": 9
-     },
-     {
-      "d": 6,
-      "e": 10,
-      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/334.png&h=80&w=80",
-      "gc": 29,
-      "gp": 34,
-      "pj": 24,
-      "pos": 12,
-      "pts": 34,
-      "sg": 5,
-      "tid": "334",
-      "time": "Queens Park Rangers",
-      "v": 8
      },
      {
       "d": 10,
@@ -2348,7 +2362,7 @@
       "gc": 38,
       "gp": 37,
       "pj": 25,
-      "pos": 13,
+      "pos": 14,
       "pts": 33,
       "sg": -1,
       "tid": "391",
@@ -2356,116 +2370,102 @@
       "v": 9
      },
      {
-      "d": 11,
-      "e": 3,
-      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/358.png&h=80&w=80",
-      "gc": 44,
-      "gp": 38,
-      "pj": 24,
-      "pos": 14,
-      "pts": 33,
-      "sg": -6,
-      "tid": "358",
-      "time": "Bolton Wanderers",
-      "v": 10
-     },
-     {
       "d": 10,
-      "e": 5,
+      "e": 6,
       "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/365.png&h=80&w=80",
-      "gc": 36,
-      "gp": 32,
-      "pj": 24,
+      "gc": 37,
+      "gp": 33,
+      "pj": 25,
       "pos": 15,
-      "pts": 32,
+      "pts": 33,
       "sg": -4,
       "tid": "365",
       "time": "Blackburn Rovers",
       "v": 9
      },
      {
-      "d": 9,
+      "d": 10,
       "e": 7,
       "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/347.png&h=80&w=80",
-      "gc": 45,
-      "gp": 44,
-      "pj": 24,
+      "gc": 47,
+      "gp": 45,
+      "pj": 25,
       "pos": 16,
       "pts": 31,
-      "sg": -1,
+      "sg": -2,
       "tid": "347",
       "time": "Cardiff City",
       "v": 8
      },
      {
-      "d": 10,
+      "d": 11,
       "e": 6,
       "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/385.png&h=80&w=80",
-      "gc": 32,
-      "gp": 29,
-      "pj": 24,
+      "gc": 34,
+      "gp": 30,
+      "pj": 25,
       "pos": 17,
       "pts": 30,
-      "sg": -3,
+      "sg": -4,
       "tid": "385",
       "time": "Portsmouth",
       "v": 8
      },
      {
-      "d": 10,
+      "d": 11,
       "e": 7,
       "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/372.png&h=80&w=80",
-      "gc": 33,
-      "gp": 24,
-      "pj": 24,
+      "gc": 36,
+      "gp": 25,
+      "pj": 25,
       "pos": 18,
       "pts": 28,
-      "sg": -9,
+      "sg": -11,
       "tid": "372",
       "time": "Charlton Athletic",
       "v": 7
      },
      {
-      "d": 12,
+      "d": 13,
       "e": 7,
       "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/395.png&h=80&w=80",
-      "gc": 42,
+      "gc": 43,
       "gp": 26,
-      "pj": 24,
+      "pj": 25,
       "pos": 19,
       "pts": 22,
-      "sg": -16,
+      "sg": -17,
       "tid": "395",
       "time": "Watford",
       "v": 5
      },
      {
-      "d": 12,
-      "e": 7,
-      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/314.png&h=80&w=80",
-      "gc": 38,
-      "gp": 22,
-      "pj": 24,
+      "d": 11,
+      "e": 10,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/374.png&h=80&w=80",
+      "gc": 41,
+      "gp": 24,
+      "pj": 25,
       "pos": 20,
       "pts": 22,
-      "sg": -16,
-      "tid": "314",
-      "time": "Lincoln City",
-      "v": 5
-     },
-     {
-      "d": 11,
-      "e": 9,
-      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/374.png&h=80&w=80",
-      "gc": 40,
-      "gp": 23,
-      "pj": 24,
-      "pos": 21,
-      "pts": 21,
       "sg": -17,
       "tid": "374",
       "time": "Derby County",
       "v": 4
+     },
+     {
+      "d": 13,
+      "e": 7,
+      "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/314.png&h=80&w=80",
+      "gc": 41,
+      "gp": 22,
+      "pj": 25,
+      "pos": 21,
+      "pts": 22,
+      "sg": -19,
+      "tid": "314",
+      "time": "Lincoln City",
+      "v": 5
      },
      {
       "cor": "#d7263d",
@@ -2485,15 +2485,15 @@
      },
      {
       "cor": "#d7263d",
-      "d": 14,
+      "d": 15,
       "e": 5,
       "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/333.png&h=80&w=80",
-      "gc": 45,
-      "gp": 21,
-      "pj": 24,
+      "gc": 47,
+      "gp": 22,
+      "pj": 25,
       "pos": 23,
       "pts": 20,
-      "sg": -24,
+      "sg": -25,
       "tid": "333",
       "time": "Bristol City",
       "v": 5,
@@ -2501,15 +2501,15 @@
      },
      {
       "cor": "#d7263d",
-      "d": 13,
+      "d": 14,
       "e": 7,
       "esc": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/394.png&h=80&w=80",
-      "gc": 39,
-      "gp": 29,
-      "pj": 24,
+      "gc": 46,
+      "gp": 30,
+      "pj": 25,
       "pos": 24,
       "pts": 19,
-      "sg": -10,
+      "sg": -16,
       "tid": "394",
       "time": "Preston North End",
       "v": 4,
@@ -2523,8 +2523,8 @@
   "temporada": "2026-27 English League Championship"
  },
  "conference": {
-  "_rodada": "2027010113",
-  "atualizado": "2027-01-01T13:45-03:00",
+  "_rodada": "2027010114",
+  "atualizado": "2027-01-01T14:41-03:00",
   "grupos": [
    {
     "lg": "uefa.europa.conf",
@@ -3113,8 +3113,8 @@
   "temporada": "2026-27 UEFA Conference League"
  },
  "eredivisie": {
-  "_rodada": "2027010113",
-  "atualizado": "2027-01-01T13:45-03:00",
+  "_rodada": "2027010114",
+  "atualizado": "2027-01-01T14:41-03:00",
   "grupos": [
    {
     "lg": "ned.1",
@@ -3397,8 +3397,8 @@
   "temporada": "2026-27 Dutch Eredivisie"
  },
  "eurocopa": {
-  "_rodada": "2027010113",
-  "atualizado": "2027-01-01T13:45-03:00",
+  "_rodada": "2027010114",
+  "atualizado": "2027-01-01T14:41-03:00",
   "grupos": [
    {
     "lg": "uefa.euro",
@@ -4529,8 +4529,8 @@
   "temporada": "2028 European Championship Qualifying"
  },
  "europa": {
-  "_rodada": "2027010113",
-  "atualizado": "2027-01-01T13:45-03:00",
+  "_rodada": "2027010114",
+  "atualizado": "2027-01-01T14:41-03:00",
   "grupos": [
    {
     "lg": "uefa.europa",
@@ -5119,8 +5119,8 @@
   "temporada": "2026-27 UEFA Europa League"
  },
  "gaucho": {
-  "_rodada": "2027010113",
-  "atualizado": "2027-01-01T13:45-03:00",
+  "_rodada": "2027010114",
+  "atualizado": "2027-01-01T14:41-03:00",
   "grupos": [
    {
     "lg": "bra.camp.gaucho",
@@ -5305,8 +5305,8 @@
   "temporada": "2027 Campeonato Gaucho"
  },
  "laliga": {
-  "_rodada": "2027010113",
-  "atualizado": "2027-01-01T13:45-03:00",
+  "_rodada": "2027010114",
+  "atualizado": "2027-01-01T14:41-03:00",
   "grupos": [
    {
     "lg": "esp.1",
@@ -5621,8 +5621,8 @@
   "temporada": "2026-27 Spanish LALIGA"
  },
  "libertadores": {
-  "_rodada": "2027010113",
-  "atualizado": "2027-01-01T13:45-03:00",
+  "_rodada": "2027010114",
+  "atualizado": "2027-01-01T14:41-03:00",
   "grupos": [
    {
     "lg": "conmebol.libertadores",
@@ -6131,8 +6131,8 @@
   "temporada": "2027 CONMEBOL Libertadores"
  },
  "ligamx": {
-  "_rodada": "2027010113",
-  "atualizado": "2027-01-01T13:45-03:00",
+  "_rodada": "2027010114",
+  "atualizado": "2027-01-01T14:41-03:00",
   "grupos": [
    {
     "lg": "mex.1",
@@ -6397,8 +6397,8 @@
   "temporada": "2026-27 Liga BBVA MX"
  },
  "ligue1": {
-  "_rodada": "2027010113",
-  "atualizado": "2027-01-01T13:45-03:00",
+  "_rodada": "2027010114",
+  "atualizado": "2027-01-01T14:41-03:00",
   "grupos": [
    {
     "lg": "fra.1",
@@ -6683,8 +6683,8 @@
   "temporada": "2026-27 French Ligue 1"
  },
  "mineiro": {
-  "_rodada": "2027010113",
-  "atualizado": "2027-01-01T13:45-03:00",
+  "_rodada": "2027010114",
+  "atualizado": "2027-01-01T14:41-03:00",
   "grupos": [
    {
     "lg": "bra.camp.mineiro",
@@ -6866,8 +6866,8 @@
   "temporada": "2027 Brazilian Campeonato Mineiro"
  },
  "mls": {
-  "_rodada": "2027010113",
-  "atualizado": "2027-01-01T13:45-03:00",
+  "_rodada": "2027010114",
+  "atualizado": "2027-01-01T14:41-03:00",
   "grupos": [
    {
     "lg": "usa.1",
@@ -7342,8 +7342,8 @@
   "temporada": "2027 MLS"
  },
  "mundial": {
-  "_rodada": "2027010113",
-  "atualizado": "2027-01-01T13:45-03:00",
+  "_rodada": "2027010114",
+  "atualizado": "2027-01-01T14:41-03:00",
   "grupos": [
    {
     "lg": "fifa.cwc",
@@ -7878,8 +7878,8 @@
   "temporada": "2025 FIFA Club World Cup"
  },
  "nations": {
-  "_rodada": "2027010113",
-  "atualizado": "2027-01-01T13:45-03:00",
+  "_rodada": "2027010114",
+  "atualizado": "2027-01-01T14:41-03:00",
   "grupos": [
    {
     "lg": "uefa.nations",
@@ -8734,8 +8734,8 @@
   "temporada": "2026-27 UEFA Nations League"
  },
  "paulista": {
-  "_rodada": "2027010113",
-  "atualizado": "2027-01-01T13:45-03:00",
+  "_rodada": "2027010114",
+  "atualizado": "2027-01-01T14:41-03:00",
   "grupos": [
    {
     "lg": "bra.camp.paulista",
@@ -8968,8 +8968,8 @@
   "temporada": "2027 Campeonato Paulista"
  },
  "portugal": {
-  "_rodada": "2027010113",
-  "atualizado": "2027-01-01T13:45-03:00",
+  "_rodada": "2027010114",
+  "atualizado": "2027-01-01T14:41-03:00",
   "grupos": [
    {
     "lg": "por.1",
@@ -9248,8 +9248,8 @@
   "temporada": "2026-27 Portuguese Primeira Liga"
  },
  "premier": {
-  "_rodada": "2027010113",
-  "atualizado": "2027-01-01T13:45-03:00",
+  "_rodada": "2027010114",
+  "atualizado": "2027-01-01T14:41-03:00",
   "grupos": [
    {
     "lg": "eng.1",
@@ -9558,8 +9558,8 @@
   "temporada": "2026-27 English Premier League"
  },
  "saudita": {
-  "_rodada": "2027010113",
-  "atualizado": "2027-01-01T13:45-03:00",
+  "_rodada": "2027010114",
+  "atualizado": "2027-01-01T14:41-03:00",
   "grupos": [
    {
     "lg": "ksa.1",
@@ -9824,8 +9824,8 @@
   "temporada": "2026-27 Saudi Pro League"
  },
  "serie-a-ita": {
-  "_rodada": "2027010113",
-  "atualizado": "2027-01-01T13:45-03:00",
+  "_rodada": "2027010114",
+  "atualizado": "2027-01-01T14:41-03:00",
   "grupos": [
    {
     "lg": "ita.1",
@@ -10138,8 +10138,8 @@
   "temporada": "2026-27 Italian Serie A"
  },
  "sul-americana": {
-  "_rodada": "2027010113",
-  "atualizado": "2027-01-01T13:45-03:00",
+  "_rodada": "2027010114",
+  "atualizado": "2027-01-01T14:41-03:00",
   "grupos": [
    {
     "lg": "conmebol.sudamericana",
@@ -10646,8 +10646,8 @@
   "temporada": "2027 CONMEBOL Sudamericana"
  },
  "turquia": {
-  "_rodada": "2027010113",
-  "atualizado": "2027-01-01T13:45-03:00",
+  "_rodada": "2027010114",
+  "atualizado": "2027-01-01T14:41-03:00",
   "grupos": [
    {
     "lg": "tur.1",

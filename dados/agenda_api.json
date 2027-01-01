@@ -1517,6 +1517,10 @@
   ],
   "lg": "eng.2",
   "local": "Swansea.com Stadium, Swansea",
+  "placar": {
+   "casa": 3,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401879658": {
@@ -1558,6 +1562,10 @@
   ],
   "lg": "eng.2",
   "local": "St. Mary's Stadium, Southampton",
+  "placar": {
+   "casa": 2,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401879659": {
@@ -1599,6 +1607,10 @@
   ],
   "lg": "eng.2",
   "local": "Carrow Road, Norwich",
+  "placar": {
+   "casa": 3,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401879660": {
@@ -1699,10 +1711,20 @@
     "l": "c",
     "m": "77'",
     "n": "K. Joseph"
+   },
+   {
+    "k": "c",
+    "l": "f",
+    "m": "90'",
+    "n": "A. Jones"
    }
   ],
   "lg": "eng.2",
   "local": "Riverside Stadium, Middlesbrough",
+  "placar": {
+   "casa": 7,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401879662": {
@@ -1738,6 +1760,10 @@
   ],
   "lg": "eng.2",
   "local": "Pride Park, Derby",
+  "placar": {
+   "casa": 1,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401879663": {
@@ -1757,6 +1783,14 @@
   "fase": "regular-season",
   "fora": "Sheffield United",
   "inicio": "2027-01-01T14:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "1'",
+    "n": "J. Ayew"
+   }
+  ],
   "lg": "eng.2",
   "local": "Turf Moor, Burnley",
   "status": "a_confirmar"
@@ -1800,6 +1834,10 @@
   ],
   "lg": "eng.2",
   "local": "Ashton Gate, Bristol",
+  "placar": {
+   "casa": 1,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401879665": {
@@ -1841,6 +1879,10 @@
   ],
   "lg": "eng.2",
   "local": "St. Andrew's Stadium, Birmingham",
+  "placar": {
+   "casa": 2,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401880562": {
@@ -1870,6 +1912,10 @@
   ],
   "lg": "eng.2",
   "local": "Vicarage Road, Watford",
+  "placar": {
+   "casa": 0,
+   "fora": 1
+  },
   "status": "a_confirmar"
  },
  "espn:401880563": {
@@ -1899,6 +1945,10 @@
   ],
   "lg": "eng.2",
   "local": "The Hawthorns, West Bromwich",
+  "placar": {
+   "casa": 1,
+   "fora": 0
+  },
   "status": "a_confirmar"
  },
  "espn:401880564": {
@@ -1940,6 +1990,10 @@
   ],
   "lg": "eng.2",
   "local": "STōK Cae Ras, Wrexham",
+  "placar": {
+   "casa": 1,
+   "fora": 2
+  },
   "status": "a_confirmar"
  },
  "espn:401880575": {
@@ -3484,6 +3538,14 @@
   "fase": "2026-27-saudi-pro-league",
   "fora": "Al Hilal",
   "inicio": "2027-01-01T13:30:00-03:00",
+  "lances": [
+   {
+    "k": "g",
+    "l": "f",
+    "m": "29'",
+    "n": "S. Mandash"
+   }
+  ],
   "lg": "ksa.1",
   "local": "Al-Awwal Park, King Fahd International Stadium",
   "status": "a_confirmar"
