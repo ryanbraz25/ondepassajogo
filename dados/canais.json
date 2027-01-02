@@ -1,6 +1,6 @@
 {
   "comentario": "Gravado pela pesquisa noturna do Claude: canais (e rodada/nota) de cada jogo. O robô junta isso aos jogos da ESPN. Pode editar à mão.",
-  "atualizado": "2027-01-01T11:58:00-03:00",
+  "atualizado": "2027-01-02T00:05:00-03:00",
   "jogos": [
     {
       "data": "2026-12-31",
@@ -288,9 +288,13 @@
       "casa": "Nottingham Forest",
       "fora": "Fulham",
       "canais": [
+        "espn",
         "disney"
       ],
-      "status": "confirmado"
+      "status": "confirmado",
+      "links": {
+        "espn": "https://www.youtube.com/@espnbrasil"
+      }
     },
     {
       "data": "2027-01-02",
@@ -441,12 +445,10 @@
       "casa": "Troyes",
       "fora": "Stade Rennais",
       "canais": [
-        "cazetv",
         "cnn"
       ],
       "status": "confirmado",
       "links": {
-        "cazetv": "https://www.youtube.com/@CazeTV",
         "cnn": "https://www.youtube.com/results?search_query=CNN+Esportes+ao+vivo"
       }
     },
@@ -458,7 +460,7 @@
         "espn",
         "disney"
       ],
-      "status": "a_confirmar",
+      "status": "confirmado",
       "rodada": "Liga Portugal"
     },
     {
@@ -522,10 +524,14 @@
       "casa": "Udinese",
       "fora": "Atalanta",
       "canais": [
+        "espn",
         "disney"
       ],
       "status": "confirmado",
-      "rodada": "Serie A"
+      "rodada": "Serie A",
+      "links": {
+        "espn": "https://www.youtube.com/@espnbrasil"
+      }
     },
     {
       "data": "2027-01-03",
@@ -603,7 +609,7 @@
       "canais": [
         "sportynet"
       ],
-      "status": "a_confirmar",
+      "status": "confirmado",
       "links": {
         "sportynet": "https://www.youtube.com/@SportyNetBrasil"
       }
@@ -652,7 +658,10 @@
         "itatiaia"
       ],
       "status": "confirmado",
-      "rodada": "Mineiro - 1ª rodada"
+      "rodada": "Mineiro - 1ª rodada",
+      "links": {
+        "itatiaia": "https://www.youtube.com/@itatiaiaoficial"
+      }
     },
     {
       "data": "2027-01-03",
@@ -681,16 +690,27 @@
       "canais": [
         "sportynet"
       ],
-      "status": "a_confirmar",
+      "status": "confirmado",
       "links": {
         "sportynet": "https://www.youtube.com/@SportyNetBrasil"
       }
+    },
+    {
+      "data": "2027-01-04",
+      "casa": "Estoril",
+      "fora": "Maritimo",
+      "canais": [
+        "disney"
+      ],
+      "status": "a_confirmar",
+      "rodada": "Liga Portugal"
     },
     {
       "data": "2027-01-05",
       "casa": "Genoa",
       "fora": "Monza",
       "canais": [
+        "espn",
         "disney"
       ],
       "status": "confirmado",
@@ -701,16 +721,21 @@
       "casa": "Venezia",
       "fora": "Roma",
       "canais": [
+        "sportynet",
         "disney"
       ],
       "status": "confirmado",
-      "rodada": "Serie A"
+      "rodada": "Serie A",
+      "links": {
+        "sportynet": "https://www.youtube.com/@SportyNetBrasil"
+      }
     },
     {
       "data": "2027-01-05",
       "casa": "Arsenal",
       "fora": "Brentford",
       "canais": [
+        "espn",
         "disney"
       ],
       "status": "confirmado"
@@ -720,6 +745,7 @@
       "casa": "Brighton",
       "fora": "Bournemouth",
       "canais": [
+        "espn",
         "disney"
       ],
       "status": "confirmado"
@@ -729,9 +755,13 @@
       "casa": "Everton",
       "fora": "Aston Villa",
       "canais": [
+        "espn",
         "disney"
       ],
-      "status": "confirmado"
+      "status": "confirmado",
+      "links": {
+        "espn": "https://www.youtube.com/@espnbrasil"
+      }
     },
     {
       "data": "2027-01-05",
@@ -757,9 +787,10 @@
       "casa": "Rayo Majadahonda",
       "fora": "Atlético de Madrid",
       "canais": [
+        "espn",
         "disney"
       ],
-      "status": "a_confirmar",
+      "status": "confirmado",
       "rodada": "Copa do Rei"
     },
     {
@@ -1090,7 +1121,10 @@
         "itatiaia"
       ],
       "status": "confirmado",
-      "rodada": "Mineiro - 1ª rodada"
+      "rodada": "Mineiro - 1ª rodada",
+      "links": {
+        "itatiaia": "https://www.youtube.com/@itatiaiaoficial"
+      }
     },
     {
       "data": "2027-01-06",
@@ -1100,7 +1134,10 @@
         "itatiaia"
       ],
       "status": "confirmado",
-      "rodada": "Mineiro - 1ª rodada"
+      "rodada": "Mineiro - 1ª rodada",
+      "links": {
+        "itatiaia": "https://www.youtube.com/@itatiaiaoficial"
+      }
     },
     {
       "data": "2027-01-07",
