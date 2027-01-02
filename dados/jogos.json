@@ -1,5 +1,5 @@
 {
- "atualizado": "2027-01-01T23:49:53-03:00",
+ "atualizado": "2027-01-02T00:11:13-03:00",
  "canais": {
   "globo": {
    "nome": "TV Globo",
@@ -409,148 +409,6 @@
   }
  },
  "jogos": [
-  {
-   "inicio": "2026-12-31T10:10:00-03:00",
-   "comp": "saudita",
-   "casa": "Al Ettifaq",
-   "fora": "Al Fayha",
-   "local": "Prince Mohammed Bin Fahd Stadium, Dammam",
-   "canais": [
-    "goat"
-   ],
-   "status": "confirmado",
-   "eid": "401900844",
-   "lg": "ksa.1",
-   "ed": "20261231",
-   "lances": [
-    {
-     "l": "c",
-     "m": "3'",
-     "n": "J. Larsson",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "56'",
-     "n": "M. Dembélé",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "76'",
-     "n": "O. Mosquera",
-     "k": "v"
-    },
-    {
-     "l": "f",
-     "m": "90+1'",
-     "n": "F. Sakala",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 2,
-    "fora": 1
-   },
-   "rodada": "Saudita",
-   "links": {
-    "goat": "https://www.youtube.com/@canalgoatbr"
-   },
-   "pg": "/jogo/al-ettifaq-x-al-fayha-31-12-2026/"
-  },
-  {
-   "inicio": "2026-12-31T12:10:00-03:00",
-   "comp": "saudita",
-   "casa": "Al Kholood",
-   "fora": "Al Hazem",
-   "local": "Al-Hazm Club Stadium, Al-Rass",
-   "canais": [],
-   "status": "a_confirmar",
-   "eid": "401900842",
-   "lg": "ksa.1",
-   "ed": "20261231",
-   "lances": [
-    {
-     "l": "f",
-     "m": "33'",
-     "n": "E. Acolatse",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "60'",
-     "n": "A. Pululu",
-     "k": "p"
-    },
-    {
-     "l": "c",
-     "m": "70'",
-     "n": "C. da Costa",
-     "k": "p"
-    },
-    {
-     "l": "f",
-     "m": "88'",
-     "n": "A. Sayoud",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 1,
-    "fora": 3
-   },
-   "pg": "/jogo/al-kholood-x-al-hazem-31-12-2026/"
-  },
-  {
-   "inicio": "2026-12-31T14:00:00-03:00",
-   "comp": "saudita",
-   "casa": "Al Ittihad",
-   "fora": "Al Taawoun",
-   "local": "Prince Abdullah Al-Faisal Stadium, Jeddah",
-   "canais": [
-    "sportv",
-    "goat"
-   ],
-   "status": "confirmado",
-   "eid": "401900843",
-   "lg": "ksa.1",
-   "ed": "20261231",
-   "lances": [
-    {
-     "l": "c",
-     "m": "29'",
-     "n": "Y. En-Nesyri",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "57'",
-     "n": "A. Hamdallah",
-     "k": "g"
-    },
-    {
-     "l": "c",
-     "m": "88'",
-     "n": "A. Sharahili",
-     "k": "g"
-    },
-    {
-     "l": "f",
-     "m": "90+3'",
-     "n": "M. Al Aqel",
-     "k": "g"
-    }
-   ],
-   "placar": {
-    "casa": 2,
-    "fora": 2
-   },
-   "rodada": "Saudita",
-   "links": {
-    "goat": "https://www.youtube.com/watch?v=679mDBqfv6Y"
-   },
-   "pg": "/jogo/al-ittihad-x-al-taawoun-31-12-2026/"
-  },
   {
    "inicio": "2027-01-01T09:30:00-03:00",
    "comp": "championship",
@@ -5335,6 +5193,918 @@
    "lg": "mex.1",
    "ed": "20270115",
    "pg": "/jogo/tijuana-x-america-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T09:30:00-03:00",
+   "comp": "premier",
+   "casa": "Coventry City",
+   "fora": "Everton",
+   "local": "Coventry Building Society Arena, Coventry",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401878724",
+   "lg": "eng.1",
+   "ed": "20270116",
+   "pg": "/jogo/coventry-city-x-everton-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T09:30:00-03:00",
+   "comp": "championship",
+   "casa": "Queens Park Rangers",
+   "fora": "Birmingham City",
+   "local": "MATRADE Loftus Road, London",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401880573",
+   "lg": "eng.2",
+   "ed": "20270116",
+   "pg": "/jogo/queens-park-rangers-x-birmingham-city-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T09:30:00-03:00",
+   "comp": "championship",
+   "casa": "Stoke City",
+   "fora": "Derby County",
+   "local": "bet365 Stadium, Stoke-on-Trent",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401880574",
+   "lg": "eng.2",
+   "ed": "20270116",
+   "pg": "/jogo/stoke-city-x-derby-county-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T09:30:00-03:00",
+   "comp": "championship",
+   "casa": "Wolverhampton Wanderers",
+   "fora": "Burnley",
+   "local": "Molineux Stadium, Wolverhampton",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401880576",
+   "lg": "eng.2",
+   "ed": "20270116",
+   "pg": "/jogo/wolverhampton-wanderers-x-burnley-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T10:00:00-03:00",
+   "comp": "saudita",
+   "casa": "Neom SC",
+   "fora": "Al Faisaly",
+   "local": "King Khalid Sport City Stadium, Tabuk",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401900434",
+   "lg": "ksa.1",
+   "ed": "20270116",
+   "pg": "/jogo/neom-sc-x-al-faisaly-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T10:00:00-03:00",
+   "comp": "laliga",
+   "casa": "Villarreal",
+   "fora": "Alavés",
+   "local": "Estádio de la Cerámica, Villarreal",
+   "canais": [
+    "cazetv"
+   ],
+   "status": "a_confirmar",
+   "eid": "401882727",
+   "lg": "esp.1",
+   "ed": "20270116",
+   "pg": "/jogo/villarreal-x-alaves-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T10:00:00-03:00",
+   "comp": "turquia",
+   "casa": "Çorum FK",
+   "fora": "Konyaspor",
+   "local": "Çorum Sehir Stadyumu, Çorum",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401888361",
+   "lg": "tur.1",
+   "ed": "20270116",
+   "pg": "/jogo/corum-fk-x-konyaspor-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T11:00:00-03:00",
+   "comp": "serie-a-ita",
+   "casa": "Cagliari",
+   "fora": "Como",
+   "local": "Unipol Domus, Cagliari",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401874846",
+   "lg": "ita.1",
+   "ed": "20270116",
+   "pg": "/jogo/cagliari-x-como-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T11:30:00-03:00",
+   "comp": "bundesliga",
+   "casa": "Borussia Dortmund",
+   "fora": "SC Freiburg",
+   "local": "Signal Iduna Park, Aue",
+   "canais": [
+    "onefootball"
+   ],
+   "status": "a_confirmar",
+   "eid": "401884673",
+   "lg": "ger.1",
+   "ed": "20270116",
+   "pg": "/jogo/borussia-dortmund-x-sc-freiburg-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T11:30:00-03:00",
+   "comp": "bundesliga",
+   "casa": "Borussia Mönchengladbach",
+   "fora": "1. FC Union Berlin",
+   "local": "BORUSSIA-PARK, Mönchengladbach",
+   "canais": [
+    "onefootball"
+   ],
+   "status": "a_confirmar",
+   "eid": "401884668",
+   "lg": "ger.1",
+   "ed": "20270116",
+   "pg": "/jogo/borussia-monchengladbach-x-1-fc-union-berlin-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T11:30:00-03:00",
+   "comp": "bundesliga",
+   "casa": "Hamburg SV",
+   "fora": "FC Augsburg",
+   "local": "Volksparkstadion, Hamburg Norderstedt",
+   "canais": [
+    "onefootball"
+   ],
+   "status": "a_confirmar",
+   "eid": "401884667",
+   "lg": "ger.1",
+   "ed": "20270116",
+   "pg": "/jogo/hamburg-sv-x-fc-augsburg-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T11:30:00-03:00",
+   "comp": "bundesliga",
+   "casa": "SC Paderborn 07",
+   "fora": "FC Cologne",
+   "local": "Home Deluxe Arena, Paderborn",
+   "canais": [
+    "onefootball"
+   ],
+   "status": "a_confirmar",
+   "eid": "401884665",
+   "lg": "ger.1",
+   "ed": "20270116",
+   "pg": "/jogo/sc-paderborn-07-x-fc-cologne-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T11:30:00-03:00",
+   "comp": "bundesliga",
+   "casa": "TSG Hoffenheim",
+   "fora": "RB Leipzig",
+   "local": "PreZero Arena, Sinsheim",
+   "canais": [
+    "onefootball"
+   ],
+   "status": "a_confirmar",
+   "eid": "401884671",
+   "lg": "ger.1",
+   "ed": "20270116",
+   "pg": "/jogo/tsg-hoffenheim-x-rb-leipzig-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T12:00:00-03:00",
+   "comp": "championship",
+   "casa": "Blackburn Rovers",
+   "fora": "West Bromwich Albion",
+   "local": "Ewood Park, Blackburn",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401880565",
+   "lg": "eng.2",
+   "ed": "20270116",
+   "pg": "/jogo/blackburn-rovers-x-west-bromwich-albion-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T12:00:00-03:00",
+   "comp": "championship",
+   "casa": "Bolton Wanderers",
+   "fora": "Southampton",
+   "local": "Toughsheet Community Stadium, Bolton",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401880566",
+   "lg": "eng.2",
+   "ed": "20270116",
+   "pg": "/jogo/bolton-wanderers-x-southampton-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T12:00:00-03:00",
+   "comp": "championship",
+   "casa": "Cardiff City",
+   "fora": "Middlesbrough",
+   "local": "Cardiff City Stadium, Cardiff",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401880567",
+   "lg": "eng.2",
+   "ed": "20270116",
+   "pg": "/jogo/cardiff-city-x-middlesbrough-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T12:00:00-03:00",
+   "comp": "premier",
+   "casa": "Chelsea",
+   "fora": "Sunderland",
+   "local": "Stamford Bridge, London",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401879167",
+   "lg": "eng.1",
+   "ed": "20270116",
+   "pg": "/jogo/chelsea-x-sunderland-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T12:00:00-03:00",
+   "comp": "premier",
+   "casa": "Hull City",
+   "fora": "Arsenal",
+   "local": "The MKM Stadium, Hull",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401878723",
+   "lg": "eng.1",
+   "ed": "20270116",
+   "pg": "/jogo/hull-city-x-arsenal-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T12:00:00-03:00",
+   "comp": "championship",
+   "casa": "Lincoln City",
+   "fora": "Millwall",
+   "local": "LNER Stadium, Lincoln",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401880569",
+   "lg": "eng.2",
+   "ed": "20270116",
+   "pg": "/jogo/lincoln-city-x-millwall-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T12:00:00-03:00",
+   "comp": "premier",
+   "casa": "Liverpool",
+   "fora": "Crystal Palace",
+   "local": "Anfield, Liverpool",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401879166",
+   "lg": "eng.1",
+   "ed": "20270116",
+   "pg": "/jogo/liverpool-x-crystal-palace-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T12:00:00-03:00",
+   "comp": "premier",
+   "casa": "Manchester City",
+   "fora": "Nottingham Forest",
+   "local": "Etihad Stadium, Manchester",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401878722",
+   "lg": "eng.1",
+   "ed": "20270116",
+   "pg": "/jogo/manchester-city-x-nottingham-forest-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T12:00:00-03:00",
+   "comp": "premier",
+   "casa": "Newcastle",
+   "fora": "Fulham",
+   "local": "St. James' Park, Newcastle-upon-Tyne",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401878721",
+   "lg": "eng.1",
+   "ed": "20270116",
+   "pg": "/jogo/newcastle-x-fulham-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T12:00:00-03:00",
+   "comp": "championship",
+   "casa": "Portsmouth",
+   "fora": "Norwich City",
+   "local": "Fratton Park, Portsmouth",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401880570",
+   "lg": "eng.2",
+   "ed": "20270116",
+   "pg": "/jogo/portsmouth-x-norwich-city-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T12:00:00-03:00",
+   "comp": "championship",
+   "casa": "Preston North End",
+   "fora": "Wrexham",
+   "local": "Deepdale, Preston",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401880571",
+   "lg": "eng.2",
+   "ed": "20270116",
+   "pg": "/jogo/preston-north-end-x-wrexham-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T12:00:00-03:00",
+   "comp": "championship",
+   "casa": "Sheffield United",
+   "fora": "Bristol City",
+   "local": "Bramall Lane, Sheffield",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401880572",
+   "lg": "eng.2",
+   "ed": "20270116",
+   "pg": "/jogo/sheffield-united-x-bristol-city-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T12:05:00-03:00",
+   "comp": "saudita",
+   "casa": "Al Diriyah",
+   "fora": "Al Hazem",
+   "local": "Al-Awwal Park, King Fahd International Stadium",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401900824",
+   "lg": "ksa.1",
+   "ed": "20270116",
+   "pg": "/jogo/al-diriyah-x-al-hazem-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T12:15:00-03:00",
+   "comp": "laliga",
+   "casa": "Atlético de Madrid",
+   "fora": "Real Sociedad",
+   "local": "Riyadh Air Metropolitano, Madrid",
+   "canais": [
+    "cazetv"
+   ],
+   "status": "a_confirmar",
+   "eid": "401882736",
+   "lg": "esp.1",
+   "ed": "20270116",
+   "pg": "/jogo/atletico-de-madrid-x-real-sociedad-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T12:30:00-03:00",
+   "comp": "portugal",
+   "casa": "C.D. Nacional",
+   "fora": "Santa Clara",
+   "local": "Estádio da Madeira, Funchal",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401885333",
+   "lg": "por.1",
+   "ed": "20270116",
+   "pg": "/jogo/c-d-nacional-x-santa-clara-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T12:30:00-03:00",
+   "comp": "eredivisie",
+   "casa": "Telstar",
+   "fora": "NEC Nijmegen",
+   "local": "711 Stadion, Velsen-Zuid",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401875676",
+   "lg": "ned.1",
+   "ed": "20270116",
+   "pg": "/jogo/telstar-x-nec-nijmegen-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T13:00:00-03:00",
+   "comp": "turquia",
+   "casa": "Fenerbahce",
+   "fora": "Amed SFK",
+   "local": "Şükrü Saracoğlu Stadium, Istanbul",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401888360",
+   "lg": "tur.1",
+   "ed": "20270116",
+   "pg": "/jogo/fenerbahce-x-amed-sfk-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T13:15:00-03:00",
+   "comp": "ligue1",
+   "casa": "Angers",
+   "fora": "Paris Saint-Germain",
+   "local": "Stade Raymond Kopa, Angers",
+   "canais": [
+    "cazetv"
+   ],
+   "status": "a_confirmar",
+   "eid": "401876358",
+   "lg": "fra.1",
+   "ed": "20270116",
+   "pg": "/jogo/angers-x-paris-saint-germain-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T13:30:00-03:00",
+   "comp": "saudita",
+   "casa": "Al Hilal",
+   "fora": "Al Fayha",
+   "local": "Kingdom Arena, King Fahd International Stadium",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401900828",
+   "lg": "ksa.1",
+   "ed": "20270116",
+   "pg": "/jogo/al-hilal-x-al-fayha-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T14:00:00-03:00",
+   "comp": "serie-a-ita",
+   "casa": "Lazio",
+   "fora": "Bologna",
+   "local": "Olimpico, Roma",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401874796",
+   "lg": "ita.1",
+   "ed": "20270116",
+   "pg": "/jogo/lazio-x-bologna-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T14:30:00-03:00",
+   "comp": "premier",
+   "casa": "Aston Villa",
+   "fora": "Manchester United",
+   "local": "Villa Park, Birmingham",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401878725",
+   "lg": "eng.1",
+   "ed": "20270116",
+   "pg": "/jogo/aston-villa-x-manchester-united-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T14:30:00-03:00",
+   "comp": "bundesliga",
+   "casa": "Eintracht Frankfurt",
+   "fora": "Bayern de Munique",
+   "local": "Deutsche Bank Park, Frankfurt",
+   "canais": [
+    "onefootball"
+   ],
+   "status": "a_confirmar",
+   "eid": "401884669",
+   "lg": "ger.1",
+   "ed": "20270116",
+   "pg": "/jogo/eintracht-frankfurt-x-bayern-de-munique-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T14:30:00-03:00",
+   "comp": "laliga",
+   "casa": "Real Betis",
+   "fora": "Deportivo",
+   "local": "Estádio La Cartuja, Sevilla",
+   "canais": [
+    "cazetv"
+   ],
+   "status": "a_confirmar",
+   "eid": "401882735",
+   "lg": "esp.1",
+   "ed": "20270116",
+   "pg": "/jogo/real-betis-x-deportivo-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T14:45:00-03:00",
+   "comp": "eredivisie",
+   "casa": "Excelsior",
+   "fora": "Feyenoord Rotterdam",
+   "local": "Stadion Woudestein, Rotterdam",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401875491",
+   "lg": "ned.1",
+   "ed": "20270116",
+   "pg": "/jogo/excelsior-x-feyenoord-rotterdam-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T15:00:00-03:00",
+   "comp": "portugal",
+   "casa": "Braga",
+   "fora": "Moreirense",
+   "local": "Estádio Municipal de Braga, Braga",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401885335",
+   "lg": "por.1",
+   "ed": "20270116",
+   "pg": "/jogo/braga-x-moreirense-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T16:00:00-03:00",
+   "comp": "eredivisie",
+   "casa": "ADO Den Haag",
+   "fora": "PEC Zwolle",
+   "local": "ADO Den Haag Stadium, Den Haag",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401875493",
+   "lg": "ned.1",
+   "ed": "20270116",
+   "pg": "/jogo/ado-den-haag-x-pec-zwolle-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T16:00:00-03:00",
+   "comp": "eredivisie",
+   "casa": "Heerenveen",
+   "fora": "Sparta Rotterdam",
+   "local": "Abe Lenstra Stadion, Heerenveen",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401875446",
+   "lg": "ned.1",
+   "ed": "20270116",
+   "pg": "/jogo/heerenveen-x-sparta-rotterdam-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T16:00:00-03:00",
+   "comp": "mineiro",
+   "casa": "Itabirito",
+   "fora": "Betim FC",
+   "local": "Estádio Municipal Prefeito Dilzon Luiz de Melo, Varginha",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401935828",
+   "lg": "bra.camp.mineiro",
+   "ed": "20270116",
+   "pg": "/jogo/itabirito-x-betim-fc-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T16:00:00-03:00",
+   "comp": "paulista",
+   "casa": "Santos",
+   "fora": "CA Juventus",
+   "local": "",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401936674",
+   "lg": "bra.camp.paulista",
+   "ed": "20270116",
+   "pg": "/jogo/santos-x-ca-juventus-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T16:30:00-03:00",
+   "comp": "mineiro",
+   "casa": "América-MG",
+   "fora": "Tombense",
+   "local": "Estádio Raimundo Sampaio (Independência), Belo Horizonte",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401935830",
+   "lg": "bra.camp.mineiro",
+   "ed": "20270116",
+   "pg": "/jogo/america-mg-x-tombense-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T16:45:00-03:00",
+   "comp": "ligue1",
+   "casa": "AJ Auxerre",
+   "fora": "Troyes",
+   "local": "Stade de l'Abbé-Deschamps, Auxerre",
+   "canais": [
+    "cazetv"
+   ],
+   "status": "a_confirmar",
+   "eid": "401876357",
+   "lg": "fra.1",
+   "ed": "20270116",
+   "pg": "/jogo/aj-auxerre-x-troyes-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T16:45:00-03:00",
+   "comp": "serie-a-ita",
+   "casa": "Napoli",
+   "fora": "Fiorentina",
+   "local": "Stadio Diego Armando Maradona, Napoli",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401875092",
+   "lg": "ita.1",
+   "ed": "20270116",
+   "pg": "/jogo/napoli-x-fiorentina-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T16:45:00-03:00",
+   "comp": "ligue1",
+   "casa": "Nice",
+   "fora": "Le Havre AC",
+   "local": "Allianz Riviera, Nice",
+   "canais": [
+    "cazetv"
+   ],
+   "status": "a_confirmar",
+   "eid": "401876353",
+   "lg": "fra.1",
+   "ed": "20270116",
+   "pg": "/jogo/nice-x-le-havre-ac-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T16:45:00-03:00",
+   "comp": "ligue1",
+   "casa": "Stade Rennais",
+   "fora": "Lens",
+   "local": "Roazhon Park, Rennes",
+   "canais": [
+    "cazetv"
+   ],
+   "status": "a_confirmar",
+   "eid": "401876351",
+   "lg": "fra.1",
+   "ed": "20270116",
+   "pg": "/jogo/stade-rennais-x-lens-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T16:45:00-03:00",
+   "comp": "ligue1",
+   "casa": "Strasbourg",
+   "fora": "Le Mans",
+   "local": "Stade de la Meinau, Strasbourg",
+   "canais": [
+    "cazetv"
+   ],
+   "status": "a_confirmar",
+   "eid": "401876350",
+   "lg": "fra.1",
+   "ed": "20270116",
+   "pg": "/jogo/strasbourg-x-le-mans-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T17:00:00-03:00",
+   "comp": "eredivisie",
+   "casa": "Fortuna Sittard",
+   "fora": "PSV Eindhoven",
+   "local": "Fortuna Sittard Stadion, Sittard",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401875489",
+   "lg": "ned.1",
+   "ed": "20270116",
+   "pg": "/jogo/fortuna-sittard-x-psv-eindhoven-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T17:00:00-03:00",
+   "comp": "laliga",
+   "casa": "Málaga",
+   "fora": "Real Madrid",
+   "local": "La Rosaleda, Malaga",
+   "canais": [
+    "cazetv"
+   ],
+   "status": "a_confirmar",
+   "eid": "401882730",
+   "lg": "esp.1",
+   "ed": "20270116",
+   "pg": "/jogo/malaga-x-real-madrid-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T17:00:00-03:00",
+   "comp": "paulista",
+   "casa": "Novorizontino",
+   "fora": "Red Bull Bragantino",
+   "local": "Estádio Dr. Jorge Ismael de Biasi, Novo Horizonte",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401936676",
+   "lg": "bra.camp.paulista",
+   "ed": "20270116",
+   "pg": "/jogo/novorizontino-x-red-bull-bragantino-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T17:30:00-03:00",
+   "comp": "portugal",
+   "casa": "Sporting CP",
+   "fora": "Estrela",
+   "local": "Estádio José Alvalade, Lisbon",
+   "canais": [
+    "disney"
+   ],
+   "status": "a_confirmar",
+   "eid": "401885339",
+   "lg": "por.1",
+   "ed": "20270116",
+   "pg": "/jogo/sporting-cp-x-estrela-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T18:00:00-03:00",
+   "comp": "mineiro",
+   "casa": "Uberlândia",
+   "fora": "Villa Nova-MG",
+   "local": "Estádio Parque do Sabiá, Uberlândia",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401935827",
+   "lg": "bra.camp.mineiro",
+   "ed": "20270116",
+   "pg": "/jogo/uberlandia-x-villa-nova-mg-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T18:30:00-03:00",
+   "comp": "carioca",
+   "casa": "Americano Campos",
+   "fora": "Sampaio Correa RJ",
+   "local": "Estádio Claúdio Moacyr de Azevedo, Rio de Janeiro",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401937529",
+   "lg": "bra.camp.carioca",
+   "ed": "20270116",
+   "pg": "/jogo/americano-campos-x-sampaio-correa-rj-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T18:30:00-03:00",
+   "comp": "paulista",
+   "casa": "Capivariano",
+   "fora": "São Bernardo",
+   "local": "Arena Capivari, Capivari",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401936697",
+   "lg": "bra.camp.paulista",
+   "ed": "20270116",
+   "pg": "/jogo/capivariano-x-sao-bernardo-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T18:30:00-03:00",
+   "comp": "carioca",
+   "casa": "Madureira",
+   "fora": "Volta Redonda",
+   "local": "Estádio Aniceto Moscoso, Rio de Janeiro",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401937528",
+   "lg": "bra.camp.carioca",
+   "ed": "20270116",
+   "pg": "/jogo/madureira-x-volta-redonda-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T18:30:00-03:00",
+   "comp": "carioca",
+   "casa": "Nova Iguaçu",
+   "fora": "Fluminense",
+   "local": "",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401937527",
+   "lg": "bra.camp.carioca",
+   "ed": "20270116",
+   "pg": "/jogo/nova-iguacu-x-fluminense-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T18:30:00-03:00",
+   "comp": "gaucho",
+   "casa": "Novo Hamburgo",
+   "fora": "Caxias do Sul",
+   "local": "Estádio do Vale, Novo Hamburgo",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401940743",
+   "lg": "bra.camp.gaucho",
+   "ed": "20270116",
+   "pg": "/jogo/novo-hamburgo-x-caxias-do-sul-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T19:30:00-03:00",
+   "comp": "mineiro",
+   "casa": "URT",
+   "fora": "Pouso Alegre",
+   "local": "Arena DB - DanBred (Zama Maciel), Patos de Minas",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401935826",
+   "lg": "bra.camp.mineiro",
+   "ed": "20270116",
+   "pg": "/jogo/urt-x-pouso-alegre-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T20:07:00-03:00",
+   "comp": "ligamx",
+   "casa": "Guadalajara",
+   "fora": "Atlético de San Luis",
+   "local": "Estádio Akron, Guadalajara",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401944088",
+   "lg": "mex.1",
+   "ed": "20270116",
+   "pg": "/jogo/guadalajara-x-atletico-de-san-luis-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T20:30:00-03:00",
+   "comp": "paulista",
+   "casa": "Primavera SP",
+   "fora": "Palmeiras",
+   "local": "Estádio Italo Mário Limongi, Indaiatuba",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401936687",
+   "lg": "bra.camp.paulista",
+   "ed": "20270116",
+   "pg": "/jogo/primavera-sp-x-palmeiras-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T21:00:00-03:00",
+   "comp": "gaucho",
+   "casa": "São Luiz-RS",
+   "fora": "Grêmio",
+   "local": "Estádio 19 de Outubro, Ljuí",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401940744",
+   "lg": "bra.camp.gaucho",
+   "ed": "20270116",
+   "pg": "/jogo/sao-luiz-rs-x-gremio-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-16T22:00:00-03:00",
+   "comp": "ligamx",
+   "casa": "Monterrey",
+   "fora": "Atlas",
+   "local": "Estádio BBVA, Guadalupe",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401944101",
+   "lg": "mex.1",
+   "ed": "20270116",
+   "pg": "/jogo/monterrey-x-atlas-16-01-2027/"
+  },
+  {
+   "inicio": "2027-01-17T00:00:00-03:00",
+   "comp": "ligamx",
+   "casa": "Cruz Azul",
+   "fora": "Pachuca",
+   "local": "Estádio Banorte, Mexico City",
+   "canais": [],
+   "status": "a_confirmar",
+   "eid": "401944151",
+   "lg": "mex.1",
+   "ed": "20270116",
+   "pg": "/jogo/cruz-azul-x-pachuca-17-01-2027/"
   }
  ],
  "popularidade": {
@@ -5447,12 +6217,6 @@
   "decisivo": 5
  },
  "escudos": {
-  "Al Ettifaq": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/8363.png&h=80&w=80",
-  "Al Fayha": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21827.png&h=80&w=80",
-  "Al Kholood": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/22028.png&h=80&w=80",
-  "Al Hazem": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21964.png&h=80&w=80",
-  "Al Ittihad": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2276.png&h=80&w=80",
-  "Al Taawoun": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/18459.png&h=80&w=80",
   "Millwall": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/391.png&h=80&w=80",
   "Wolverhampton Wanderers": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/380.png&h=80&w=80",
   "Abha": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21833.png&h=80&w=80",
@@ -5590,12 +6354,16 @@
   "Bangu": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/10265.png&h=80&w=80",
   "Villa Nova-MG": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/4910.png&h=80&w=80",
   "Cruzeiro": "https://r2.thesportsdb.com/images/media/team/badge/upsvvu1473538059.png",
+  "Al Fayha": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21827.png&h=80&w=80",
+  "Al Kholood": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/22028.png&h=80&w=80",
+  "Al Ittihad": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/2276.png&h=80&w=80",
   "Castellón": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/4438.png&h=80&w=80",
   "Tenerife": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/245.png&h=80&w=80",
   "Sporting Gijón": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3788.png&h=80&w=80",
   "Boavista": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/900.png&h=80&w=80",
   "Luverdense": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/15576.png&h=80&w=80",
   "Gurupi": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/15556.png&h=80&w=80",
+  "Al Taawoun": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/18459.png&h=80&w=80",
   "FC Twente": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/152.png&h=80&w=80",
   "Fortuna Sittard": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/143.png&h=80&w=80",
   "Borussia Dortmund": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/124.png&h=80&w=80",
@@ -5611,6 +6379,7 @@
   "Cruz Azul": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/218.png&h=80&w=80",
   "Newport County": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/635.png&h=80&w=80",
   "Shrewsbury Town": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/302.png&h=80&w=80",
+  "Al Hazem": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/21964.png&h=80&w=80",
   "Eintracht Frankfurt": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/125.png&h=80&w=80",
   "Schalke 04": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/133.png&h=80&w=80",
   "FC Cologne": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/122.png&h=80&w=80",
@@ -5621,6 +6390,7 @@
   "SV Elversberg": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/10388.png&h=80&w=80",
   "VfB Stuttgart": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/134.png&h=80&w=80",
   "FC Augsburg": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/3841.png&h=80&w=80",
+  "Al Ettifaq": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/8363.png&h=80&w=80",
   "Barnet": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/280.png&h=80&w=80",
   "York City": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/315.png&h=80&w=80",
   "Blackpool": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/346.png&h=80&w=80",
@@ -5710,7 +6480,11 @@
   "Portuguesa-RJ": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/18134.png&h=80&w=80",
   "Flamengo": "https://r2.thesportsdb.com/images/media/team/badge/syptwx1473538074.png",
   "Gaziantep FK": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/20070.png&h=80&w=80",
-  "Galatasaray": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/432.png&h=80&w=80"
+  "Galatasaray": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/432.png&h=80&w=80",
+  "Çorum FK": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/132334.png&h=80&w=80",
+  "Konyaspor": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/7648.png&h=80&w=80",
+  "Fenerbahce": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/436.png&h=80&w=80",
+  "Amed SFK": "https://a.espncdn.com/combiner/i?img=/i/teamlogos/soccer/500/132335.png&h=80&w=80"
  },
  "logos_ligas": {
   "amistoso": "https://a.espncdn.com/combiner/i?img=/i/leaguelogos/soccer/500/53.png&h=80&w=80",
@@ -5791,10 +6565,6 @@
  },
  "passados": [
   {
-   "d": "2026-12-18",
-   "n": 10
-  },
-  {
    "d": "2026-12-19",
    "n": 36
   },
@@ -5833,6 +6603,10 @@
   {
    "d": "2026-12-31",
    "n": 3
+  },
+  {
+   "d": "2027-01-01",
+   "n": 16
   }
  ],
  "push": {

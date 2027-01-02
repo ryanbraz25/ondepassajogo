@@ -11,14 +11,14 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:espn-401900844@ondepassajogo.com.br
-DTSTAMP:20261231T154333Z
-LAST-MODIFIED:20261231T154333Z
+DTSTAMP:20270102T031118Z
+LAST-MODIFIED:20270102T031118Z
 SUMMARY:Al Ettifaq 2 x 1 Al Fayha
 DTSTART:20261231T131000Z
 DTEND:20261231T151000Z
 LOCATION:Prince Mohammed Bin Fahd Stadium\, Dammam
-DESCRIPTION:Saudita · Saudita\nDetalhes do jogo: https://ondepassajogo.com
- .br/jogo/al-ettifaq-x-al-fayha-31-12-2026/
+DESCRIPTION:Saudita\nDetalhes do jogo: https://ondepassajogo.com.br/jogo/al
+ -ettifaq-x-al-fayha-31-12-2026/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Saudita
@@ -26,29 +26,29 @@ URL:https://ondepassajogo.com.br/jogo/al-ettifaq-x-al-fayha-31-12-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401900842@ondepassajogo.com.br
-DTSTAMP:20261231T174348Z
-LAST-MODIFIED:20261231T174348Z
+DTSTAMP:20270102T031118Z
+LAST-MODIFIED:20270102T031118Z
 SUMMARY:Al Kholood 1 x 3 Al Hazem
 DTSTART:20261231T151000Z
 DTEND:20261231T171000Z
 LOCATION:Al-Hazm Club Stadium\, Al-Rass
 DESCRIPTION:Saudita\nDetalhes do jogo: https://ondepassajogo.com.br/jogo/al
  -kholood-x-al-hazem-31-12-2026/
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Saudita
 URL:https://ondepassajogo.com.br/jogo/al-kholood-x-al-hazem-31-12-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:espn-401900843@ondepassajogo.com.br
-DTSTAMP:20261231T193908Z
-LAST-MODIFIED:20261231T193908Z
+DTSTAMP:20270102T031118Z
+LAST-MODIFIED:20270102T031118Z
 SUMMARY:Al Ittihad 2 x 2 Al Taawoun
 DTSTART:20261231T170000Z
 DTEND:20261231T190000Z
 LOCATION:Prince Abdullah Al-Faisal Stadium\, Jeddah
-DESCRIPTION:Saudita · Saudita\nDetalhes do jogo: https://ondepassajogo.com
- .br/jogo/al-ittihad-x-al-taawoun-31-12-2026/
+DESCRIPTION:Saudita\nDetalhes do jogo: https://ondepassajogo.com.br/jogo/al
+ -ittihad-x-al-taawoun-31-12-2026/
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 CATEGORIES:Saudita
@@ -385,5 +385,53 @@ STATUS:TENTATIVE
 TRANSP:TRANSPARENT
 CATEGORIES:Saudita
 URL:https://ondepassajogo.com.br/jogo/al-ittihad-x-al-qadsiah-15-01-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900434@ondepassajogo.com.br
+DTSTAMP:20270102T031118Z
+LAST-MODIFIED:20270102T031118Z
+SUMMARY:Neom SC x Al Faisaly
+DTSTART:20270116T130000Z
+DTEND:20270116T150000Z
+LOCATION:King Khalid Sport City Stadium\, Tabuk
+DESCRIPTION:Saudita\nOnde passa: canais ainda não anunciados\nDetalhes e o
+ nde assistir: https://ondepassajogo.com.br/jogo/neom-sc-x-al-faisaly-16-01
+ -2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:Saudita
+URL:https://ondepassajogo.com.br/jogo/neom-sc-x-al-faisaly-16-01-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900824@ondepassajogo.com.br
+DTSTAMP:20270102T031118Z
+LAST-MODIFIED:20270102T031118Z
+SUMMARY:Al Diriyah x Al Hazem
+DTSTART:20270116T150500Z
+DTEND:20270116T170500Z
+LOCATION:Al-Awwal Park\, King Fahd International Stadium
+DESCRIPTION:Saudita\nOnde passa: canais ainda não anunciados\nDetalhes e o
+ nde assistir: https://ondepassajogo.com.br/jogo/al-diriyah-x-al-hazem-16-0
+ 1-2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:Saudita
+URL:https://ondepassajogo.com.br/jogo/al-diriyah-x-al-hazem-16-01-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-401900828@ondepassajogo.com.br
+DTSTAMP:20270102T031118Z
+LAST-MODIFIED:20270102T031118Z
+SUMMARY:Al Hilal x Al Fayha
+DTSTART:20270116T163000Z
+DTEND:20270116T183000Z
+LOCATION:Kingdom Arena\, King Fahd International Stadium
+DESCRIPTION:Saudita\nOnde passa: canais ainda não anunciados\nDetalhes e o
+ nde assistir: https://ondepassajogo.com.br/jogo/al-hilal-x-al-fayha-16-01-
+ 2027/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+CATEGORIES:Saudita
+URL:https://ondepassajogo.com.br/jogo/al-hilal-x-al-fayha-16-01-2027/
 END:VEVENT
 END:VCALENDAR
